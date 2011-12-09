@@ -1,4 +1,4 @@
 Indice:
 
-1. Gestione degli appuntamenti da parte del contact-center [[Appuntamenti/Index]]
-2. Gestione dell'avanzamento della trattativa [[Trattative/Index]]
+1. Gestione degli appuntamenti da parte del contact-center ([[Appuntamenti/Index]])
+2. Gestione dell'avanzamento della trattativa ([[Trattative/Index]])
