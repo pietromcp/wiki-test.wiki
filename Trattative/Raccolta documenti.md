@@ -3,7 +3,7 @@ Una trattativa in raccolta documenti può evolvere nei seguenti stati
 - [[Trattative/Chiusa]]
 - [[Trattative/Persa]] 
 
-Note: L'evoluzione della trattativa in questo stato è automatica e/o gestita dal back-office.
+Note: L'evoluzione della trattativa in uno degli stati consentiti è automatica e/o gestita dal back-office.
 
 Le operazioni consentite su una trattativa in raccolta documenti sono:
 **DA DEFINIRE**
