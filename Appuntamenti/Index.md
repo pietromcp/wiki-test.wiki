@@ -1,18 +1,10 @@
 Un appuntamento può essere in uno dei seguenti stati:
 
 - appuntamento da confermare ([[Appuntamenti/Da confermare]])
-- appuntamento confermato
+- appuntamento confermato (([Appuntamenti/Confermato]])
 - appuntamento spostato
 - appuntamento spostato (da confermare)
 - appuntamento annullato
-
-**Appuntamento confermato**
-Questo appuntamento viene generato quando il contact center imposta come esito di una telefonata l'esito "Fissato appuntamento".
-Questa operazione riserva sul calendario di google/blackberry l'impegno per il consulente in modo da evidenziarne la disponibilità, genera un nuovo fascicolo e richiede la predisposizione dell'analisi da parte del backoffice. Inoltre viene generata una mail diretta al consulente, per avvisarlo dell'appuntamento stesso, e una mail alla banca qualora sia stata concordata la possibilità di richiedere la visura camerale.
-
-Le operazioni consentite su un appuntamento in questo stato sono:
-- [[Appuntamenti/Sposta appuntamento]]
-- [[Appuntamenti/Annulla appuntamento]]
 
 **Appuntamento spostato**
 Questo appuntamento è un appuntamento non più "attivo" che serve semplicemente a tenere traccia di tutte le operazioni fatte su un appuntamento. Rappresenta l'appuntamento originario da cui è scaturito un nuovo appuntamento.
