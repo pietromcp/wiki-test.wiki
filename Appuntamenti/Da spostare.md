@@ -2,4 +2,4 @@ Questo appuntamento è un appuntamento non più "attivo" che serve semplicemente
 
 L'unica operazione consentita su un appuntamento in questo stato è:
 
-* [[Appuntamenti/Azioni/Sposta]]
+* Sposta appuntamento ([[Appuntamenti/Azioni/Sposta]])
