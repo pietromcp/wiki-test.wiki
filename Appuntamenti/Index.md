@@ -1,16 +1,10 @@
 Un appuntamento può essere in uno dei seguenti stati:
 
-- appuntamento da confermare
+- appuntamento da confermare [[Appuntamenti/Da confermare]]
 - appuntamento confermato
 - appuntamento spostato
 - appuntamento spostato (da confermare)
 - appuntamento annullato
-
-**Appuntamento da confermare**
-Questo appuntamento viene generato quando il contact center imposta come esito di una telefonata l'esito "Appuntamento da confermare". Questa operazione riserva sul calendario di google/blackberry l'impegno per il consulente in modo da evidenziarne la disponibilità, ma non procede all compilazione del fascicolo e alla richiesta di analisi per la predisposizione per l'appuntamento.
-
-L'operazione consentita su un appuntamento in questo stato è:
-- [[Appuntamenti/Conferma appuntamento]]
 
 **Appuntamento confermato**
 Questo appuntamento viene generato quando il contact center imposta come esito di una telefonata l'esito "Fissato appuntamento".
