@@ -1,7 +1,7 @@
 Un appuntamento può essere in uno dei seguenti stati:
 
 - appuntamento da confermare ([[Appuntamenti/Da confermare]])
-- appuntamento confermato (([Appuntamenti/Confermato]])
+- appuntamento confermato (([[Appuntamenti/Confermato]])
 - appuntamento spostato
 - appuntamento spostato (da confermare)
 - appuntamento annullato
