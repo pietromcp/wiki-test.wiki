@@ -1,6 +1,5 @@
 Quando il consulente conferma questo stato su una trattativa, in automatico viene alimentata la lista delle trattative aperte del consulente.
 Una trattativa aperta può evolvere nei seguenti stati
-- [[Trattative/Cliente non interessato]]
 - [[Trattative/Raccolta documenti]]
 - [[Trattativa/Persa]]
 - [[Trattative/Operazione rifiutata dalla banca]]
