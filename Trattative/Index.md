@@ -7,4 +7,4 @@ I possibili stati in cui una trattativa si può trovare sono:
 - Trattativa persa ([[Trattative/Persa]])
 - Trattativa annullata ([[Trattative/Annullata]])
 - Operazione rifiutata dalla banca ([[Trattative/Operazione rifiutata dalla banca]])
-- Risulta non ammissibile ([[Trattative/Risulta non ammissibile]])
+- Cliente risulta non ammissibile ([[Trattative/Cliente risulta non ammissibile]])
