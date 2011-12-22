@@ -1,6 +1,6 @@
 L'evoluzione della trattativa è gestita, tramite apposita applicazione, dal consulente.
 I possibili stati in cui una trattativa si può trovare sono:
-- Non interessato ([[Trattative/Non interessato]])
+- Cliente non interessato ([[Trattative/Cliente non interessato]])
 - Trattativa aperta ([[Trattative/Aperta]])
 - Raccolta documenti ([[Trattative/Raccolta documenti]])
 - Trattativa chiusa ([[Trattative/Chiusa]])
