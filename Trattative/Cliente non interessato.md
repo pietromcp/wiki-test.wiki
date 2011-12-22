@@ -3,4 +3,3 @@ Quando il consulente conferma questo stato su una trattativa, la trattativa vien
 Le operazioni consentite su una trattativa in questo stato sono:
 - aprire una **nuova** trattativa sulla stessa azienda
 - aggiungere contatti
-- aggiungere note
