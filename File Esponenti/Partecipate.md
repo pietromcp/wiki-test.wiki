@@ -1,0 +1,2 @@
+Partecipate/anti: Se io modifico un dato delle partecipate, eventuale file nuovo non va in sovrascrittura ma domina il dato inserito a mano.
+Esponenti: visto che è un file che si aggiorna raramente il nuovo file sovrascrive sempre.
