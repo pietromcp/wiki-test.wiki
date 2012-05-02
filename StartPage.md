@@ -2,3 +2,4 @@ Indice:
 
 1. Gestione degli appuntamenti da parte del contact-center ([[Appuntamenti/Index]])
 2. Gestione dell'avanzamento della trattativa ([[Trattative/Index]])
+3. Gestione assegnazione e riassegnazione banche
