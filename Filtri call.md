@@ -2,8 +2,7 @@
 - Categoria 2 o 4
 - Ammissibile (microcredito)
 - Autorizzato da banca
-- Non cliente
-- Codice ateco 2002 valorizzato
+- Ditta attiva
 
 **Gesfin:**
 - Categoria 1
