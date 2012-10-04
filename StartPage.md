@@ -5,3 +5,4 @@ Indice:
 3. Gestione assegnazione e riassegnazione banche([[Processi di assegnazione e riassegnazione banche]])
 4. Elenco filtri preimpostati per call ([[Filtri call]])
 5. Gestione autorizzazione banca aziende([[Autorizzazione banca]])
+6. Prcessi applicazione consulenti ([[Applicazione consulenti]])
