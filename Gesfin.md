@@ -6,3 +6,4 @@ Indice:
 4. Elenco filtri preimpostati per call ([[Filtri call]])
 5. Gestione autorizzazione banca aziende([[Autorizzazione banca]])
 6. Prcessi applicazione consulenti ([[Applicazione consulenti]])
+7. AIDA ([[Flussi AIDA]])
