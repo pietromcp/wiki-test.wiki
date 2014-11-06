@@ -1,0 +1,26 @@
+**PROD**
+192.168.1.132:27200  → Mongo  
+192.168.1.158   (porta 8080) IIS 
+         "             (porta 80) Web
+         "              scan
+
+**TEST**
+*192.168.1.178* 
+ - database RobinHood
+ - applicazione web (gesfin1 aka RobinHood)
+ - applicazione server (workflow runner)
+ - applicazione server (evolution runner)
+
+*192.168.1.147*
+ - applicazione web (gesfin2)
+ - porta 8080: wcf services (gesfin2)
+ - porta 27100: mongodb G2
+ - porta 27200: mongodb G3 (event store, command store, denormalizers, file system)
+
+*192.168.1.162*
+ - applicazione web (gesfin3)
+ - porta 8080: wcf services (gestione comandi per gesfin3)
+ - servizio "process runner"
+ - servizio "long running"
+ - servizio "denormalizer"
+...
