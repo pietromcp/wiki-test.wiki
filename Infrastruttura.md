@@ -1,8 +1,26 @@
 **PROD**
-192.168.1.132:27200  → Mongo  
-192.168.1.158   (porta 8080) IIS 
-         "             (porta 80) Web
-         "              scan
+*192.168.1.132*
+- porta 27200  → Mongo Gesfin3
+- porta 27100 → Mongo Gesfin2 
+
+*192.168.1.158*
+- porta 8080: IIS 
+- porta 80: Web
+- scan
+
+*192.168.1.145*
+- database Robinhood (sql)
+- applicazione server (workflow runner)
+
+*192.168.1.146*
+- applicazione web (gesfin1)
+- nservice bus host (evo)
+
+*192.168.1.137*
+- apppliazione web (gesfin2)
+- porta 8080: wcf services (gesfin2)
+- LJ nuget
+
 
 **TEST**
 *192.168.1.178* 
@@ -23,4 +41,5 @@
  - servizio "process runner"
  - servizio "long running"
  - servizio "denormalizer"
+
 ...
