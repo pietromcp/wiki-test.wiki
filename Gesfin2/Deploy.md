@@ -1,3 +1,19 @@
+ - incrementare il numero di versione dell'applicazione nel file VersionInfo.cs che trovate nella folder source
+   [assembly: AssemblyVersion("1.0.xx")]
+   [assembly: AssemblyFileVersion("1.0.xx")]
+   --> incrementare xx di 1
+ - fare checkout di test
+ - merge dev in test
+ - aprire una console PowerShell
+ - posizionarsi nella folder root dell'applicativo
+         import file psake da littleJohn (in Gesfin2 psake non è presente) -> Import-Module ..\littlejohn\tools\psake\psake.psm1
+ - Invoke-psake .\gesfin2.ps1 -t publish -properties @{"vpn"="nome della vostra VPN"}
+- se necessario anche rilascio del Sync:  Invoke-psake .\gesfin2.sync.ps1 -t publish -properties @{"vpn"="nome della vostra VPN"}
+
+Per fare il deploy in prod invece che in dev, l'ultimo comando deve essere:
+- Invoke-psake .\gesfin2.ps1 -t publish -properties @{"vpn"="nome della vostra VPN";"config"="Prod'}
+- Invoke-psake .\gesfin2.sync.ps1 -t publish -properties @{"vpn"="nome della vostra VPN";"config"="Prod'}
+
 **14/01/2015** 
 Abbiamo riscontrato delle difficolta' nell'eseguire il deploy di Gesfin2 da una macchina con Visual Studio 2013. Per risolvere il problema, abbiamo compiuto i seguenti passi:
 
