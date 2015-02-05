@@ -7,3 +7,4 @@ Indice:
  - Lista server ([[Infrastruttura]])
  - Deploy applicativo consulenti ([[DeployLittleJohn]])
  - Rimozione file temporanei in Gesfin1 ([[Gesfin1/FileTemporanei]])
+ - Riattivazione fascicolo Gesfin2 ([[Gesfin2/RiattivazioneFascicolo]])
