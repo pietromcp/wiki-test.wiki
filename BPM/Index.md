@@ -8,5 +8,4 @@ Si tratta di un sistema di Reporting continuo delle attività connesse con le pr
 
 *Risorse correlate*
 
- - processo di sincronizzazione da e verso i sistemi di NSA (GesFin) 
-
+ - processo di sincronizzazione da e verso i sistemi di NSA (GesFin) [[BPM/sync]]
