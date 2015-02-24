@@ -2,7 +2,7 @@ Indice:
 
  - Gesfin ([[Gesfin]])
  - Gesfin2 ([[Gesfin2/Index]])
- - Protal BPM ([[BPM/Index]])
+ - Portale BPM ([[BPM/Index]])
 
 **Varie**
  - Deploy Gesfin2 ([[Gesfin2/Deploy]])
