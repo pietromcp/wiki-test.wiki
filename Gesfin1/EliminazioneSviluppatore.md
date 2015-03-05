@@ -1,9 +1,9 @@
 L'impostazione dello sviluppatore su Gesfin1 scatena le operazioni di sincronizzazione del fascicolo con il portale bpm, quindi la sua rimozione da Gesfin1 prevede di eseguire operazioni sia lato Gesfin sia lato portale BPM.
-Dal db di Gesfin e' necessario:
+**Dal db di Gesfin e' necessario:**
 * cancellare SupervisorId dalla tabella CompanyFilesExtension;
 * eliminare record relativo al fascicolo in oggetto dalla tabella CompanyFilesMirror (viene popolata per gestire la sincronizzazione con portale BPM);
 * cancellare record relativi al fascicolo dalle tabelle dei comandi di Gesfinbanks (GesfinBanks.ActivateMonitorCommands, GesfinBanks.TraceWarrantyConcessionCommands, GesfinBanks.TraceWarrantySubmissionCommands, GesfinBanks.Commands).
-Dal db mongo del portale BPM si deve:
+**Dal db mongo del portale BPM si deve:**
 * cancellare il documento relativo al fascicolo in oggetto.
 
 **Nello specifico bisogna eseguire quanto segue:**
