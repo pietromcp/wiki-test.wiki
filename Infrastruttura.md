@@ -21,6 +21,9 @@
 - porta 8080: wcf services (gesfin2)
 - LJ nuget
 
+*https://sviluppo.bpmnsa.it/*
+- GesfinBank
+
 
 **TEST**
 *192.168.1.178* 
