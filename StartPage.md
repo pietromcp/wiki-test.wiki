@@ -11,4 +11,5 @@ Indice:
  - Lista server ([[Infrastruttura]])
  - Rimozione file temporanei in Gesfin1 ([[Gesfin1/FileTemporanei]])
  - Riattivazione fascicolo Gesfin2 ([[Gesfin2/RiattivazioneFascicolo]])
-- Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ([[Gesfin1/EliminazioneSviluppatore]])
+ - Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ([[Gesfin1/EliminazioneSviluppatore]])
+ - Importazione flusso Aida ([[Gesfin/Aida]])
