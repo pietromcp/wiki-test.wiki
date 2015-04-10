@@ -13,3 +13,4 @@ Indice:
  - Riattivazione fascicolo Gesfin2 ([[Gesfin2/RiattivazioneFascicolo]])
  - Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ([[Gesfin1/EliminazioneSviluppatore]])
  - Importazione flusso Aida ([[Gesfin/Aida]])
+ - Generazione token per Google Calendar dei consulenti ([[Gesfin/TokenGoogleCalendar]])
