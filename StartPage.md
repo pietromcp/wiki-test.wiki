@@ -14,3 +14,4 @@ Indice:
  - Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ([[Gesfin1/EliminazioneSviluppatore]])
  - Importazione flusso Aida ([[Gesfin/Aida]])
  - Generazione token per Google Calendar dei consulenti ([[Gesfin/TokenGoogleCalendar]])
+ - Eliminazione bilancio ([[Gesfin/EliminazioneBilancio]])
