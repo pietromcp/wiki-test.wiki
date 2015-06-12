@@ -1,8 +1,8 @@
 Per gestire l'integrazioni con il sistema denominato "Tsunami" e' stata aggiunta la possibilita' di caricare manualmente  in GesFin, tramite apposita procedura descritta di seguito, i nominativi delle persone fisiche, non ancora presenti nel sistema, in modo di garantire l'operabilita' del sistema "assicurativo".
 
 *Note tecniche* 
-La tabella contenente i nominativi si chiama **[dbo].[NominativiAssicurazioni]**. Ai fini dell'esecuzione della procedura di importazione e' stata creata una tabella di appoggio **[Staging].[NominativiAssicurazioni]** nella quale vengono caricati temporaneamente i nominativi da importare a sistema per eseguire tutti i controlli del caso.
-La procedura che esegue effettivamente l'importazione si chiama **[dbo].[ImportaNominativiAssicurazioni]**
+La tabella contenente i nominativi si chiama **dbo.NominativiAssicurazioni**. Ai fini dell'esecuzione della procedura di importazione e' stata creata una tabella di appoggio **Staging.NominativiAssicurazioni** nella quale vengono caricati temporaneamente i nominativi da importare a sistema per eseguire tutti i controlli del caso.
+La procedura che esegue effettivamente l'importazione si chiama **dbo.ImportaNominativiAssicurazioni**
 
 *Procedura di importazione*
 
