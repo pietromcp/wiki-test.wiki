@@ -6,4 +6,11 @@ La procedura che esegue effettivamente l'importazione si chiama **[dbo].[Importa
 
 *Procedura di importazione*
 
- 1. Copiare il file csv denominato NominativiAssicurazione.csv nella folder D:\RobinHood.Server\Data (per il server di produzione) e E:\RobinHood.Server\Data (per il server di test). Un esempio di tracciato del file e' il seguente: [NominativiAssicurazioni.csv](/projects/nsa/notebook/raw/Attachments/NominativiAssicurazioni.csv)
+ 1. Copiare il file csv denominato NominativiAssicurazione.csv nella folder **D:\RobinHood.Server\Data** (per il server di produzione) e **E:\RobinHood.Server\Data** (per il server di test). Un esempio di tracciato del file e' il seguente: [NominativiAssicurazioni.csv](/projects/nsa/notebook/raw/Attachments/NominativiAssicurazioni.csv)
+ 2. Eseguire da Sql Management Studio il comando: **EXEC ImportaNominativiAssicurazioni**
+
+NOTA: e' possibile modificare i dati associati ad un particolare nominativo, importando un nuovo file contenente il codice fiscale del/dei nominativo/i che si vogliono modificare.
+
+*Messaggi di errore*
+Qualora il codice ISTAT del comune di nascita sia errato e/o non censito in GesFin (nella tabella Cities) la procedura di importazione fallisce riportando il messaggio: 'Codice ISTAT comune non valido e/o non censito'
+Qualora il codice fiscale dell'azienda a cui associare il nominativo sia errato e/o non censito in GesFin (nella tabella Companies) la procedura di importazione fallisce riportando il messaggio 'Azienda non presente nel sistema'
