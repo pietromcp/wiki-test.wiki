@@ -13,3 +13,8 @@ i passi per lanciare correttamente la Stored Procedure "ImportaClientiBanche".
 •	I valori della colonna "Cliente Banca" vengono copiati nella colonna IsCustomer di AssignedBanks nel modo seguente: se Cliente banca e' SI, IsCustomer e' 1; se Cliente banca e' NO, IsCustomer e' 0; altrimenti, IsCustomer e' NULL.
 •	I valori della colonna "Autorizzato per il contatto" vengono copiati nella colonna AutorizzazioneBanca di AssignedBanks nel modo seguente: se "Autorizzato per il contatto" e' SI, AutorizzazioneBanca e' 1; se "Autorizzato per il contatto" e' NO, AutorizzazioneBanca e' 2; altrimenti, AutorizzazioneBanca e' 0.
 •	I valori SI e NO devono essere scritti in maiuscolo.
+
+
+SE INDICATO TIPO CLIENTE "SI" VERIFICARE DCHE IL CAMPO DELLA RELATIVA FILIALE SIA SEMPRE COMPILATO.
+VERIFICARE BENE IL FILE PRIMA DI PROCEDERE.
+
