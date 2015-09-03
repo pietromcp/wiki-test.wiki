@@ -15,3 +15,4 @@ Indice:
  - Importazione flusso Aida ([[Gesfin/Aida]])
  - Generazione token per Google Calendar dei consulenti ([[Gesfin/TokenGoogleCalendar]])
  - Eliminazione bilancio ([[Gesfin/EliminazioneBilancio]])
+ - Server locale di replica ambiente produzione ([[ServerLocale]])
