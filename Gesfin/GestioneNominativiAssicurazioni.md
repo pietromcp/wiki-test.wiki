@@ -6,8 +6,10 @@ La procedura che esegue effettivamente l'importazione si chiama **dbo.ImportaNom
 
 *Procedura di importazione*
 
- 1. Copiare il file csv denominato NominativiAssicurazione.csv nella folder **D:\RobinHood.Server\Data** (per il server di produzione) e **E:\RobinHood.Server\Data** (per il server di test). Un esempio di tracciato del file e' il seguente: [NominativiAssicurazioni.csv](/projects/nsa/notebook/raw/Attachments/NominativiAssicurazioni.csv)
+ 1. Copiare il file csv denominato NominativiAssicurazione.csv nella folder **D:\RobinHood.Server\Data** (per il server di produzione) e **E:\RobinHood.Server\Data** (per il server di test). Un esempio di tracciato del file e' il seguente: [NominativiAssicurazioni.csv](/projects/nsa/notebook/raw/Attachments/NominativiAssicurazioni.csv).
  2. Eseguire da Sql Management Studio il comando: **EXEC ImportaNominativiAssicurazioni**
+
+NOTA: qualora il nominativo non sia nato in Italia, specificare il valore "ESTERO" nel campo relativo al codice istat del comune di nascita
 
 NOTA: e' possibile modificare i dati associati ad un particolare nominativo, importando un nuovo file contenente il codice fiscale del/dei nominativo/i che si vogliono modificare.
 
