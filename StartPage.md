@@ -16,3 +16,4 @@ Indice:
  - Generazione token per Google Calendar dei consulenti ([[Gesfin/TokenGoogleCalendar]])
  - Eliminazione bilancio ([[Gesfin/EliminazioneBilancio]])
  - Server locale di replica ambiente produzione ([[ServerLocale]])
+ - Regole calcolo ammissibilita [[Ammissibilita]]
