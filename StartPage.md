@@ -17,3 +17,4 @@ Indice:
  - Eliminazione bilancio ([[Gesfin/EliminazioneBilancio]])
  - Server locale di replica ambiente produzione ([[ServerLocale]])
  - Regole calcolo ammissibilita [[Ammissibilita]]
+ - Traduttore italiano/inglese Gesfin1 [[Gesfin1/ItalianoInglese]]
