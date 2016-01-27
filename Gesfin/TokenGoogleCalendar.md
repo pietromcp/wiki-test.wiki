@@ -8,7 +8,7 @@ Gesfin ha un token per ogni consulente. Quando Gesfin vuole fare un'operazione s
 Come generare i token
 -----------------------------
 
-Per generare un token per un consulente, possiamo usare una piccola applicazione WPF che vive nel repository di LittleJohn. Il nome dell'applicazione e' GoogleCalendarCredentials.
+Per generare un token per un consulente, possiamo usare una piccola applicazione WPF che vive nel repository di LittleJohn. Il nome della solution e' GoogleCalendarCredentials.sln
 
 Gli step sono:
 
