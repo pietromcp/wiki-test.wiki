@@ -13,7 +13,7 @@ Indice:
  - Riattivazione fascicolo Gesfin2 ([[Gesfin2/RiattivazioneFascicolo]])
  - Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ([[Gesfin1/EliminazioneSviluppatore]])
  - Importazione flusso Aida ([[Gesfin/Aida]])
- - Attivazione di nuovi consulenti per applicativo consulenti ([[AttivazioneConsulente]])
+ - Attivazione di nuovi consulenti per applicativo consulenti ([[Attivazione di nuovi consulenti per applicativo consulenti]])
  - Generazione token per Google Calendar dei consulenti ([[Gesfin/TokenGoogleCalendar]])
  - Eliminazione bilancio ([[Gesfin/EliminazioneBilancio]])
  - Server locale di replica ambiente produzione ([[ServerLocale]])
