@@ -1,0 +1,4 @@
+ - Aprire la solution LittleJohn.sln
+ - Aprire il progetto CodicePlastico.LittleJohn.DbInit
+ - Aggiornare il file "consulenti.txt" con gli id/account (separati da punti e virgola) dei consulenti da attivare. Se più di uno, porli uno sotto l'altro.
+ - Eseguire il progetto CodicePlastico.LittleJohn.DbInit (dopo essersi accertati che la stringa di connessione punti al db di produzione)
