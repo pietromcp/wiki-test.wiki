@@ -15,4 +15,4 @@ Gli step sono:
  1. Lanciare l'applicazione e inserire l'email del consulente (senza la parte @gmail.com)
  2. Si dovrebbe aprire il browser nella pagina "Sign in" di Google. In questa pagina, selezionare "Add account"
  3. Inserire le credenziali del consulente (GoogleUsername e GooglePassword che si trovano sul DB di produzione, nella tabella Users)
- 4. Se tutto va bene, e' stato generato un nuovo file che contiene il token. Bisogna andare a prenderlo e copiarlo sul server dove gira il Workflow Runner (192.168.1.145) nel percorso C:\Users\admincp\AppData\Roaming\GesfinCredentials
+ 4. Se tutto va bene, e' stato generato un nuovo file che contiene il token. Bisogna andare a prenderlo e copiarlo sul server dove gira il Workflow Runner (192.168.1.145) nel percorso C:\Users\admincp\AppData\Roaming\GesfinCalendar
