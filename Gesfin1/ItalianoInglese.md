@@ -3,5 +3,6 @@ In Gesfin1, alcuni termini sono in italiano in UI ma in inglese nel codice. Ques
  - Data contratto: ContractDate
  - Data delibera banca: DataDeliberaBanca (in CompanyFilesExtension)
  - Data approvazione prossimo bilancio: DataApprovazioneProssimoBilancio (in CompanyFilesExtension)
+ - Data arrivo busta: DeliveryDate
  - Finanziamento proposto: TermLoadProposed
  - Importo richiesto: FinanceInDemand
