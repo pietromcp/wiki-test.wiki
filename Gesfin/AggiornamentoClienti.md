@@ -8,7 +8,7 @@ i passi per lanciare correttamente la Stored Procedure "ImportaClientiBanche".
 5.	Area
 6.	Filiale
 •	Il file CSV deve essere copiato sul server su cui viene eseguito SQL Server Management Studio, nella folder D:\AssegnazioneClientiBanca. Il nome del file CSV deve essere 'fileclientibanca.csv'.
-•	La stored procedure prende il parametro BankId (di tipo Int). Quindi si lancia tramite: exec dbo.ImportaClientiBanche <BankId>
+•	La stored procedure prende il parametro BankId (di tipo Int). Quindi si lancia tramite: exec dbo.ImportaClientiBanca <BankId>
 •	La stored procedure modifica la tabella AssignedBanks. Prima di effettuare le modifiche, viene creata una copia di backup di questa tabella (la copia di backup si chiama Staging.AssignedBanks).
 •	I valori della colonna "Cliente Banca" vengono copiati nella colonna IsCustomer di AssignedBanks nel modo seguente: se Cliente banca e' SI, IsCustomer e' 1; se Cliente banca e' NO, IsCustomer e' 0; altrimenti, IsCustomer e' NULL.
 •	I valori della colonna "Autorizzato per il contatto" vengono copiati nella colonna AutorizzazioneBanca di AssignedBanks nel modo seguente: se "Autorizzato per il contatto" e' SI, AutorizzazioneBanca e' 1; se "Autorizzato per il contatto" e' NO, AutorizzazioneBanca e' 2; altrimenti, AutorizzazioneBanca e' 0.
@@ -17,3 +17,17 @@ i passi per lanciare correttamente la Stored Procedure "ImportaClientiBanche".
 
 SE INDICATO TIPO CLIENTE "SI" VERIFICARE DCHE IL CAMPO DELLA RELATIVA FILIALE SIA SEMPRE COMPILATO.
 VERIFICARE BENE IL FILE PRIMA DI PROCEDERE.
+
+## Query di controllo per verificare che, in AssignedBanks, le colonne BankSubsidiaryId e BankId siano coerenti ##
+
+Questa query estrae le righe di AssignedBanks per cui la filiale fa riferimento a una banca diversa da quella specifica in BankId.
+
+```
+SELECT *
+FROM AssignedBanks AB
+JOIN BankSubsidiaries BS on BS.Id = AB.BankSubsidiaryId
+JOIN BankAreas BA on BA.Id = BS.BankAreaId
+WHERE AB.BankId <> BA.BankId
+```
+
+Per verificare che la Stored Procedure non "sporchi" i dati di AssignedBanks (introducendo filiali che puntano a banche sbagliate), e' utile far girare la query prima e dopo l'esecuzione della SP.
