@@ -19,3 +19,4 @@ Indice:
  - Server locale di replica ambiente produzione ([[ServerLocale]])
  - Regole calcolo ammissibilita [[Ammissibilita]]
  - Traduttore italiano/inglese Gesfin1 [[Gesfin1/ItalianoInglese]]
+ - Geolocalizzazione RO - MI [[GeolocROMI]]
