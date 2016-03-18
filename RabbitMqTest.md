@@ -87,7 +87,21 @@
       {publish_properties, [{delivery_mode, 2}]},
       {publish_fields, [{exchange, <<"GesFin.Integration.Messages:IActiveDossierModified_v1">>}]},
       {reconnect_delay, 5}
-     ]}
+     ]},
+
+     {gesdoctog1_IDraftModified,
+      [{sources, [{broker,"amqp://guest@/gesfin.full"},
+                         {declarations, [
+                    {'queue.declare', [{queue, <<"gesfin.full.shovel">>}, durable]},
+                    {'exchange.declare', [{exchange, <<"GesFin.Integration.Messages:IDraftModified_v1">>}, {type, <<"fanout">>}, durable]},
+                    {'queue.bind', [{exchange, <<"GesFin.Integration.Messages:IDraftModified_v1">>}, {queue, <<"gesfin.full.shovel">>}]}
+                 ]}]},
+      {destinations, [{broker, "amqp://guest@/gesfin1"},
+                  {declarations, [
+                   {'queue.declare', [{queue, <<"integration">>}, durable]}, 
+                   {'exchange.declare', [{exchange, <<"GesFin.Integration.Messages:IDraftModified_v1">>}, {type, <<"fanout">>}, durable]},
+                   {'queue.bind', [{exchange, <<"GesFin.Integration.Messages:IDraftModified_v1">>}, {queue, <<"integration">>}]}
+                 ]}]},
 ```
 
 **ACL -> GesDoc**
