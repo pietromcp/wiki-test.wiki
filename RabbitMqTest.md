@@ -89,7 +89,7 @@
       {reconnect_delay, 5}
      ]},
 
-{gesdoctog1_IDraftModified,
+     {gesdoctog1_IDraftModified,
       [{sources, [{broker,"amqp://guest@/gesfin.full"},
                          {declarations, [
                     {'queue.declare', [{queue, <<"gesfin.full.shovel">>}, durable]},
@@ -102,6 +102,13 @@
                    {'exchange.declare', [{exchange, <<"GesFin.Integration.Messages:IDraftModified_v1">>}, {type, <<"fanout">>}, durable]},
                    {'queue.bind', [{exchange, <<"GesFin.Integration.Messages:IDraftModified_v1">>}, {queue, <<"integration">>}]}
                  ]}]},
+      {queue, <<"gesfin.full.shovel">>},
+      {ack_mode, on_confirm},
+      {publish_properties, [{delivery_mode, 2}]},
+      {publish_fields, [{exchange, <<"GesFin.Integration.Messages:IDraftModified_v1">>}]},
+      {reconnect_delay, 5}
+     ]},
+      
 ```
 
 **ACL -> GesDoc**
