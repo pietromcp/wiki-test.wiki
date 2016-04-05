@@ -89,7 +89,7 @@
       {reconnect_delay, 5}
      ]},
 
-     {gesdoctog1_IDraftModified,
+{gesdoctog1_IDraftModified,
       [{sources, [{broker,"amqp://guest@/gesfin.full"},
                          {declarations, [
                     {'queue.declare', [{queue, <<"gesfin.full.shovel">>}, durable]},
