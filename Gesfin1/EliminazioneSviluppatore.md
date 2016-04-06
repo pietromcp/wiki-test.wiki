@@ -65,6 +65,7 @@ SELECT COUNT(*) FROM GEsfinBanks.Commands WHERE DossierId = @CompanyFileId
 DELETE FROM GesfinBanks.ActivateMonitorCommands WHERE Id IN (SELECT Id FROM GesfinBanks.Commands WHERE DossierId = @CompanyFileId)
 DELETE FROM GesfinBanks.TraceWarrantyConcessionCommands WHERE Id IN (SELECT Id FROM GesfinBanks.Commands WHERE DossierId = @CompanyFileId)
 DELETE FROM GesfinBanks.TraceWarrantySubmissionCommands WHERE Id IN (SELECT Id FROM GesfinBanks.Commands WHERE DossierId = @CompanyFileId)
+DELETE FROM GesfinBanks.TraceIdMccCommands WHERE Id IN (SELECT Id FROM GesfinBanks.Commands WHERE DossierId = @CompanyFileId)
 DELETE FROM GesfinBanks.Commands WHERE DossierId = @CompanyFileId
 SELECT COUNT(*) FROM GEsfinBanks.Commands WHERE DossierId = @CompanyFileId --DEVONO RISULTARE 0 COMANDI
 
