@@ -23,6 +23,7 @@
 ```
 
 **G1 -> Marketing**
+
 ```
 	  {g1tomktg,
       [{sources, [{broker,"amqp://guest@/gesfin1"},
@@ -43,6 +44,7 @@
        {reconnect_delay, 5}
       ]}
 ```
+
 **GesDoc -> Kofax**
 
 ```
@@ -182,4 +184,5 @@
        {publish_fields, [{exchange, <<"CodicePlastico.RobinHood.ACL.Messages:ICompanyFileModified_v1">>}]},
        {reconnect_delay, 5}
       ]}
+
 ```
