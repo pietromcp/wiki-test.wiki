@@ -20,6 +20,7 @@ Indice:
  - Regole calcolo ammissibilita [[Ammissibilita]]
  - Traduttore italiano/inglese Gesfin1 [[Gesfin1/ItalianoInglese]]
  - Geolocalizzazione RO - MI [[GeolocROMI]]
+ - Setup Littlejohn (applicativo consulenti) - [[SetupLittlejohn]]
 
 **Configurazione rabbitMq**
 - Server Test (192.168.1.162) [[RabbitMqTest]]
