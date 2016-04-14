@@ -77,4 +77,15 @@
 	   {publish_fields, [{exchange, <<"integration">>}]},
        {reconnect_delay, 5}
       ]},
+
+ {gesfin1ToGesfinFull_integrationMetadata,
+      [{sources, [{broker,"amqp://guest@/gesfin1"}, {declarations, [{'queue.declare', [{queue, <<"gesfinFull.integrationMetadata.shovel">>}, durable]}]}]},
+       {destinations, [{broker, "amqp://guest@/gesfin.full"}, {declarations, [{'exchange.declare', [{exchange, <<"integration.metadata">>}, {type, <<"fanout">>}, durable]}]}]},
+       {queue, <<"gesfinFull.integrationMetadata.shovel">>},
+       {ack_mode, on_confirm},
+       {publish_properties, [{delivery_mode, 2}]},
+	   {publish_fields, [{exchange, <<"integration.metadata">>}]},
+       {reconnect_delay, 5}
+      ]}
+  
 ```
