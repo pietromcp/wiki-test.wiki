@@ -10,8 +10,8 @@ Da un pc che si puo' collegare in vpn ad NSA:
  - merge dev in test
  - aprire una console PowerShell
  - posizionarsi nella folder root dell'applicativo
- - Import-Module .\tools\psake\psake.psm1
- - Invoke-psake .\default.ps1 -t publish -properties @{"vpn"="nome della vostra VPN"}
+ - `Import-Module .\tools\psake\psake.psm1`
+ - `Invoke-psake .\default.ps1 -t publish -properties @{"vpn"="nome della vostra VPN"}`
 
 Per fare il deploy in prod invece che in test, l'ultimo comando deve essere:
- - Invoke-psake .\default.ps1 -t publish -properties @{"vpn"="nome della vostra VPN";"config"="Prod'}
+ - `Invoke-psake .\default.ps1 -t publish -properties @{"vpn"="nome della vostra VPN";"config"="Prod'}`
