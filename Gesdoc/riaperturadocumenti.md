@@ -1,6 +1,6 @@
-Riapertura di un documento completo:
+**Riapertura di un documento COMPLETO:**
 ***GESDOC***
- 1. modificare stato documento in gesdoc: nella collection documents, recuperare il documento tramite id ed aggiornare la proprieta' stato a 'NonVerificato'
+ 1. modificare stato documento in gesdoc: nella collection documents, recuperare il documento tramite id ed aggiornare la proprietà stato a 'NonVerificato'
  2. cancellare riferimenti a quel documento nella collection controlli incrociati (i controlli incrociati da ripulire dipendono dalla tipologia documento - per regole vedere file allegato)[regoleControlliIncrociatiGesdocProd_20160615.xlsx](/projects/nsa/notebook/raw/Attachments/regoleControlliIncrociatiGesdocProd_20160615.xlsx) : per filtrare i controlli incrociati del fascicolo di appartenenza del documento, filtrare la collection controlli incrociati con la proprietà Path: 'CODICE FISCALE/ID FASCICOLO'
  
 ***GESFIN***
@@ -21,3 +21,6 @@ where documentid = 'ID DOCUMENTO GESDOC'
 commit transaction
 ```
 
+**Riapertura di un documento NON COMPLETO:**
+***GESDOC***
+ 1. modificare stato documento in gesdoc: nella collection documents, recuperare il documento tramite id ed aggiornare la proprietà stato a 'NonVerificato'
