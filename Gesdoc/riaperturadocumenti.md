@@ -21,6 +21,8 @@ where documentid = 'ID DOCUMENTO GESDOC'
 commit transaction
 ```
 
+
+
 **Riapertura di un documento NON COMPLETO:**
 ***GESDOC***
  1. modificare stato documento in gesdoc: nella collection documents, recuperare il documento tramite id ed aggiornare la proprietà stato a 'NonVerificato'
