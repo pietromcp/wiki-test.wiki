@@ -3,6 +3,7 @@ Indice:
  - Gesfin ([[Gesfin]])
  - Gesfin2 ([[Gesfin2/Index]])
  - Portale BPM ([[BPM/Index]])
+ - Gesdoc ([[Gesdoc/Index]])
 
 **Varie**
  - Deploy Gesfin2 ([[Gesfin2/Deploy]])
