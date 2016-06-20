@@ -21,7 +21,7 @@ where documentid = 'ID DOCUMENTO GESDOC'
 commit transaction
 ```
 
-
+Se il documento e' di una tipologia "interessata" dai pallini di altre sezioni (ex. report banca) deve essere aggiornato anche il campo UploadedDocuments nella tabella Documents
 
 **Riapertura di un documento NON COMPLETO:**
 ***GESDOC***
