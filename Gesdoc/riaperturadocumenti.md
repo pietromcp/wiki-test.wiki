@@ -20,7 +20,7 @@ delete from CompanyFileOtherAttachments
 where documentid = 'ID DOCUMENTO GESDOC'
 commit transaction
 ```
-
+Deve essere eliminato anche lo stream dalla CompanyFileOtherAttachmentStream.
 Se il documento e' di una tipologia "interessata" dai pallini di altre sezioni (ex. report banca) deve essere aggiornato anche il campo UploadedDocuments nella tabella Documents
 
 **Riapertura di un documento NON COMPLETO:**
