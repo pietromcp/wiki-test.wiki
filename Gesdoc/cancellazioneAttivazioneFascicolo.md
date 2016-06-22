@@ -14,7 +14,7 @@ Eliminare poi il file con quell'id dalla collection **default.files**. Il file p
 db['default.files'].find({_id:'ID IMMAGINE'})
 ```
 
- 2. Eliminare placeholder/draft/documents
+  2. Eliminare placeholder/draft/documents
  Le etichette, i draft e i documenti mantengono sempre lo stesso id, quindi con l'id di una delle entità si riescono a filtrare anche i dati nelle altre collection.
  Nello specifico:
     * l'id del documento e' il guid che compare al termine dell'url nella pagina di inserimento metadati di gesdoc
@@ -22,7 +22,7 @@ db['default.files'].find({_id:'ID IMMAGINE'})
 
 SE QUALCHE DOCUMENTO ERA GIÀ STATO IMPOSTATO COME COMPLETO: bisogna andare a ripulire i dati sincronizzati da gesfin ed eliminare il documento dalla CompanyFileOtherAttachments (per i dettagli vedere bigino inserito qui: [[Gesdoc/riaperturadocumenti]])
 
-3. Eliminare controlli incrociati
+ 3. Eliminare controlli incrociati
 Dalla collection controlliIncrociati eliminare tutti i controlli incrociati generati per quel fascicolo.
 I controlli incrociati possono essere filtrati in questo modo:
 
@@ -30,7 +30,7 @@ I controlli incrociati possono essere filtrati in questo modo:
 db.controlliIncrociati.find({'Path':'CODICE FISCALE/ID FASCICOLO'})
 ```
 
-4. Se lo stato fascicolo deve essere portato ad uno stato precedente alla raccolta documenti, si devono eliminare i record creati in sql per quel fascicolo dalla documents e dalla documentsExtension
+ 4. Se lo stato fascicolo deve essere portato ad uno stato precedente alla raccolta documenti, si devono eliminare i record creati in sql per quel fascicolo dalla documents e dalla documentsExtension
 
 ```
 select * from documents d
@@ -53,7 +53,7 @@ update companyfiles
 set appointmentstate = xxxxx where id = 'ID FASCICOLO'
 ```
 
-5. Dalla pagina di dettaglio fascicolo (o con update su sql) di gesfin ripristinare i valori dei dati impostati da gesdoc. Tipicamente i campi potrebbero essere:
+ 5. Dalla pagina di dettaglio fascicolo (o con update su sql) di gesfin ripristinare i valori dei dati impostati da gesdoc. Tipicamente i campi potrebbero essere:
 Data arrivo busta
 Data contratto
 Data approvazione bilancio
@@ -62,5 +62,5 @@ Modalita’ presentazione
 Prodotto
 Pratica presentata sui bilanci
  
-4. Cancellare fascicolo attivo
+ 6. Cancellare fascicolo attivo
 Eliminare dalla collection mongo fascicoliAttivi il record relativo al fascicolo.
