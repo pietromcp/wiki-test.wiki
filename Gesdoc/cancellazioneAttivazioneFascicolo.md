@@ -14,7 +14,7 @@ Eliminare poi il file con quell'id dalla collection **default.files**. Il file p
 db['default.files'].find({_id:'ID IMMAGINE'})
 ```
 
-  2. Eliminare placeholder/draft/documents
+ 2. Eliminare placeholder/draft/documents
  Le etichette, i draft e i documenti mantengono sempre lo stesso id, quindi con l'id di una delle entità si riescono a filtrare anche i dati nelle altre collection.
  Nello specifico:
     * l'id del documento e' il guid che compare al termine dell'url nella pagina di inserimento metadati di gesdoc
@@ -46,14 +46,14 @@ where id = 'ID DOCUMENTS'
 commit transaction
 ```
 
-4. Aggiornare stato fascicolo gesfin secondo le indicazioni di NSA (chiedere a NSA quale stato ripristinare per il fascicolo)
+ 5. Aggiornare stato fascicolo gesfin secondo le indicazioni di NSA (chiedere a NSA quale stato ripristinare per il fascicolo)
 
 ```
 update companyfiles
 set appointmentstate = xxxxx where id = 'ID FASCICOLO'
 ```
 
- 5. Dalla pagina di dettaglio fascicolo (o con update su sql) di gesfin ripristinare i valori dei dati impostati da gesdoc. Tipicamente i campi potrebbero essere:
+ 6. Dalla pagina di dettaglio fascicolo (o con update su sql) di gesfin ripristinare i valori dei dati impostati da gesdoc. Tipicamente i campi potrebbero essere:
 Data arrivo busta
 Data contratto
 Data approvazione bilancio
@@ -62,5 +62,5 @@ Modalita’ presentazione
 Prodotto
 Pratica presentata sui bilanci
  
- 6. Cancellare fascicolo attivo
+ 7. Cancellare fascicolo attivo
 Eliminare dalla collection mongo fascicoliAttivi il record relativo al fascicolo.
