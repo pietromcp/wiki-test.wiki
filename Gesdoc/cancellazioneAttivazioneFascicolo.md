@@ -1,6 +1,6 @@
 Se un fascicolo e' stato attivato dal gesdoc erroneamente, per riportarlo nella configurazione precedente all'attivazione si devono seguire i seguenti step:
 
- 1. Eliminare le immagini caricate per i documenti di quel fascicolo
+ 1. Eliminare le immagini caricate per i documenti di quel fascicolo.
 Recuperare gli id dei documenti (o dei draft) caricati su quel fascicolo.
 Nell'array Images recuperare gli id dei file. Per ciascun id andare nella collection **default.chunks** e recuperare tutti i chunk relativi a quel file:
 
