@@ -1,6 +1,6 @@
 Se un fascicolo e' stato attivato dal gesdoc erroneamente, per riportarlo nella configurazione precedente all'attivazione si devono seguire i seguenti step:
 
- 1. Eliminare le immagini caricate per i documenti di quel fascicolo.
+*Eliminare le immagini caricate per i documenti di quel fascicolo.*
 Recuperare gli id dei documenti (o dei draft) caricati su quel fascicolo.
 Nell'array Images recuperare gli id dei file. Per ciascun id andare nella collection **default.chunks** e recuperare tutti i chunk relativi a quel file:
 
@@ -16,7 +16,7 @@ db['default.files'].find({_id:'ID IMMAGINE'})
 
 ----------
 
- 2. Eliminare placeholder/draft/documents
+*Eliminare placeholder/draft/documents*
  Le etichette, i draft e i documenti mantengono sempre lo stesso id, quindi con l'id di una delle entità si riescono a filtrare anche i dati nelle altre collection.
  Nello specifico:
     * l'id del documento e' il guid che compare al termine dell'url nella pagina di inserimento metadati di gesdoc
@@ -28,7 +28,7 @@ SE QUALCHE DOCUMENTO ERA GIÀ STATO IMPOSTATO COME COMPLETO: bisogna andare a ri
 ----------
 
 
- 3.  Eliminare controlli incrociati
+*Eliminare controlli incrociati*
 Dalla collection controlliIncrociati eliminare tutti i controlli incrociati generati per quel fascicolo.
 I controlli incrociati possono essere filtrati in questo modo:
 
@@ -40,7 +40,7 @@ db.controlliIncrociati.find({'Path':'CODICE FISCALE/ID FASCICOLO'})
 ----------
 
 
- 4. Se lo stato fascicolo deve essere portato ad uno stato precedente alla raccolta documenti, si devono eliminare i record creati in sql per quel fascicolo dalla documents e dalla documentsExtension
+*Se lo stato fascicolo deve essere portato ad uno stato precedente alla raccolta documenti, si devono eliminare i record creati in sql per quel fascicolo dalla documents e dalla documentsExtension*
 
 ```
 select * from documents d
@@ -60,7 +60,7 @@ commit transaction
 ----------
 
 
- 5. Aggiornare stato fascicolo gesfin secondo le indicazioni di NSA (chiedere a NSA quale stato ripristinare per il fascicolo)
+*Aggiornare stato fascicolo gesfin secondo le indicazioni di NSA (chiedere a NSA quale stato ripristinare per il fascicolo)*
 
 ```
 update companyfiles
@@ -71,7 +71,8 @@ set appointmentstate = xxxxx where id = 'ID FASCICOLO'
 ----------
 
 
- 6. Dalla pagina di dettaglio fascicolo (o con update su sql) di gesfin ripristinare i valori dei dati impostati da gesdoc. Tipicamente i campi potrebbero essere:
+*Dalla pagina di dettaglio fascicolo (o con update su sql) di gesfin ripristinare i valori dei dati impostati da gesdoc.*
+ Tipicamente i campi potrebbero essere:
 Data arrivo busta
 Data contratto
 Data approvazione bilancio
@@ -84,5 +85,5 @@ Pratica presentata sui bilanci
 ----------
 
 
- 7. Cancellare fascicolo attivo
+*Cancellare fascicolo attivo*
 Eliminare dalla collection mongo fascicoliAttivi il record relativo al fascicolo.
