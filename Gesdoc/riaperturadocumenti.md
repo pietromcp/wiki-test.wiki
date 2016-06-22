@@ -13,15 +13,6 @@ where documentid = 'ID DOCUMENTO GESDOC'
 -- La query deve restituire un solo record!
 ```
 
-eliminare prima lo stream dalla CompanyFileOtherAttachmentStream.
-
-```
-begin transaction
-delete from CompanyFileOtherAttachmentStream
-where id = 'STREAMID'
-commit transaction
-```
-
 query per eliminazione documento:
 
 ```
@@ -30,6 +21,17 @@ delete from CompanyFileOtherAttachments
 where documentid = 'ID DOCUMENTO GESDOC'
 commit transaction
 ```
+
+eliminare lo stream dalla CompanyFileOtherAttachmentStream.
+
+```
+begin transaction
+delete from CompanyFileOtherAttachmentStream
+where id = 'STREAMID'
+commit transaction
+```
+
+
 
 Se il documento e' di una tipologia "interessata" dai pallini di altre sezioni (ex. report banca) deve essere aggiornato anche il campo UploadedDocuments nella tabella Documents
 
