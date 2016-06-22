@@ -18,7 +18,7 @@ eliminare prima lo stream dalla CompanyFileOtherAttachmentStream.
 ```
 begin transaction
 delete from CompanyFileOtherAttachmentStream
-where id = 'ID COMPANY FILE OTHER ATTACHMENTS'
+where id = 'STREAMID'
 commit transaction
 ```
 
