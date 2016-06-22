@@ -15,10 +15,10 @@ db['default.files'].find({_id:'ID IMMAGINE'})
 ```
 
  2. Eliminare placeholder/draft/documents
-Le etichette, i draft e i documenti mantengono sempre lo stesso id, quindi con l'id di una delle entità si riescono a filtrare anche i dati nelle altre collection.
+ Le etichette, i draft e i documenti mantengono sempre lo stesso id, quindi con l'id di una delle entità si riescono a filtrare anche i dati nelle altre collection.
  Nello specifico:
- - l'id del documento e' il guid che compare al termine dell'url nella pagina di inserimento metadati di gesdoc
- - l'id del draft (il draft viene creato in contemporanea alla creazione del placeholder) e' il guid che compare nella pagina di dettaglio della verifica scansioni
+    * l'id del documento e' il guid che compare al termine dell'url nella pagina di inserimento metadati di gesdoc
+    * l'id del draft (il draft viene creato in contemporanea alla creazione del placeholder) e' il guid che compare nella pagina di dettaglio della verifica scansioni
 
 SE QUALCHE DOCUMENTO ERA GIÀ STATO IMPOSTATO COME COMPLETO: bisogna andare a ripulire i dati sincronizzati da gesfin ed eliminare il documento dalla CompanyFileOtherAttachments (per i dettagli vedere bigino inserito qui: [[Gesdoc/riaperturadocumenti]])
 
