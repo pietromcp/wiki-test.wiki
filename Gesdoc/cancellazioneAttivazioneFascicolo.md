@@ -16,7 +16,6 @@ db['default.files'].find({_id:'ID IMMAGINE'})
 
 ----------
 
-
  2. Eliminare placeholder/draft/documents
  Le etichette, i draft e i documenti mantengono sempre lo stesso id, quindi con l'id di una delle entità si riescono a filtrare anche i dati nelle altre collection.
  Nello specifico:
