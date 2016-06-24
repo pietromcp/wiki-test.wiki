@@ -8,6 +8,7 @@
  4. eliminare documento e del suo strema dalla CompanyFileOtherAttachments e dalla CompanyFileOtherAttachmentStream:
 
 recuperare record del documento:
+
 ```
 select * from companyfileotherAttachments
 where documentid = 'ID DOCUMENTO GESDOC'
