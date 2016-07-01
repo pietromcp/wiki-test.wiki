@@ -36,4 +36,5 @@ Indice:
  - Setup Littlejohn (applicativo consulenti) - [[SetupLittlejohn]]
 
 **Configurazione rabbitMq**
+
 - Server Test (192.168.1.162) [[RabbitMqTest]]
