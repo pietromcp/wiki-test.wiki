@@ -6,6 +6,7 @@ Indice:
  - Gesdoc ([[Gesdoc/Index]])
 
 **Varie**
+
  - Lista server ([[Infrastruttura]])
  - Server locale di replica ambiente produzione ([[ServerLocale]])
  - Regole calcolo ammissibilita [[Ammissibilita]]
