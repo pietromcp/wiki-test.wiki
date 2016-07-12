@@ -6,6 +6,7 @@
 *192.168.1.158*
 - porta 8080: IIS 
 - porta 80: Web (gesfin3)
+- porta 3000: Gesdoc
 - scan
 
 *192.168.1.145*
