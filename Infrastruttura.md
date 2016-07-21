@@ -33,6 +33,8 @@
  - applicazione web (gesfin1 aka RobinHood)
  - applicazione server (workflow runner)
  - applicazione server (evolution runner)
+ - GesfinBank web (l'applicazione e' accessibile sulla porta 8080)
+ - integration GesfinBank (servizio per l'invio mail del portale e per la sincronizzazione gesfin -> portale)
 
 *192.168.1.147*
  - applicazione web (gesfin2)
