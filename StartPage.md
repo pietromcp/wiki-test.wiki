@@ -35,6 +35,10 @@ Indice:
  - Attivazione di nuovi consulenti per applicativo consulenti ([[Attivazione di nuovi consulenti per applicativo consulenti]])
  - Setup Littlejohn (applicativo consulenti) - [[SetupLittlejohn]]
 
+**Portale BPM**
+
+ - Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ([[Gesfin1/EliminazioneSviluppatore]])
+
 **Configurazione rabbitMq**
 
 - Server Test (192.168.1.162) [[RabbitMqTest]]
