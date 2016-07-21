@@ -11,7 +11,7 @@ Indice:
  - Server locale di replica ambiente produzione ([[ServerLocale]])
  - Regole calcolo ammissibilita [[Ammissibilita]]
  - Geolocalizzazione RO - MI [[GeolocROMI]]
-- Come stimare un ticket -[[Stime tickets]]
+ - Come stimare un ticket -[[Stime tickets]]
 
 **Gesfin1**
 
