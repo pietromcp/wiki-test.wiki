@@ -1,3 +1,5 @@
+-- bisogna recuperare il BalanceHeaderId da eliminare e assegnare il valore alla variabile @BalanceHeaderId
+
 begin transaction
 
 DECLARE @BalanceHeaderId VARCHAR(100)
