@@ -13,7 +13,7 @@
 - database Robinhood (sql)
 - applicazione server (workflow runner)
 
-*192.168.1.146*  
+*192.168.1.146*
 *192.168.1.106*
 - applicazione web (gesfin1)
 - nservice bus host (evo)
