@@ -5,7 +5,7 @@
 In GesFin1, Elmah è stato configurato per loggare tutte le *unhandled exception* su SqlServer, in modo che siano "persistenti" e durabili a possibili riavvii del/i web server.  
 
 Per la configurazione è stato seguito quanto documentato nel seguante articolo: [Configuring ELMAH to use SQL Server][2] 
-Il [file][3] con gli scripts per la configurazione delle tabelle/store procedure necessarie al funzionamento di Elmah con SqlServer è stato caricato anche nella categoria *GesFin1: query/scripts* della sezione *Files* del progetto: 
+Il [file][3] con gli scripts per la configurazione delle tabelle/store procedure necessarie al funzionamento di Elmah con SqlServer è stato caricato anche nella categoria *GesFin1: query/scripts* della sezione *Files* del progetto
 
 
   [1]: http://elmah.github.io/
