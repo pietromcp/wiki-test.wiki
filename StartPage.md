@@ -21,6 +21,7 @@ Indice:
  - Generazione token per Google Calendar dei consulenti ([[Gesfin/TokenGoogleCalendar]])
  - Importazione flusso Aida ([[Gesfin/Aida]])
  - Eliminazione bilancio ([[Gesfin/EliminazioneBilancio]])
+ - Configurazione Elmah ([[Gesfin/ConfigurazioneElmah]])
 
 **Gesfin2**
 
