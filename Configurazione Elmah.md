@@ -1,4 +1,4 @@
-**Cos'è *Elmah***
+**Cos'è Elmah**
 [ELMAH (Error Logging Modules and Handlers)][1] is an application-wide error logging facility that is completely pluggable. It can be dynamically added to a running ASP.NET web application, or even all ASP.NET web applications on a machine, without any need for re-compilation or re-deployment.
 
 **Elmah e GesFin1**
