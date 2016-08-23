@@ -1,12 +1,12 @@
 **PROD**
 *192.168.1.132*
-- porta 27200  → Mongo Gesfin3
+- porta 27200  → Mongo Gesfin3 - Mongo Gesdoc
 - porta 27100 → Mongo Gesfin2 
 
 *192.168.1.158*
 - porta 8080: IIS 
 - porta 80: Web (gesfin3)
-- porta 3000: Gesdoc
+- porta 3000: Gesdoc web
 - scan
 
 *192.168.1.145*
@@ -40,10 +40,11 @@
  - applicazione web (gesfin2)
  - porta 8080: wcf services (gesfin2)
  - porta 27100: mongodb G2
- - porta 27200: mongodb G3 (event store, command store, denormalizers, file system)
+ - porta 27200: mongodb G3 (event store, command store, denormalizers, file system) - mongodb Gesdoc
 
 *192.168.1.162*
  - applicazione web (gesfin3)
+ - porta 3000: Gesdoc web
  - porta 8080: wcf services (gestione comandi per gesfin3)
  - servizio "process runner"
  - servizio "long running"
