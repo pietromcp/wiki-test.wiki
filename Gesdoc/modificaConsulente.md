@@ -6,4 +6,4 @@ In Gesdoc bisogna:
 
   - aspettare che l'ACL allinei il nuovo fascicolo
   - cancellare il fascicolo vecchio dalla cache
-  - in fascicoliAttivi, copiare i dati del fascicolo vecchio su quello nuovo; aggiornare i riferimenti al fascicolo nuovo della proprieta' Path di drafts e documents.
+  - in fascicoliAttivi, copiare i dati del fascicolo vecchio su quello nuovo (a meno del consulente, ovviamente); aggiornare i riferimenti al fascicolo nuovo della proprieta' Path di drafts e documents.
