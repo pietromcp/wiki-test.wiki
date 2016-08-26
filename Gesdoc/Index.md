@@ -12,5 +12,4 @@ Il db gesfin e' usato per lo store dei dati impostati dall'applicazione web, men
 Tipiche richieste di assistenza:
  - riapertura documenti (modifica stato documenti) ([[Gesdoc/riaperturadocumenti]])
  - cancellazione attivazione fascicolo ([[Gesdoc/cancellazioneAttivazioneFascicolo]])
-
-
+ - cancellazione fascicolo da Gesfin ([[Gesdoc/cancellazioneFascicolo]])
