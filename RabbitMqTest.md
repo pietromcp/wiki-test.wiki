@@ -17,7 +17,7 @@
 ```
 	{gesfin1ToMarketing_integration,
       [{sources, [{broker,"amqp://guest@/gesfin1"}, {declarations, [{'queue.declare', [{queue, <<"marketing.integration.shovel">>}, durable]}]}]},
-       {destinations, [{broker, "amqp://guest@/marketing"}, {declarations, [{'exchange.declare', [{exchange, <<"integration">>}, {type, <<"fanout">>}, durable]}]}]},
+       {destinations, [{broker, "amqp://marketing:marketing_test@192.168.1.174/marketing"}, {declarations, [{'exchange.declare', [{exchange, <<"integration">>}, {type, <<"fanout">>}, durable]}]}]},
        {queue, <<"marketing.integration.shovel">>},
        {ack_mode, on_confirm},
        {publish_properties, [{delivery_mode, 2}]},
