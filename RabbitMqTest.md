@@ -89,3 +89,27 @@
       ]}
   
 ```
+
+**G1 -> Softeco**
+
+```
+{gesfin1ToSofteco_bridge,
+      [{sources, [{broker,"amqp://guest@/gesfin1"}, {declarations, [{'queue.declare', [{queue, <<"softeco.bridge.shovel">>}, durable]}]}]},
+       {destinations, [{broker, "amqp://softeco_test:softeco_test@192.168.1.174/softeco"}, {declarations, [{'exchange.declare', [{exchange, <<"bridge">>}, {type, <<"fanout">>}, durable]}]}]},
+      {queue, <<"softeco.bridge.shovel">>},
+       {ack_mode, on_confirm},
+       {publish_properties, [{delivery_mode, 2}]},
+       {publish_fields, [{exchange, <<"bridge">>}]},
+       {reconnect_delay, 5}
+      ]},
+
+	{gesfin1ToSofteco_cache,
+      [{sources, [{broker,"amqp://guest@/gesfin1"}, {declarations, [{'queue.declare', [{queue, <<"softeco.cache.shovel">>}, durable]}]}]},
+       {destinations, [{broker, "amqp://softeco_test:softeco_test@192.168.1.174/softeco"}, {declarations, [{'exchange.declare', [{exchange, <<"cache">>}, {type, <<"fanout">>}, durable]}]}]},
+       {queue, <<"softeco.cache.shovel">>},
+       {ack_mode, on_confirm},
+       {publish_properties, [{delivery_mode, 2}]},
+       {publish_fields, [{exchange, <<"cache">>}]},
+       {reconnect_delay, 5}
+      ]}
+```
