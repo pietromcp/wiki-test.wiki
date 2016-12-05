@@ -8,6 +8,7 @@ L'impostazione dello sviluppatore su Gesfin1 scatena le operazioni di sincronizz
 
 **Nello specifico bisogna eseguire quanto segue:**
 
+```
 -- VERIFICA DEI DATI!!!
 DECLARE @TaxCode VARCHAR(50)
 SET @TaxCode = '03385311208'
@@ -71,5 +72,6 @@ SELECT COUNT(*) FROM GEsfinBanks.Commands WHERE DossierId = @CompanyFileId --DEV
 
 ROLLBACK TRANSACTION
 --COMMIT TRANSACTION
+```
 
 -- RICORDARSI DI CANCELLARE IL DOCUMENTO SU MONGO (192.168.1.132:27100)
