@@ -44,3 +44,7 @@ Indice:
 
 - Server Test (192.168.1.162) [[RabbitMqTest]]
 - Softeco Prod (server 192.168.1.104) [[RabbitSofteco]]
+
+**Mockup**
+
+- Richiesta analisi [[MockupRichiestaAnalisi]]
