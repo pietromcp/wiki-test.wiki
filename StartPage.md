@@ -31,6 +31,7 @@ Indice:
  - Riattivazione fascicolo Gesfin2 ([[Gesfin2/RiattivazioneFascicolo]])
 
 **Gesdoc**
+
  - Eliminazione data contratto ([[Gesdoc/EliminazioneDataContratto]])
 
 **Littlejohn**
