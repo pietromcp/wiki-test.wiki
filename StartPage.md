@@ -22,6 +22,7 @@ Indice:
  - Importazione flusso Aida ([[Gesfin/Aida]])
  - Eliminazione bilancio ([[Gesfin/EliminazioneBilancio]])
  - Configurazione Elmah ([[Gesfin/Configurazione Elmah]])
+ - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]])
 
 **Gesfin2**
 
