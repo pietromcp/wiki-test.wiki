@@ -33,6 +33,7 @@ Indice:
 **Gesdoc**
 
  - Eliminazione data contratto ([[Gesdoc/EliminazioneDataContratto]])
+ - Annullare chiusura raccolta documenti ([[Gesdoc/AnnullareChiusuraRaccoltaDocumenti]])
 
 **Littlejohn**
 
