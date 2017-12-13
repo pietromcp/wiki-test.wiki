@@ -1,0 +1,13 @@
+ - Condizione "necessaria": ricordare, se non già fatto, a Fabrizio di eliminare il fascicolo da Gesfin1
+ 
+Quindi procedere in Gesdoc (db `gesfin`) ad eliminare:
+
+ - db.getCollection('placeholders').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "XXX"}}})
+ - db.getCollection('drafts').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "XXX"}}})
+ - db.getCollection('documents').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "XXX"}}})
+db.getCollection('statisticheFascicoliAttivi').find({_id: "XXX"})
+db.getCollection('fascicoliAttivi').find({_id: "XXX"})
+
+Quindi procedere in Gesdoc cache (db `gesfin_cache`) ad eliminare:
+ - db.getCollection('Fascicoli').find({_id: "XXX"})
+
