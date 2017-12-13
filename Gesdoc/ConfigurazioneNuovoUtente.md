@@ -2,3 +2,9 @@
  - Recuperare da Gesfin1 l'id utente
  - MongoDb produzione Gesdoc (db `gesfin`), aggiungere un documento alla collection `utenti` (partire da uno esistente e modificarne l'id, l'account e i ruoli, in base alle indicazioni di Fabrizio/Marco)
  - si può fare un check ed accedere tramite navigazione in incognito al Gesdoc, inserendo le credenziali dell'utente, e si dovrebbe poter vedere le voci di menu abilitate per il/i ruolo/i impostato/i
+
+Qualche nota:
+
+ - Se viene richiesto ruolo scansionatore, vedere i ruoli di `s.cancelli`
+ - Se viene richiesto ruolo operatore raccolta doc, vedere i ruoli di `s.maffi`
+ - Se viene richiesto ruolo metadataro, vedere i ruoli di `d.entry3`
