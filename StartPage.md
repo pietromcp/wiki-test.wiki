@@ -34,6 +34,7 @@ Indice:
 
  - Eliminazione data contratto ([[Gesdoc/EliminazioneDataContratto]])
  - Annullare chiusura raccolta documenti ([[Gesdoc/AnnullareChiusuraRaccoltaDocumenti]])
+ - Configurazione nuovo utente Gesdoc ([[Gesdoc/ConfigurazioneNuovoUtente]])
 
 **Littlejohn**
 
