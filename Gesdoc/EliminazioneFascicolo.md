@@ -9,5 +9,6 @@ Quindi procedere in Gesdoc (db `gesfin`) ad eliminare:
  - `db.getCollection('fascicoliAttivi').find({_id: "XXX"})`
 
 Quindi procedere in Gesdoc cache (db `gesfin_cache`) ad eliminare:
+
  - `db.getCollection('Fascicoli').find({_id: "XXX"})`
 
