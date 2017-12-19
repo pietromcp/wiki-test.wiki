@@ -15,3 +15,6 @@ Altra casistica che può avvenire:
 _ti chiedo di abilitare l’utente gesdoc di XXX alle seguenti funzionalità: 
 REPORT: assegnazione back office + assegnazione metadati
 IMPOSTAZIONI: kofax attivo/disattivo_
+
+Nel codice di Gesdoc, file `MenuBuilder.cs` (non lo copio in modo da non doverlo tenere allineato), si trova l'associazione tra le voci di menu e i ruoli che gli utenti devono possedere per visualizzare tale voce di menu.
+In questo caso, poichè veniva richiesto che l'utente vedesse anche le voci di menu di `report` e `impostazioni`, dal MenuBuilder ho verificato che andava aggiunto ai ruoli attualmente esistenti per tale operatore anche il ruolo `Admin`
