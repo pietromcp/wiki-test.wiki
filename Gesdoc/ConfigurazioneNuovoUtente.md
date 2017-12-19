@@ -8,3 +8,8 @@ Qualche nota:
  - Se viene richiesto ruolo scansionatore, vedere i ruoli di `s.cancelli`
  - Se viene richiesto ruolo operatore raccolta doc, vedere i ruoli di `s.maffi`
  - Se viene richiesto ruolo metadataro, vedere i ruoli di `d.entry3`
+
+Altra casistica che può avvenire:
+_ti chiedo di abilitare l’utente gesdoc di XXX alle seguenti funzionalità: 
+REPORT: assegnazione back office + assegnazione metadati
+IMPOSTAZIONI: kofax attivo/disattivo_
