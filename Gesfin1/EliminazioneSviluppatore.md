@@ -20,7 +20,7 @@ FROM
 	Companies C
 	INNER JOIN CompanyFiles CF ON C.Id = CF.CompanyId
 	INNER JOIN CompanyFilesExtension CFE ON CF.Id = cFE.Id
-	INNER JOIN BpmSupervisors BS ON BS.Id = CFE.SupervisorId
+	INNER JOIN BanksSupervisors BS ON BS.Id = CFE.SupervisorId
 WHERE
 	C.TaxCode = @TaxCode
 -- STOP VERIFICA!
@@ -34,7 +34,7 @@ FROM
 	Companies C
 	INNER JOIN CompanyFiles CF ON C.Id = CF.CompanyId
 	INNER JOIN CompanyFilesExtension CFE ON CF.Id = cFE.Id
-	INNER JOIN BpmSupervisors BS ON BS.Id = CFE.SupervisorId
+	INNER JOIN BanksSupervisors BS ON BS.Id = CFE.SupervisorId
 WHERE
 	C.TaxCode = @TaxCode
 
@@ -52,7 +52,7 @@ FROM
 	Companies C
 	INNER JOIN CompanyFiles CF ON C.Id = CF.CompanyId
 	INNER JOIN CompanyFilesExtension CFE ON CF.Id = cFE.Id
-	INNER JOIN BpmSupervisors BS ON BS.Id = CFE.SupervisorId
+	INNER JOIN BanksSupervisors BS ON BS.Id = CFE.SupervisorId
 WHERE
 	C.TaxCode = @TaxCode
 
