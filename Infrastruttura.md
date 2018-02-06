@@ -50,4 +50,7 @@
  - servizio "long running"
  - servizio "denormalizer"
 
+*TESTSQL01 (192.168.1.176)*
+ - database RobinHood (pwd)
+
 ...
