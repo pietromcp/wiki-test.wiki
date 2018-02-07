@@ -108,4 +108,16 @@ select * from users
 --where GooglePassword <> null or GooglePassword <> ''
 ```
 
-Inoltre devono essere aggiornati i dati di accesso dei vari utenti di applicazioni/servizi per utilizzare quelli di test e non quelli di produzione.
+Inoltre devono essere aggiornati i dati di accesso dei vari utenti di applicazioni/servizi per utilizzare quelli di test e non quelli di produzione -> tra gli users di Robinhood compariranno tutti gli utenti creati, ma bisognerà provvedere a creare l'utente di login su master (perchè il backup non riguarda anche master e quindi i dati di login vanno persi) e a ricreare il link tra l'utente login master e lo user di robinhood (oppure in base agli script che si possiedono: cancellare user di robinhood e ricrearli nuovamente).
+Esempi di script da eseguire:
+
+```
+USE master
+GO
+CREATE LOGIN toDoInserireNomeUtente WITH PASSWORD=N'toDoInserirePsw', DEFAULT_DATABASE=RobinHood, CHECK_EXPIRATION=OFF, CHECK_POLICY=OFF
+GO
+
+USE Robinhood
+EXEC sp_change_users_login 'AUTO_FIX' , 'toDoInserireNomeUtenteCratoComeLogin'
+
+```
