@@ -12,7 +12,7 @@ Indice:
  - Regole calcolo ammissibilita [[Ammissibilita]]
  - Geolocalizzazione RO - MI [[GeolocROMI]]
  - Come stimare un ticket -[[Stime tickets]]
- - Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test([[RipristinoBackupProduzione]])
+ - Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test ([[RipristinoBackupProduzione]])
 
 **Gesfin1**
 
