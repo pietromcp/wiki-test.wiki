@@ -108,3 +108,4 @@ select * from users
 --where GooglePassword <> null or GooglePassword <> ''
 ```
 
+Inoltre devono essere aggiornati i dati di accesso dei vari utenti di applicazioni/servizi per utilizzare quelli di test e non quelli di produzione.
