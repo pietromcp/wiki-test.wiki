@@ -7,7 +7,7 @@ Indice:
 
 **Varie**
 
- - Lista server ([[Infrastruttura]])
+ - Lista server ([[Infrastruttura/Index]])
  - Server locale di replica ambiente produzione ([[ServerLocale]])
  - Regole calcolo ammissibilita [[Ammissibilita]]
  - Geolocalizzazione RO - MI [[GeolocROMI]]
