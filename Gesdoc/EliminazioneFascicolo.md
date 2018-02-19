@@ -1,4 +1,4 @@
- - Condizione "necessaria": ricordare, se non già fatto, a Fabrizio di eliminare il fascicolo da Gesfin1
+ - Condizione "necessaria": ricordare, se non già fatto, a Fabrizio di eliminare il fascicolo da Gesfin1 e controllare che tale operazione si sia conclusa correttamente
  
 Quindi procedere in Gesdoc (db `gesfin`) ad eliminare:
 
