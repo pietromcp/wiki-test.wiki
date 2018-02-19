@@ -2,8 +2,8 @@ Shovel (dinamici) dalle nostre code di produzione ai loro server di produzione
 
 ```
 Name					Virtual Host		Source												                Destination
-softeco-balances		softeco				amqp://softeco@/softeco	Prod_Balances  (queue)		amqp://GESFINUSER:caruuanasa@40.114.242.7	GesfinBalancesQueue (exchange)
-softeco-companies		softeco 			amqp://softeco@/softeco	Prod_Companies (queue)		amqp://GESFINUSER:caruuanasa@40.114.242.7	GesfinCompaniesQueue (exchange)
+softeco-balances		softeco				amqp://softeco@/softeco	Prod_Balances  (queue)		amqp://GESFINUSER:caruuanasa@104.40.209.73	GesfinBalancesQueue (exchange)
+softeco-companies		softeco 			amqp://softeco@/softeco	Prod_Companies (queue)		amqp://GESFINUSER:caruuanasa@104.40.209.73	GesfinCompaniesQueue (exchange)
 ```
 
 Shovel (dinamici) dalle nostre code di produzione ai loro server di pre-produzione
