@@ -52,7 +52,7 @@ Indice:
 
 **Softeco**
 
-- Configurazioni shovel [[Softeco/ConfigurazioneShovel]]
+- Configurazioni shovel ([[Softeco/ConfigurazioneShovel]])
 
 **Configurazione rabbitMq**
 
