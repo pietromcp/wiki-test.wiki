@@ -50,6 +50,10 @@ Indice:
 
  - Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ([[Gesfin1/EliminazioneSviluppatore]])
 
+**Softeco**
+
+- Configurazioni shovel [[Softeco/ConfigurazioneShovel]]
+
 **Configurazione rabbitMq**
 
 - Server Test (192.168.1.162) [[RabbitMqTest]]
