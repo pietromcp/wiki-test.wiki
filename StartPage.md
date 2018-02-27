@@ -8,6 +8,7 @@ Indice:
 **Varie**
 
  - Lista server ([[Infrastruttura/Index]])
+ - Configurazione istanze mongoDb ([[Infrastruttura/MongoDb]])
  - Server locale di replica ambiente produzione ([[ServerLocale]])
  - Regole calcolo ammissibilita [[Ammissibilita]]
  - Geolocalizzazione RO - MI [[GeolocROMI]]
