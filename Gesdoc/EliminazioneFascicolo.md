@@ -12,4 +12,11 @@ Quindi procedere in Gesdoc cache (db `gesfin_cache`) ad eliminare:
 
  - `db.getCollection('Fascicoli').find({_id: "XXX"})`
 
+Infine, andare a liberare eventuale posizione occupata in archivio da tale fascicolo
+
+ - `db.getCollection('posizioniDocumentazioneArchivio').find({"LinkedResource.Value": "239E7426-A63E-43D5-99AA-A87B00B25B25"})` --> *aggiornare* tale record, impostando LinkedResouce = null e Stato = "Disponibile"
+
+E rimuovere eventuale eccezione archiviazione impostata per tale fascicolo:
+ - `db.getCollection('eccezioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"})` --> rimuovere eventuale record
+
 ATTENZIONE: i documenti potrebbero essere caricati su piu' fascicoli, quindi prima di eliminarli verificare che tra i linkedResources non ci siano altri fascicoli. Se dovesse esserci il riferimento ad altri fascicoli, eliminare solo l'elemento dei linkedResources collegato al fascicolo in oggetto.
