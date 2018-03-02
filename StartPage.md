@@ -39,6 +39,7 @@ Indice:
  - Configurazione nuovo utente Gesdoc ([[Gesdoc/ConfigurazioneNuovoUtente]])
  - Eliminazione fascicolo Gesdoc ([[Gesdoc/EliminazioneFascicolo]])
  - Allineamento post cambio consulente ([[Gesdoc/AllineamentoPostCambioConsulente]])
+ - Reset presa in carico fascicolo ([[Gesdoc/ResetPresaInCarico]])
 
 **Littlejohn**
 
