@@ -96,14 +96,22 @@ Lato Gesdoc
  - se Fabrizio richiede di passare a RichiestaAnalisi oppure TrattativaAperta, rimuovere record risultante da query seguenti.
 ATTENZIONE: i documenti potrebbero essere caricati su piu' fascicoli, quindi prima di eliminarli verificare che tra i linkedResources non ci siano altri fascicoli. Se dovesse esserci il riferimento ad altri fascicoli, eliminare solo l'elemento dei linkedResources collegato al fascicolo in oggetto.
 
+```
 db.getCollection('placeholders').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "2766DBC4-E03A-4839-879E-A80200B481E2"}}})
 db.getCollection('drafts').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "2766DBC4-E03A-4839-879E-A80200B481E2"}}})
 db.getCollection('documents').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "2766DBC4-E03A-4839-879E-A80200B481E2"}}})
 db.getCollection('statisticheFascicoliAttivi').find({_id: "2766DBC4-E03A-4839-879E-A80200B481E2"})
 db.getCollection('fascicoliAttivi').find({_id: "2766DBC4-E03A-4839-879E-A80200B481E2"})
+```
 
 Infine, andare a liberare eventuale posizione occupata in archivio da tale fascicolo
+
+```
 db.getCollection('posizioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"}) --> aggiornare tale record, impostando LinkedResouce = null e Stato = "Disponibile"
+```
 
 E rimuovere eventuale eccezione archiviazione impostata per tale fascicolo:
-- db.getCollection('eccezioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"}) --> rimuovere eventuale record
+
+```
+db.getCollection('eccezioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"}) --> rimuovere eventuale record
+```
