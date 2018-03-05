@@ -10,7 +10,7 @@ Dalla pagina di dettaglio fascicolo, sezione Caratteristiche Operazione, in Gesf
 
 Se lo StateId è null, devo ripristinare lo StateId a null e impostare a null anche DataModificaStato
 
-``
+```
 begin transaction
 
 select StateId, * from CompanyFiles where Id = 'XXX'
@@ -23,4 +23,4 @@ select StateId, * from CompanyFiles where Id = 'XXX'
 select DataModificaStato, * from CompanyFilesExtension where Id = 'XXX'
 
 rollback transaction
-``
+```
