@@ -1,0 +1,26 @@
+Dalla pagina di dettaglio fascicolo, sezione Caratteristiche Operazione, in Gesfin1, resetto da UI le seguenti proprietà:
+
+ - Prodotto
+ - Modalità presentazione
+ - Tipologia operazione
+ - Data contratto
+ - Legge di riferimento
+ - Pratica presentata su bilanci
+ - Data approvazione prossimo bilancio
+
+Se lo StateId è null, devo ripristinare lo StateId a null e impostare a null anche DataModificaStato
+
+``
+begin transaction
+
+select StateId, * from CompanyFiles where Id = 'XXX'
+select DataModificaStato, * from CompanyFilesExtension where Id = 'XXX'
+
+update CompanyFiles set StateId = null where Id = 'XXX'
+update CompanyFilesExtension set DataModificaStato = null where Id = 'XXX'
+
+select StateId, * from CompanyFiles where Id = 'XXX'
+select DataModificaStato, * from CompanyFilesExtension where Id = 'XXX'
+
+rollback transaction
+``
