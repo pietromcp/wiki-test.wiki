@@ -27,8 +27,9 @@ rollback transaction
 
 Togliere fascicolo dalle liste di ReportBanche e PraticheDaPresentare
 
-```
+
 **NB: prima recuperare id in List.ReportBanche**
+```
 begin transaction
 
 select * from List.ReportBanche where CompanyFileId = 'XXX'
@@ -76,9 +77,10 @@ rollback transaction
 
 In base alla richiesta di Fabrizio, impostare lo stato richiesto (ex. RichiestaAnalisi/TrattativaAperta)
 
-```
+
 **NB: Se RichiestaAnalisi -> AppointmentState = 8**
 **NB: Se TrattativaAperta -> AppointmentState = 1**
+```
 begin transaction
 
 select AppointmentState, Type from CompanyFiles where Id = 'XXX'
