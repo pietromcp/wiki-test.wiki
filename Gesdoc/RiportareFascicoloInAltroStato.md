@@ -46,3 +46,16 @@ select * from dbo.PraticheDaPresentare where CompanyFileId = 'XXX'
 rollback transaction
 ```
 
+Resettare la data arrivo busta
+
+```
+begin transaction
+
+select * from Documents where CompanyFileId = 'XXX'
+
+update Documents set EnvelopeDate = null where CompanyFileId = 'XXX'
+
+select * from Documents where CompanyFileId = 'XXX'
+
+rollback transaction
+```
