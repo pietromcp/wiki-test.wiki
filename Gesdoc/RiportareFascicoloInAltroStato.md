@@ -27,6 +27,7 @@ rollback transaction
 
 Togliere fascicolo dalle liste di ReportBanche e PraticheDaPresentare
 
+```
 **NB: prima recuperare id in List.ReportBanche**
 begin transaction
 
@@ -43,3 +44,5 @@ select * from List.ReportBanche where CompanyFileId = 'XXX'
 select * from dbo.PraticheDaPresentare where CompanyFileId = 'XXX'
 
 rollback transaction
+```
+
