@@ -73,3 +73,19 @@ select ResponsibleOfFileId, * from CompanyFiles where Id = 'XXX'
 
 rollback transaction
 ```
+
+In base alla richiesta di Fabrizio, impostare lo stato richiesto (ex. RichiestaAnalisi/TrattativaAperta)
+
+```
+**NB: Se RichiestaAnalisi -> AppointmentState = 8**
+**NB: Se TrattativaAperta -> AppointmentState = 1**
+begin transaction
+
+select AppointmentState, Type from CompanyFiles where Id = 'XXX'
+
+Update CompanyFiles set AppointmentState = 8, Type = 'Trattativa' where Id = 'XXX'
+
+select AppointmentState, Type from CompanyFiles where Id = 'XXX'
+
+rollback transaction
+```
