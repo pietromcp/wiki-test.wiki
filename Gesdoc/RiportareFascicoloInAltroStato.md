@@ -59,3 +59,17 @@ select * from Documents where CompanyFileId = 'XXX'
 
 rollback transaction
 ```
+
+Resettare responsibleOfFileId
+
+```
+begin transaction
+
+select ResponsibleOfFileId, * from CompanyFiles where Id = 'XXX'
+
+update CompanyFiles set ResponsibleOfFileId = null where Id = 'XXX'
+
+select ResponsibleOfFileId, * from CompanyFiles where Id = 'XXX'
+
+rollback transaction
+```
