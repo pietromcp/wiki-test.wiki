@@ -40,6 +40,7 @@ Indice:
  - Eliminazione fascicolo Gesdoc ([[Gesdoc/EliminazioneFascicolo]])
  - Allineamento post cambio consulente ([[Gesdoc/AllineamentoPostCambioConsulente]])
  - Reset presa in carico fascicolo ([[Gesdoc/ResetPresaInCarico]])
+ - Riportare fascicolo in trattativa/richiesta analisi ([[Gesdoc/RiportareFascicoloInAltroStato]])
 
 **Littlejohn**
 
