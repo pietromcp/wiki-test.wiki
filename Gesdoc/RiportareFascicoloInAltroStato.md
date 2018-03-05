@@ -8,7 +8,7 @@ Dalla pagina di dettaglio fascicolo, sezione Caratteristiche Operazione, in Gesf
  - Pratica presentata su bilanci
  - Data approvazione prossimo bilancio
 
-Se lo StateId è null, devo ripristinare lo StateId a null e impostare a null anche DataModificaStato
+**Se lo StateId è null**, devo ripristinare lo StateId a null e impostare a null anche DataModificaStato
 
 ```
 begin transaction
