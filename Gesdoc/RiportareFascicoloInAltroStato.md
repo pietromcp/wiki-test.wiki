@@ -24,3 +24,22 @@ select DataModificaStato, * from CompanyFilesExtension where Id = 'XXX'
 
 rollback transaction
 ```
+
+Togliere fascicolo dalle liste di ReportBanche e PraticheDaPresentare
+
+**NB: prima recuperare id in List.ReportBanche**
+begin transaction
+
+select * from List.ReportBanche where CompanyFileId = 'XXX'
+select * from dbo.PraticheDaPresentare where CompanyFileId = 'XXX'
+select * from List.ReportBancheComputed where Id = 0000
+
+delete from List.ReportBancheComputed where Id = 0000
+delete from List.ReportBanche where CompanyFileId = 'XXX'
+delete from dbo.PraticheDaPresentare where CompanyFileId = 'XXX'
+
+select * from List.ReportBancheComputed where Id = 0000
+select * from List.ReportBanche where CompanyFileId = 'XXX'
+select * from dbo.PraticheDaPresentare where CompanyFileId = 'XXX'
+
+rollback transaction
