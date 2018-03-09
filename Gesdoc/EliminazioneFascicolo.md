@@ -1,4 +1,11 @@
  - Condizione "necessaria": ricordare, se non già fatto, a Fabrizio di eliminare il fascicolo da Gesfin1 e controllare che tale operazione si sia conclusa correttamente
+
+ATTENZIONE: possono verificarsi due scenari in cui Fabrizio si trova ad eliminare un fascicolo:
+- è stato creato per errore
+- è frutto di un cambio consulente a fascicolo. Attualmente sul cambio consulente, viene clonato il fascicolo e le sue dipendenze, viene assegnato il nuovo consulente e il vecchio fascicolo viene eliminato. È molto importante capire in che scenario siamo.
+
+**Nel primo scenario seguiremo i passi sotto indicati (quindi andremo ad eliminare tutto ciò che è presente in Gesdoc relativo al fascicolo). Nel secondo scenario dovremo chiedere a Fabrizio qual è l'id fascicolo nuovo e dovremo aggiornare tutte le entità (che nel primo scenario vengono eliminate) con il nuovo idFascicolo (nel db mongo Gesfin). Mentre invece il record nella cache va sempre eliminato, perchè il nuovo fascicolo arriverà in automatico con ACL.**
+
  
 Quindi procedere in Gesdoc (db `gesfin`) ad eliminare:
 
