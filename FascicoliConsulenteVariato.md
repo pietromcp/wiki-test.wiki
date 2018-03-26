@@ -1,3 +1,6 @@
+Sto tenendo traccia dei vari aggiornamenti consulenti, da quando li eseguo con la nuova procedura.
+In attesa di preparare lo script per l'aggiornamento dei fascicoli Gesfin2 sia per G2 stesso che per l'applicativo consulenti
+
 --------------------
 21/3
 a6c99a5c-0b24-471e-83ac-a88800d1779e passato da consulente 91 a consulente 422
