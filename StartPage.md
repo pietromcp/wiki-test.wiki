@@ -64,3 +64,7 @@ Indice:
 **Mockup**
 
 - Richiesta analisi [[MockupRichiestaAnalisi]]
+
+**Elenco fascicoli con consulente variato**
+
+- Elenco (aggiornamento in progress) fascicoli con consulente variato [[FascicoliConsulenteVariato]]
