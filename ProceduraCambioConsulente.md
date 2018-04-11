@@ -43,8 +43,8 @@ where CompanyFileId = @CompanyFileId
 
 SELECT * FROm Sync.CompanyFiles_tracking WHERE Id =  @CompanyFileId 
 SELECT * FROM Sync.Documents_tracking WHERE CompanyFileId = @CompanyFileId
-select * from Sync.CompanyFileAttachments_tracking where CompanyFileId = @CompanyFileId and sync_row_is_tombstone = 0
-select * from Sync.CompanyFileAttachmentStream_tracking WHERE Id in (SELECT StreamId FROM CompanyFileAttachments WHERE CompanyFileId = @CompanyFileId) and sync_row_is_tombstone = 0
+--select * from Sync.CompanyFileAttachments_tracking where CompanyFileId = @CompanyFileId and sync_row_is_tombstone = 0
+--select * from Sync.CompanyFileAttachmentStream_tracking WHERE Id in (SELECT StreamId FROM CompanyFileAttachments WHERE CompanyFileId = @CompanyFileId) and sync_row_is_tombstone = 0
 
 ROLLBACK TRANSACTION
 ```
