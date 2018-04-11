@@ -67,4 +67,5 @@ Indice:
 
 **Elenco fascicoli con consulente variato**
 
+- StoreProcedure per aggiornamento consulente [[ProceduraCambioConsulente]]
 - Elenco (aggiornamento in progress) fascicoli con consulente variato [[FascicoliConsulenteVariato]]
