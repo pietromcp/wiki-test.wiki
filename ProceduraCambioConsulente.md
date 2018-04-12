@@ -33,8 +33,8 @@ begin transaction changeConsultant
 		set IssueDate = IssueDate
 		where CompanyFileId = @CompanyFileId
 
-		SELECT * FROm Sync.CompanyFiles_tracking WHERE Id =  @CompanyFileId 
-		SELECT * FROM Sync.Documents_tracking WHERE CompanyFileId = @CompanyFileId
+		--SELECT * FROm Sync.CompanyFiles_tracking WHERE Id =  @CompanyFileId 
+		--SELECT * FROM Sync.Documents_tracking WHERE CompanyFileId = @CompanyFileId
 		
 		insert INTO StoredProcedureLog ([Description]) VALUES ('[AggiornaConsulenteFascicolo] CompanyFile='+convert(nvarchar(50), @CompanyFileId) + '; VecchioConsulente='+ cast(@OldConsultantId as VARCHAR) + '; NuovoConsulente='+ cast(@NewConsultantId as VARCHAR))
 	    
