@@ -1,50 +1,54 @@
 ```
-BEGIN TRANSACTION
+CREATE PROCEDURE [dbo].[AggiornaConsulenteFascicolo]
+@CompanyFileId uniqueidentifier,
+@NewConsultantId int
+AS
 
-DECLARE @CompanyFileId uniqueidentifier, @NewConsultantId int
-SET @CompanyFileId = 'c6b1b3b6-7a18-483e-9f5e-a87100f7f5d4'
-SET @NewConsultantId = 90
+BEGIN
 
-UPDATE CompanyFiles SET ConsultantId = @NewConsultantId WHERE Id = @CompanyFileId
-UPDATE Documents SET ConsultantId = @NewConsultantId WHERE CompanyFileId = @CompanyFileId
+begin transaction changeConsultant
+	BEGIN TRY
+	    print 'Inizio procedura'
+		
+		declare @OldConsultantId int
+		select @OldConsultantId = ConsultantId from CompanyFiles where Id = @CompanyFileId
 
-UPDATE Sync.CompanyFiles_tracking 
-SET
-[local_create_peer_timestamp] = CAST(@@DBTS AS BIGINT)+1,
-[last_change_datetime] = GETDATE() 
-WHERE Id = @CompanyFileId
+		UPDATE CompanyFiles SET ConsultantId = @NewConsultantId WHERE Id = @CompanyFileId
+		UPDATE Documents SET ConsultantId = @NewConsultantId WHERE CompanyFileId = @CompanyFileId
 
-UPDATE Sync.Documents_tracking 
-SET
-[local_create_peer_timestamp] = CAST(@@DBTS AS BIGINT)+1,
-[last_change_datetime] = GETDATE() 
-WHERE CompanyFileId = @CompanyFileId
+		UPDATE Sync.CompanyFiles_tracking 
+		SET
+		[local_create_peer_timestamp] = CAST(@@DBTS AS BIGINT)+1,
+		[last_change_datetime] = GETDATE() 
+		WHERE Id = @CompanyFileId
 
---TODO DA COMMENTARE QUANDO SI ANDRÀ IN PRODUZIONE CON LA NUOVA SYNC
---UPDATE Sync.CompanyFileAttachments_tracking
---SET
---[local_create_peer_timestamp] = CAST(@@DBTS AS BIGINT)+1,
---[last_change_datetime] = GETDATE() 
---WHERE CompanyFileId = @CompanyFileId
---and sync_row_is_tombstone = 0
+		UPDATE Sync.Documents_tracking 
+		SET
+		[local_create_peer_timestamp] = CAST(@@DBTS AS BIGINT)+1,
+		[last_change_datetime] = GETDATE() 
+		WHERE CompanyFileId = @CompanyFileId
 
---TODO DA COMMENTARE QUANDO SI ANDRÀ IN PRODUZIONE CON LA NUOVA SYNC
---UPDATE Sync.CompanyFileAttachmentStream_tracking
---SET
---[local_create_peer_timestamp] = CAST(@@DBTS AS BIGINT)+1,
---[last_change_datetime] = GETDATE() 
---WHERE Id in (SELECT StreamId FROM CompanyFileAttachments WHERE CompanyFileId = @CompanyFileId)
---and sync_row_is_tombstone = 0
+		--modifica idempotente per scatenare change tracking
+		update CompanyFileAttachments
+		set IssueDate = IssueDate
+		where CompanyFileId = @CompanyFileId
 
---TODO DA SCOMMENTARE QUANDO SI ANDRÀ IN PRODUZIONE CON LA NUOVA SYNC
-update CompanyFileAttachments
-set IssueDate = IssueDate
-where CompanyFileId = @CompanyFileId
-
-SELECT * FROm Sync.CompanyFiles_tracking WHERE Id =  @CompanyFileId 
-SELECT * FROM Sync.Documents_tracking WHERE CompanyFileId = @CompanyFileId
---select * from Sync.CompanyFileAttachments_tracking where CompanyFileId = @CompanyFileId and sync_row_is_tombstone = 0
---select * from Sync.CompanyFileAttachmentStream_tracking WHERE Id in (SELECT StreamId FROM CompanyFileAttachments WHERE CompanyFileId = @CompanyFileId) and sync_row_is_tombstone = 0
-
-ROLLBACK TRANSACTION
+		SELECT * FROm Sync.CompanyFiles_tracking WHERE Id =  @CompanyFileId 
+		SELECT * FROM Sync.Documents_tracking WHERE CompanyFileId = @CompanyFileId
+		
+		insert INTO StoredProcedureLog ([Description]) VALUES ('[AggiornaConsulenteFascicolo] CompanyFile='+convert(nvarchar(50), @CompanyFileId) + '; VecchioConsulente='+ cast(@OldConsultantId as VARCHAR) + '; NuovoConsulente='+ cast(@NewConsultantId as VARCHAR))
+	    
+	    print 'Procedura terminata correttamente'
+		commit transaction changeConsultant
+		
+	END TRY
+	BEGIN CATCH
+		declare @ErrorMessage varchar(max)
+		SELECT @ErrorMessage = ERROR_MESSAGE()  
+		print 'Procedura andata in errore'
+		print @ErrorMessage
+		rollback transaction changeConsultant
+	END CATCH;  
+	
+END
 ```
