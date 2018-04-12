@@ -52,3 +52,21 @@ begin transaction changeConsultant
 	
 END
 ```
+
+
+Esempio di codice per chiamarla (alternativo a chiamarla da UI)
+
+```
+USE [RobinHood]
+GO
+
+DECLARE	@return_value int
+
+EXEC	@return_value = [dbo].[AggiornaConsulenteFascicolo]
+		@CompanyFileId = 'C1728F50-1051-4DEA-A469-A8240095AFC4',
+		@NewConsultantId = 100
+
+SELECT	'Return Value' = @return_value
+
+GO
+```
