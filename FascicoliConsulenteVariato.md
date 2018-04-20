@@ -49,3 +49,9 @@ c6b1b3b6-7a18-483e-9f5e-a87100f7f5d4 da consulente 151  a consulente  90
 15fab74f-27d7-4460-a2fb-a8a100c3aa9e da consulente 422 a consulente 433
 c94b9eb0-4779-4794-93c0-a8a30124001b da consulente 422 a consulente 433
 274d9b69-8833-406d-b3c4-a8aa00a2f7da da consulente 422 a consulente 433
+
+
+
+Dal 12 aprile è disponibile la SP dbo.AggiornaConsulenteFascicolo , per rendere autonomi marco e matteo nell'aggiornare il consulente del fascicolo. Tale SP scrive nella tabella dbo.StoredProcedureLog
+
+Quindi quando si eseguirà il ticket 3574, ricordarsi sia dei cambiamenti manuali (riportati sopra) che dei cambiamenti fatti con SP (loggati nella tabella)
