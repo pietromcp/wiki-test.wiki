@@ -6,7 +6,8 @@ ATTENZIONE: possono verificarsi due scenari in cui Fabrizio si trova ad eliminar
 
 **Nel primo scenario seguiremo i passi sotto indicati (quindi andremo ad eliminare tutto ciò che è presente in Gesdoc relativo al fascicolo). Nel secondo scenario dovremo chiedere a Fabrizio qual è l'id fascicolo nuovo e dovremo aggiornare tutte le entità (che nel primo scenario vengono eliminate) con il nuovo idFascicolo (nel db mongo Gesfin). Mentre invece il record nella cache va sempre eliminato, perchè il nuovo fascicolo arriverà in automatico con ACL.**
 
- 
+**ATTENZIONE**: i documenti (vedi sotto) potrebbero essere caricati su piu' fascicoli, quindi prima di eliminarli verificare che tra i linkedResources non ci siano altri fascicoli. Se dovesse esserci il riferimento ad altri fascicoli, eliminare solo l'elemento dei linkedResources collegato al fascicolo in oggetto. 
+
 Quindi procedere in Gesdoc (db `gesfin`) ad eliminare:
 
  - `db.getCollection('placeholders').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "XXX"}}})`
@@ -26,4 +27,3 @@ Infine, andare a liberare eventuale posizione occupata in archivio da tale fasci
 E rimuovere eventuale eccezione archiviazione impostata per tale fascicolo:
  - `db.getCollection('eccezioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"})` --> rimuovere eventuale record
 
-ATTENZIONE: i documenti potrebbero essere caricati su piu' fascicoli, quindi prima di eliminarli verificare che tra i linkedResources non ci siano altri fascicoli. Se dovesse esserci il riferimento ad altri fascicoli, eliminare solo l'elemento dei linkedResources collegato al fascicolo in oggetto.
