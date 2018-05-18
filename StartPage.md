@@ -25,7 +25,7 @@ Indice:
  - Eliminazione bilancio ([[Gesfin/EliminazioneBilancio]])
  - Configurazione Elmah ([[Gesfin/Configurazione Elmah]])
  - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]])
- - Importazione bilanci società persone AIDA 
+ - Importazione bilanci società persone AIDA ([[Gesfin/Importazione bilanci società persone AIDA]])
 
 **Gesfin2**
 
