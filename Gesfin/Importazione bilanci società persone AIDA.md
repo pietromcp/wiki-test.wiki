@@ -7,7 +7,7 @@ Nella cartella `scripts` ci sono due file .sql:
 **Attenzione**: 
  - I due scripts sono stati già lanciati in ambiente di test e produzione (data 18/5/18). Non vanno quindi ri-eseguiti (a meno di cambiamenti) nelle successive importazioni. 
 
-Eseguire il progetto `AggiornamentoSocietaPersoneAIDA` (modificare opportunamente l'AppConfig e scommentare il metodo che esegue la stored procedure).
+Eseguire il progetto `AggiornamentoSocietaPersoneAIDA` (modificare opportunamente l'AppConfig e **scommentare** il metodo che esegue la stored procedure).
 
 **Attenzione**: 
  - Se ci si accorge di aver effettuato un'importazione "per errore", nessun problema: dalla tabella `TempMFCompanies` in join con `BalanceHeaders` è possibile recuperare i bilanci inseriti e di conseguenza le voci bilancio relative; NB; se la tabella viene sovrascritta ovviamente questo non è più possibile.  L'unica cosa che non è possibile "rollbackare" è l'aggiornamento della data costituzione.
