@@ -20,10 +20,10 @@ Quindi procedere in Gesdoc cache (db `gesfin_cache`) ad eliminare:
 
  - `db.getCollection('Fascicoli').find({_id: "XXX"})`
 
-Infine, andare a liberare eventuale posizione occupata in archivio da tale fascicolo
+Infine, andare a liberare eventuale posizione occupata in archivio da tale fascicolo (db `gesfin`)
 
  - `db.getCollection('posizioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"})` --> *aggiornare* tale record, impostando LinkedResouce = null e Stato = "Disponibile"
 
-E rimuovere eventuale eccezione archiviazione impostata per tale fascicolo:
+E rimuovere eventuale eccezione archiviazione impostata per tale fascicolo  (db `gesfin`):
  - `db.getCollection('eccezioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"})` --> rimuovere eventuale record
 
