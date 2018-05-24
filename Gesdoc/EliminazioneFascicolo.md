@@ -1,29 +1,27 @@
- - Condizione "necessaria": ricordare, se non già fatto, a Fabrizio di eliminare il fascicolo da Gesfin1 e controllare che tale operazione si sia conclusa correttamente
+**Condizioni "necessarie"**: 
+ - ricordare, se non già fatto, a Fabrizio di eliminare il fascicolo da Gesfin1 e controllare che tale operazione si sia conclusa correttamente. 
+ - essere in possesso dell'idFascicolo eliminato
 
-ATTENZIONE: possono verificarsi due scenari in cui Fabrizio si trova ad eliminare un fascicolo:
-- è stato creato per errore
-- è frutto di un cambio consulente a fascicolo. Attualmente sul cambio consulente, viene clonato il fascicolo e le sue dipendenze, viene assegnato il nuovo consulente e il vecchio fascicolo viene eliminato. È molto importante capire in che scenario siamo.
+Nei passi sotto indicati andremo ad eliminare tutto ciò che è presente in Gesdoc relativo al fascicolo indicato.
 
-**Nel primo scenario seguiremo i passi sotto indicati (quindi andremo ad eliminare tutto ciò che è presente in Gesdoc relativo al fascicolo). Nel secondo scenario dovremo chiedere a Fabrizio qual è l'id fascicolo nuovo e dovremo aggiornare tutte le entità (che nel primo scenario vengono eliminate) con il nuovo idFascicolo (nel db mongo Gesfin). Mentre invece il record nella cache va sempre eliminato, perchè il nuovo fascicolo arriverà in automatico con ACL.**
+Effettuare nel db **`gesfin`** le seguenti query ed eseguire ciò che viene indicato a lato:
 
-**ATTENZIONE**: i documenti (vedi sotto) potrebbero essere caricati su piu' fascicoli, quindi prima di eliminarli verificare che tra i linkedResources non ci siano altri fascicoli. Se dovesse esserci il riferimento ad altri fascicoli, eliminare solo l'elemento dei linkedResources collegato al fascicolo in oggetto. 
+ - `db.getCollection('placeholders').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "XXX"}}})`   --> se nei linkedResources è presente solo il nostro companyFile, allora rimuovere il record intero, altrimenti andare in modifica del record e rimuovere solamente il riferimento al nostro fascicolo.
 
-Quindi procedere in Gesdoc (db `gesfin`) ad eliminare:
+ - `db.getCollection('drafts').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "XXX"}}})` --> se nei linkedResources è presente solo il nostro companyFile, allora rimuovere il record intero, altrimenti andare in modifica del record e rimuovere solamente il riferimento al nostro fascicolo.
 
- - `db.getCollection('placeholders').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "XXX"}}})`
- - `db.getCollection('drafts').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "XXX"}}})`
  - `db.getCollection('documents').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "XXX"}}})`
- - `db.getCollection('statisticheFascicoliAttivi').find({_id: "XXX"})`
- - `db.getCollection('fascicoliAttivi').find({_id: "XXX"})`
+ --> se nei linkedResources è presente solo il nostro companyFile, allora rimuovere il record intero, altrimenti andare in modifica del record e rimuovere solamente il riferimento al nostro fascicolo.
 
-Quindi procedere in Gesdoc cache (db `gesfin_cache`) ad eliminare:
+ - `db.getCollection('statisticheFascicoliAttivi').find({_id: "XXX"})` --> eliminare eventuale record ritornato
+
+ - `db.getCollection('fascicoliAttivi').find({_id: "XXX"})` --> eliminare eventuale record ritornato
+
+ - `db.getCollection('posizioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"})` --> se viene ritornato un record, andare in edit ed impostare `LinkedResouce = null` e `Stato = "Disponibile"`. In questo modo stiamo andando a liberare l'eventuale posizione occupata in archivio da tale fascicolo.
+
+ - `db.getCollection('eccezioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"})` --> eliminare eventuale record ritornato. In questo modo stiamo rimuovendo un'eventuale "eccezione archiviazione" impostata per tale fascicolo.
+
+
+Effettuare nel db **`gesfin_cache`** la seguente query ed **eliminare** il record che si ottiene dalla query seguente:
 
  - `db.getCollection('Fascicoli').find({_id: "XXX"})`
-
-Infine, andare a liberare eventuale posizione occupata in archivio da tale fascicolo (db `gesfin`)
-
- - `db.getCollection('posizioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"})` --> *aggiornare* tale record, impostando LinkedResouce = null e Stato = "Disponibile"
-
-E rimuovere eventuale eccezione archiviazione impostata per tale fascicolo  (db `gesfin`):
- - `db.getCollection('eccezioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"})` --> rimuovere eventuale record
-
