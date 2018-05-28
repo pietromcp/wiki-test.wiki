@@ -17,17 +17,17 @@ DECLARE @IdFascicoloDraft VARCHAR(100)
 SET @IdFascicoloDraft= 'XXXXX'
 
 select * from dbo.AllegatiFascicoliDraft where IdFascicoloDraft = @IdFascicoloDraft
-select * from dbo.AllegatiFascicoliDraftStream where Id in ('XXXXX','XXXXX')
+select * from dbo.AllegatiFascicoliDraftStream where Id in ('YYYY','ZZZZ')
 select * from dbo.Notes where CompanyFileId = @IdFascicoloDraft
 select * from dbo.FascicoliDraft where Id = @IdFascicoloDraft
 
 delete dbo.AllegatiFascicoliDraft where IdFascicoloDraft = @IdFascicoloDraft
-delete dbo.AllegatiFascicoliDraftStream where Id in ('XXXXX','XXXXX')
+delete dbo.AllegatiFascicoliDraftStream where Id in ('YYYY','ZZZZ')
 delete dbo.Notes where CompanyFileId = @IdFascicoloDraft
 delete dbo.FascicoliDraft where Id = @IdFascicoloDraft
 
 select * from dbo.AllegatiFascicoliDraft where IdFascicoloDraft = @IdFascicoloDraft
-select * from dbo.AllegatiFascicoliDraftStream where Id in ('XXXXX','XXXXX')
+select * from dbo.AllegatiFascicoliDraftStream where Id in ('YYYY','ZZZZ')
 select * from dbo.Notes where CompanyFileId = @IdFascicoloDraft
 select * from dbo.FascicoliDraft where Id = @IdFascicoloDraft
 
