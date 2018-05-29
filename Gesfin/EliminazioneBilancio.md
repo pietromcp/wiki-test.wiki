@@ -11,3 +11,7 @@ delete from  BalanceItems where BalanceHeaderId = @BalanceHeaderId
 delete from BalanceHeaders where Id = @BalanceHeaderId
 
 rollback transaction
+
+** ATTENZIONE **
+Quando verrà deployato il ticket 3720 bisognerà eseguire anche questa query:
+delete from ControlloManualeCriticitaBilanci where BalanceHeaderId = @BalanceHeaderId
