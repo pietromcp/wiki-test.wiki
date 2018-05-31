@@ -15,5 +15,7 @@ rollback transaction
 ```
 
 ** ATTENZIONE **
-Quando verrà deployato il ticket 3720 bisognerà eseguire anche questa query:
+Quando verrà deployato il ticket 3720 bisognerà aggiornare questo bigino aggiungendo anche anche questa query:
+```
 delete from ControlloManualeCriticitaBilanci where BalanceHeaderId = @BalanceHeaderId
+```
