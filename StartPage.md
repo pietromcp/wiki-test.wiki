@@ -44,7 +44,7 @@ Indice:
  - Reset presa in carico fascicolo ([[Gesdoc/ResetPresaInCarico]])
  - Riportare fascicolo in trattativa/richiesta analisi ([[Gesdoc/RiportareFascicoloInAltroStato]])
 
-**Littlejohn**
+**Littlejohn - Applicativo consulenti**
 
  - Deploy applicativo consulenti ([[DeployLittleJohn]])
  - Attivazione di nuovi consulenti per applicativo consulenti ([[Attivazione di nuovi consulenti per applicativo consulenti]])
