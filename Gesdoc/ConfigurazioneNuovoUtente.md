@@ -1,7 +1,6 @@
  - Condizione necessaria: l'utente che chiedono di configurare in Gesdoc deve già essere stato creato in Gesfin1. Se così non fosse, chiedere a Fabrizio/Marco di crearlo
  - Recuperare da Gesfin1 l'id utente
  - MongoDb produzione Gesdoc (db `gesfin`), aggiungere un documento alla collection `utenti` (partire da uno esistente e modificarne l'id, l'account e i ruoli, in base alle indicazioni di Fabrizio/Marco)
- - si può fare un check ed accedere tramite navigazione in incognito al Gesdoc, inserendo le credenziali dell'utente, e si dovrebbe poter vedere le voci di menu abilitate per il/i ruolo/i impostato/i
 
 Qualche nota:
 
