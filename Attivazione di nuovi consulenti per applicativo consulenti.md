@@ -3,13 +3,13 @@
  - l'account gmail del consulente deve essere già stato configurato (da NSA)
  - sapere se è un consulente NSA o NSAMF
 
-**Passo 1 - generare il template per il consulente per il sync framework, affinchè tale consulente possa sincronizzare dal suo applicativo**
+**Passo 1 - generare un'istanza di "parametri sync framework", configurati a partire dal "template sync framework" `consultant_data`, affinché tale consulente possa sincronizzare dal suo applicativo**
  - Repository `LittleJohn`
  - Aprire la solution `LittleJohn.sln`
  - Aprire il progetto `CodicePlastico.LittleJohn.DbInit`
  - Aggiornare il file "consulenti.txt" con gli id/account (separati da punti e virgola) dei consulenti da attivare. Se più di uno, porli uno sotto l'altro.
- - Aggiornare la stringa connessione nell'app.config affinchè punti al db sql di produzione
- - Eseguire il progetto `CodicePlastico.LittleJohn.DbInit` (NB: è corretto che molte parti siano commentate. Eseguire le poche righe scommentate raggiungibili dal main)
+ - Aggiornare la stringa connessione nell'app.config affinchè punti al db sql di **produzione**
+ - Eseguire il progetto `CodicePlastico.LittleJohn.DbInit` (NB: è corretto che molte parti siano commentate. Eseguire le poche righe scommentate raggiungibili dal main). Questa operazione andrà a creare una nuova riga nella tabella del db sql di produzione `Sync.scope_parameters`
 
 **Passo 2 - Generare il token per il GoogleCalendar**
 [[Gesfin/TokenGoogleCalendar]]
