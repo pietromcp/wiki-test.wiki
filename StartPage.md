@@ -20,7 +20,6 @@ Indice:
  - Rimozione file temporanei in Gesfin1 ([[Gesfin1/FileTemporanei]])
  - Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ([[Gesfin1/EliminazioneSviluppatore]])
  - Traduttore italiano/inglese Gesfin1 [[Gesfin1/ItalianoInglese]]
- - Generazione token per Google Calendar dei consulenti ([[Gesfin/TokenGoogleCalendar]])
  - Importazione flusso Aida ([[Gesfin/Aida]])
  - Eliminazione bilancio ([[Gesfin/EliminazioneBilancio]])
  - Configurazione Elmah ([[Gesfin/Configurazione Elmah]])
@@ -48,7 +47,7 @@ Indice:
 
  - Deploy applicativo consulenti ([[DeployLittleJohn]])
  - Attivazione di nuovi consulenti per applicativo consulenti ([[Attivazione di nuovi consulenti per applicativo consulenti]]) - _aggiornato 18/6/2018_
- - Setup Littlejohn (applicativo consulenti) - [[SetupLittlejohn]]
+ - Generazione token per Google Calendar dei consulenti ([[Gesfin/TokenGoogleCalendar]])
  - Alleggerimento db consulente - [[AlleggerimentoDbConsulente]]
 
 **Portale BPM**
