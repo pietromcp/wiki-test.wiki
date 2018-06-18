@@ -47,7 +47,7 @@ Indice:
 **Littlejohn - Applicativo consulenti**
 
  - Deploy applicativo consulenti ([[DeployLittleJohn]])
- - Attivazione di nuovi consulenti per applicativo consulenti ([[Attivazione di nuovi consulenti per applicativo consulenti]])
+ - Attivazione di nuovi consulenti per applicativo consulenti ([[Attivazione di nuovi consulenti per applicativo consulenti]]) - _aggiornato 18/6/2018_
  - Setup Littlejohn (applicativo consulenti) - [[SetupLittlejohn]]
  - Alleggerimento db consulente - [[AlleggerimentoDbConsulente]]
 
