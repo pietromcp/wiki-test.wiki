@@ -1,4 +1,7 @@
- - Droppare la tabella `Staging.IdStreams` sul server di produzione 145
+**NB: procedura che non viene più richiesto di eseguire in quanto sono stati spostati i documenti nei pc dei consulenti dal db sql del consulente al file system del consulente. In questo modo l'istanza di sql del consulente non raggiunge più i 10 gb di limite che essa ha, e non è più necessario compiere questa procedura di alleggerimento dei documenti di un consulente**
+
+
+- Droppare la tabella `Staging.IdStreams` sul server di produzione 145
  - Aprire sul server di produzione 145 il file allegato [02_PopulateIdStreams.sql](/projects/nsa/notebook/raw/Attachments/02_PopulateIdStreams.sql) , aggiornare l'id del consulente ed eventualmente aggiornare la data (tipicamente è impostata a 2016-07-01, ma per alcuni consulenti il numero di allegati estratti con tale data è basso (sotto il migliaio), quindi si valuta quanti sono aumentando la data a 2017-01-01 e se il numero è buono si chiede conferma a Marco di poter procedere con tale data). Eseguire la query.
  - La seconda query del file è una select della tabella Staging.IdStreams: salvare il contenuto in un .csv (che io tipicamente chiamo `CognomeConsulenteConPolizze.csv`
  - Aprire sul server di produzione 145 il file allegato [polizzeEsclusione.sql](/projects/nsa/notebook/raw/Attachments/polizzeEsclusione.sql) e seguire le istruzioni indicate al suo interno. In poche parole, vengono eliminati dalla tabella Staging.IdStreams i riferimento ad allegati che sono legati a polizze e che quindi non è possibile archiviare.
