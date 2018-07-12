@@ -35,8 +35,7 @@ Indice:
 
 **Gesdoc**
 
- - Eliminazione data contratto ([[Gesdoc/EliminazioneDataContratto]])
- - Annullare chiusura raccolta documenti ([[Gesdoc/AnnullareChiusuraRaccoltaDocumenti]])
+ - Annullare chiusura raccolta documenti ([[Gesdoc/AnnullareChiusuraRaccoltaDocumenti]]) - _aggiornato 12/7/2018_
  - Configurazione nuovo utente Gesdoc ([[Gesdoc/ConfigurazioneNuovoUtente]])
  - Eliminazione fascicolo Gesdoc ([[Gesdoc/EliminazioneFascicolo]]) - _aggiornato 12/7/2018_
  - Reset presa in carico fascicolo ([[Gesdoc/ResetPresaInCarico]]) - _aggiornato 12/7/2018_
