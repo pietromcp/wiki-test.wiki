@@ -1,3 +1,5 @@
+**NOTA: questa attività non dovrebbe più essere richiesta perché abbiamo implementato la possibilità di eliminare un bilancio da UI **
+
 -- bisogna recuperare il BalanceHeaderId da eliminare e assegnare il valore alla variabile @BalanceHeaderId
 
 ```
@@ -10,12 +12,7 @@ delete from  dbo.BalanceRatingIndexResults where BalanceHeaderId = @BalanceHeade
 delete from List.ComputeRatings where BalanceId = @BalanceHeaderId
 delete from  BalanceItems where BalanceHeaderId = @BalanceHeaderId
 delete from BalanceHeaders where Id = @BalanceHeaderId
+delete from ControlloManualeCriticitaBilanci where BalanceHeaderId = @BalanceHeaderId
 
 rollback transaction
-```
-
-**ATTENZIONE**
-Quando verrà deployato il ticket 3720 bisognerà aggiornare questo bigino aggiungendo anche anche questa query:
-```
-delete from ControlloManualeCriticitaBilanci where BalanceHeaderId = @BalanceHeaderId
 ```
