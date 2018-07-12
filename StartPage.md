@@ -18,13 +18,12 @@ Indice:
 **Gesfin1**
 
  - Rimozione file temporanei in Gesfin1 ([[Gesfin1/FileTemporanei]])
- - Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ([[Gesfin1/EliminazioneSviluppatore]])
  - Traduttore italiano/inglese Gesfin1 [[Gesfin1/ItalianoInglese]]
  - Importazione flusso Aida ([[Gesfin/Aida]])
  - Eliminazione bilancio  [_procedura non più richiesta_] - [[Gesfin/EliminazioneBilancio]] - _aggiornato 12/7/2018_
  - Configurazione Elmah ([[Gesfin/Configurazione Elmah]])
- - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]])
- - Importazione bilanci società persone AIDA ([[Gesfin/Importazione bilanci società persone AIDA]])
+ - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]]) - _aggiornato 12/7/2018_
+ - Importazione bilanci società persone AIDA ([[Gesfin/Importazione bilanci società persone AIDA]]) - _aggiornato 12/7/2018_
  - Bloccare un'azienda alle call ([[Gesfin/BloccareAziendaAlleCall]]) - _aggiornato 12/7/2018_
 
 **Gesdoc**
