@@ -40,7 +40,7 @@ Indice:
  - Configurazione nuovo utente Gesdoc ([[Gesdoc/ConfigurazioneNuovoUtente]])
  - Eliminazione fascicolo Gesdoc ([[Gesdoc/EliminazioneFascicolo]])
  - Allineamento post cambio consulente ([[Gesdoc/AllineamentoPostCambioConsulente]])
- - Reset presa in carico fascicolo ([[Gesdoc/ResetPresaInCarico]])
+ - Reset presa in carico fascicolo ([[Gesdoc/ResetPresaInCarico]]) - _aggiornato 12/7/2018_
  - Riportare fascicolo in trattativa/richiesta analisi ([[Gesdoc/RiportareFascicoloInAltroStato]])
 
 **Littlejohn - Applicativo consulenti**
