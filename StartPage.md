@@ -34,7 +34,7 @@ Indice:
 **Gesdoc**
 
  - Annullare chiusura raccolta documenti ([[Gesdoc/AnnullareChiusuraRaccoltaDocumenti]]) - _aggiornato 12/7/2018_
- - Configurazione nuovo utente Gesdoc ([[Gesdoc/ConfigurazioneNuovoUtente]])
+ - Configurazione nuovo utente Gesdoc ([[Gesdoc/ConfigurazioneNuovoUtente]]) - _aggiornato 12/7/2018_
  - Eliminazione fascicolo Gesdoc ([[Gesdoc/EliminazioneFascicolo]]) - _aggiornato 12/7/2018_
  - Reset presa in carico fascicolo ([[Gesdoc/ResetPresaInCarico]]) - _aggiornato 12/7/2018_
  - Riportare fascicolo in trattativa/richiesta analisi ([[Gesdoc/RiportareFascicoloInAltroStato]]) - _aggiornato 12/7/2018_
