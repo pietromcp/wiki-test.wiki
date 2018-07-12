@@ -9,7 +9,6 @@ Indice:
 
  - Lista server ([[Infrastruttura/Index]])
  - Configurazione istanze mongoDb ([[Infrastruttura/MongoDb]])
- - Server locale di replica ambiente produzione ([[ServerLocale]])
  - Geolocalizzazione RO - MI [[GeolocROMI]]
  - Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test ([[RipristinoBackupProduzione]])
 
