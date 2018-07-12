@@ -29,7 +29,6 @@ Indice:
 
 **Gesfin2**
 
- - Deploy Gesfin2 ([[Gesfin2/Deploy]])
  - Problema CSS di Gesfin2 su PC consulenti ([[Gesfin2/CssSuLocalhost]])
  - Riattivazione fascicolo Gesfin2 ([[Gesfin2/RiattivazioneFascicolo]])
 
