@@ -1,2 +1,0 @@
-A partire dal fascicolo di Gesdoc, andare sulla pagina del fascicolo di Gesfin1 e sbiancare la data contratto, quindi salvare.
-Verificare che dopo (max) 10 minuti l'allineamento, tramite ACL, tra Gesfin1 e Gesdoc sia andato a buon fine (non si vedrà più la data contratto nel fascicolo gesdoc).
