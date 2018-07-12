@@ -58,10 +58,6 @@ Indice:
 
 - Configurazioni shovel ([[Softeco/ConfigurazioneShovel]])
 
-**Configurazione rabbitMq**
-
-- Server Test (192.168.1.162) [[RabbitMqTest]]
-
 **Elenco fascicoli con consulente variato**
 
 - StoreProcedure per aggiornamento consulente [[ProceduraCambioConsulente]]
