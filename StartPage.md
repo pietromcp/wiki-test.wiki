@@ -25,7 +25,7 @@ Indice:
  - Configurazione Elmah ([[Gesfin/Configurazione Elmah]])
  - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]])
  - Importazione bilanci società persone AIDA ([[Gesfin/Importazione bilanci società persone AIDA]])
- - Bloccare un'azienda alle call ([[Gesfin/BloccareAziendaAlleCall]])
+ - Bloccare un'azienda alle call ([[Gesfin/BloccareAziendaAlleCall]]) - _aggiornato 12/7/2018_
 
 **Gesdoc**
 
