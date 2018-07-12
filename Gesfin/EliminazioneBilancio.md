@@ -1,4 +1,4 @@
-**NOTA: questa attività non dovrebbe più essere richiesta perché abbiamo implementato la possibilità di eliminare un bilancio da UI **
+**NOTA: questa attività non dovrebbe più essere richiesta perché abbiamo implementato la possibilità di eliminare un bilancio da UI**
 
 -- bisogna recuperare il BalanceHeaderId da eliminare e assegnare il valore alla variabile @BalanceHeaderId
 
