@@ -48,7 +48,7 @@ Indice:
  - Deploy applicativo consulenti ([[DeployLittleJohn]])
  - Attivazione di nuovi consulenti per applicativo consulenti ([[Attivazione di nuovi consulenti per applicativo consulenti]]) - _aggiornato 18/6/2018_
  - Generazione token per Google Calendar dei consulenti ([[Gesfin/TokenGoogleCalendar]]) - _aggiornato 18/6/2018_
- - Alleggerimento db consulente - [[AlleggerimentoDbConsulente]] - _aggiornato 18/6/2018_
+ - Alleggerimento db consulente [_procedura non più richiesta_] - [[AlleggerimentoDbConsulente]] - _aggiornato 18/6/2018_
 
 **Portale BPM**
 
