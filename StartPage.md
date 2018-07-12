@@ -27,10 +27,6 @@ Indice:
  - Importazione bilanci società persone AIDA ([[Gesfin/Importazione bilanci società persone AIDA]])
  - Bloccare un'azienda alle call ([[Gesfin/BloccareAziendaAlleCall]])
 
-**Gesfin2**
-
- - Riattivazione fascicolo Gesfin2 ([[Gesfin2/RiattivazioneFascicolo]])
-
 **Gesdoc**
 
  - Annullare chiusura raccolta documenti ([[Gesdoc/AnnullareChiusuraRaccoltaDocumenti]]) - _aggiornato 12/7/2018_
