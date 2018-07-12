@@ -21,7 +21,7 @@ Indice:
  - Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ([[Gesfin1/EliminazioneSviluppatore]])
  - Traduttore italiano/inglese Gesfin1 [[Gesfin1/ItalianoInglese]]
  - Importazione flusso Aida ([[Gesfin/Aida]])
- - Eliminazione bilancio ([[Gesfin/EliminazioneBilancio]])
+ - Eliminazione bilancio  [procedura non più richiesta] ([[Gesfin/EliminazioneBilancio]]) - _aggiornato 12/7/2018_
  - Configurazione Elmah ([[Gesfin/Configurazione Elmah]])
  - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]])
  - Importazione bilanci società persone AIDA ([[Gesfin/Importazione bilanci società persone AIDA]])
