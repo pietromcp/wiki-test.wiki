@@ -62,10 +62,6 @@ Indice:
 
 - Server Test (192.168.1.162) [[RabbitMqTest]]
 
-**Mockup**
-
-- Richiesta analisi [[MockupRichiestaAnalisi]]
-
 **Elenco fascicoli con consulente variato**
 
 - StoreProcedure per aggiornamento consulente [[ProceduraCambioConsulente]]
