@@ -11,7 +11,6 @@ Indice:
  - Configurazione istanze mongoDb ([[Infrastruttura/MongoDb]])
  - Server locale di replica ambiente produzione ([[ServerLocale]])
  - Geolocalizzazione RO - MI [[GeolocROMI]]
- - Come stimare un ticket -[[Stime tickets]]
  - Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test ([[RipristinoBackupProduzione]])
 
 **Gesfin1**
