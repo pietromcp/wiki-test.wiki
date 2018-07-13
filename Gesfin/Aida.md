@@ -26,15 +26,15 @@ Prima di inziare l'importazione avvisare Marco, così come al termine dell'impor
 5. Eseguire la stored procedure `BulkImportTask`
 
    **ATTENZIONE** Questa SP potrebbe metterci un po' e c'è il rischio che vada in timeout. Va eseguita **a 
-     pezzi**, ovvero eseguendo separatamente le SP chiamate al suo interno.
-    In particolare vengono chiamate le seguenti SP: 
+     pezzi**, ovvero eseguendo separatamente le SP chiamate al suo interno.  
+    In particolare vengono chiamate le seguenti SP:  
       -  `BulkImportCompaniesTask` -> eseguire "tutta intera" chiamando l'`EXEC`
       -  `BulkImportBalancesTask` -> aprirla ed eseguirla "a pezzi", in particolare quando si inseriscono le voci di bilancio lanciare 4-5 righe alla volta (valutare in base al numero totale di bilanci importati, perché ogni riga inserisce una voce di bilancio per ogni nuovo bilancio)
       - `ImportaPartecipazioniAziende`-> eseguire intera
-      - `ImportaEsponenti` -> eseguire intera
+      - `ImportaEsponenti` -> eseguire intera  
 
-   Eseguire anche le istruzioni che seguono le 4 SP. 
-   Durante l'esecuzione "manuale" delle SP utilizzare le query seguenti per fare alcune verifiche.
+   Eseguire anche le istruzioni che seguono le 4 SP.  
+   Durante l'esecuzione "manuale" delle SP utilizzare le query seguenti per fare alcune verifiche.  
 
 # Query utili
 ```sql
