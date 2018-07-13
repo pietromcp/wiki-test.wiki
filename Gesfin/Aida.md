@@ -33,6 +33,8 @@
       - `ImportaEsponenti` -> eseguire intera
    Eseguire anche le istruzioni che seguono le 4 SP.
    Durante l'esecuzione "manuale" delle SP utilizzare le query seguenti per fare alcune verifiche.
+
+
 ```sql
  -- query verifica importazione aziende (modificare il numero 5000 con numero aziende inserite risultanti da 
  exec sp bulkImportCompaniestask)
