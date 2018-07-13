@@ -28,9 +28,7 @@ Prima di inziare l'importazione avvisare Marco, così come al termine dell'impor
      pezzi**, ovvero eseguendo separatamente le SP chiamate al suo interno.
     In particolare vengono chiamate le seguenti SP: 
       -  `BulkImportCompaniesTask` -> eseguire "tutta intera" chiamando l'`EXEC`
-      -  `BulkImportBalancesTask` -> meglio aprirla ed eseguirla "a pezzi", in particolare quando si inseriscono le 
-          voci di bilancio meglio lanciare 4-5 righe alla volta, perché ogni riga inserisce una voce di bilancio per
-          ogni nuovo bilancio.
+      -  `BulkImportBalancesTask` -> aprirla ed eseguirla "a pezzi", in particolare quando si inseriscono le voci di bilancio lanciare 4-5 righe alla volta (valutare in base al numero totale di bilanci importati, perché ogni riga inserisce una voce di bilancio per ogni nuovo bilancio)
       - `ImportaPartecipazioniAziende`-> eseguire intera
       - `ImportaEsponenti` -> eseguire intera
    Eseguire anche le istruzioni che seguono le 4 SP.
