@@ -47,6 +47,7 @@ Prima di inziare l'importazione avvisare Marco, così come al termine dell'impor
  --query verifica inserimento bilanci
  select * from BalanceHeaders 
  where id in (select id from Staging.Balances)
+
  select * from BalanceItems 
  where BalanceHeaderId in (select id from staging.Balances)
  and BalanceKeyId > 403
@@ -61,9 +62,11 @@ Prima di inziare l'importazione avvisare Marco, così come al termine dell'impor
  -- query verifica importazione partecipazioni aziende 
  SELECT * FROM LinkedCompanies 
  ORDER BY CreationDate DESC
+
  SELECT * FROM LinkedOtherCompaniesOwnedIndividualShareholders 
  where UserId = 1
  ORDER BY CreationDate DESC
+
  SELECT * FROM LinkedControllingShareholders 
  where UserId = 1
  ORDER BY CreationDate DESC
