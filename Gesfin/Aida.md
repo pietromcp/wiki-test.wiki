@@ -1,4 +1,6 @@
- 1. Collegarsi al server 192.168.1.145
+**N.B.** Prima di inziare l'importazione avvisare Marco, così come al termine dell'importazione. In questo modo Marco può informare gli operatori che ci sono delle modifiche in corso e che potrebbero visualizzare dei dati "parziali" (l'importazione avviene gradualmente e può capitare che gli operatori "interferiscano" con l'importazione dei nuovi dati relativi ad aziende e bilanci andando, per esempio, a modificare bilanci non ancora del tutto inseriti)
+
+1. Collegarsi al server 192.168.1.145
  2.  La cartella contenente i file `.csv` da importare si trova sul desktop (viene predisposta da NSA) con un
       nome "parlante". 
       (vecchie istruzioni: tramite Explorer, collegarsi a 192.168.1.251 e andare al percorso 
@@ -29,5 +31,41 @@
           ogni nuovo bilancio.
       - `ImportaPartecipazioniAziende`-> eseguire intera
       - `ImportaEsponenti` -> eseguire intera
+   Eseguire anche le istruzioni che seguono le 4 SP.
+   Durante l'esecuzione "manuale" delle SP utilizzare le query seguenti per fare alcune verifiche.
+```sql
+ -- query verifica importazione aziende (modificare il numero 5000 con numero aziende inserite risultanti da 
+ exec sp bulkImportCompaniestask)
+ SELECT TOP 5000 * FROM Companies
+ order by CreationDate desc
+
+ --query verifica inserimento bilanci
+ select * from BalanceHeaders 
+ where id in (select id from Staging.Balances)
+ select * from BalanceItems 
+ where BalanceHeaderId in (select id from staging.Balances)
+ and BalanceKeyId > 403
+ order by BalanceKeyId
+
+ --query di controllo per verificare che nessun operatore stia intervenendo sui dati di bilancio che si stanno 
+   importando
+ select * from BalanceItems
+ where BalanceHeaderId in (select id from staging.Balances)
+ and UserId <> 1
+
+ -- query verifica importazione partecipazioni aziende 
+ SELECT * FROM LinkedCompanies 
+ ORDER BY CreationDate DESC
+ SELECT * FROM LinkedOtherCompaniesOwnedIndividualShareholders 
+ where UserId = 1
+ ORDER BY CreationDate DESC
+ SELECT * FROM LinkedControllingShareholders 
+ where UserId = 1
+ ORDER BY CreationDate DESC
+
+ -- query verifica importazione esponenti
+ select * from CompanyPartners
+ order by CreationDate desc
+```
 
 Dopo aver completato l'importazione Aida, è necessario eseguire la geolocalizzazione.
