@@ -6,7 +6,8 @@ Prima di inziare l'importazione avvisare Marco, così come al termine dell'impor
 1. Collegarsi al server 192.168.1.145
 2.  La cartella contenente i file `.csv` da importare si trova sul desktop (viene predisposta da NSA) con un
       nome "parlante". 
-3. Copiare i seguenti (tralasciare file non in elenco) file in `D:/Robinhood.Server/Data` (cancellando da quest'ultima i file già esistenti):
+3. Cancellare da  `D:/Robinhood.Server/Data` i file già presenti nella cartella relativi a un'importazione precedente (vedi nomi file al punto 5.)
+4. Copiare i file seguenti (tralasciare file non in elenco) in `D:/Robinhood.Server/Data`:
   - `anagrafica.csv`
   - `bilancio.csv`
   - `esponenti.csv`
