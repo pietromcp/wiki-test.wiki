@@ -9,12 +9,16 @@
   - `esponenti.csv`
   - `ownershipEntities.csv`
   - `ownershipLinks.csv`
+  - `ownershipLinksControl.csv`
+  - `ownershipLinksIndiv.csv`
  4. Rinominare i file nel seguente modo (i nomi devono corrispondere a quelli utilizzati dalle SP):
   - anagrafica --> `C_SQL.csv`
   - bilancio --> `B_SQL.csv`
   - esponenti --> `ESP_SQL.csv`
   - ownershipEntities --> `E_SQL.csv`
   - ownershipLinks --> `L_SQL.csv`
+  - ownershipLinksControl --> `LC_SQL.csv`
+  - ownershipLinksIndiv --> `LI_SQL.csv`
  5. Eseguire la stored procedure `BulkImportTask`
   - **ATTENZIONE** Questa SP potrebbe metterci un po' e c'è il rischio che vada in timeout. Va eseguita **a 
      pezzi**, ovvero eseguendo separatamente le SP chiamate al suo interno.
