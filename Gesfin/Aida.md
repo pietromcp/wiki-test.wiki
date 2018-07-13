@@ -34,8 +34,8 @@ Prima di inziare l'importazione avvisare Marco, così come al termine dell'impor
 
 # Query utili
 ```sql
- -- query verifica importazione aziende (modificare il numero 5000 con numero aziende inserite risultanti da 
- exec sp bulkImportCompaniestask)
+ -- query verifica importazione aziende (modificare il numero 5000 con numero aziende 
+ -- inserite risultanti da exec sp bulkImportCompaniestask)
  SELECT TOP 5000 * FROM Companies
  order by CreationDate desc
 
@@ -48,8 +48,8 @@ Prima di inziare l'importazione avvisare Marco, così come al termine dell'impor
  and BalanceKeyId > 403
  order by BalanceKeyId
 
- --query di controllo per verificare che nessun operatore stia intervenendo sui dati di bilancio che si stanno 
-   importando
+ --query di controllo per verificare che nessun operatore stia intervenendo 
+ --sui dati di bilancio che si stanno importando
  select * from BalanceItems
  where BalanceHeaderId in (select id from staging.Balances)
  and UserId <> 1
