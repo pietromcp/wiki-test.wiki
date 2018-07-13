@@ -29,7 +29,7 @@ Prima di inziare l'importazione avvisare Marco, così come al termine dell'impor
       -  `BulkImportCompaniesTask` -> eseguire "tutta intera" chiamando l'`EXEC`
       -  `BulkImportBalancesTask` -> aprirla ed eseguirla "a pezzi", in particolare quando si inseriscono le voci di bilancio lanciare 4-5 righe alla volta (valutare in base al numero totale di bilanci importati, perché ogni riga inserisce una voce di bilancio per ogni nuovo bilancio)
       - `ImportaPartecipazioniAziende`-> eseguire intera
-      - `ImportaEsponenti` -> eseguire intera
+      - `ImportaEsponenti` -> eseguire intera  
     Eseguire anche le istruzioni che seguono le 4 SP.  
     Durante l'esecuzione "manuale" delle SP utilizzare le query seguenti per fare alcune verifiche.  
 
