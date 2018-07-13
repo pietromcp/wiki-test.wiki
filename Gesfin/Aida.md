@@ -1,5 +1,7 @@
-**N.B.** Prima di inziare l'importazione avvisare Marco, così come al termine dell'importazione. In questo modo Marco può informare gli operatori che ci sono delle modifiche in corso e che potrebbero visualizzare dei dati "parziali" (l'importazione avviene gradualmente e può capitare che gli operatori "interferiscano" con l'importazione dei nuovi dati relativi ad aziende e bilanci andando, per esempio, a modificare bilanci non ancora del tutto inseriti)
+# **N.B.** 
+Prima di inziare l'importazione avvisare Marco, così come al termine dell'importazione. In questo modo Marco può informare gli operatori che ci sono delle modifiche in corso e che potrebbero visualizzare dei dati "parziali" (l'importazione avviene gradualmente e può capitare che gli operatori "interferiscano" con l'importazione dei nuovi dati relativi ad aziende e bilanci andando, per esempio, a modificare bilanci non ancora del tutto inseriti)
 
+# Procedimento
 1. Collegarsi al server 192.168.1.145
  2.  La cartella contenente i file `.csv` da importare si trova sul desktop (viene predisposta da NSA) con un
       nome "parlante". 
@@ -34,7 +36,7 @@
    Eseguire anche le istruzioni che seguono le 4 SP.
    Durante l'esecuzione "manuale" delle SP utilizzare le query seguenti per fare alcune verifiche.
 
-
+# Query utili
 ```sql
  -- query verifica importazione aziende (modificare il numero 5000 con numero aziende inserite risultanti da 
  exec sp bulkImportCompaniestask)
@@ -70,4 +72,5 @@
  order by CreationDate desc
 ```
 
+# Passaggi successivi
 Dopo aver completato l'importazione Aida, è necessario eseguire la geolocalizzazione.
