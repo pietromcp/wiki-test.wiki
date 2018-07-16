@@ -72,4 +72,7 @@ Prima di inziare l'importazione avvisare Marco, così come al termine dell'impor
 ```
 
 # Passaggi successivi
-Dopo aver completato l'importazione Aida, è necessario eseguire la geolocalizzazione.
+Dopo aver completato l'importazione Aida, è necessario eseguire tre cose:
+ - la geolocalizzazione Roma-Milano
+ - l'allineamento dei nuovi bilanci per Softeco (ACL.Zero)
+ - il ricalcolo delle aziende per Softeco
