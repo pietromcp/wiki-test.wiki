@@ -16,9 +16,7 @@ Indice:
  - Rimozione file temporanei in Gesfin1 ([[Gesfin1/FileTemporanei]])
  - Traduttore italiano/inglese Gesfin1 [[Gesfin1/ItalianoInglese]]
  - Importazione flusso Aida ([[Gesfin/Aida]])
- - 
-
->  - Geolocalizzazione RO - MI [[GeolocROMI]]
+       - Geolocalizzazione RO - MI [[GeolocROMI]]
 
  - Eliminazione bilancio  [_procedura non più richiesta_] - [[Gesfin/EliminazioneBilancio]] - _aggiornato 12/7/2018_
  - Configurazione Elmah ([[Gesfin/Configurazione Elmah]])
