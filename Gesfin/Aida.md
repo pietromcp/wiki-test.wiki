@@ -75,5 +75,5 @@ Prima di inziare l'importazione avvisare Marco, così come al termine dell'impor
 Dopo aver completato l'importazione Aida, è necessario eseguire tre cose:
 
    - la geolocalizzazione Roma-Milano  ([[GeolocROMI]])
-   - l'allineamento dei nuovi bilanci per Softeco (ACL.Zero)
-   - il ricalcolo delle aziende per Softeco
+   - allineamento nuovi bilancio per Softeco (ACL Zero) [[Softeco/AllineamentoNuoviBilanci]]
+   - ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco [[Softeco/RicalcoloAziende]]
