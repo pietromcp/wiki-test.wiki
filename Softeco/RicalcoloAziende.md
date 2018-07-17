@@ -15,3 +15,14 @@ Come vengono notificate queste "risorse" da Gesfin1 ad Integration.Softeco? Attu
 
 **Esecuzione ricalcolo aziende**
 - Per fare ciò basta pubblicare il seguente messaggio nella coda `cache` sul virtual host `softeco` sul server `192.168.1.104`, specificando la versione da adottare (che sarà l'ultima della tabella di Gesfin1 `AidaDataImports`, corrispondente come data alla importazione AIDA ultima). A fronte di questo messaggio, che per qualche istante rimarrà "unacked", verranno generati N (tanti!) sms sempre gestiti nella coda cache, uno per ogni azienda. Non spaventarsi!
+
+```
+{
+  "messageType": [
+    "urn:message:GesFin.Integration.Softeco.Cache.Messages:ChangeActiveVersionCommand",
+  ],
+  "message": {
+    "ActiveVersion": 22       <----NB: questa è la versione da aggiornare!!!!
+  }
+}
+```
