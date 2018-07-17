@@ -20,6 +20,7 @@ Per i bilanci, abilitare il change tracking era oneroso (in quanto sarebbe stato
  - nell'app.config in tale cartella **incrementare** la key **balancesVersion**; lasciare **invariati** gli altri parametri di configurazione
  - lanciare l'eseguibile `CodicePlastico.RobinHood.ACL.Zero`. Esso andrà a produrre 100 (page size definita nell'app.config) messaggi alla volta. In console andrà a mostrare man mano a che pagina è arrivato. Al termine mostrerà la scritta *Ho finito*. Sarà quindi possibile chiudere la console.
  - nel virtual host Softeco (sul server 192.168.1.104) si vedranno N messaggi che transitano nella coda "cache" e "bridge"; inoltre  si vedranno transitare nelle code PreProd_Balances e Prod_Balances i messaggi prodotti dal bridge e che andranno (tramite shovel) da queste code a Softeco vero e proprio.
+ - andare ad aggiornare lo Storico (vedi sotto), che rimane come log per qualsiasi debug futuro
 
 **Storico acl zero bilanci softeco con versione dinamica**
 
