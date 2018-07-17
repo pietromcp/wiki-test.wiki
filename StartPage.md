@@ -18,6 +18,7 @@ Indice:
  - Importazione flusso Aida ([[Gesfin/Aida]])
 
        - Geolocalizzazione RO - MI [[GeolocROMI]]
+       - Allineamento nuovi bilancio per Softeco (ACL Zero) [[Softeco/AllineamentoNuoviBilanci]]
  - Eliminazione bilancio  [_procedura non più richiesta_] - [[Gesfin/EliminazioneBilancio]] - _aggiornato 12/7/2018_
  - Configurazione Elmah ([[Gesfin/Configurazione Elmah]])
  - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]]) - _aggiornato 12/7/2018_
