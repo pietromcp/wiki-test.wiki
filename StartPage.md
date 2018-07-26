@@ -20,19 +20,20 @@ Indice:
        - Geolocalizzazione RO - MI [[GeolocROMI]]
        - Allineamento nuovi bilancio per Softeco (ACL Zero) [[Softeco/AllineamentoNuoviBilanci]]
        - Ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco [[Softeco/RicalcoloAziende]]
- - Eliminazione bilancio  [_procedura non più richiesta_] - [[Gesfin/EliminazioneBilancio]] - _aggiornato 12/7/2018_
+ - Eliminazione bilancio  [_procedura non più richiesta_] - [[Gesfin/EliminazioneBilancio]] 
  - Configurazione Elmah ([[Gesfin/Configurazione Elmah]])
- - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]]) - _aggiornato 12/7/2018_
- - Importazione bilanci società persone AIDA ([[Gesfin/Importazione bilanci società persone AIDA]]) - _aggiornato 12/7/2018_
- - Bloccare un'azienda alle call ([[Gesfin/BloccareAziendaAlleCall]]) - _aggiornato 12/7/2018_
+ - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]])
+ - Importazione bilanci società persone AIDA ([[Gesfin/Importazione bilanci società persone AIDA]])
+ - Bloccare un'azienda alle call ([[Gesfin/BloccareAziendaAlleCall]])
 
 **Gesdoc**
 
- - Annullare chiusura raccolta documenti ([[Gesdoc/AnnullareChiusuraRaccoltaDocumenti]]) - _aggiornato 12/7/2018_
- - Configurazione nuovo utente Gesdoc ([[Gesdoc/ConfigurazioneNuovoUtente]]) - _aggiornato 12/7/2018_
- - Eliminazione fascicolo Gesdoc ([[Gesdoc/EliminazioneFascicolo]]) - _aggiornato 12/7/2018_
- - Reset presa in carico fascicolo ([[Gesdoc/ResetPresaInCarico]]) - _aggiornato 12/7/2018_
- - Riportare fascicolo in trattativa/richiesta analisi ([[Gesdoc/RiportareFascicoloInAltroStato]]) - _aggiornato 12/7/2018_
+ - Annullare chiusura raccolta documenti ([[Gesdoc/AnnullareChiusuraRaccoltaDocumenti]])
+ - Configurazione nuovo utente Gesdoc ([[Gesdoc/ConfigurazioneNuovoUtente]])
+ - Eliminazione fascicolo Gesdoc ([[Gesdoc/EliminazioneFascicolo]])
+ - Reset presa in carico fascicolo ([[Gesdoc/ResetPresaInCarico]])
+ - Riportare fascicolo in trattativa/richiesta analisi ([[Gesdoc/RiportareFascicoloInAltroStato]])
+ - Assegnare una posizione in archivio / impostare posizione in archivio non necessaria ([[Gesdoc/assegnareRimuoverePosizioneArchivio]])
 
 **Littlejohn - Applicativo consulenti**
 
