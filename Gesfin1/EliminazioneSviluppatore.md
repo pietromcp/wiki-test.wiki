@@ -1,3 +1,6 @@
+**ATTENZIONE: PROCEDURE NON PIÙ VALIDA.. DA AGGIORNARE**
+
+
 L'impostazione dello sviluppatore su Gesfin1 scatena le operazioni di sincronizzazione del fascicolo con il portale bpm, quindi la sua rimozione da Gesfin1 prevede di eseguire operazioni sia lato Gesfin sia lato portale BPM.
 **Dal db di Gesfin e' necessario:**
 * cancellare SupervisorId dalla tabella CompanyFilesExtension;
