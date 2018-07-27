@@ -17,6 +17,11 @@ Lato Gesfin1, l'informazione se una banca ha o meno la gestione corporate è rap
  - `0` per indicare che la banca **non** ha la gestione corporate
  - un numero maggiore di uno per indicare che la banca **ha** la gestione corporate e in particolare tale numero rappresenta la soglia di fatturato per quella banca
 
+## Calcolo assegnazioni aziende ##
+A partire dal mapping del territorio (quindi dal set di associazioni comuni/banche), si vanno a definire le **assegnazioni** (cioè i legami tra aziende e banche).
+ - Dove vengono salvate queste assegnazioni? Nella tabella di gesfin1 `dbo.AssignedBanks`. 
+ - Quali sono le informazioni più importanti di questa tabella? CompanyId, BankId, BankSubsidiaryId, AutorizzazioneBanca/TipoCliente, AssegnazioneManuale
+
 
 
 
