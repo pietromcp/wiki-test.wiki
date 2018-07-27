@@ -64,3 +64,11 @@ Nel nostro programma di importazione andiamo a convertire ogni file .xls in un r
  - In fase di attivazione di un nuovo fascicolo Gesfin2. Nel metodo `ComputeStrengthsAndWeaknesses` nella classe `IntegrationService.cs` si va a prendere il recordi marketSegment relativo al codice ateco dell'azienda del fascicolo. Si accede alla proprietà `MsStrengthsAndWeaknesses` (spiegata sopra) e si passa questa proprietà, insieme ai valori degli indici dell'azienda specifica, all'engine `IntegrationComputeStrengthsAndWeaknesses`, il quale a fronte di questi due dati, va "a fare un confronto" tra la bontà dell'azienda e "l'aggregato" che rappresenta "una media" di tutte le aziende appartenenti allo stesso settore (stesso codice ateco). L'output viene persistito nella collection `CompanyStrengthsAndWeaknesses` e mostrato nella UI nella pagina `Criticità report`. **NB: a fronte dell'aggiornamento dei market segments in test/prod, questi dati ovviamente non vengono aggiornati perchè sono reperiti e utilizzati solo in fase di attivazione fascicolo. Quindi vedranno i valori aggiornati solo a fronte di ri-attivazioni o attivazioni nuove**
 
 Di solito a Lorenzo, dopo i rilasci, ricordo le due condizioni che ho espresso negli "NB", in modo che sanno come condurre in test :)
+
+**Alcune note sui files .xls**
+ - Allego un esempio di file .xls corretto per l'importazione. In particolare esso deve avere suffisso .xls (e non .xlsx), deve avere 8 righe (3 di intestazione e 5 relative al quinquennio di dati), deve avere 229 colonne (suggerimento: i files excel di solito hanno la numerazione delle colonne con le lettere, scomoda da capire. Io di solito passo alla visualizzazione della numerazione con i numeri, che ottengo tramite la spunta dell'opzione `File -> Options -> Formulas -> R1C1 reference style`)
+
+**Come effettuare nella pratica questa importazione marketSegments?**
+ - Aprire la solution Gesfin2, impostare come progetto di startup `CodicePlastico.Gesfin2.MktSegmentImport`
+ - Valorizzare nell'app.config la `folderPath`, cartella in cui avrete gli N files .xls che Lorenzo vi avrà mandato
+ - Valorizzare nell'app.config la connection string `default`, che dovrà puntare ad una vostra istanza locale di mongo
