@@ -15,6 +15,10 @@ Indice:
 
 - Importazione MarketSegments ([[Gesfin2/ImportazioneMarketSegments]])
 
+**Gesfin3**
+
+- Flusso territorio, assegnazioni e lista assegnazioni ([[Gesfin3/flussoTerritorioAssegnazioniListaAssegnazioni]])
+
 **Gesfin1**
 
  - Rimozione file temporanei in Gesfin1 ([[Gesfin1/FileTemporanei]])
