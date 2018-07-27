@@ -11,6 +11,10 @@ Indice:
  - Configurazione istanze mongoDb ([[Infrastruttura/MongoDb]])
  - Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test ([[RipristinoBackupProduzione]])
 
+**Gesfin2**
+
+- Importazione MarketSegments ([[Gesfin2/ImportazioneMarketSegments]])
+
 **Gesfin1**
 
  - Rimozione file temporanei in Gesfin1 ([[Gesfin1/FileTemporanei]])
