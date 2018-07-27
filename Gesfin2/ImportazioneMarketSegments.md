@@ -5,7 +5,10 @@ Nel database di Gesfin2 vi è una collection denominata MarketSegments. Riporta 
 
  - `id`: "non ha importanza", non viene referenziato da alcuna parte. È solo un id generato.
  - `Settore`: ultime due cifre del codice Ateco, in formato stringa
- - `ListaValoriGrafici`: una lista di 5 coppie (infatti i market segments contengono dati relativi a 
+ - `ListaValoriGrafici`: una lista di 5 coppie (infatti i market segments contengono dati relativi a cinque anni consecutivi) anno/elenco di valori grafici.I valori grafici sono 16, ognuno riporta un numero e un valore decimale. Il valore di un grafico è il valore di un indice di bilancio (tranne per un caso in cui il valore rappresenta un numero di società)
+ - `MsStrengthsAndWeaknesses`: riporta, per 9 indici, il valore di "forza e debolezza", che assume i valori 0/1/2/3 (Insoddisfacente/Basso/Medio/Alto)
+
+Quindi, in breve, ogni record rappresenta un valore aggregato di tutte le aziende con codice ateco XX (come se rappresentassero un'unica azienda, quindi avessero un bilancio, degli indici di bilancio, e, a partire dagli indici di bilancio, la "bontà" che 9 di essi hanno rispetto al mercato).
 
 ```
 "_id" : "5b5095681857af182c25070c",
@@ -52,3 +55,5 @@ Nel database di Gesfin2 vi è una collection denominata MarketSegments. Riporta 
 }
 ```
 
+**I dati dei market segments da dove arrivano?**
+Ogni record della collezione `MarketSegments`
