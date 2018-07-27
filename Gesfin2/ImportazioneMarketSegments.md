@@ -72,4 +72,7 @@ Di solito a Lorenzo, dopo i rilasci, ricordo le due condizioni che ho espresso n
  - Aprire la solution Gesfin2, impostare come progetto di startup `CodicePlastico.Gesfin2.MktSegmentImport`
  - Valorizzare nell'app.config la `folderPath`, cartella in cui avrete gli N files .xls che Lorenzo vi avrà mandato
  - Valorizzare nell'app.config la connection string `default`, che dovrà puntare ad una vostra istanza **locale** di mongo
- - Eseguire la procedura 
+ - Eseguire il progetto `CodicePlastico.Gesfin2.MktSegmentImport`
+ - Se va tutto bene dovrete trovare sul vostro mongo locale un db `Gesfin2`, con una collection `MarketSegments`. Ogni importazione va a sovrascrivere i dati in quella collection, quindi non ci sono problemi fa farla girare più volte. Dovrete trovare N record tanti quanti sono i files che vi hanno dato.
+ - Per il rilascio in test/prod io di solito procedo così:
+  - 
