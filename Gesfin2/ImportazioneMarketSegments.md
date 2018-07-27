@@ -66,7 +66,7 @@ Nel nostro programma di importazione andiamo a convertire ogni file .xls in un r
 Di solito a Lorenzo, dopo i rilasci, ricordo le due condizioni che ho espresso negli "NB", in modo che sanno come condurre in test :)
 
 **Alcune note sui files .xls**
- - Allego un esempio di file .xls corretto per l'importazione. In particolare esso deve avere suffisso .xls (e non .xlsx), deve avere 8 righe (3 di intestazione e 5 relative al quinquennio di dati), deve avere 229 colonne (suggerimento: i files excel di solito hanno la numerazione delle colonne con le lettere, scomoda da capire. Io di solito passo alla visualizzazione della numerazione con i numeri, che ottengo tramite la spunta dell'opzione `File -> Options -> Formulas -> R1C1 reference style`)
+ - Allego un esempio di file .xls corretto per l'importazione. In particolare esso deve avere suffisso .xls (e non .xlsx), deve avere 8 righe (3 di intestazione e 5 relative al quinquennio di dati), deve avere 229 colonne (suggerimento: i files excel di solito hanno la numerazione delle colonne con le lettere, scomoda da capire. Io di solito passo alla visualizzazione della numerazione con i numeri, che ottengo tramite la spunta dell'opzione `File -> Options -> Formulas -> R1C1 reference style`) e le colonne devono contenere i dati che si possono visualizzare nel file che allego.[01.xls](/projects/nsa/notebook/raw/Attachments/01.xls). I dati di nostro interesse devono essere presenti nel primo worksheet dell'excel (non ci interessa il nome del worksheet, noi andiamo per posizione al primo foglio).
 
 **Come effettuare nella pratica questa importazione marketSegments?**
  - Aprire la solution Gesfin2, impostare come progetto di startup `CodicePlastico.Gesfin2.MktSegmentImport`
