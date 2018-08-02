@@ -74,7 +74,7 @@ Ogni regola ha una `ActivationDate` e una `DeactivationDate`: la data di attivaz
 ### Parole chiave e "zuccheri sintattici" da utilizzare nelle regole
 Chi utilizza le regole inserite nel db?
 Il progetto `CodicePlastico.RobinHood.ApiService` (nella solution `RobinHood.Server`).
-Gli "zuccheri sintattici" che è possibile utilizzare nelle regole si trovano nella classe `FleeExpressionNormalizer`.
+Gli "zuccheri sintattici" che si possono utilizzare nelle regole si trovano nella classe `FleeExpressionNormalizer`.
 
 ## Testare le regole
 Testare le regole dopo averle inserite nel proprio db locale con il progetto CodicePlastico.RobinHood.ApiService.RuleRunner`
