@@ -33,7 +33,7 @@ Indice:
  - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]])
  - Importazione bilanci società persone AIDA ([[Gesfin/Importazione bilanci società persone AIDA]])
  - Bloccare un'azienda alle call ([[Gesfin/BloccareAziendaAlleCall]])
- - Aggiornamento regole matrici banca ([[Gesfin/AggiornamentoRegoleMatriciBanca]])
+ - Aggiornamento regole matrici banca ([[Gesfin/Aggiornamento regole matrici banca]])
 
 **Gesdoc**
 
