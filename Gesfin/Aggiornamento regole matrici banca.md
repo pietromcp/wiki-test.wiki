@@ -11,30 +11,60 @@ Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIO
 
 | Voce Gesfin             | Foglio excel                   | Tabella                                       |
 |-------------------------|--------------------------------|-----------------------------------------------|
-| Incarico a banca        | INCARICO A BANCA               | BankCommissionCostCalculationRules            |
-| Incarico a banca        | INCARICO A BANCA SERVICE\*       | BankCommissionCostUserSystemCalculationRules  |
-| Mediazione a banca      | MEDIAZIONE A BANCA 662 CONS    | MediationAtBankCostCalculationRules           |
-| Mediazione a banca      | MEDIAZIONE A BANCA 662 NO CONS | MediationAtBankCostCalculationRules           |
-| Mediazione a banca      | MEDIAZIONE A BANCA SERVICE\*   | MediationAtBankUserSystemCostCalculationRules |
-| Costi garanzia          | COSTO GARANZIA                 | WarrantyCostCalculationRules                  |
-| Costi istruttoria banca | COSTI ISTRUTTORIA BANCA        | BankPreliminaryCostCalculationRules           |
-| Costi fissi a cliente   | COSTI FISSI NSA                | CustomerCommissionCostCalculationRules        |
+| **Incarico a banca**       | INCARICO A BANCA               | BankCommissionCostCalculationRules            |
+| **Incarico a banca**       | INCARICO A BANCA SERVICE\*     | BankCommissionCostUserSystemCalculationRules  |
+| **Mediazione a banca**     | MEDIAZIONE A BANCA 662 CONS    | MediationAtBankCostCalculationRules           |
+| **Mediazione a banca**     | MEDIAZIONE A BANCA 662 NO CONS | MediationAtBankCostCalculationRules           |
+| **Mediazione a banca**     | MEDIAZIONE A BANCA SERVICE\*   | MediationAtBankUserSystemCostCalculationRules |
+| **Costi garanzia**         | COSTO GARANZIA                 | WarrantyCostCalculationRules                  |
+| **Costi istruttoria banca**| COSTI ISTRUTTORIA BANCA        | BankPreliminaryCostCalculationRules           |
+| **Costi fissi a cliente**  | COSTI FISSI NSA                | CustomerCommissionCostCalculationRules        |
 
-\* I fogli excel che finiscono con "SERVICE" sono relativi ai fascicoli creati dall'utente _system_ che ha id _1_.
+\* I fogli excel che finiscono con "SERVICE" sono relativi ai fascicoli creati dall'utente _system_ che ha id _1_ e le regole ad essi relativi si trovano in tabelle specifiche.
 
-Un'altra voce di Gesfin che ci interessa è **Costi verifica ammissibilità L662/96** (che nelle regole prende il nome di ``): questa voce viene inserita "a mano" dall'utente in base al contratto stipulato con l'azienda e viene utilizzato per calcolare gli altri costi.
+Un'altra voce di Gesfin che ci interessa (soprattutto per testare le regole) è **Costi verifica ammissibilità L662/96** (che nelle regole prende il nome di `Eligibility662VerificationCost`): questa voce viene inserita "a mano" dall'utente in base al contratto stipulato con l'azienda e viene utilizzato per calcolare gli altri costi. Rappresenta il costo che NSA chiede al cliente per "verificare" se esso risulta ammissibile per poter chiedere un finanziamento (o altro prodotto) che afferisce al fondo di garanzia 662.
 
 ## Inserimento delle regole
 Le regole vanno inserite nelle tabelle sopra indicate creando una migration. 
 **Consiglio:** Per evitare sforzo inutile nello scrivere le regole "da zero" cercare migration precedenti contenenti regole simili.
 
 ### Linee guida
-Le regole vanno sempre scritte in modo **esplicito** (anche introducendo un'eventuale ridondanza) allo scopo di:
+Le regole vanno sempre scritte in modo **esplicito**\* (anche introducendo un'eventuale ridondanza) allo scopo di:
 
  - renderle maggiormente intellegibili e confrontabili con il foglio excel
  - facilitarne la "manutenzione" nel caso di aggiornamento di una singola regola
 
-Questo punto sarà chiarito dall'esempio finale.
+\* Questo punto sarà chiarito dall'esempio.
 
+L'**id** delle regole va sempre inserito "manualmente" recuperando l'ultimo id inserito nelle tabelle di _produzione_.
+**Attenzione** Per le tabelle `MediationAtBankCostCalculationRules`, `MediationAtBankUserSystemCostCalculationRules`, `BankCommissionCostCalculationRules`, `BankCommissionCostUserSystemCalculationRules` bisogna abilitare (e poi disabilitare) l'inserimento manuale dell'indice.
+
+```csharp
+Database.ExecuteNonQuery("SET IDENTITY_INSERT MediationAtBankCostCalculationRules ON");
+//...
+Database.ExecuteNonQuery("SET IDENTITY_INSERT MediationAtBankCostCalculationRules OFF");
+```  
+### ESEMPIO
+
+#### Estratto del foglio excel regole
+| BANCA GRUPPO       | LEGGE DI RIFERIMENTO                | MODALITA' PRESENTAZIONE                                                                            | Dimensione              | PREAMMORTAMENTO | COSTI ISTRUTTORIA BANCA                     | BANKID | OPERAZIONI DIVERSE DA 662                                      |
+|--------------------|-------------------------------------|----------------------------------------------------------------------------------------------------|-------------------------|-----------------|---------------------------------------------|--------|----------------------------------------------------------------|
+| BANCA DEL PIEMONTE | 662 med.cred., 662 + nuova sabatini | Semplificata, Ordinaria, Start Up, Start Up Innovativa, Sabatini (nuovi criteri), importo  ridotto | MICRO, PICCOLA,   MEDIA | ---             | € 75,00                                     |        | selezione Modalità presentazione errata                        |
+| BANCA DEL PIEMONTE | 662 med.cred., 662 + nuova sabatini | Semplificata, Ordinaria, Start Up, Start Up Innovativa, Sabatini (nuovi criteri), importo  ridotto | GRANDE                  | ---             | dimensione non compatibile con prodotto 662 |        | selezione Modalità presentazione errata                        |
+| BANCA DEL PIEMONTE | 662 med.cred., 662 + nuova sabatini | Microcredito                                                                                       |                         |                 | Valore non determinabile                    |        | selezione Modalità presentazione errata                        |
+| BANCA DEL PIEMONTE | 662 med.cred., 662 + nuova sabatini | Non gestita Da NSA                                                                                 |                         | ---             | selezione Modalità presentazione errata     |        | Non è previsto un compenso per questa combinazione di prodotto |
+
+#### Istruzione C# per inserire le regole di cui sopra
+```csharp
+Database.ExecuteNonQuery(@"INSERT INTO BankPreliminaryCostCalculationRules (Id, BankDescription, BankId, TypeOperation, TypeValue, Value, ActivationDate, DeactivationDate, DescriptionValue)
+             VALUES (133,'BANCA DEL PIEMONTE','206', 'LawIdIn(1418, 1461, 1488) && ModPresentazioneMccIdIn(1, 2, 3, 4, 5, 9) && CompanySizeIn(1, 2, 3)', 'Fixed','75', '2018-07-12', '2999-01-01', ''),
+                    (134,'BANCA DEL PIEMONTE','206', 'LawIdIn(1418, 1461, 1488) && ModPresentazioneMccIdIn(1, 2, 3, 4, 5, 9) && CompanySizeIs(4)', 'Descriptive', 'Dimensione non compatibile con prodotto 662', '2018-07-12', '2999-01-01', ''),
+                    (135,'BANCA DEL PIEMONTE','206', 'LawIdIn(1418, 1461, 1488) && ModPresentazioneMccId == 7', 'Descriptive', 'Valore non determinabile', '2018-07-12', '2999-01-01', ''),
+                    (136,'BANCA DEL PIEMONTE','206', 'LawIdIn(1418, 1461, 1488) && ModPresentazioneMccId == 8', 'Descriptive', 'Selezione modalità presentazione errata', '2018-07-12', '2999-01-01', ''),
+                    (137,'BANCA DEL PIEMONTE','206', 'LawIdNotIn(1418, 1461, 1488) && ModPresentazioneMccIdIn(1, 2, 3, 4, 5, 9) && CompanySizeIn(1, 2, 3)', 'Descriptive', 'Selezione modalità presentazione errata', '2018-07-12', '2999-01-01', ''),
+                    (138,'BANCA DEL PIEMONTE','206', 'LawIdNotIn(1418, 1461, 1488) && ModPresentazioneMccIdIn(1, 2, 3, 4, 5, 9) && CompanySizeIs(4)', 'Descriptive', 'Selezione modalità presentazione errata', '2018-07-12', '2999-01-01', ''),
+                    (139,'BANCA DEL PIEMONTE','206', 'LawIdNotIn(1418, 1461, 1488) && ModPresentazioneMccId == 7', 'Descriptive', 'Selezione modalità presentazione errata', '2018-07-12', '2999-01-01', ''),
+                    (140,'BANCA DEL PIEMONTE','206', 'LawIdNotIn(1418, 1461, 1488) && ModPresentazioneMccId == 8', 'Descriptive', 'Non è previsto un compenso per questa combinazione di prodotto', '2018-07-12', '2999-01-01', '')");
+```
 ### Parole chiave e "zuccheri sintattici" da utilizzare nelle regole
 Chi utilizza le regole inserite nel db?
