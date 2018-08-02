@@ -66,5 +66,15 @@ Database.ExecuteNonQuery(@"INSERT INTO BankPreliminaryCostCalculationRules (Id, 
                     (139,'BANCA DEL PIEMONTE','206', 'LawIdNotIn(1418, 1461, 1488) && ModPresentazioneMccId == 7', 'Descriptive', 'Selezione modalità presentazione errata', '2018-07-12', '2999-01-01', ''),
                     (140,'BANCA DEL PIEMONTE','206', 'LawIdNotIn(1418, 1461, 1488) && ModPresentazioneMccId == 8', 'Descriptive', 'Non è previsto un compenso per questa combinazione di prodotto', '2018-07-12', '2999-01-01', '')");
 ```
+ll `TypeValue` può essere _Fixed_, _Descriptive_ o _Calculate_.
+Il campo `DescriptionValue` è la descrizione mostrata all'utente nel caso di regole il cui `Value` è _Calculate_.
+Ogni regola ha una `ActivationDate` e una `DeactivationDate`: la data di attivazione va concordata con NSA, mentre quella di disattivazione è di default impostata al `'2999-01-01'`.
+**ATTENZIONE** Ricordarsi di "disattivare" vecchie regole eventualmente "aggiornate" (le nuove regole vanno sempre in `INSERT` e mai in `UPDATE`).
+
 ### Parole chiave e "zuccheri sintattici" da utilizzare nelle regole
 Chi utilizza le regole inserite nel db?
+Il progetto `CodicePlastico.RobinHood.ApiService` (nella solution `RobinHood.Server`).
+Gli "zuccheri sintattici" che è possibile utilizzare nelle regole si trovano nella classe `FleeExpressionNormalizer`.
+
+## Testare le regole
+Testare le regole dopo averle inserite nel proprio db locale con il progetto CodicePlastico.RobinHood.ApiService.RuleRunner`
