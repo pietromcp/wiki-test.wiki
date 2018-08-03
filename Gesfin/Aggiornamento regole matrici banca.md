@@ -9,16 +9,16 @@ Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIO
  - Il nome del foglio excel relativo
  - La tabella nella quale vengono salvati i costi calcolati
 
-| Voce Gesfin             | Foglio excel                   | Tabella                                       |
-|-------------------------|--------------------------------|-----------------------------------------------|
-| **Incarico a banca**       | INCARICO A BANCA               | BankCommissionCostCalculationRules            |
-| **Incarico a banca**       | INCARICO A BANCA SERVICE\*     | BankCommissionCostUserSystemCalculationRules  |
-| **Mediazione a banca**     | MEDIAZIONE A BANCA 662 CONS    | MediationAtBankCostCalculationRules           |
-| **Mediazione a banca**     | MEDIAZIONE A BANCA 662 NO CONS | MediationAtBankCostCalculationRules           |
-| **Mediazione a banca**     | MEDIAZIONE A BANCA SERVICE\*   | MediationAtBankUserSystemCostCalculationRules |
-| **Costi garanzia**         | COSTO GARANZIA                 | WarrantyCostCalculationRules                  |
-| **Costi istruttoria banca**| COSTI ISTRUTTORIA BANCA        | BankPreliminaryCostCalculationRules           |
-| **Costi fissi a cliente**  | COSTI FISSI NSA                | CustomerCommissionCostCalculationRules        |
+|Tipo Costo| Voce Gesfin             | Foglio excel                   | Tabella                                       |
+|----------|-------------------------|--------------------------------|-----------------------------------------------|
+| Banca    | **Incarico a banca**       | INCARICO A BANCA               | BankCommissionCostCalculationRules            |
+| Banca    | **Incarico a banca**       | INCARICO A BANCA SERVICE\*     | BankCommissionCostUserSystemCalculationRules  |
+| Banca    | **Mediazione a banca**     | MEDIAZIONE A BANCA 662 CONS    | MediationAtBankCostCalculationRules           |
+| Banca    | **Mediazione a banca**     | MEDIAZIONE A BANCA 662 NO CONS | MediationAtBankCostCalculationRules           |
+| Banca    | **Mediazione a banca**     | MEDIAZIONE A BANCA SERVICE\*   | MediationAtBankUserSystemCostCalculationRules |
+| Cliente  | **Costi garanzia**         | COSTO GARANZIA                 | WarrantyCostCalculationRules                  |
+| Cliente  | **Costi istruttoria banca**| COSTI ISTRUTTORIA BANCA        | BankPreliminaryCostCalculationRules           |
+| Cliente  | **Costi fissi a cliente**  | COSTI FISSI NSA                | CustomerCommissionCostCalculationRules        |
 
 \* I fogli excel che finiscono con "SERVICE" sono relativi ai fascicoli creati dall'utente _system_ che ha id _1_ e le regole ad essi relativi si trovano in tabelle specifiche.
 
@@ -46,7 +46,7 @@ Database.ExecuteNonQuery("SET IDENTITY_INSERT MediationAtBankCostCalculationRule
 ```  
 ### ESEMPIO
 
-#### Estratto del foglio excel regole
+#### Estratto del foglio excel COSTI ISTRUTTORIA BANCA
 | BANCA GRUPPO       | LEGGE DI RIFERIMENTO                | MODALITA' PRESENTAZIONE                                                                            | Dimensione              | PREAMMORTAMENTO | COSTI ISTRUTTORIA BANCA                     | BANKID | OPERAZIONI DIVERSE DA 662                                      |
 |--------------------|-------------------------------------|----------------------------------------------------------------------------------------------------|-------------------------|-----------------|---------------------------------------------|--------|----------------------------------------------------------------|
 | BANCA DEL PIEMONTE | 662 med.cred., 662 + nuova sabatini | Semplificata, Ordinaria, Start Up, Start Up Innovativa, Sabatini (nuovi criteri), importo  ridotto | MICRO, PICCOLA,   MEDIA | ---             | € 75,00                                     |        | selezione Modalità presentazione errata                        |
@@ -75,6 +75,17 @@ Ogni regola ha una `ActivationDate` e una `DeactivationDate`: la data di attivaz
 Chi utilizza le regole inserite nel db?
 Il progetto `CodicePlastico.RobinHood.ApiService` (nella solution `RobinHood.Server`).
 Gli "zuccheri sintattici" che si possono utilizzare nelle regole si trovano nella classe `FleeExpressionNormalizer`.
+
+**ATTENZIONE** 
+Ci sono differenze tra i parametri usati dalle regole per i costi _banca_ e quelli utilizzati dalle regole per i costi _cliente_.
+Per evitare problemi confrontare sempre le regole che si inseriscono in una tabella con quelle già presenti nella tabella. 
+Esempio per i costi _cliente_ viene utilizzato il parametro `ModPresentazioneMccId`, mentre lo stesso dato viene indicato con il parametro `Mcc` nelle regole dei costi _banca_.
+
+### Differenze tra processing costi banca e costi cliente
+Nell'ApiService ci sono due diversi controller per i costi: il `BankCommissionAndMediationController` e il `CustomerCostsController`. Il primo calcola i costi ricevendo tutti i dati nel payload della richiesta, il secondo riceve solamente l'id del fascicolo per il quale calcolare i costi e recupera i dati necessari dal database.
+(Il motivo dello status quo è che sul secondo è stato effettuato un refactoring, sul primo no)
+
+--> Nel caso si voglia aggiungere un nuovo parametro nel calcolo dei costi banca, esso va recuperato dal db e non aggiunto al payload, per non dover modificare tutti gli utilizzatori delle Api
 
 ## Testare le regole
 Testare le regole dopo averle inserite nel proprio db locale con il progetto CodicePlastico.RobinHood.ApiService.RuleRunner`
