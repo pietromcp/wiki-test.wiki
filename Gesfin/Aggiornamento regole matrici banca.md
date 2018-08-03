@@ -85,7 +85,7 @@ Esempio per i costi _cliente_ viene utilizzato il parametro `ModPresentazioneMcc
 Nell'ApiService ci sono due diversi controller per i costi: il `BankCommissionAndMediationController` e il `CustomerCostsController`. Il primo calcola i costi ricevendo tutti i dati nel payload della richiesta, il secondo riceve solamente l'id del fascicolo per il quale calcolare i costi e recupera i dati necessari dal database.
 (Il motivo dello status quo è che sul secondo è stato effettuato un refactoring, sul primo no)
 
---> Nel caso si voglia aggiungere un nuovo parametro nel calcolo dei costi banca, esso va recuperato dal db e non aggiunto al payload, per non dover modificare tutti gli utilizzatori delle Api
+--> Nel caso si voglia aggiungere un nuovo parametro nel calcolo dei costi banca, esso va recuperato dal db e non aggiunto al payload, per non dover modificare tutti gli utilizzatori delle API
 
 ## Testare le regole
-Testare le regole dopo averle inserite nel proprio db locale con il progetto CodicePlastico.RobinHood.ApiService.RuleRunner`
+Testare le regole dopo averle inserite nel proprio db locale con il progetto `CodicePlastico.RobinHood.ApiService.RuleRunner`
