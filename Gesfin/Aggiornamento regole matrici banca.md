@@ -37,7 +37,14 @@ Le regole vanno sempre scritte in modo **esplicito**\* (anche introducendo un'ev
 \* Questo punto sarà chiarito dall'esempio.
 
 L'**id** delle regole va sempre inserito "manualmente" recuperando l'ultimo id inserito nelle tabelle di _produzione_.
-**Attenzione** Per le tabelle `MediationAtBankCostCalculationRules`, `MediationAtBankUserSystemCostCalculationRules`, `BankCommissionCostCalculationRules`, `BankCommissionCostUserSystemCalculationRules` bisogna abilitare (e poi disabilitare) l'inserimento manuale dell'indice.
+**Attenzione** Per le tabelle:
+
+ -  `MediationAtBankCostCalculationRules`, 
+ - `MediationAtBankUserSystemCostCalculationRules`, 
+ - `BankCommissionCostCalculationRules`, 
+ - `BankCommissionCostUserSystemCalculationRules` 
+
+bisogna abilitare (e poi disabilitare) l'inserimento manuale dell'indice.
 
 ```csharp
 Database.ExecuteNonQuery("SET IDENTITY_INSERT MediationAtBankCostCalculationRules ON");
