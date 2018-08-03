@@ -66,7 +66,10 @@ Database.ExecuteNonQuery(@"INSERT INTO BankPreliminaryCostCalculationRules (Id, 
                     (139,'BANCA DEL PIEMONTE','206', 'LawIdNotIn(1418, 1461, 1488) && ModPresentazioneMccId == 7', 'Descriptive', 'Selezione modalità presentazione errata', '2018-07-12', '2999-01-01', ''),
                     (140,'BANCA DEL PIEMONTE','206', 'LawIdNotIn(1418, 1461, 1488) && ModPresentazioneMccId == 8', 'Descriptive', 'Non è previsto un compenso per questa combinazione di prodotto', '2018-07-12', '2999-01-01', '')");
 ```
+**N.B.** Da 4 righe del foglio excel sono state estratte, in questo _specifico_ caso, 8 regole, perché l'ultima colonna rappresenta il `Value` da utilizzare sotto le stesse condizioni ma con legge di riferimento diversa da 662. __Sebbene più regole abbiano lo stesso `Value` (potrebbero essere potenzialmente "accorpate" in un'unica regola) lasciamo che ad ogni riga del foglio excel corrisponda una regola, per questioni di leggibilità e manutenibilità__.
+
 ll `TypeValue` può essere _Fixed_, _Descriptive_ o _Calculate_.
+
 Il campo `DescriptionValue` è la descrizione mostrata all'utente nel caso di regole il cui `Value` è _Calculate_.
 Ogni regola ha una `ActivationDate` e una `DeactivationDate`: la data di attivazione va concordata con NSA, mentre quella di disattivazione è di default impostata al `'2999-01-01'`.
 **ATTENZIONE** Ricordarsi di "disattivare" vecchie regole eventualmente "aggiornate" (le nuove regole vanno sempre in `INSERT` e mai in `UPDATE`).
@@ -76,8 +79,7 @@ Chi utilizza le regole inserite nel db?
 Il progetto `CodicePlastico.RobinHood.ApiService` (nella solution `RobinHood.Server`).
 Gli "zuccheri sintattici" che si possono utilizzare nelle regole si trovano nella classe `FleeExpressionNormalizer`.
 
-**ATTENZIONE** 
-Ci sono differenze tra i parametri usati dalle regole per i costi _banca_ e quelli utilizzati dalle regole per i costi _cliente_.
+**ATTENZIONE**  Ci sono differenze tra i parametri usati dalle regole per i costi _banca_ e quelli utilizzati dalle regole per i costi _cliente_.
 Per evitare problemi confrontare sempre le regole che si inseriscono in una tabella con quelle già presenti nella tabella. 
 Esempio per i costi _cliente_ viene utilizzato il parametro `ModPresentazioneMccId`, mentre lo stesso dato viene indicato con il parametro `Mcc` nelle regole dei costi _banca_.
 
