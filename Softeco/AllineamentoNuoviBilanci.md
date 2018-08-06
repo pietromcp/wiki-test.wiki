@@ -44,3 +44,4 @@ Per i bilanci, abilitare il change tracking era oneroso (in quanto sarebbe stato
 - 27/06/2018: versione 22 (post flusso aida giugno - prima importazione)
 - 28/06/2018: versione 23 (post flusso aida giugno - seconda importazione)
 - 16/07/2018: versione 24 (post flusso aida luglio - prima tranche)
+- 06/08/2018: versione 25 (post flusso aida luglio - seconda tranche)
