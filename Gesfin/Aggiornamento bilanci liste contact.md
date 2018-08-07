@@ -1,4 +1,4 @@
-# Aggiornamento bilanci liste contact
+[LIsteCall-ok (1).xls](/projects/nsa/notebook/raw/Attachments/LIsteCall-ok%20(1).xls) # Aggiornamento bilanci liste contact
 ## Intro
 La richiesta da parte di NSA di aggiornare la voce "Anni Bilanci" all'interno dei filtri delle liste contact fa riferimento alla sezione
 **Calls > Gestione filtri **
