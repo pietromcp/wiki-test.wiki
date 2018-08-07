@@ -35,6 +35,7 @@ Indice:
  - Bloccare un'azienda alle call ([[Gesfin/BloccareAziendaAlleCall]])
  - Aggiornamento regole matrici banca ([[Gesfin/Aggiornamento regole matrici banca]])
  - Aggiornamento bilanci liste contact ([[Gesfin/Aggiornamento bilanci liste contact]])
+
 **Gesdoc**
 
  - Annullare chiusura raccolta documenti ([[Gesdoc/AnnullareChiusuraRaccoltaDocumenti]])
