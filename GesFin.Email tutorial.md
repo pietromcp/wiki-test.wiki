@@ -56,9 +56,9 @@ N.B.
  - il `body` può essere di tipo _text_ oppure _html_
  - i `params` sono essenziali se si vuole rendere la mail "ricercabile". 
        
-        - **ATTENZIONE: ** va **sempre specificato** il `Context`, che rappresenta il "contesto" applicativo dal quale si sta inviando l'e-mail
-        - `Template` rappresenta il template utilizzato per generare la mail in questione
-        - gli altri parametri specificati dipendono dal contesto, es. IdFascicolo (_al fine di non lasciare i parametri troppo "liberi", la classe `IEmailApiService` utilizza delle Enum che censiscono tutti i parametri possibili_)
+   - **ATTENZIONE:** va **sempre specificato** il `Context`, che rappresenta il "contesto" applicativo dal quale si sta inviando l'e-mail
+   - `Template` rappresenta il template utilizzato per generare la mail in questione
+   - gli altri parametri specificati dipendono dal contesto, es. IdFascicolo (_al fine di non lasciare i parametri troppo "liberi", la classe `IEmailApiService` utilizza delle Enum che censiscono tutti i parametri possibili_)
 
 ## 2) Creazione di un template
 La creazione di un template avviene lanciando tramite Postman una richiesta `PUT` alla risorsa `templates/$NOME_TEMPLATE$`.
@@ -97,6 +97,47 @@ Esempio di body:
 ```
 ## 4) Ricercare e-mail archiviate
 
+Per ricercare le email-inviate basta effettuare una richiesta `GET` alla risorsa `emails` specificando nell'url tutti i parametri utili alla ricerca.
+Ad esempio in Gesfin i `ContextParameter` possibili ad oggi sono:  `Context`, `Template`, `IdFascicolo`, `AppointmentMailId`.
 
+Esempio:
+Il link `{{emails_url}}/emails?Context=ControlloRespinte&Template=ControlloRespintePositivo&IdFascicolo=64cb2134-56e6-4975-ac8f-a87000c0d20b` restituirà tutte le email del contesto _ControlloRespinte_ che sono state utilizzate creando il template _ControlloRespintePositivo_ e che sono relative al fascicolo con l'id specificato.
+Verrà restituito un array di oggetti rappresentanti le email del tipo:
 
-
+```json
+[
+    {
+        "to": [
+            "mail@codiceplastico.com"
+        ],
+        "cc": [],
+        "ccn": [],
+        "attachments": [],
+        "status": "sent",
+        "requestDate": "2018-08-08T13:20:56.479Z",
+        "params": [
+            {
+                "key": "context",
+                "value": "controllorespinte"
+            },
+            {
+                "key": "template",
+                "value": "controllorespintepositivo"
+            },
+            {
+                "key": "idfascicolo",
+                "value": "64cb2134-56e6-4975-ac8f-a87000c0d20b"
+            }
+        ],
+        "_id": "5aeafc2c7c3a670de09ea366",
+        "from": "analisi@grupponsa.it",
+        "subject": "Pratica respinta - CONTROLLO POSITIVO - ...",
+        "body": "Buongiorno,...",
+        "account": "Admincp",
+        "__v": 0
+        "sentDate": "2018-07-30T07:10:44.007Z"
+    }
+]
+```
+Lo `status` dell'e-mail può essere _scheduled_, _sent_ oppure _error_.
+Quando l'email è stata inviata viene inviata anche la `sentDate`.
