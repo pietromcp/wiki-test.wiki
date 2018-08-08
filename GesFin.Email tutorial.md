@@ -16,6 +16,10 @@ La classe sopra citata per inviare un'e-mail compone una richiesta `POST` e la i
 ```json
 {
     "account": "Admincp",
+    "attachments": [
+        "$URL_ALLEGATO1",
+        "$URL_ALLEGATO2"
+    ],
     "body": {
         "content": "$TESTO_BODY$",
         "type": "text"
@@ -59,6 +63,8 @@ N.B.
    - **ATTENZIONE:** va **sempre specificato** il `Context`, che rappresenta il "contesto" applicativo dal quale si sta inviando l'e-mail
    - `Template` rappresenta il template utilizzato per generare la mail in questione
    - gli altri parametri specificati dipendono dal contesto, es. IdFascicolo (_al fine di non lasciare i parametri troppo "liberi", la classe `IEmailApiService` utilizza delle Enum che censiscono tutti i parametri possibili_)
+
+ - Per includere degli **allegati** nell'e-mail bisogna specificare un _url_ dal quale sia possibile scaricare l'allegato (deve essere un url "cliccabile", ossia che se aperto nel browser faccia partire il download dell'allegato)
 
 ## 2) Creazione di un template
 La creazione di un template avviene lanciando tramite Postman una richiesta `PUT` alla risorsa `templates/$NOME_TEMPLATE$`.
