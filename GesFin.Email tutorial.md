@@ -105,7 +105,7 @@ Esempio di body:
 ```
 La risposta conterrà un oggetto che contiene tutti i campi già specificati nel template (es. `from`, `body` e `subject`). L'oggetto può essere opportunamente modificato o "completato" aggiungendo, ad esempio, il `to` o gli allegati e l'`account`, in modo da poter inviare l'e-mail tramite l'api vista al punto 1.
 
-N.B. _Quando viene richiesto un template viene solo generata una "bozza" che non viene memorizzata da nessuna parte e non viene inviata alcuna e-mail. L'utente può modificare a piacimento *qualsiasi* campo di questa bozza e poi inviarlo con l'api vista al punto 1. Per questo al momento dell'invio è sempre opportuno specificare il template utilizzato per costruire l'e-mail_.
+N.B. _Quando viene richiesto un template viene solo generata una "bozza" che non viene memorizzata da nessuna parte e non viene inviata alcuna e-mail. L'utente può modificare a piacimento **qualsiasi** campo di questa bozza e poi inviarlo con l'api vista al punto 1. Per questo al momento dell'invio è sempre opportuno specificare il template utilizzato per costruire l'e-mail_.
 
 ## 4) Ricercare e-mail archiviate
 
