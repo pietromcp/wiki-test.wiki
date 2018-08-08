@@ -105,7 +105,7 @@ Esempio di body:
 ```
 La risposta conterrà un oggetto che contiene tutti i campi già specificati nel template (es. `from`, `body` e `subject`). L'oggetto può essere opportunamente modificato o "completato" aggiungendo, ad esempio, il `to` o gli allegati e l'`account`, in modo da poter inviare l'e-mail tramite l'api vista al punto 1.
 
-N.B. _Quando viene richiesto un template viene solo generata una "bozza" che non viene memorizzata da nessuna parte e non viene inviata alcuna e-mail. L'utente può modificare a piacimento *qualsiasi* campo di questa bozza e poi inviarlo con l'api vista al punto 1. Per questo al momento dell'invio è sempre opportuno specificare il template utilizzato per costruire l'email_.
+N.B. _Quando viene richiesto un template viene solo generata una "bozza" che non viene memorizzata da nessuna parte e non viene inviata alcuna e-mail. L'utente può modificare a piacimento *qualsiasi* campo di questa bozza e poi inviarlo con l'api vista al punto 1. Per questo al momento dell'invio è sempre opportuno specificare il template utilizzato per costruire l'e-mail_.
 
 ## 4) Ricercare e-mail archiviate
 
@@ -167,3 +167,5 @@ Il modulo è attualmente attivo su tre server diversi:
 
 In allegato si trova la collection di Postman contenente esempi di tutte le api fornite dal servizio.
 Nell'url delle richieste non è direttamente specificato l'url ma la variabile `{{emails_uri}}`, che acquista valori differenti a seconda dell'**environment** impostato (_nell'allegato si trovano anche i tre environment, associati ciascuno a uno dei servizi attivi, che è possibile importare in Postman_). In questo modo è possibile utilizzare le stesse richieste senza dover ogni volta cambiare l'ip o moltiplicarle.
+
+[GesFin.Email.Postman.zip](/projects/nsa/notebook/raw/Attachments/GesFin.Email.Postman.zip) 
