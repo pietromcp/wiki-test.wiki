@@ -63,3 +63,7 @@ Indice:
 
 - StoreProcedure per aggiornamento consulente [[ProceduraCambioConsulente]]
 - Elenco (aggiornamento in progress) fascicoli con consulente variato [[FascicoliConsulenteVariato]]
+
+**GesFin.Email**
+- Tutorial utilizzo modulo e-mail [[GesFin.Email tutorial]]
+- TODO: tutorial deploy e restarting del servizio?
