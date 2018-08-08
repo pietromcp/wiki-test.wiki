@@ -66,6 +66,8 @@ N.B.
 
  - Per includere degli **allegati** nell'e-mail bisogna specificare un _url_ dal quale sia possibile scaricare l'allegato (deve essere un url "cliccabile", ossia che se aperto nel browser faccia partire il download dell'allegato)
 
+La richiesta restituisce lo status 201 ("created") e nel content l'id dell'email creata.
+
 ## 2) Creazione di un template
 La creazione di un template avviene lanciando tramite Postman una richiesta `PUT` alla risorsa `templates/$NOME_TEMPLATE$`.
 Il nome del template deve essere **univoco**.
@@ -91,16 +93,20 @@ Esempio di body:
 {
     "parameters": [
         {
-            "key": "key1",
+            "key": "placeholder1",
             "value": "value1"
         },
         {
-            "key": "key2",
+            "key": "placeholder2",
             "value": "value2"
         }
     ]
 }
 ```
+La risposta conterrà un oggetto che contiene tutti i campi già specificati nel template (es. `from`, `body` e `subject`). L'oggetto può essere opportunamente modificato o "completato" aggiungendo, ad esempio, il `to` o gli allegati e l'`account`, in modo da poter inviare l'e-mail tramite l'api vista al punto 1.
+
+N.B. _Quando viene richiesto un template viene solo generata una "bozza" che non viene memorizzata da nessuna parte e non viene inviata alcuna e-mail. L'utente può modificare a piacimento *qualsiasi* campo di questa bozza e poi inviarlo con l'api vista al punto 1. Per questo al momento dell'invio è sempre opportuno specificare il template utilizzato per costruire l'email_.
+
 ## 4) Ricercare e-mail archiviate
 
 Per ricercare le email-inviate basta effettuare una richiesta `GET` alla risorsa `emails` specificando nell'url tutti i parametri utili alla ricerca.
@@ -147,3 +153,17 @@ Verrà restituito un array di oggetti rappresentanti le email del tipo:
 ```
 Lo `status` dell'e-mail può essere _scheduled_, _sent_ oppure _error_.
 Quando l'email è stata inviata viene inviata anche la `sentDate`.
+
+
+## 5) E-mail appuntamento
+TODO estendere bigino per risorsa emails/appointments
+
+# Nota sui servizi attivi e sull'utilizzo di postman
+Il modulo è attualmente attivo su tre server diversi:
+
+ - AZURE: http://52.166.125.2:8080
+ - TEST: http://192.168.1.182:9003
+ - PRODUZIONE: http://192.168.1.146:9003
+
+In allegato si trova la collection di Postman contenente esempi di tutte le api fornite dal servizio.
+Nell'url delle richieste non è direttamente specificato l'url ma la variabile `{{emails_uri}}`, che acquista valori differenti a seconda dell'**environment** impostato (_nell'allegato si trovano anche i tre environment, associati ciascuno a uno dei servizi attivi, che è possibile importare in Postman_). In questo modo è possibile utilizzare le stesse richieste senza dover ogni volta cambiare l'ip o moltiplicarle.
