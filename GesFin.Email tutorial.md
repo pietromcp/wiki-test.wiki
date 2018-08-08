@@ -12,7 +12,8 @@ Per esempio in GesFin la classe `IEmailApiService` offre tutti i metodi per pote
 
 ## 1) Inviare un'e-mail
 La classe sopra citata per inviare un'e-mail compone una richiesta `POST` e la invia alla risorsa `emails` con header `Content-Type:application/json` e payload del tipo:
-```JSON
+
+```json
 {
     "account": "Admincp",
     "body": {
@@ -63,7 +64,8 @@ N.B.
 La creazione di un template avviene lanciando tramite Postman una richiesta `PUT` alla risorsa `templates/$NOME_TEMPLATE$`.
 Il nome del template deve essere **univoco**.
 L'header deve contenere `Content-Type:application/json` e il payload sarà del tipo:
-```JSON
+
+```json
 {
     "body": "Buongiorno,\nabbiamo analizzato la pratica in oggetto, respinta dalla banca.\nDi seguito i dettagli:\n\nBanca: #banca#\nCliente Banca: #clienteBanca#\nImporto:  #importoRichiesto#\nDurata: #durata#\nEsito controllo: POSITIVO\n\n#note#\n\nQualora ci fosse interesse a ripresentarla su un'altra banca, attendiamo quanto richiesto per approfondire la valutazione.\n\nGrazie.\nBuon lavoro",
     "from": "analisi@grupponsa.it",
@@ -78,7 +80,8 @@ Per andare a capo bisogna utilizzare il carattere _\n_.
 Per utilizzare un template precedentemente inserito basta inviare una richiesta `POST` alla risorsa `templates/$NOME_TEMPLATE$/draft` (all'interno di un controller C#)
 Nel payload della richiesta (ovviamente con header `Content-Type:application/json`) vanno specificati i valori dei placeholder contenuti nel template. _Sarà il modulo e-mail a sostituire i placeholder con i valori forniti_.
 Esempio di body:
-```JSON
+
+```json
 {
     "parameters": [
         {
