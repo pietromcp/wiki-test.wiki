@@ -1,0 +1,99 @@
+# Modulo e-mail - _How-to_
+Il modulo mette a disposizione api (rest) per:
+
+1. Inviare un'email
+2. Creare un _template_
+3. Costruire un'e-mail utilizzando uno dei template
+4. Ricercare e-mail archiviate
+
+**Attenzione** 
+Sebbene sia possibile inviare un'e-mail tramite una semplice richiesta da Postman oppure da un file javascript, il modulo delle e-mail è stato pensato per essere utilzzato da un controller C#. 
+Per esempio in GesFin la classe `IEmailApiService` offre tutti i metodi per poter utilizzare il modulo nel modo corretto.
+
+## 1) Inviare un'e-mail
+La classe sopra citata per inviare un'e-mail compone una richiesta `POST` e la invia alla risorsa `emails` con header `Content-Type:application/json` e payload del tipo:
+```JSON
+{
+    "account": "Admincp",
+    "body": {
+        "content": "$TESTO_BODY$",
+        "type": "text"
+    },
+    "cc": [
+        "mail@codiceplastico.com"
+    ],
+    "ccn": [
+        "mail@codiceplastico.com"
+    ],
+    "deliveryDate": "2018-08-08T14:11:12.0653582+02:00",
+    "from": "mail@codiceplastico.com",
+    "params": [
+        {
+            "key": "Context",
+            "value": "ControlloRespinte"
+        },
+        {
+            "key": "Template",
+            "value": "ControlloRespintePositivo"
+        },
+        {
+            "key": "IdFascicolo",
+            "value": "63c02eef-022c-4690-8dc5-a87a0107a871"
+        }
+    ],
+    "subject": "$TESTO_SUBJECT$",
+    "to": [
+        "mail@codiceplastico.com"
+    ]
+}
+```
+
+N.B.
+ 
+ - Va **sempre specificato** l'`account` che sta richiedendo l'invio della mail
+ - `to`, `cc` e `ccn` sono degli array
+ - il `body` può essere di tipo _text_ oppure _html_
+ - i `params` sono essenziali se si vuole rendere la mail "ricercabile". 
+       
+        - **ATTENZIONE: ** va **sempre specificato** il `Context`, che rappresenta il "contesto" applicativo dal quale si sta inviando l'e-mail
+        - `Template` rappresenta il template utilizzato per generare la mail in questione
+        - gli altri parametri specificati dipendono dal contesto, es. IdFascicolo (_al fine di non lasciare i parametri troppo "liberi", la classe `IEmailApiService` utilizza delle Enum che censiscono tutti i parametri possibili_)
+
+## 2) Creazione di un template
+La creazione di un template avviene lanciando tramite Postman una richiesta `PUT` alla risorsa `templates/$NOME_TEMPLATE$`.
+Il nome del template deve essere **univoco**.
+L'header deve contenere `Content-Type:application/json` e il payload sarà del tipo:
+```JSON
+{
+    "body": "Buongiorno,\nabbiamo analizzato la pratica in oggetto, respinta dalla banca.\nDi seguito i dettagli:\n\nBanca: #banca#\nCliente Banca: #clienteBanca#\nImporto:  #importoRichiesto#\nDurata: #durata#\nEsito controllo: POSITIVO\n\n#note#\n\nQualora ci fosse interesse a ripresentarla su un'altra banca, attendiamo quanto richiesto per approfondire la valutazione.\n\nGrazie.\nBuon lavoro",
+    "from": "analisi@grupponsa.it",
+    "subject": "Pratica respinta - CONTROLLO positivo- #ragioneSociale# - #codiceFiscale#"
+}
+```
+Nel template va specificato tutto ciò che sarà "fisso" per ogni mail inviata. Oltre a body e subject possono essere specificati, ad esempio, il `from` o i `cc`.
+Nel body e nel subject possono essere inseriti dei placeholder (delimitati da _#_).
+Per andare a capo bisogna utilizzare il carattere _\n_.
+
+## 3) Utilizzare  un template
+Per utilizzare un template precedentemente inserito basta inviare una richiesta `POST` alla risorsa `templates/$NOME_TEMPLATE$/draft` (all'interno di un controller C#)
+Nel payload della richiesta (ovviamente con header `Content-Type:application/json`) vanno specificati i valori dei placeholder contenuti nel template. _Sarà il modulo e-mail a sostituire i placeholder con i valori forniti_.
+Esempio di body:
+```JSON
+{
+    "parameters": [
+        {
+            "key": "key1",
+            "value": "value1"
+        },
+        {
+            "key": "key2",
+            "value": "value2"
+        }
+    ]
+}
+```
+## 4) Ricercare e-mail archiviate
+
+
+
+
