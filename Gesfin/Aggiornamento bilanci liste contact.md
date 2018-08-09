@@ -12,56 +12,91 @@ E lanciare le seguenti query da SQL manager **facendo il backup della tabella `C
 
 ``` SQL
 -- backup tabella CustomFilters attuale
-SELECT * INTO Staging.CustomFilters_20180807 FROM CustomFilters --modificare data
+SELECT * INTO Staging.CustomFilters_20180809 FROM CustomFilters --modificare data
 
 -- creo tabella di appoggio per importare csv
-CREATE TABLE Staging.liste_call_da_aggiornare_20180807 ( --modificare data
-	NomeLista varchar(255),
-	Banca varchar(100),
-	NumeroAziende int,
-	Prodotto varchar(100),
-	DataCreazione varchar(10),
-	DataAggiornamento varchar(10),
-	DaAggiornare varchar(2),
+CREATE TABLE Staging.liste_call_da_aggiornare_20180809 ( --modificare data
+    NomeLista varchar(255),
+    Banca varchar(100),
+    NumeroAziende int,
+    Prodotto varchar(100),
+    DataCreazione varchar(10),
+    DataAggiornamento varchar(10),
+    DaAggiornare varchar(2),
 );
 
 -- importo csv
-BULK INSERT Staging.liste_call_da_aggiornare_20180807 --modificare data
-FROM 'D:\liste_call_da_aggiornare_20180807.csv' --modificare percorso
+BULK INSERT Staging.liste_call_da_aggiornare_20180809 --modificare data
+FROM 'D:\liste_call_da_aggiornare_20180809.csv' --modificare percorso
 WITH
-	(
-		FIRSTROW = 2,
-		FIELDTERMINATOR = ';',
-		ROWTERMINATOR = '\n'
-	)
+    (
+        FIRSTROW = 2,
+        FIELDTERMINATOR = ';',
+        ROWTERMINATOR = '\n'
+    )
 
---verifico quali filtri sono da aggiornare
-SELECT NomeLista FROM Staging.liste_call_da_aggiornare_20180807 WHERE DaAggiornare = 'si' --modificare data
+-- aggiungo colonna nella tabella di staging in cui salvare l'id del filtro + colonna id in caso di necessità di modifica manuale
+ALTER TABLE Staging.liste_call_da_aggiornare_20180809 
+ADD 
+	Id int IDENTITY(1,1),
+	FilterId int
 
---seleziono gli id dei filtri da aggiornare
-SELECT CF.Id From CustomFilters CF INNER JOIN Staging.liste_call_da_aggiornare_20180807 LC ON CF.Name = LC.NomeLista WHERE LC.DaAggiornare = 'si' --modificare data
+--importo gli id dei filtri da aggiornare
+BEGIN TRANSACTION 
+UPDATE 
+	Staging.liste_call_da_aggiornare_20180809 
+SET 
+	FilterId = CF.Id 
+FROM 
+	CustomFilters CF 
+	LEFT JOIN Staging.liste_call_da_aggiornare_20180809 LC 
+	ON CF.[Name] = LC.NomeLista
+
+select * from Staging.liste_call_da_aggiornare_20180809 
+--COMMIT TRANSACTION
+ROLLBACK TRANSACTION
+
+-- verifico se ci sono entry con NomeLista ripetuto 
+SELECT NomeLista, COUNT(*) from Staging.liste_call_da_aggiornare_20180809  GROUP BY NomeLista HAVING COUNT(*) > 1
+-- IMPORTANTE: questa verifica è da fare prima di eliminare dalla tabella i filtri che non sono da aggiornare!
+
+--inserisco manualmente il FilterId degli elementi ripetuti cercandoli nella CustomFilters
+-- SELECT * FROM CustomFilters WHERE [Name] LIKE '...'
+-- SELECT * FROM Staging.liste_call_da_aggiornare_20180809 WHERE NomeLista LIKE '...'
+
+-- BEGIN TRANSACTION
+-- UPDATE  Staging.liste_call_da_aggiornare_20180809 SET FilterId = ... WHERE Id = ...
+---- COMMIT TRANSACTION
+-- ROLLBACK TRANSACTION
+
+-- verifico se ci sono  eventuali record non trovati
+SELECT * FROM Staging.liste_call_da_aggiornare_20180809 WHERE FilterId IS NULL
+
+--elimino i filtri che non sono da aggiornare
+DELETE FROM Staging.liste_call_da_aggiornare_20180809 WHERE DaAggiornare <> 'si'
 
 --uso la query precedente per andare a sostituire l'xml nella colonna 'Query' di CustomFilters
 BEGIN TRANSACTION
 -- dove il tag "AnnoBilancio" è già presente ne sostituisco il contenuto
 UPDATE CustomFilters SET Query = (
-	SELECT CAST(REPLACE(CAST(Query as Varchar(MAX)),'<AnnoBilancio>2015;2016</AnnoBilancio>', '<AnnoBilancio>2016;2017</AnnoBilancio>') AS Text)
+    SELECT CAST(REPLACE(CAST(Query as Varchar(MAX)),'<AnnoBilancio>2015;2016</AnnoBilancio>', '<AnnoBilancio>2016;2017</AnnoBilancio>') AS Text)
 ) 
 WHERE Id IN (
-	SELECT CF.Id FROM CustomFilters CF INNER JOIN Staging.liste_call_da_aggiornare_20180807 LC ON CF.Name = LC.NomeLista WHERE LC.DaAggiornare = 'si'
+    SELECT FilterId FROM Staging.liste_call_da_aggiornare_20180809 WHERE FilterId IS NOT NULL
 )
 AND Query like '%AnnoBilancio%'
 
 -- dove il tag "AnnoBilancio" non è presente lo inserisco dopo il tag Nome (si potrebbe inserire dopo qualsiasi altro tag)
 UPDATE CustomFilters SET Query = (
-	SELECT CAST(REPLACE(CAST(Query as Varchar(MAX)),'</Nome>', '</Nome>    <AnnoBilancio>2016;2017</AnnoBilancio>') AS Text)
+    SELECT CAST(REPLACE(CAST(Query as Varchar(MAX)),'</Nome>', '</Nome>    <AnnoBilancio>2016;2017</AnnoBilancio>') AS Text)
 ) 
 WHERE Id IN (
-	SELECT CF.Id FROM CustomFilters CF INNER JOIN Staging.liste_call_da_aggiornare_20180807 LC ON CF.Name = LC.NomeLista WHERE LC.DaAggiornare = 'si'
+    SELECT FilterId FROM Staging.liste_call_da_aggiornare_20180809 WHERE FilterId IS NOT NULL
 )
 AND Query not like '%AnnoBilancio%'
 
-ROLLBACK TRANSACTION --committare la transazione
+-- COMMIT TRANSACTION
+ROLLBACK TRANSACTION
 ```
 
 Se qualcosa andasse storto tutti i dati precendentemente contenuti in `CustomFilters` sono recuperabili da `Staging.CustomFilters_20180807`.
