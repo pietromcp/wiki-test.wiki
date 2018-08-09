@@ -1,11 +1,13 @@
-[LIsteCall-ok (1).xls](/projects/nsa/notebook/raw/Attachments/LIsteCall-ok%20(1).xls) # Aggiornamento bilanci liste contact
+# Aggiornamento bilanci liste contact
 ## Intro
 La richiesta da parte di NSA di aggiornare la voce "Anni Bilanci" all'interno dei filtri delle liste contact fa riferimento alla sezione
 **Calls > Gestione filtri **
 ----> *selezionare _Azioni > Modifica_ dal menu a tendina di uno dei filtri in elenco* per entrare nella pagina di dettaglio
 
 ## Procedimento
-NSA invia un file excel come quello in allegato, dove per ogni filtro (indicato per nome) viene specificato se deve essere aggiornato o no
+NSA invia un file excel come quello in allegato, dove per ogni filtro (indicato per nome) viene specificato se deve essere aggiornato o no.
+
+[LIsteCall-ok (1).xls](/projects/nsa/notebook/raw/Attachments/LIsteCall-ok%20(1).xls) 
 
 Esportare il file in formato .csv utilizzando excel, caricarlo sul server di destinazione (es. nel percorso "D:\")
 E lanciare le seguenti query da SQL manager **facendo il backup della tabella `CustomFilters`** e **sostituendo opportunamente le date delle tabelle di staging.**
@@ -99,4 +101,4 @@ AND Query not like '%AnnoBilancio%'
 ROLLBACK TRANSACTION
 ```
 
-Se qualcosa andasse storto tutti i dati precendentemente contenuti in `CustomFilters` sono recuperabili da `Staging.CustomFilters_20180807`.
+Se qualcosa andasse storto tutti i dati precendentemente contenuti in `CustomFilters` sono recuperabili da `Staging.CustomFilters_20180809`.
