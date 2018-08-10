@@ -87,7 +87,7 @@ WHERE daaggiornare = 'SI' AND hasAnnoBilancioInQuery = 1
 BEGIN TRANSACTION
 UPDATE CF SET Query = 
     CAST(REPLACE(CAST(CF.Query as Varchar(MAX)),'<AnnoBilancio>2015;2016</AnnoBilancio>', '<AnnoBilancio>2016;2017</AnnoBilancio>') AS Text)
-FROM staging.CustomFilters_20180809 CF
+FROM customfilters CF
 INNER JOIN Staging.ListeCallDaAggiornare_20180810 LC on CF.id = LC.filterid
 WHERE lc.daaggiornare = 'si' and hasAnnoBilancioInQuery = 1
 --commit transaction
