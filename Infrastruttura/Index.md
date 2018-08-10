@@ -91,6 +91,10 @@ Lo scheduler è così configurato:
 - alle 20.30 il lunedì, martedì, mercoledì, giovedì e venerdì
 
 Ogni modifica alla schedulazione degli allineamenti del db report deve essere assolutamente concordata con Marco, per evitare problemi nell'invio report automatici alle banche.
+
+## MONGO
+Per configurazioni delle repliche di Mongo:
+https://codiceplastico.codebasehq.com/projects/nsa/notebook/Infrastruttura/MongoDb
 _______________________________________________________________________________________________________________________________________
 
 **TEST**
