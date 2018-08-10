@@ -14,9 +14,11 @@ ________________________________________________________________________________
  - database Robinhood (sql)
 
 **192.168.1.146 - PRODFE01**
-APPLICAZIONI WEB 
-  - Gesfin 1 (applicazione web Robinhood) - deploy manuale
+ 
+ - Gesfin 1 (applicazione web Robinhood) - deploy manuale
+
  - Portale banca BPM/BancoPop - *https://sviluppo.bpmnsa.it/* (in IIS sito GesfinBank) - deploy manuale
+
  - Portale banca BVS - *https://sviluppo.bvsnsa.it/* (in IIS sito GesFin.Bank.BVS) - deploy manuale
 
  - ACL (servizio di pubblicazione messaggi modifiche db Robinhood verso l'esterno) *D:\Services\CodicePlastico.RobinHood.ACL\CodicePlastico.RobinHood.ACL.exe* - deploy manuale
@@ -31,8 +33,16 @@ APPLICAZIONI WEB
 
  - G2Activations (attivazione notturna di G2 per i nuovi appuntamenti) *D:\Services\G2Activations\CodicePlastico.RobinHood.G2Activations.exe* - deploy manuale
 
-*192.168.1.106*
+**192.168.1.106**
+ - Gesfin 1 (applicazione web Robinhood) - deploy manuale
 
+ - ApiService (servizio per esporre api dei dati di Robinhood) *D:\services\CodicePlastico.RobinHood.ApiService\CodicePlastico.RobinHood.ApiService.exe* - eseguire con permessi di admin - deploy manuale
+
+ - GesFin.Settings.Api (servizio che espone api per recupero di dati di settings) *D:\services\GesFin.Settings.Api\GesFin.Settings.Api.exe* - eseguire con permessi di admin - deploy manuale
+
+- GesFin.Settings.Api (servizio che espone api legate ai fascicoli collegati) * D:\services\GesFin.Business.Api\GesFin.Business.Api.exe* - eseguire con permessi di admin - deploy manuale
+
+- Workflow (RobinHood.Server) (servizio di utility per G1) *D:\services\RobinHood.Server\CodicePlastico.RobinHood.WorkflowRunner.exe*
 
 *192.168.1.137*
 - apppliazione web (gesfin2)
