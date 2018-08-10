@@ -33,6 +33,7 @@ ________________________________________________________________________________
 
 - Gesfin.Consultants.Server - deploy automatico (Project GesFin.Consultants in Octopus)
 
+ - Rabbit di Produzione - managment http://192.168.1.158:15672/#/ - configurate code per *evolution, gesdoc, gesdoc-kofax, gesfin 1 e gesfin 3*
 
 
 ## **192.168.1.145 - PRODSQL01**
