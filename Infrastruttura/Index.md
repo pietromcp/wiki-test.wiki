@@ -8,13 +8,25 @@ ________________________________________________________________________________
 
 - Marketing Integration - deploy automatico con progetto web Marketing (Project Mktg in Octopus) - servizio di win, non eseguire manualmente
 
+
+----------
+
+
 - Softeco (in IIS GesFin.Integration.Softeco.Api + servizi GesFin.Integration.Softeco.Bridge e GesFin.Integration.Softeco.Cache) - deploy automatico (Project Softeco in Octopus) - servizi di win, non eseguire manualmente
+
+
+----------
+
 
 - Sales Frontend (in IIS GesFin.SalesManagement.Frontend) - deploy manuale 
 
 - Sales Backend Api - deploy automatico - servizio di win, non eseguire manualmente
 
 - Sales Backend Integration - deploy manuale *E:\services\GesFin.SalesManagement.Backend.Integration\GesFin.SalesManagement.Backend.Integration.exe* 
+
+
+----------
+
 
 - Gesdoc (in IIS GesFin.Docs) - deploy automatico (Project Docs in Octopus)
 
@@ -29,6 +41,10 @@ ________________________________________________________________________________
 - Gesdoc DocumentProcessing - deploy manuale *E:\services\GeFin.Documentation.DocumentProcessing\GesFin.Documentation.DocumentProcessing.Host.exe* - eseguire con permessi di amministratore
 
 - Gesdoc Scanner (3 istanze attualmente attive - NB: un eseguibile differente per ogni istanza) - deploy manuale *E:\services\Gesdoc.Scanner\GesFin.Documentation.Scanner.exe* *E:\services\Gesdoc.Scanner.ScanGesdoc2\GesFin.Documentation.Scanner.exe* *E:\services\Gesdoc.Scanner.ScanGesdoc3\GesFin.Documentation.Scanner.exe*
+
+
+----------
+
 
 - Gesfin.Consultants.Server - deploy automatico (Project GesFin.Consultants in Octopus)
 
