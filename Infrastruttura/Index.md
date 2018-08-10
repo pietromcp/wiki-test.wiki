@@ -6,10 +6,15 @@ ________________________________________________________________________________
  
 - Marketing (in IIS GesFin.Marketing) - deploy automatico (Project Mktg in Octopus)
 
+- Marketing Integration - deploy automatico con progetto web Marketing (Project Mktg in Octopus) - servizio di win, non eseguire manualmente
+
 - Softeco (in IIS GesFin.Integration.Softeco.Api + servizi GesFin.Integration.Softeco.Bridge e GesFin.Integration.Softeco.Cache) - deploy automatico (Project Softeco in Octopus) - servizi di win, non eseguire manualmente
 
-- porta 3000: Gesdoc web
-- scan
+- Sales Frontend (in IIS GesFin.SalesManagement.Frontend) - deploy manuale 
+
+- Sales Backend Api - deploy automatico - servizio di win, non eseguire manualmente
+
+- Sales Backend Integration - deploy manuale *E:\services\GesFin.SalesManagement.Backend.Integration\GesFin.SalesManagement.Backend.Integration.exe* 
 
 **192.168.1.145 - PRODSQL01**
 
