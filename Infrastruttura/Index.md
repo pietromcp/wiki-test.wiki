@@ -1,7 +1,8 @@
 **PRODUZIONE**
 _____________________________________________________________________________________________________________________________________
 
-**192.168.1.158 - SRVGF3**
+## **192.168.1.158 - SRVGF3**
+
  - Gesfin 3 (in IIS Bos.IO.Hos.IIS e Bos.IO.Web) - deploy manuale
  
 - Marketing (in IIS GesFin.Marketing) - deploy automatico (Project Mktg in Octopus)
@@ -34,13 +35,13 @@ ________________________________________________________________________________
 
 
 
-**192.168.1.145 - PRODSQL01**
+## **192.168.1.145 - PRODSQL01**
 
  - database Robinhood (sql)
 
 
 
-**192.168.1.146 - PRODFE01**
+## **192.168.1.146 - PRODFE01**
  
  - Gesfin 1 (applicazione web Robinhood) - deploy manuale
 
@@ -60,7 +61,7 @@ ________________________________________________________________________________
 
  - G2Activations (attivazione notturna di G2 per i nuovi appuntamenti) *D:\Services\G2Activations\CodicePlastico.RobinHood.G2Activations.exe* - deploy manuale
 
-**192.168.1.106**
+## **192.168.1.106 - PRODFE02**
  - Gesfin 1 (applicazione web Robinhood) - deploy manuale
 
  - ApiService (servizio per esporre api dei dati di Robinhood) *D:\services\CodicePlastico.RobinHood.ApiService\CodicePlastico.RobinHood.ApiService.exe* - eseguire con permessi di admin - deploy manuale
@@ -71,7 +72,7 @@ ________________________________________________________________________________
 
  - Workflow (RobinHood.Server) (servizio di utility per G1) *D:\services\RobinHood.Server\CodicePlastico.RobinHood.WorkflowRunner.exe*
 
-*192.168.1.137*
+## **192.168.1.137**
  - apppliazione web (gesfin2)
  
  - porta 8080: wcf services (gesfin2)
