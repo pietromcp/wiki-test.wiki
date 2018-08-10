@@ -33,7 +33,7 @@ ________________________________________________________________________________
 
 - Gesfin.Consultants.Server - deploy automatico (Project GesFin.Consultants in Octopus)
 
- - Rabbit di Produzione - managment http://192.168.1.158:15672/#/ - configurate code per *evolution, gesdoc, gesdoc-kofax, gesfin 1 e gesfin 3*
+ - Rabbit di Produzione - management http://192.168.1.158:15672/#/ - configurate code per *evolution, gesdoc, gesdoc-kofax, gesfin 1 e gesfin 3*
 
 
 ## **192.168.1.145 - PRODSQL01**
@@ -81,6 +81,9 @@ ________________________________________________________________________________
  - Gesfin2 Service (in IIS CodicePlastico.Gesfin2.Services) - deploy automatico con Gesfin2 (Project GesFin2 in Octopus)
  
  - Runny Server (pacchetti deploy produzione applicativo consulenti - littleJohn) (in IIS Runny.Server) - deploy automatico
+
+## **192.168.1.104**
+Server di rabbit - management http://192.168.1.104:15672/#/queues - configurate code per *portale BPM, portale BVS, Softeco, Marketing, Sales*
 
 ## **192.168.1.131**
 Server db dei report.
