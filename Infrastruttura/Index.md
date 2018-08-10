@@ -3,7 +3,7 @@ ________________________________________________________________________________
 
 ## **192.168.1.158 - SRVGF3**
 
- - Gesfin 3 (in IIS Bos.IO.Hos.IIS e Bos.IO.Web) - deploy manuale
+- Gesfin 3 (in IIS Bos.IO.Hos.IIS e Bos.IO.Web) - deploy manuale
  
 - Marketing (in IIS GesFin.Marketing) - deploy automatico (Project Mktg in Octopus)
 
