@@ -16,6 +16,24 @@ ________________________________________________________________________________
 
 - Sales Backend Integration - deploy manuale *E:\services\GesFin.SalesManagement.Backend.Integration\GesFin.SalesManagement.Backend.Integration.exe* 
 
+- Gesdoc (in IIS GesFin.Docs) - deploy automatico (Project Docs in Octopus)
+
+- Gesdoc Integration - deploy automatico con progetto web Gesdoc (Project Docs in Octopus) - servizio win, non avviare manualmente
+
+- Gesdoc Integration Email - deploy automatico con progetto web Gesdoc (Project Docs in Octopus) - servizio win, non avviare manualmente
+
+- Gesdoc Kofax (in IIS Gesdoc) - deploy manuale
+
+- Gesdoc MetadataProducer - deploy manuale *E:\services\Gesdoc.MetadataProducer\GesDoc.Service.exe*
+
+- Gesdoc DocumentProcessing - deploy manuale *E:\services\GeFin.Documentation.DocumentProcessing\GesFin.Documentation.DocumentProcessing.Host.exe* - eseguire con permessi di amministratore
+
+- Gesdoc Scanner (3 istanze attualmente attive - NB: un eseguibile differente per ogni istanza) - deploy manuale *E:\services\Gesdoc.Scanner\GesFin.Documentation.Scanner.exe* *E:\services\Gesdoc.Scanner.ScanGesdoc2\GesFin.Documentation.Scanner.exe* *E:\services\Gesdoc.Scanner.ScanGesdoc3\GesFin.Documentation.Scanner.exe*
+
+- Gesfin.Consultants.Server - deploy automatico (Project GesFin.Consultants in Octopus)
+
+
+
 **192.168.1.145 - PRODSQL01**
 
  - database Robinhood (sql)
