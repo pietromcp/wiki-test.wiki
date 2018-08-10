@@ -79,6 +79,17 @@ ________________________________________________________________________________
  
  - Runny Server (pacchetti deploy produzione applicativo consulenti - littleJohn) (in IIS Runny.Server) - deploy automatico
 
+## **192.168.1.131**
+Server db dei report.
+È configurato uno scheduler di Windows (ETL - datawarehouse) per l'allineamento del db report con gli aggiornamenti del db applicativo di Robinhood.
+Lo scheduler è così configurato:
+ - alle 13.20 il lunedì, martedì, mercoledì, giovedì, venerdì e sabato (**nb in caso di deploy di Robinhood con modifiche alla struttura del db, potrebbe essere necessario disabilitare l'esecuzione automatica del job, in modo da evitare problemi nell'allineamento. Al termine del deploy , allineare la struttura del db report - si devono allineare le sole modifiche alle tabelle impattate dai report - e eseguire il run manualmente dalla console dei task scheduler di windows. Attenzione nel db dei report non portare reference e constraint, perchè non necessari ed anzi dannosi**); 
+
+ - alle 18.20 il lunedì, martedì, mercoledì, giovedì e venerdì;
+
+- alle 20.30 il lunedì, martedì, mercoledì, giovedì e venerdì
+
+Ogni modifica alla schedulazione degli allineamenti del db report deve essere assolutamente concordata con Marco, per evitare problemi nell'invio report automatici alle banche.
 _______________________________________________________________________________________________________________________________________
 
 **TEST**
