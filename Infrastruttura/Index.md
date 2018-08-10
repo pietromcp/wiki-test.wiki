@@ -61,6 +61,8 @@ ________________________________________________________________________________
 
  - G2Activations (attivazione notturna di G2 per i nuovi appuntamenti) *D:\Services\G2Activations\CodicePlastico.RobinHood.G2Activations.exe* - deploy manuale
 
+ - GesFin Email - deploy automatico, per avviare manualmente da prompt eseguito con permessi di amministratore *pm2 start D:\Services\GesFin.Emails\src\app.js*
+
 ## **192.168.1.106 - PRODFE02**
  - Gesfin 1 (applicazione web Robinhood) - deploy manuale
 
