@@ -1,16 +1,18 @@
 **PRODUZIONE**
 _____________________________________________________________________________________________________________________________________
-**192.168.1.132**
-- porta 27200  → Mongo Gesfin3 - Mongo Gesdoc
-- porta 27100 → Mongo Gesfin2 
 
-**192.168.1.158**
-- porta 8080: IIS 
-- porta 80: Web (gesfin3)
+**192.168.1.158 - SRVGF3**
+ - Gesfin 3 (in IIS Bos.IO.Hos.IIS e Bos.IO.Web) - deploy manuale
+ 
+- Marketing (in IIS GesFin.Marketing) - deploy automatico (Project Mktg in Octopus)
+
+- Softeco (in IIS GesFin.Integration.Softeco.Api + servizi GesFin.Integration.Softeco.Bridge e GesFin.Integration.Softeco.Cache) - deploy automatico (Project Softeco in Octopus) - servizi di win, non eseguire manualmente
+
 - porta 3000: Gesdoc web
 - scan
 
-**192.168.1.145**
+**192.168.1.145 - PRODSQL01**
+
  - database Robinhood (sql)
 
 **192.168.1.146 - PRODFE01**
