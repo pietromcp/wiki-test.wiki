@@ -15,7 +15,7 @@ ________________________________________________________________________________
 
 - Sales Backend Api - deploy automatico - servizio di win, non eseguire manualmente
 
-- Sales Backend Integration - deploy manuale *E:\services\GesFin.SalesManagement.Backend.Integration\GesFin.SalesManagement.Backend.Integration.exe* 
+- Sales Backend Integration - deploy manuale *E:\services\GesFin.SalesManagement.Backend.Integration\GesFin.SalesManagement.Backend.Integration.exe* - eseguire con permessi di amministratore
 
 - Gesdoc (in IIS GesFin.Docs) - deploy automatico (Project Docs in Octopus)
 
