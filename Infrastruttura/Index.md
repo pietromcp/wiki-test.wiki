@@ -68,16 +68,16 @@ ________________________________________________________________________________
 
  - GesFin.Settings.Api (servizio che espone api per recupero di dati di settings) *D:\services\GesFin.Settings.Api\GesFin.Settings.Api.exe* - eseguire con permessi di admin - deploy manuale
 
- - GesFin.Settings.Api (servizio che espone api legate ai fascicoli collegati) * D:\services\GesFin.Business.Api\GesFin.Business.Api.exe* - eseguire con permessi di admin - deploy manuale
+ - GesFin.Settings.Api (servizio che espone api legate ai fascicoli collegati) *D:\services\GesFin.Business.Api\GesFin.Business.Api.exe* - eseguire con permessi di admin - deploy manuale
 
  - Workflow (RobinHood.Server) (servizio di utility per G1) *D:\services\RobinHood.Server\CodicePlastico.RobinHood.WorkflowRunner.exe*
 
 ## **192.168.1.137**
- - apppliazione web (gesfin2)
+ - Gesfin 2 (in IIS CodicePlastico.Gesfin2.Web) - deploy automatico (Project GesFin2 in Octopus)
  
- - porta 8080: wcf services (gesfin2)
+ - Gesfin2 Service (in IIS CodicePlastico.Gesfin2.Services) - deploy automatico con Gesfin2 (Project GesFin2 in Octopus)
  
- - LJ nuget
+ - Runny Server (pacchetti deploy produzione applicativo consulenti - littleJohn) (in IIS Runny.Server) - deploy automatico
 
 _______________________________________________________________________________________________________________________________________
 
