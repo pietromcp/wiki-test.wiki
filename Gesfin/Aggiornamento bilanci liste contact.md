@@ -85,13 +85,13 @@ WHERE daaggiornare = 'SI' AND hasAnnoBilancioInQuery = 1
 
 --uso la query precedente per andare a sostituire l'xml nella colonna 'Query' di CustomFilters
 BEGIN TRANSACTION
--- dove il tag "AnnoBilancio" è già presente ne sostituisco il contenuto
-SELECT * 
+UPDATE CF SET Query = 
+    CAST(REPLACE(CAST(CF.Query as Varchar(MAX)),'<AnnoBilancio>2015;2016</AnnoBilancio>', '<AnnoBilancio>2016;2017</AnnoBilancio>') AS Text)
 FROM staging.CustomFilters_20180809 CF
-INNER JOIN Staging.liste_call_da_aggiornare_20180809 LC ON CF.id = LC.filterid
-INNER JOIN CustomFilters OCF ON cf.id = OCF.id
-WHERE lc.daaggiornare = 'si' AND hasAnnoBilancioInQuery = 1
-and CAST(oCF.Query as Varchar(MAX)) = CAST(CF.Query as Varchar(MAX))
+INNER JOIN Staging.ListeCallDaAggiornare_20180810 LC on CF.id = LC.filterid
+WHERE lc.daaggiornare = 'si' and hasAnnoBilancioInQuery = 1
+--commit transaction
+
 
 -- dove il tag "AnnoBilancio" non è presente lo inserisco dopo il tag Nome (si potrebbe inserire dopo qualsiasi altro tag)
 UPDATE CustomFilters SET Query = (
