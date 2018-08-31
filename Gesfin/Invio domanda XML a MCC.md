@@ -51,7 +51,7 @@ Le regole principali che caratterizzano la gestione di una distinta sono le segu
 * Ogni distinta è contraddistinta da un codice soggetto ente (quello a cui sono associate a tutte le domande incluse) e da un numero progressivo (diverso per codice soggetto ente).
 * In fase di creazione di una distinta, viene generato un file XML in cui vengono salvati i dati della distinta e delle domande incluse.
 * Il contenuto del file XML ed il suo nome devono rispettare le regole definite dalle specifiche del servizio FEA 2.
-* Per inoltrare la domanda a MCC, NSA invia un file di archivio che contiene il file XML associato alla distinta.
+* La pagina di gestione delle distinte di Gesfin permette di scaricare il file XML della distinta in un file di archivio. NSA invia il file di archivio scaricato da Gesfin a MCC per inoltrare la domanda al fondo di garanzia. 
 * Dopo l'inoltro della domanda a MCC, è possibile associare alla distinta la data di presentazione. La data di presentazione della distinta viene automaticamente riportata anche nei fascicoli associati alle domande incluse nella distinta.
 
 ## Note tecniche
