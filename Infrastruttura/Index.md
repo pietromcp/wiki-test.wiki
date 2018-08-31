@@ -104,6 +104,9 @@ https://codiceplastico.codebasehq.com/projects/nsa/notebook/Infrastruttura/Mongo
 _______________________________________________________________________________________________________________________________________
 
 **TEST**
+*192.168.1.182*  (TESTFE01)
+ - Mail
+ - Backoffice
 *192.168.1.176* 
  - database RobinHood
  - applicazione web (gesfin1 aka RobinHood)
