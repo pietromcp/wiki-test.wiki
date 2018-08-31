@@ -48,7 +48,7 @@ Le regole principali che caratterizzano la gestione di una distinta sono le segu
 
 * In ogni distinta è possibile includere una o più domande. Una domanda può essere inclusa in una distinta solo se è già stata generata e se non è ancora stata inclusa in un'altra distinta.
 * Tutte le domande incluse in una distinta devono afferire al medesimo codice soggetto ente. Il codice soggetto ente di una domanda è ricavato da una tabella di mapping in funzione della banca associata al fascicolo a cui si riferisce la domanda.
-* Ogni distinta è contraddistinta da un codice soggetto ente (quello a cui sono associate a tutte le domande) e da un numero progressivo (diverso per codice soggetto ente).
+* Ogni distinta è contraddistinta da un codice soggetto ente (quello a cui sono associate a tutte le domande incluse) e da un numero progressivo (diverso per codice soggetto ente).
 * In fase di creazione di una distinta, viene generato un file XML in cui vengono salvati i dati della distinta e delle domande incluse.
 * Il contenuto del file XML ed il suo nome devono rispettare le regole definite dalle specifiche del servizio FEA 2.
 * Per inoltrare la domanda a MCC, NSA invia un file di archivio che contiene il file XML associato alla distinta.
