@@ -40,7 +40,7 @@ Le regole principali che caratterizzano la compilazione di una domanda sono le s
 * Durante la compilazione, l'operatore può salvare i dati inseriti in qualsiasi momento. Gesfin oltre a salvare i dati, verifica la completezza e la validità delle informazioni fornite.
 * Quando i dati forniti sono completi, l'operatore è in grado di generare la domanda. Solo le domande generate possono essere incluse all'interno di una distinta e quindi inviate a MCC.
 * Una domanda generata può essere successivamente modificata, ma l'operatore dovrà ri-generare la domanda al termine delle modifiche.
-* Dopo essere stata inclusa all'interno di una distinta, una domanda non può più essere modificata ma può essere visualizzata in modalità di sola lettura. In questo caso, Gesfin offre la possibilità di creare una nuova domanda per il medesimo fascicolo. Nella nuova domanda possono essere automaticamente importati i dati della domanda già inclusa in una distinta. 
+* Dopo essere stata inclusa all'interno di una distinta, una domanda non può più essere modificata e può essere visualizzata in modalità di sola lettura. In questo caso, Gesfin offre la possibilità di creare una nuova domanda per il medesimo fascicolo. Nella nuova domanda possono essere automaticamente importati i dati della domanda già inclusa in una distinta. 
 
 ### Gestione delle distinta
 Gesfin prevede un'apposita pagina per la gestione delle distinte da inviare a MCC a cui è possibile accedere selezionando l'opzione `Fascicoli -> Gestione distinte` dal menu principale dell'applicazione.
