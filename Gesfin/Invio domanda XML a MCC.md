@@ -38,7 +38,7 @@ La compilazione di alcune sezioni e di alcuni campi diventa obbligatoria oppure 
 Le regole principali che caratterizzano la compilazione di una domanda sono le seguenti:
 
 * Durante la compilazione, l'operatore può salvare i dati inseriti in qualsiasi momento. Gesfin oltre a salvare i dati, verifica la completezza e la validità delle informazioni fornite.
-* Quando i dati forniti sono completi, l'operatore è in grado di generare la domanda. Solo le domande generate possono essere incluse all'interno di una distinta e quindi inviate a MCC.
+* Quando i dati forniti sono completi, l'operatore è in grado di generare la domanda. Solo le domande generate possono essere incluse all'interno di una distinta per essere inviate a MCC.
 * Una domanda generata può essere successivamente modificata, ma l'operatore dovrà ri-generare la domanda al termine delle modifiche.
 * Dopo essere stata inclusa all'interno di una distinta, una domanda non può più essere modificata e può essere visualizzata in modalità di sola lettura. In questo caso, Gesfin offre la possibilità di creare una nuova domanda per il medesimo fascicolo. Nella nuova domanda possono essere automaticamente importati i dati della domanda già inclusa in una distinta. 
 
