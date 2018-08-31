@@ -73,4 +73,4 @@ Quando una domanda viene generata, Gesfin converte la domanda dal formato JSON a
 La domanda in formato XML non viene salvata sul database, ma in caso di successo la domanda viene marcata come "pronta per essere inclusa in una distinta".
 Ogni successivo salvataggio della domanda comporta la modifica del formato JSON e di conseguenza viene rimossa la marcatura che indica la domanda come "pronta per essere inclusa in una distinta".
 Quando viene creata una distinta, ogni domanda selezionata viene nuovamente convertita in formato XML a partire dal formato JSON. 
-Le domande in formato XML vengono concatenate all'interno del file XML della distinta che al termine viene validato sulla base del file XSD del servizio FEA 2.
+Le domande in formato XML vengono concatenate all'interno del file XML della distinta che viene infine validato sulla base del file XSD del servizio FEA 2.
