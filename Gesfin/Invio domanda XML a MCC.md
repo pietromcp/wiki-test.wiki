@@ -33,7 +33,7 @@ Quando viene creata una nuova domanda, alcuni campi richiesti dal tracciato veng
 L'operatore ha comunque la possibilità di modificare manualmente questi campi in fase di compilazione.
 
 Le informazioni richieste dal tracciato sono suddivise in sezioni. Le regole per la compilazione della domanda sono definite dalle specifiche del servizio FEA 2. 
-La compilazione di alcune sezioni e di alcuni campi è obbligatoria oppure opzionale in funzione del valore di altri campi del tracciato. I campi non richiesti vengono automaticamente disabilitati da Gesfin.
+La compilazione di alcune sezioni e di alcuni campi diventa obbligatoria oppure opzionale in funzione del valore di altri campi del tracciato. I campi non richiesti vengono automaticamente disabilitati da Gesfin.
 
 Le regole principali che caratterizzano la compilazione di una domanda sono le seguenti:
 
