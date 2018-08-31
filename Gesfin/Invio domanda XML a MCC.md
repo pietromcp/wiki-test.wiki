@@ -18,7 +18,7 @@ La procedura per l'invio massivo delle domande si articola nelle seguenti fasi:
 3. Invio del file della distinta a MCC.
 4. Impostazione della data di presentazione della distinta.
 
-Gesfin permette di gestire le fasi 1, 2 e 3 della procedura.
+Gesfin permette di gestire le fasi 1, 2 e 4 della procedura.
 
 ### Compilazione della domanda
 
