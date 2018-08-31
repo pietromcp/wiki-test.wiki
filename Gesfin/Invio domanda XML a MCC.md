@@ -27,7 +27,7 @@ Gesfin prevede un'apposita pagina per la compilazione della domanda relativa ad 
 * `Crea domanda XML MCC`
 * `Visualizza domanda XML MCC`
 
-Le due opzioni vengono visualizzate in alternativa in base all'esistenza o meno di una domanda associata al fascicolo.
+Le due opzioni vengono visualizzate in alternativa in base all'esistenza o meno di una domanda associata al fascicolo. La pagina di compilazione della domanda può essere aperta in modalità di sola lettura anche dalla pagina di gestione delle distinte.
 
 Quando viene creata una nuova domanda, alcuni campi richiesti dal tracciato vengono automaticamente popolati da Gesfin utilizzando le informazioni del fascicolo e dell'azienda ad essa collegati.
 L'operatore ha comunque la possibilità di modificare manualmente questi campi in fase di compilazione.
@@ -52,7 +52,7 @@ Le regole principali che caratterizzano la gestione di una distinta sono le segu
 * In fase di creazione di una distinta, viene generato un file XML in cui vengono salvati i dati della distinta e delle domande incluse.
 * Il contenuto del file XML ed il suo nome devono rispettare le regole definite dalle specifiche del servizio FEA 2.
 * La pagina di gestione delle distinte di Gesfin permette di scaricare il file XML della distinta in un file di archivio. NSA invia il file di archivio scaricato da Gesfin a MCC per inoltrare la domanda al fondo di garanzia. 
-* Dopo l'inoltro della domanda a MCC, è possibile associare alla distinta la data di presentazione. La data di presentazione della distinta viene automaticamente riportata anche nei fascicoli associati alle domande incluse nella distinta.
+* Dopo l'inoltro della domanda a MCC, è possibile impostare su Gesfin la data di presentazione della distinta. La data di presentazione della distinta viene automaticamente riportata anche nei fascicoli associati alle domande incluse nella distinta.
 
 ## Note tecniche
 
