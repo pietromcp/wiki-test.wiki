@@ -44,7 +44,7 @@ Le regole principali che caratterizzano la compilazione di una domanda sono le s
 
 Ad un fascicolo possono essere associate più domande, ma solo una può essere in fase di compilazione (cioè non ancora inclusa in una distinta). Quando sono presenti più domande per il medesimo fascicolo, il menu `Visualizza domanda XML MCC` nelle pagine `Dettaglio Fascicolo`  e `Pratiche da presentare` provoca l'apertura dell'ultimo fascicolo creato.
 
-### Gestione delle distinta
+### Gestione delle distinte
 Gesfin prevede un'apposita pagina per la gestione delle distinte da inviare a MCC a cui è possibile accedere selezionando l'opzione `Fascicoli -> Gestione distinte` dal menu principale dell'applicazione.
 Le regole principali che caratterizzano la gestione di una distinta sono le seguenti:
 
