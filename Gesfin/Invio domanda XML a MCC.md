@@ -1,4 +1,6 @@
-[FEA20_DettaglioXML V16.docx](/projects/nsa/notebook/raw/Attachments/FEA20_DettaglioXML%20V16.docx) [FEA20 - Allegato – Tabelle Tipologiche V16.xlsx](/projects/nsa/notebook/raw/Attachments/FEA20%20-%20Allegato%20%E2%80%93%20Tabelle%20Tipologiche%20V16.xlsx) [FEA20_InputValidation_v16.zip](/projects/nsa/notebook/raw/Attachments/FEA20_InputValidation_v16.zip) # Invio domanda XML a MCC
+[FEA20_DettaglioXML V16.docx](/projects/nsa/notebook/raw/Attachments/FEA20_DettaglioXML%20V16.docx) [FEA20 - Allegato – Tabelle Tipologiche V16.xlsx](/projects/nsa/notebook/raw/Attachments/FEA20%20-%20Allegato%20%E2%80%93%20Tabelle%20Tipologiche%20V16.xlsx) [FEA20_InputValidation_v16.zip](/projects/nsa/notebook/raw/Attachments/FEA20_InputValidation_v16.zip) 
+
+# Invio domanda XML a MCC
 Questo documento ha lo scopo di descrivere la funzionalità di Gesfin che permette di gestire il tracciato richiesto dalla procedura FEA 2 (Fogli Elettronici Agevolati) per l'invio massivo delle domande al fondo di garanzia MCC. 
 
 Le specifiche del servizio FEA 2 sono attualmente disponibili al seguente link:
