@@ -42,7 +42,7 @@ Le regole principali che caratterizzano la compilazione di una domanda sono le s
 * Una domanda generata può essere successivamente modificata, ma l'operatore dovrà ri-generare la domanda al termine delle modifiche.
 * Dopo essere stata inclusa all'interno di una distinta, una domanda non può più essere modificata e può essere visualizzata in modalità di sola lettura. In questo caso, Gesfin offre la possibilità di creare una nuova domanda per il medesimo fascicolo. Nella nuova domanda possono essere automaticamente importati i dati della domanda già inclusa in una distinta. 
 
-Ad un fascicolo possono essere associate più domande, ma solo una può essere in fase di compilazione (cioè non ancora inclusa in una distinta). Quando sono presenti più domande per il medesimo fascicolo, il menu `Visualizza domanda XML MCC` nelle pagine `Dettaglio Fascicolo`  e `Pratiche da presentare` provoca l'apertura dell'ultimo fascicolo creato.
+Ad un fascicolo possono essere associate più domande, ma solo l'ultima di queste può essere in fase di compilazione (cioè non ancora inclusa in una distinta). Quando sono presenti più domande per il medesimo fascicolo, il menu `Visualizza domanda XML MCC` nelle pagine `Dettaglio Fascicolo`  e `Pratiche da presentare` provoca l'apertura dell'ultima domanda creata.
 
 ### Gestione delle distinte
 Gesfin prevede un'apposita pagina per la gestione delle distinte da inviare a MCC a cui è possibile accedere selezionando l'opzione `Fascicoli -> Gestione distinte` dal menu principale dell'applicazione.
