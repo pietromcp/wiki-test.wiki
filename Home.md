@@ -24,12 +24,10 @@ Indice:
  - Rimozione file temporanei in Gesfin1 ([[Gesfin1/FileTemporanei]])
  - Traduttore italiano/inglese Gesfin1 [[Gesfin1/ItalianoInglese]]
  - Importazione flusso Aida ([[Gesfin/Aida]])
-
        - Geolocalizzazione RO - MI [[GeolocROMI]]
        - Allineamento nuovi bilancio per Softeco (ACL Zero) [[Softeco/AllineamentoNuoviBilanci]]
-       - Ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco 
+       - Ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco [[Softeco/RicalcoloAziende]]
 
-[[Softeco/RicalcoloAziende]]
  - Eliminazione bilancio  [_procedura non più richiesta_] - [[Gesfin/EliminazioneBilancio]] 
  - Configurazione Elmah ([[Gesfin/Configurazione Elmah]])
  - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]])
