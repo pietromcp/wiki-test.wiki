@@ -5,66 +5,66 @@ Indice:
  - [Portale BPM](BPM/Index)
  - [Gesdoc](Gesdoc/Index)
 
-### Varie
+## Varie
 
  - [Lista server](Infrastruttura/Index)
  - [Configurazione istanze mongoDb](Infrastruttura/MongoDb)
  - [Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test](RipristinoBackupProduzione)
 
-**Gesfin2**
+## Gesfin2
 
-- Importazione MarketSegments ([[Gesfin2/ImportazioneMarketSegments]])
+- [Importazione MarketSegments ](Gesfin2/ImportazioneMarketSegments)
 
-**Gesfin3**
+## Gesfin3
 
-- Flusso territorio, assegnazioni e lista assegnazioni ([[Gesfin3/flussoTerritorioAssegnazioniListaAssegnazioni]])
+- [Flusso territorio, assegnazioni e lista assegnazioni ](Gesfin3/flussoTerritorioAssegnazioniListaAssegnazioni)
 
-**Gesfin1**
+## Gesfin1
 
- - Rimozione file temporanei in Gesfin1 ([[Gesfin1/FileTemporanei]])
- - Traduttore italiano/inglese Gesfin1 [[Gesfin1/ItalianoInglese]]
- - Importazione flusso Aida ([[Gesfin/Aida]])
+ - [Rimozione file temporanei in Gesfin1 ](Gesfin1/FileTemporanei)
+ - [Traduttore italiano/inglese Gesfin1](Gesfin1/ItalianoInglese)
+ - [Importazione flusso Aida ](Gesfin/Aida)
 
-       - Geolocalizzazione RO - MI [[GeolocROMI]]
-       - Allineamento nuovi bilancio per Softeco (ACL Zero) [[Softeco/AllineamentoNuoviBilanci]]
-       - Ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco [[Softeco/RicalcoloAziende]]
+       - [Geolocalizzazione RO - MI ](GeolocROMI)
+       - [Allineamento nuovi bilancio per Softeco (ACL Zero) ](Softeco/AllineamentoNuoviBilanci)
+       - [Ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco ](Softeco/RicalcoloAziende)
 
- - Eliminazione bilancio  [_procedura non più richiesta_] - [[Gesfin/EliminazioneBilancio]] 
- - Configurazione Elmah ([[Gesfin/Configurazione Elmah]])
- - Eliminazione/Chiusura draft ([[Gesfin/EliminaChiudiDraft]])
- - Importazione bilanci società persone AIDA ([[Gesfin/Importazione bilanci società persone AIDA]])
- - Bloccare un'azienda alle call ([[Gesfin/BloccareAziendaAlleCall]])
- - Aggiornamento regole matrici banca ([[Gesfin/Aggiornamento regole matrici banca]])
- - Aggiornamento bilanci liste contact ([[Gesfin/Aggiornamento bilanci liste contact]])
+ - [Eliminazione bilancio](Gesfin/EliminazioneBilancio)  (_procedura non più richiesta_)
+ - [Configurazione Elmah ](Gesfin/Configurazione Elmah)
+ - [Eliminazione/Chiusura draft ](Gesfin/EliminaChiudiDraft)
+ - [Importazione bilanci società persone AIDA ](Gesfin/Importazione bilanci società persone AIDA)
+ - [Bloccare un'azienda alle call ](Gesfin/BloccareAziendaAlleCall)
+ - [Aggiornamento regole matrici banca ](Gesfin/Aggiornamento regole matrici banca)
+ - [Aggiornamento bilanci liste contact ](Gesfin/Aggiornamento bilanci liste contact)
 
-**Gesdoc**
+## Gesdoc
 
- - Annullare chiusura raccolta documenti ([[Gesdoc/AnnullareChiusuraRaccoltaDocumenti]])
- - Configurazione nuovo utente Gesdoc ([[Gesdoc/ConfigurazioneNuovoUtente]])
- - Eliminazione fascicolo Gesdoc ([[Gesdoc/EliminazioneFascicolo]])
- - Reset presa in carico fascicolo ([[Gesdoc/ResetPresaInCarico]])
- - Riportare fascicolo in trattativa/richiesta analisi ([[Gesdoc/RiportareFascicoloInAltroStato]])
- - Assegnare una posizione in archivio / impostare posizione in archivio non necessaria ([[Gesdoc/assegnareRimuoverePosizioneArchivio]])
+ - [Annullare chiusura raccolta documenti ](Gesdoc/AnnullareChiusuraRaccoltaDocumenti)
+ - [Configurazione nuovo utente Gesdoc ](Gesdoc/ConfigurazioneNuovoUtente)
+ - [Eliminazione fascicolo Gesdoc ](Gesdoc/EliminazioneFascicolo)
+ - [Reset presa in carico fascicolo ](Gesdoc/ResetPresaInCarico)
+ - [Riportare fascicolo in trattativa/richiesta analisi ](Gesdoc/RiportareFascicoloInAltroStato)
+ - [Assegnare una posizione in archivio / impostare posizione in archivio non necessaria ](Gesdoc/assegnareRimuoverePosizioneArchivio)
 
-**Littlejohn - Applicativo consulenti**
+## Littlejohn - Applicativo consulenti
 
- - Attivazione di nuovi consulenti per applicativo consulenti ([[Attivazione di nuovi consulenti per applicativo consulenti]])
- - Generazione token per Google Calendar dei consulenti ([[Gesfin/TokenGoogleCalendar]])
- - Alleggerimento db consulente [_procedura non più richiesta_] - [[AlleggerimentoDbConsulente]]
+ - [Attivazione di nuovi consulenti per applicativo consulenti ](Attivazione di nuovi consulenti per applicativo consulenti)
+ - [Generazione token per Google Calendar dei consulenti ](Gesfin/TokenGoogleCalendar)
+ - [Alleggerimento db consulente](AlleggerimentoDbConsulente) (_procedura non più richiesta_) 
 
-**Portale BPM**
+## Portale BPM
 
- - Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ([[Gesfin1/EliminazioneSviluppatore]]) - NB: procedura da aggiornare, non usare
+ - [Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ](Gesfin1/EliminazioneSviluppatore) - NB: procedura da aggiornare, non usare
 
-**Softeco**
+## Softeco
 
-- Configurazioni shovel ([[Softeco/ConfigurazioneShovel]])
+- [Configurazioni shovel ](Softeco/ConfigurazioneShovel)
 
-**Elenco fascicoli con consulente variato**
+## Elenco fascicoli con consulente variato
 
-- StoreProcedure per aggiornamento consulente [[ProceduraCambioConsulente]]
-- Elenco (aggiornamento in progress) fascicoli con consulente variato [[FascicoliConsulenteVariato]]
+- [StoreProcedure per aggiornamento consulente ](ProceduraCambioConsulente)
+- [Elenco (aggiornamento in progress) fascicoli con consulente variato ](FascicoliConsulenteVariato)
 
-**GesFin.Email**
-- Tutorial utilizzo modulo e-mail [[GesFin.Email tutorial]]
-- TODO: tutorial deploy e restarting del servizio?
+## GesFin.Email
+- [Tutorial utilizzo modulo e-mail ](GesFin.Email tutorial)
+- TODO: tutorial deploy e restarting del servizio?	
