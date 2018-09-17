@@ -1,6 +1,6 @@
 Indice:
 
- - [Gesfin] (Gesfin)
+ - [Link to Documentation](gesfin)
  - Gesfin2 ([[Gesfin2/Index]])
  - Portale BPM ([[BPM/Index]])
  - Gesdoc ([[Gesdoc/Index]])
