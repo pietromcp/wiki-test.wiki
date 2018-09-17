@@ -2,14 +2,14 @@ Indice:
 
  - [Gesfin](gesfin)
  - [Gesfin2](Gesfin2/Index)
- - Portale BPM ([[BPM/Index]])
- - Gesdoc ([[Gesdoc/Index]])
+ - [Portale BPM](BPM/Index)
+ - [Gesdoc](Gesdoc/Index)
 
-**Varie**
+### Varie
 
- - Lista server ([[Infrastruttura/Index]])
- - Configurazione istanze mongoDb ([[Infrastruttura/MongoDb]])
- - Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test ([[RipristinoBackupProduzione]])
+ - [Lista server](Infrastruttura/Index)
+ - [Configurazione istanze mongoDb](Infrastruttura/MongoDb)
+ - [Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test](RipristinoBackupProduzione)
 
 **Gesfin2**
 
