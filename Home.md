@@ -1,7 +1,7 @@
 Indice:
 
  - [Gesfin](gesfin)
- - [Gesfin2] (Gesfin2/Index)
+ - [Gesfin2](Gesfin2/Index)
  - Portale BPM ([[BPM/Index]])
  - Gesdoc ([[Gesdoc/Index]])
 
