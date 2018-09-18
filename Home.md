@@ -39,7 +39,7 @@ Indice:
 
 ## Gesdoc
 
- - [Annullare chiusura raccolta documenti ](Gesdoc/AnnullareChiusuraRaccoltaDocumenti)
+ - [Annullare chiusura raccolta documenti ](Gesdoc/Annullare Chiusura Raccolta Documenti)
  - [Configurazione nuovo utente Gesdoc ](Gesdoc/ConfigurazioneNuovoUtente)
  - [Eliminazione fascicolo Gesdoc ](Gesdoc/EliminazioneFascicolo)
  - [Reset presa in carico fascicolo ](Gesdoc/ResetPresaInCarico)
