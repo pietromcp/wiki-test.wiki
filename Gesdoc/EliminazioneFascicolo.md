@@ -9,7 +9,7 @@
 
 Nei passi sotto indicati andremo ad eliminare tutto ciò che è presente in Gesdoc relativo al fascicolo indicato.
 
-Effettuare nel db **`gesfin`** le seguenti query ed eseguire ciò che viene indicato a lato:
+Effettuare nel db **`gesfin`** le seguenti query ed eseguire ciò che viene indicato a lato (**N.B. Nelle query che seguono l'id del fascicolo deve essere in upper case**):
 
  - `db.getCollection('placeholders').find({LinkedResources: {$elemMatch: {Type: "CompanyFile", Value: "XXX"}}})`   --> se nei linkedResources è presente solo il nostro companyFile, allora rimuovere il record intero, altrimenti andare in modifica del record e rimuovere solamente il riferimento al nostro fascicolo.
 
