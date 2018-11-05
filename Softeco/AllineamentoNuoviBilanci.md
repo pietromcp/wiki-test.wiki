@@ -47,3 +47,4 @@ Per i bilanci, abilitare il change tracking era oneroso (in quanto sarebbe stato
 - 06/08/2018: versione 25 (post flusso aida luglio - seconda tranche)
 - 27/08/2018: versione 26 (post flusso aida agosto)
 - 13/09/2018: versione 27 (post flusso aida settembre - prima tranche)
+- 05/11/2018: versione 28 (post flusso aida ottobre - seconda tranche)
