@@ -1,5 +1,5 @@
 ### N.B.
-Wiki creata in seguito a un'assistenza riportata nella issue xxx
+Wiki creata in seguito a un'assistenza riportata nella issue #4093
 In corso di valutazione la possibilità di fornire all'utente i mezzi per inserire date vuote in modo da non dover richiedere assistenza.
 
 ** Aggiornare questa wiki in base alle decisioni prese **
