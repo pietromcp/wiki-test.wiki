@@ -1,4 +1,4 @@
-Il flusso di prevalutazione (o prereport) è gestito dall'ufficio report di NSA e consiste nell'invio di informazioni minimali ai responsabili della banca di competenza del fascicolo circa l'azienda. 
+Il flusso di prevalutazione (o prereport) è gestito dall'ufficio report di NSA e consiste nell'invio di informazioni minimali ai responsabili della banca di competenza del fascicolo circa l'azienda.   
 Queste informazioni anticipano quanto verrà dettagliato ed inviato successivamente tramite report e servono per poter gestire il primo contatto tra azienda e banca. La gestione della prevalutazione, infatti, non esclude l'attività di generazione del report banca.
  
 La comunicazione con la banca avviene tramite mail, il cui contenuto esprime:
