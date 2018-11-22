@@ -38,7 +38,8 @@ Indice:
  - [Aggiornamento bilanci liste contact ](Gesfin/Aggiornamento bilanci liste contact)
  - [Eliminazione data concessione/data presentazione ](Gesfin/eliminazione-data-concessione-data-presentazione)
 
- - [Prevalutazione report] (Gesfin/prevalutazione-report)
+ - [Prevalutazione report](Gesfin/prevalutazione-report)
+
 ## Gesdoc
 
  - [Annullare chiusura raccolta documenti ](Gesdoc/Annullare Chiusura Raccolta Documenti)
