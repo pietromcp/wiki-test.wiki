@@ -24,7 +24,7 @@ Vengono coinvolti nella prevalutazione i fascicoli che soddisfano i seguenti vin
 *  relativi a società di capitali;
 *  non esclusi dalla prevalutazione da parte di un operatore o con prevalutazione non ancora gestita
 
-Dall'applicativo Gesfin la gestione della prevalutazione è consentita dalla voce di menù `Pre-valutazione report` disponibile nella categoria `Fascicoli`.
+Dall'applicativo Gesfin la gestione della prevalutazione è consentita dalla voce di menù `Pre-valutazione report` disponibile nella categoria `Fascicoli` (es. link applicativo di test http://192.168.1.178/evo/PreValutazioneReport).
 
 L'impostazione della data di prevalutazione per i fascicoli di BPM e BVS può portare (se sviluppatore configurato per il fascicolo) anche all'attivazione della pratica per i portali banca.
 
