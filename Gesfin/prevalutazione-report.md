@@ -6,7 +6,7 @@ La comunicazione con la banca avviene tramite mail, il cui contenuto esprime:
 *  dati sul finanziamento oggetto della richiesta (importo, spread e valore della garanzia)
 *  riferimenti contatti azienda
 
-A tale mail vengono allegati i bilanci e la visura a disposizione di NSA (più documenti accessori per specifiche banche, ad esempio *richiesta CR* per BVS). 
+A tale mail vengono allegati i *bilanci* e la *visura* a disposizione di NSA (più documenti accessori per specifiche banche, ad esempio *richiesta CR* per BVS). 
 
 La prevalutazione è attiva solo per alcune banche e comprende solo alcune casistiche di combinazione azienda - fascicolo.
 Gli operatori dell'ufficio report possono anche scegliere di non gestire la prevalutazione (secondo regole interne NSA e non note al sistema) per alcuni fascicoli che rispettano le regole definite a livello generale. 
