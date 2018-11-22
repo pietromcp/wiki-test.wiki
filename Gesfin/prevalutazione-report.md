@@ -22,7 +22,7 @@ Vengono coinvolti nella prevalutazione i fascicoli che soddisfano i seguenti vin
 *  con report non gestito;
 *  senza presa in carico dell'operatore report;
 *  relativi a società di capitali;
-*  non esclusi dalla prevalutazione da parte di un operatore
+*  non esclusi dalla prevalutazione da parte di un operatore o con prevalutazione non ancora gestita
 
 Dall'applicativo Gesfin la gestione della prevalutazione è consentita dalla voce di menù `Pre-valutazione report` disponibile nella categoria `Fascicoli`.
 
