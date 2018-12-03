@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" attributeFormDefault="unqualified" elementFormDefault="qualified">
+	<xs:element name="FlussoOutput">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="ente" type="xs:long" minOccurs="1" maxOccurs="1"/>
+				<xs:element name="distinta" minOccurs="1" maxOccurs="1">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="numeroDistinta" minOccurs="1" maxOccurs="1">
+								<xs:simpleType>
+									<xs:restriction base="xs:string">
+										<xs:maxLength value="5"/>
+									</xs:restriction>
+								</xs:simpleType>
+							</xs:element>
+							<xs:element name="dataDistinta" type="xs:dateTime" minOccurs="1" maxOccurs="1"/>
+							<xs:element name="esito" type="xs:string" minOccurs="1" maxOccurs="1"/>
+							<xs:element name="listaDomande" minOccurs="1" maxOccurs="1">
+								<xs:complexType>
+									<xs:sequence>
+										<xs:element name="domanda" minOccurs="1" maxOccurs="250">
+											<xs:complexType>
+												<xs:sequence>
+													<xs:element name="identificativoOperazione" minOccurs="1" maxOccurs="1">
+					                                  <xs:simpleType>
+					                                    <xs:restriction base="xs:string">
+					                                      <xs:minLength value="1"></xs:minLength>
+					                                      <xs:maxLength value="10"></xs:maxLength>
+					                                    </xs:restriction>
+					                                  </xs:simpleType>
+					                                </xs:element>
+					                                <xs:element name="posizioneAsm" type="xs:long" minOccurs="1" maxOccurs="1"/>
+					                                <xs:element name="esito" type="xs:string" minOccurs="1" maxOccurs="1"/>
+												</xs:sequence>
+											</xs:complexType>
+										</xs:element>
+									</xs:sequence>
+								</xs:complexType>
+							</xs:element>
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>
