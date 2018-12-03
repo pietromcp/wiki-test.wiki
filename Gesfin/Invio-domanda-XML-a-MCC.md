@@ -60,8 +60,9 @@ Gesfin prevede un'apposita pagina per la gestione delle distinte da inviare a MC
 Le regole principali che caratterizzano la gestione di una distinta sono le seguenti:
 
 * In ogni distinta è possibile includere una o più domande. Una domanda può essere inclusa in una distinta solo se è già stata generata e se non è ancora stata inclusa in un'altra distinta.
-* Tutte le domande incluse in una distinta devono afferire al medesimo codice soggetto ente. Il codice soggetto ente di una domanda è ricavato da una tabella di mapping in funzione della banca associata al fascicolo a cui si riferisce la domanda.
-* Ogni distinta è contraddistinta da un codice soggetto ente (quello a cui sono associate a tutte le domande incluse) e da un numero progressivo (diverso per codice soggetto ente).
+* Tutte le domande incluse in una distinta devono afferire al medesimo _codice soggetto ente_. Il codice soggetto ente di una domanda è ricavato da una tabella di mapping in funzione della _banca_ associata al fascicolo a cui si riferisce la domanda.
+* Ogni domanda è associata a un "identificativo operazione", costituito da un numero progressivo (diverso per ogni _codice soggetto ente_). L'identificativo viene creato durante la prima generazione della domanda. Se la generazione viene invalidata a causa di un salvataggio successivo, l'identificativo operazione rimane valido.
+* Ogni distinta è contraddistinta da un _codice soggetto ente_ (quello a cui sono associate a tutte le domande incluse) e da un numero progressivo (diverso per codice soggetto ente).
 * In fase di creazione di una distinta, viene generato un file XML in cui vengono salvati i dati della distinta e delle domande incluse.
 * Il contenuto del file XML ed il suo nome devono rispettare le regole definite dalle specifiche del servizio FEA 2.
 * La pagina di gestione delle distinte di Gesfin permette di scaricare il file XML della distinta in un file di archivio. NSA invia il file di archivio scaricato da Gesfin a MCC per inoltrare la domanda al fondo di garanzia. 
