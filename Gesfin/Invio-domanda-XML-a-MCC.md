@@ -1,4 +1,13 @@
-[FEA20_DettaglioXML V16.docx](/projects/nsa/notebook/raw/Attachments/FEA20_DettaglioXML%20V16.docx) [FEA20 - Allegato – Tabelle Tipologiche V16.xlsx](/projects/nsa/notebook/raw/Attachments/FEA20%20-%20Allegato%20%E2%80%93%20Tabelle%20Tipologiche%20V16.xlsx) [FEA20_InputValidation_v16.zip](/projects/nsa/notebook/raw/Attachments/FEA20_InputValidation_v16.zip) 
+Allegati versione 16:
+ - [FEA20_DettaglioXML V16.docx](/projects/nsa/notebook/raw/Attachments/FEA20_DettaglioXML%20V16.docx)
+ - [FEA20 - Allegato – Tabelle Tipologiche V16.xlsx](/projects/nsa/notebook/raw/Attachments/FEA20%20-%20Allegato%20%E2%80%93%20Tabelle%20Tipologiche%20V16.xlsx) 
+ - [FEA20_InputValidation_v16.zip](/projects/nsa/notebook/raw/Attachments/FEA20_InputValidation_v16.zip) 
+
+Allegati versione 17:
+ - [FEA20_DettaglioXML-V17.pdf](uploads/6cdb1164eb6e4a8c76e57b5298e4c5c9/FEA20_DettaglioXML-V17.pdf)
+ - [FEA20_InputValidation-V17.cs](uploads/830629e57f3faa373b32f5352c111a44/FEA20_InputValidation-V17.cs)
+ - [FEA20_OutputValidation-V17.xsd](uploads/9b17218733ddb382db64e304b29b5966/FEA20_OutputValidation-V17.xsd)
+ - [FEA20-Allegato-_-Tabelle-Tipologiche-V17.xlsx](uploads/bff50415ec6d8c9925debdd14849c16a/FEA20-Allegato-_-Tabelle-Tipologiche-V17.xlsx)
 
 # Invio domanda XML a MCC
 Questo documento ha lo scopo di descrivere la funzionalità di Gesfin che permette di gestire il tracciato richiesto dalla procedura FEA 2 (Fogli Elettronici Agevolati) per l'invio massivo delle domande al fondo di garanzia MCC. 
@@ -7,7 +16,7 @@ Le specifiche del servizio FEA 2 sono attualmente disponibili al seguente link:
 
 http://www.fondidigaranzia.it/normativa-e-modulistica/guide-e-manuali/
 
-**La soluzione implementata in Gesfin è compatibile con la versione 16 del servizio FEA 2. Le specifche di questa versione (vedi allegati) sono state fornite da NSA. Attualmente dal link sopra indicato è possibile recuperare la documentazione relativa alla versione 15.3 del servizio.**
+**La soluzione implementata in Gesfin è compatibile con la versione 17 del servizio FEA 2. Attualmente dal link sopra indicato è possibile recuperare la documentazione dell'ultima versione rilasciata da MCC.**
 
 ## Descrizione funzionale
 
@@ -40,7 +49,9 @@ Le regole principali che caratterizzano la compilazione di una domanda sono le s
 * Durante la compilazione, l'operatore può salvare i dati inseriti in qualsiasi momento. Gesfin oltre a salvare i dati, verifica la completezza e la validità delle informazioni fornite.
 * Quando i dati forniti sono completi, l'operatore è in grado di generare la domanda. Solo le domande generate possono essere incluse all'interno di una distinta per essere inviate a MCC.
 * Una domanda generata può essere successivamente modificata, ma l'operatore dovrà ri-generare la domanda al termine delle modifiche.
-* Dopo essere stata inclusa all'interno di una distinta, una domanda non può più essere modificata e può essere visualizzata in modalità di sola lettura. In questo caso, Gesfin offre la possibilità di creare una nuova domanda per il medesimo fascicolo. Nella nuova domanda possono essere automaticamente importati i dati della domanda già inclusa in una distinta. 
+* Dopo essere stata inclusa all'interno di una distinta, una domanda non può più essere modificata e può essere visualizzata in modalità di sola lettura. In questo caso, Gesfin offre la possibilità di creare una nuova domanda per il medesimo fascicolo. La nuova domanda può essere generata 
+  - importando da zero i dati da Gesfin,
+  - copiando tutti i dati inseriti nella domanda precedente.
 
 Ad un fascicolo possono essere associate più domande, ma solo l'ultima di queste può essere in fase di compilazione (cioè non ancora inclusa in una distinta). Quando sono presenti più domande per il medesimo fascicolo, il menu `Visualizza domanda XML MCC` nelle pagine `Dettaglio Fascicolo`  e `Pratiche da presentare` provoca l'apertura dell'ultima domanda creata.
 
