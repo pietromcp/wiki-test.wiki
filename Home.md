@@ -37,7 +37,7 @@ Indice:
  - [Aggiornamento regole matrici banca ](Gesfin/Aggiornamento regole matrici banca)
  - [Aggiornamento bilanci liste contact ](Gesfin/Aggiornamento bilanci liste contact)
  - [Eliminazione data concessione/data presentazione ](Gesfin/eliminazione-data-concessione-data-presentazione)
- - [Importazione file di rating bancario](GEsfin/importazione-rating-bancario)
+ - [Importazione file di rating bancario](Gesfin/importazione-rating-bancario)
  
  - [Prevalutazione report](Gesfin/prevalutazione-report)
 
