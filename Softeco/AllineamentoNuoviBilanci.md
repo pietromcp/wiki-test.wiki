@@ -13,8 +13,17 @@ Per i bilanci, abilitare il change tracking era oneroso (in quanto sarebbe stato
 
 **Esecuzione dell'allineamento nuovi bilanci**
 
- - eseguire sul database di produzione SQL la seguente query `truncate table [Staging].[AclZeroBalances]`
- - eseguire sul database di produzione SQL la seguente query `INSERT INTO Staging.AclZeroBalances (BalanceHeaderId) SELECT Id FROM Staging.Balances` (stiamo andando ad inserire in questa tabella ad unico uso e consumo dell'ACL Zero gli id dei bilanci per i quali vogliamo creare un messaggio di BalanceModified. In particolare nella tabella Staging.Balances (sorgente) il flusso di Aida va ad inserire i nuovi bilanci creati)
+ - eseguire sul database di produzione SQL le seguenti query 
+```
+TRUNCATE TABLE [Staging].[AclZeroBalances]
+
+INSERT INTO Staging.AclZeroBalances (BalanceHeaderId) SELECT Id FROM Staging.Balances
+
+-- (stiamo andando ad inserire in questa tabella ad unico uso e consumo dell'ACL Zero 
+-- gli id dei bilanci per i quali vogliamo creare un messaggio di BalanceModified. 
+-- In particolare nella tabella Staging.Balances (sorgente) il flusso di Aida va ad 
+-- inserire i nuovi bilanci creati)
+```
  - Collegarsi in Desktop remoto al server 192.168.1.104 (server ove è ubicato il rabbit "nuova versione" di produzione, ove è presente il virtual host Softeco (nostro))
  - sul desktop si trova una folder denominata `ACL BILANCI VERSIONE DINAMICA`
  - nell'app.config in tale cartella **incrementare** la key **balancesVersion**; lasciare **invariati** gli altri parametri di configurazione
@@ -49,3 +58,4 @@ Per i bilanci, abilitare il change tracking era oneroso (in quanto sarebbe stato
 - 13/09/2018: versione 27 (post flusso aida settembre - prima tranche)
 - 05/11/2018: versione 28 (post flusso aida ottobre - seconda tranche)
 - 07/12/2018: versione 29 (post flusso aida novembre)
+- 23/01/2018: versione 30 (post flusso aida gennaio)
