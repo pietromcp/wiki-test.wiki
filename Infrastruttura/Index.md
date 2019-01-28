@@ -99,8 +99,7 @@ Lo scheduler è così configurato:
 Ogni modifica alla schedulazione degli allineamenti del db report deve essere assolutamente concordata con Marco, per evitare problemi nell'invio report automatici alle banche.
 
 ## MONGO
-Per configurazioni delle repliche di Mongo:
-https://codiceplastico.codebasehq.com/projects/nsa/notebook/Infrastruttura/MongoDb
+[Configurazioni delle repliche di Mongo](Infrastruttura/MongoDb)
 _______________________________________________________________________________________________________________________________________
 
 **TEST**
