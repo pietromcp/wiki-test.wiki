@@ -7,7 +7,6 @@ Indice:
 
 ## Varie
 
- - [Gestione issue](Gestione issue)
  - [Lista server](Infrastruttura/Index)
  - [Configurazione istanze mongoDb](Infrastruttura/MongoDb)
  - [Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test](RipristinoBackupProduzione)
