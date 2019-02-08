@@ -38,7 +38,8 @@ Indice:
  - [Aggiornamento bilanci liste contact ](Gesfin/Aggiornamento bilanci liste contact)
  - [Eliminazione data concessione/data presentazione ](Gesfin/eliminazione-data-concessione-data-presentazione)
  - [Importazione file di rating bancario](Gesfin/importazione-rating-bancario)
- 
+ - [Refresh] (Gesfin/AggiornamentoClienti) 
+
  - [Prevalutazione report](Gesfin/prevalutazione-report)
 
 
