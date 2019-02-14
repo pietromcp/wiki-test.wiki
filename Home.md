@@ -10,6 +10,7 @@ Indice:
  - [Lista server](Infrastruttura/Index)
  - [Configurazione istanze mongoDb](Infrastruttura/MongoDb)
  - [Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test](RipristinoBackupProduzione)
+ - [Errori Elmah DB](uploads/d9c1521d7f7716a28243286a793f453f/count_errori_elmah.sql)
 
 ## Gesfin2
 
