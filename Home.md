@@ -42,6 +42,7 @@ Indice:
  - [Refresh](Gesfin/AggiornamentoClienti) 
 
  - [Prevalutazione report](Gesfin/prevalutazione-report)
+ - [Cancellare un'azienda](Gesfin/Cancellazione Azienda)
 
 
 ## Gesdoc
