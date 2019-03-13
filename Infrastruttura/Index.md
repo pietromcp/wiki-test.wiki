@@ -1,3 +1,7 @@
+Elenco degli applicativi fornito ad NSA aggiornato al 21 gennaio 2019 (vedi backlog-nsa#4187)   
+[ApplicativiCodicePlastico_v1__2019-01-21_.pdf](uploads/f968419de501fa0b22eab92334991aeb/ApplicativiCodicePlastico_v1__2019-01-21_.pdf)  
+
+
 **PRODUZIONE**
 _____________________________________________________________________________________________________________________________________
 
