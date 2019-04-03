@@ -63,7 +63,7 @@ Indice:
 
 ## Portale BPM
 
- - [Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ](Gesfin1/EliminazioneSviluppatore) - NB: procedura da aggiornare, non usare
+ - [Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ](Gesfin1/EliminazioneSviluppatore)
 
 ## Softeco
 
