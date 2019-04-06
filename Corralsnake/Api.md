@@ -77,37 +77,28 @@ Le proprietà contenute nel Json rappresentano:
       *  *otherDetails*: racchiude le note descrittive/errori in caso di impossibilità di calcolo esito modulo finanziario
          *  *cause*: motivazione di errore
          *  *message*: ulteriore nota
-   "crif":{  
-      "score":0,
-      "class":"UN",
-      "details":{  
-         "cause":"ValueMissing",
-         "message":"Dato di Input=CB12 non trovato o nullo."
-      }
-   },
-   "cerved":{  
-      "score":0,
-      "class":"UN",
-      "details":{  
-         "cause":"ValueMissing",
-         "message":"Dato di Input=CB32 non trovato o nullo."
-      }
-   },
-   "risk":{  
-      "score":0,
-      "class":"UN",
-      "details":{  
-         "cause":"ValueMissing",
-         "message":"Dato di Input=CR01 non trovato o nullo."
-      }
-   },
-   "trend":{  
-      "score":0,
-      "class":"UN",
-      "details":{  
-         "cause":"RatingsNull",
-         "message":"I rating dei sottomoduli sono tutti unrated."
-      }
-   },
-   "version":9
-}
+*  *crif*: contiene le proprietà relative all'esito del modulo andamentale in riferimento ai dati ricevuti da Crif  
+      *  *score*
+      *  *class*
+      *  *details*  
+         *  *cause*
+         *  *message*
+*  *cerved*: contiene le proprietà relative all'esito del modulo andamentale in riferimento ai dati ricevuti da Cerved
+      *  *score*
+      *  *class*
+      *  *details*:  
+         *  *cause*:
+         *  *message*
+*  *risk*: contiene le proprietà relative all'esito del modulo andamentale in riferimento ai dati raccolti dalla Centrale rischi
+      *  *score*
+      *  *class*
+      *  *details*:  
+         *  *cause*
+         *  *message*
+*  *trend*: contiene le proprietà relative all'esito complessivo del modulo andamentale
+      *  *score*
+      *  *class*,
+      *  *details*:  
+         *  *cause*
+         *  *message*
+*  *version*: indica la versione del risultato (ad ogni nuovo ricalcolo la versione aumenta di 1)
