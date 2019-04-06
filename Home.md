@@ -77,3 +77,6 @@ Indice:
 ## GesFin.Email
 - [Tutorial utilizzo modulo e-mail ](GesFin.Email tutorial)
 - TODO: tutorial deploy e restarting del servizio?	
+
+## Corralsnake
+- [Api Get per risultato nuova ammissibilità](Corralsnake/Api)
