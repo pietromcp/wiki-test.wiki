@@ -15,7 +15,7 @@ Il json ritornato da tale Api segue questa struttura:
    "lastUpdateDate":"2019-04-05T23:24:39.1442499+00:00",
    "score":"2",
    "segment":"2",
-   "percentageGuarantee":0.33,
+   "probabilityOfDefault":0.33,
    "accepted":true,
    "financialResult":{  
       "score":-4.4557362432073369,
@@ -67,7 +67,7 @@ Le proprietà contenute nel Json rappresentano:
 *  *lastUpdateDate*: data di ultimo ricalcolo dell'ammissibilità,
 *  *score*: classe finale (può assumere valori da 1 a 11 + UN),
 *  *segment*: fascia finale (può assumere valori da 1 a 5 + UN),
-*  *percentageGuarantee*: percentuale di inadempimento finale,
+*  *probabilityOfDefault*: percentuale di inadempimento finale,
 *  *accepted*: booleano indicante se ammissibile/non ammissibile,
 *  *financialResult*: contiene le proprietà relative all'esito del modulo finanziario (legato ai dati di bilancio) dell'ammissibilità
       *  *score*: valore numerico indicante lo score calcolato tramite i dati di bilancio,
@@ -102,3 +102,5 @@ Le proprietà contenute nel Json rappresentano:
          *  *cause*
          *  *message*
 *  *version*: indica la versione del risultato (ad ogni nuovo ricalcolo la versione aumenta di 1)
+
+L'api ritorna 404 se per l'azienda non è disponibile l'esito del calcolo ammissibilità.
