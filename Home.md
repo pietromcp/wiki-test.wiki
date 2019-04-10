@@ -80,3 +80,6 @@ Indice:
 
 ## Corralsnake
 - [Api Get per risultato nuova ammissibilità](Corralsnake/Api)
+
+## Analisi funzionale
+- [Analisi](Analisi/Index)
