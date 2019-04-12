@@ -60,3 +60,4 @@ INSERT INTO Staging.AclZeroBalances (BalanceHeaderId) SELECT Id FROM Staging.Bal
 - 07/12/2018: versione 29 (post flusso aida novembre)
 - 23/01/2018: versione 30 (post flusso aida gennaio)
 - 08/03/2018: versione 31 (post flusso aida febbraio)
+- 05/04/2018: versione 32 (post flusso aida marzo)
