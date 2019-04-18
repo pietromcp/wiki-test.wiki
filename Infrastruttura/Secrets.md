@@ -7,3 +7,6 @@
  - Utente locale *SQL Engine* (YCalzR51sll4YnxvRvXP)
  - Utente locale *SQL Agent* (rBLWP9g7xx1KyPOyRMFz)
  - Utente database *sa* (9Waiz5PqKsZVxPQ1z10YeEsmPqnar6YvI7ILCyKT)
+
+**PRODSQLBI**
+- Utente database *CODICEPLASTICO* (Udicg.6779)
