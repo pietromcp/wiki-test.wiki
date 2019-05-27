@@ -61,9 +61,10 @@ Indice:
  - [Generazione token per Google Calendar dei consulenti ](Gesfin/TokenGoogleCalendar)
  - [Alleggerimento db consulente](AlleggerimentoDbConsulente) (_procedura non più richiesta_) 
 
-## Portale BPM
+## Portali Banca
 
  - [Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ](Gesfin1/EliminazioneSviluppatore)
+ - [Configurazione nuovo sviluppatore ](PortaleBanca/ConfigurazioneSviluppatore)
 
 ## Softeco
 
