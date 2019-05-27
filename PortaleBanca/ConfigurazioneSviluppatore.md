@@ -9,4 +9,16 @@ La colonna BankId deve essere popolata con l'id della banca di appartenenza dell
 La colonna Enabled identifica se lo sviluppatore è attivo o meno.    
 Uno sviluppatore può essere legato a più banche e per ciascuno potrebbe essere attivo o meno.
 
+Questa configurazione abilita la visualizzazione del nuovo sviluppatore nel menù a tendina di Gesfin degli sviluppatori nella pagina di Dettaglio Fascicolo - sezione Generale
+
+# Portale Banca
+A livello di portale banca è necessario configurare l'utenza di accesso per il nuovo sviluppatore.  
+L'utenza di uno sviluppatore è memorizzata nella collection *Utente* del db mongo del portale (db bpm per Portale BancoBpm e db bvs per portale Banca BVS).  
+L'utenza di ciascuno sviluppatore è caratterizzata dalla mail utilizzata come username e dal nome configurato come password (standard adottato per entrambi i portali banca).  
+La password viene salvata sul db dopo essere stata "hashata".  
+Per poter definire il documento di ciascuno sviluppatore è possibile utilizzare il semplice progettino allegato qui sotto [generazionePasswordBpm.zip](uploads/17f4109127ceb0b0851ff808a4666045/generazionePasswordBpm.zip).    
+Per poter eseguire il programmino è necessario configurare la proprietà `sviluppatori` con i riferimenti dei nuovi utenti da creare e definire la banca di riferimento dello sviluppatore; il programmino si occupa di hashare la psw e generare un token di riferimento per lo sviluppatore.   
+Il json ottenuto deve essere inserito come nuovo documento nella collection degli utenti.  
+Dopo aver configurato gli sviluppatori, effettuare a campione delle prove di login sul portale di produzione, in modo da verificare che sia tutto ok.
+
 
