@@ -34,11 +34,14 @@ begin transaction
 select * from List.ReportBanche where CompanyFileId = 'XXX'
 select * from dbo.PraticheDaPresentare where CompanyFileId = 'XXX'
 select * from List.ReportBancheComputed where Id = 0000
+select * from List.ReportBancheFasi where ReportId = 0000
 
 delete from List.ReportBancheComputed where Id = 0000
+delete from List.ReportBancheFasi where ReportId = 0000
 delete from List.ReportBanche where CompanyFileId = 'XXX'
 delete from dbo.PraticheDaPresentare where CompanyFileId = 'XXX'
 
+select * from List.ReportBancheComputed where Id = 0000
 select * from List.ReportBancheComputed where Id = 0000
 select * from List.ReportBanche where CompanyFileId = 'XXX'
 select * from dbo.PraticheDaPresentare where CompanyFileId = 'XXX'
