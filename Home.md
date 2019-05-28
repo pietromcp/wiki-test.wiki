@@ -84,3 +84,6 @@ Indice:
 
 ## Analisi funzionale
 - [Analisi](Analisi/Index)
+
+## Kubernetes
+- [K8s](K8s/Index)
