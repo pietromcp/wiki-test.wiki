@@ -1,3 +1,11 @@
+# N.B.
+Attività non più da svolgere (l'ACL.Zero andrebbe in errore)
+I bilanci si allineano in automatico grazie al fatto che vengono inseriti nella Staging.ComputeRatings alla fine della SP di importaizione AIDA.
+
+Il job SQL che gira in produzione "RobinHood - SetUp ReadModel inserisce, per ognuno dei bilanci presenti in Staging.ComputeRatings, un messaggio di tipo "BalanceCreatedMessage" nella tabella "WorkflowMessages"-> pertanto il bilancio verrà processato e notificato a softeco
+
+# VECCHIA WIKI
+
 **Breve contesto**
 
 Le risorse che attualmente dobbiamo notificare a Softeco sono le aziende e i bilanci.
