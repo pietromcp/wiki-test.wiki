@@ -1,4 +1,5 @@
-Procedura per sbloccare un documento di Gesdoc:  
+Procedura per sbloccare un documento di Gesdoc per cui nel flusso di invio a Kofax non si sono allineati correttamente tutti gli stati:
+  
 *  Collegarsi al MongoDB di Gesdoc, database `gesfin` (192.168.1.191:27200 oppure 192.168.1.132:27200)
 *  Selezionare il documento da sbloccare nella collection `documents` (utilizzando l'identificativo del documento che NSA deve fornire nella richiesta)
 *  Modificare il valore del campo `Stato` del documento da `InviaKofax` a `InviatoKofax`
