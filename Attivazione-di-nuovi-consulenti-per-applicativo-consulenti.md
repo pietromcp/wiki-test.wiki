@@ -16,4 +16,4 @@
 
 **Passo 3 - Configurare il nuovo consulente su Gesdoc (per generazione offerta fuori sede)**
  - collegarsi al database `gesfin` di produzione (che è il database del progetto Gesdoc - Raccolta documenti)
- - aggiungere nuovo record alla collection `consulenti`, impostando: `_id` (uguale a quello impostato sul db sql), `Nominativo` (concatenare cognome e nome), `Email` (impostare la mail di nsa, non la mail del calendario google), `Societa` (impostare NSA o NSAMF in base alle indicazioni che hanno dato quando hanno chiesto di attivare il consulente).
+ - aggiungere nuovo record alla collection `consulenti`, impostando: `_id` (uguale a quello impostato sul db sql), `Nominativo` (concatenare cognome e nome), `Email` (impostare la mail di nsa, non la mail del calendario google), `Societa` (impostare NSA ~~o NSAMF in base alle indicazioni che hanno dato quando hanno chiesto di attivare il consulente~~).
