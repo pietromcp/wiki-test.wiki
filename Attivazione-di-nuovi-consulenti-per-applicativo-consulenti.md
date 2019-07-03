@@ -1,7 +1,7 @@
 **Condizioni necessarie per poter attivare un nuovo consulente (= quali dati ci devono comunicare)**
  - id consulente (o account, dal quale reperire id)
  - l'account gmail del consulente deve essere già stato configurato (da NSA)
- - sapere se è un consulente NSA o NSAMF
+ - ~~sapere se è un consulente NSA o NSAMF~~ (non serve più, ora sono tutti NSA)
 
 **Passo 1 - generare un'istanza di "parametri sync framework", configurati a partire dal "template sync framework" `consultant_data`, affinché tale consulente possa sincronizzare dal suo applicativo**
  - Repository `LittleJohn`
