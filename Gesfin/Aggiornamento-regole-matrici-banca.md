@@ -1,6 +1,18 @@
-# Aggiornamento regole matrici banca
+# Regole matrici banca
 ## Introduzione
 Quando NSA chiede di aggiornare le regole di calcolo dei costi esposti sul fascicolo invia un documento excel contenente 8 fogli, ciascuno relativo a un tipo di costo diverso. Ogni foglio mette in relazione uno dei tipi di costo con le varie banche (da qui il termine "matrice"), dal momento che NSA può avere accordi diversi con le varie banche. Poiché un fascicolo è associato una banca, i costi esposti saranno calcolati mediante le regole relative a tale banca. Vi sono alcune banche che non hanno regole "specifiche" ma rientrano nelle regole del tipo "per tutte le altre banche".
+
+**N.B.** Le regole hanno una data di "attivazione" e una data di "disattivazione". Le regole utilizzate per calcolare i costi di un fascicolo sono quelle che risultano "attive" nella **data arrivo busta** del fascicolo. La data di arrivo busta si trova eseguendo la query
+```sql
+SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d25-3004455dec6d'
+```
+
+## FILE EXCEL IN VIGORE - TENERE AGGIORNATA QUESTA SEZIONE
+ * File per regole introdotte ad aprile con data di attivazione 2019-03-15 (introduzione di molti zuccheri sintattici nuovi e cambiamento di _tutte_ le regole precedenti in seguito a introduzione nuova ammissibilità e nuove tipologie operazione/modalità presentazione) [Matrice_costi_-_2019.04.30_aggiornato_codice_plastico.xlsx](uploads/3d37c6227d3c4bc25b8afa681b446b5c/Matrice_costi_-_2019.04.30_aggiornato_codice_plastico.xlsx)
+
+ * File per regole introdotte a giugno 2019 con data di attivazione 2019-05-28 [20190529_MatriceCosti.xlsx](uploads/0d2209fac2ff79ef45ebe2551f59b953/20190529_MatriceCosti.xlsx)
+
+ * Ultimo file excel - regole introdotte a luglio 2019 con data di attivazione 2019-07-01 (vedi issue #4377 per le modifiche introdotte rispetto alla versione precedente) [20190701_MatriceCosti.xlsx](uploads/b8d9bcd8138df4957cf8861dae9baa3a/20190701_MatriceCosti.xlsx)
 
 ## Tipi di costo
 Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIONE" si trovano i costi. Nella tabella di seguito sono in relazione:
@@ -36,21 +48,8 @@ Le regole vanno sempre scritte in modo **esplicito**\* (anche introducendo un'ev
 
 \* Questo punto sarà chiarito dall'esempio.
 
-L'**id** delle regole va sempre inserito "manualmente" recuperando l'ultimo id inserito nelle tabelle di _produzione_.
-**Attenzione** Per le tabelle:
+Per i costi banca, l'**id** delle regole va sempre inserito "manualmente" recuperando l'ultimo id inserito nelle tabelle di _produzione_.
 
- -  `MediationAtBankCostCalculationRules`, 
- - `MediationAtBankUserSystemCostCalculationRules`, 
- - `BankCommissionCostCalculationRules`, 
- - `BankCommissionCostUserSystemCalculationRules` 
-
-bisogna abilitare (e poi disabilitare) l'inserimento manuale dell'indice.
-
-```csharp
-Database.ExecuteNonQuery("SET IDENTITY_INSERT MediationAtBankCostCalculationRules ON");
-//...
-Database.ExecuteNonQuery("SET IDENTITY_INSERT MediationAtBankCostCalculationRules OFF");
-```  
 ### ESEMPIO
 
 #### Estratto del foglio excel COSTI ISTRUTTORIA BANCA
@@ -61,7 +60,7 @@ Database.ExecuteNonQuery("SET IDENTITY_INSERT MediationAtBankCostCalculationRule
 | BANCA DEL PIEMONTE | 662 med.cred., 662 + nuova sabatini | Microcredito                                                                                       |                         |                 | Valore non determinabile                    |        | selezione Modalità presentazione errata                        |
 | BANCA DEL PIEMONTE | 662 med.cred., 662 + nuova sabatini | Non gestita Da NSA                                                                                 |                         | ---             | selezione Modalità presentazione errata     |        | Non è previsto un compenso per questa combinazione di prodotto |
 
-#### Istruzione C# per inserire le regole di cui sopra
+#### Istruzione C# per inserire le regole di cui sopra in stile "vecchie migration"
 ```csharp
 Database.ExecuteNonQuery(@"INSERT INTO BankPreliminaryCostCalculationRules (Id, BankDescription, BankId, TypeOperation, TypeValue, Value, ActivationDate, DeactivationDate, DescriptionValue)
              VALUES (133,'BANCA DEL PIEMONTE','206', 'LawIdIn(1418, 1461, 1488) && ModPresentazioneMccIdIn(1, 2, 3, 4, 5, 9) && CompanySizeIn(1, 2, 3)', 'Fixed','75', '2018-07-12', '2999-01-01', ''),
@@ -90,11 +89,15 @@ Gli "zuccheri sintattici" che si possono utilizzare nelle regole si trovano nell
 Per evitare problemi confrontare sempre le regole che si inseriscono in una tabella con quelle già presenti nella tabella. 
 Esempio per i costi _cliente_ viene utilizzato il parametro `ModPresentazioneMccId`, mentre lo stesso dato viene indicato con il parametro `Mcc` nelle regole dei costi _banca_.
 
+### Stile nuove migration
+Recentemente è stato introdotto nel migrator l'utilizzo di file CSV. I file utilizzati finora per salvare le regole si trovano nelle cartelle del tipo `CsvResources\RulesYYYYMMDD` dove la data non è la data di "sviluppo" ma la data di attivazione delle regole contenute nel file csv. 
+
+**N.B.** I file **CSV** possono essere usati sia per inserire "ex novo" un'intera tabella delle regole, sia per inserirne solo alcune e hanno come "intestazione" il nome delle colonne da inserire.
+
 ## Testare le regole
 Testare le regole dopo averle inserite nel proprio db locale con il progetto `CodicePlastico.RobinHood.ApiService.RuleRunner`
 
-## Differenze tra processing costi banca e costi cliente
-Nell'ApiService ci sono due diversi controller per i costi: il `BankCommissionAndMediationController` e il `CustomerCostsController`. Il primo calcola i costi ricevendo tutti i dati nel payload della richiesta, il secondo riceve solamente l'id del fascicolo per il quale calcolare i costi e recupera i dati necessari dal database.
-(Il motivo dello status quo è che sul secondo è stato effettuato un refactoring, sul primo no)
+## Processing costi banca e costi cliente
+Nell'ApiService ci sono due diversi controller per i costi: il `BankCommissionAndMediationController` e il `CustomerCostsController`. In seguito a un refactoring introdotto nel giugno 2019, entrambi ricevono solamente l'id del fascicolo per il quale calcolare i costi e recuperano i dati necessari dal database.
 
---> Nel caso si voglia aggiungere un nuovo parametro nel calcolo dei costi banca, esso va recuperato dal db e non aggiunto al payload, per non dover modificare tutti gli utilizzatori delle API
+
