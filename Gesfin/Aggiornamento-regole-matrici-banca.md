@@ -95,7 +95,7 @@ Recentemente è stato introdotto nel migrator l'utilizzo di file CSV. I file uti
 **N.B.** I file **CSV** possono essere usati sia per inserire "ex novo" un'intera tabella delle regole, sia per inserirne solo alcune e hanno come "intestazione" il nome delle colonne da inserire.
 
 ## Testare le regole
-Testare le regole dopo averle inserite nel proprio db locale con il progetto `CodicePlastico.RobinHood.ApiService.RuleRunner`
+Testare la correttezza _sintattica_ delle regole dopo averle inserite nel proprio db locale con il progetto `CodicePlastico.RobinHood.ApiService.RuleRunner`
 
 ## Processing costi banca e costi cliente
 Nell'ApiService ci sono due diversi controller per i costi: il `BankCommissionAndMediationController` e il `CustomerCostsController`. In seguito a un refactoring introdotto nel giugno 2019, entrambi ricevono solamente l'id del fascicolo per il quale calcolare i costi e recuperano i dati necessari dal database.
