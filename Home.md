@@ -54,6 +54,8 @@ Indice:
  - [Riportare fascicolo in trattativa/richiesta analisi ](Gesdoc/RiportareFascicoloInAltroStato)
  - [Assegnare una posizione in archivio / impostare posizione in archivio non necessaria ](Gesdoc/assegnareRimuoverePosizioneArchivio)
  - [Sbloccare documenti](Gesdoc/Sbloccare documenti)
+ - [Importazione delle email](Gesdoc/Importazione delle email)
+ 
 
 ## Littlejohn - Applicativo consulenti
 
