@@ -8,6 +8,8 @@ ________________________________________________________________________________
 ## **192.168.1.158 - SRVGF3**
 
 - Gesfin 3 (in IIS Bos.IO.Hos.IIS e Bos.IO.Web) - deploy manuale
+
+- Gesfin 3 services (servizi di win, non eseguire manualmente): Caronte, Denormalizers, LongProcessRunner, ProcessRunner, Scheduler (non usato)
  
 - Marketing (in IIS GesFin.Marketing) - deploy automatico (Project Mktg in Octopus)
 
