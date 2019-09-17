@@ -90,3 +90,5 @@ Indice:
 ## [Kubernetes](K8s/Index)
 
 ## [Sistema di monitoraggio](Monitoring/Index)
+## Verbali di collaudo
+[Convenzioni](Verbali-di-collaudo)
