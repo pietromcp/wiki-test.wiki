@@ -6,6 +6,7 @@ La colonna Email è popolata con la mail dello sviluppatore: attualmente non vie
 
 *  inserire la configurazione del legame sviluppatore - banca nella tabella `BanksSupervisorsRelationships` -> la colonna SupervisorId deve essere popolata con l'id della tabella BanksSupervisors relativo al nuovo sviluppatore.    
 La colonna BankId deve essere popolata con l'id della banca di appartenenza dello sviluppatore (si deduce da richiesta NSA o da email).    
+La colonna AreaId deve essere popolata con l'id dell'area di appartenenza dello sviluppatore (si deduce da richiesta NSA o da email).    
 La colonna Enabled identifica se lo sviluppatore è attivo o meno.    
 Uno sviluppatore può essere legato a più banche e per ciascuno potrebbe essere attivo o meno.
 
@@ -18,6 +19,15 @@ L'utenza di ciascuno sviluppatore è caratterizzata dalla mail utilizzata come u
 La password viene salvata sul db dopo essere stata "hashata".  
 Per poter definire il documento di ciascuno sviluppatore è possibile utilizzare il semplice progettino allegato qui sotto [generazionePasswordBpm.zip](uploads/17f4109127ceb0b0851ff808a4666045/generazionePasswordBpm.zip).    
 Per poter eseguire il programmino è necessario configurare la proprietà `sviluppatori` con i riferimenti dei nuovi utenti da creare e definire la banca di riferimento dello sviluppatore; il programmino si occupa di hashare la psw e generare un token di riferimento per lo sviluppatore.   
+Al json ottenuto aggiungere l'oggetto Area così definito:
+```
+"Area" : {
+        "Codice" : "abancobpm01",
+        "Descrizione" : "Verona e Nord-Est (BPV)",
+        "Banca" : "BANCOBPM"
+    }
+```
+I campi Codice e Descrizione corrispondono a quelli dell'area assegnata allo sviluppatore.  
 Il json ottenuto deve essere inserito come nuovo documento nella collection degli utenti.  
 Dopo aver configurato gli sviluppatori, effettuare a campione delle prove di login sul portale di produzione, in modo da verificare che sia tutto ok.
 
