@@ -44,6 +44,7 @@ Indice:
  - [Prevalutazione report](Gesfin/prevalutazione-report)
  - [Cancellare un'azienda](Gesfin/Cancellazione Azienda)
  - [Riportare pratica da stato 7.erogazione a stato precedente](Gesfin/Riportare-pratica-da-stato-7.erogazione-a-stato-precedente)
+ - [Sezione Dati Contratto](Gesfin1/Dati Contratto)
 
 ## Gesdoc
 
