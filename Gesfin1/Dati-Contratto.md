@@ -4,3 +4,7 @@ I dati presentati nella sezione Dati Contratto della pagina di dettaglio fascico
     *  se al metadato Tasso Fisso è stato assegnato il valore *SI*, al campo Parametro di riferimento della sezione Dati Contratto viene assegnato il valore *Tasso fisso*.
 *  quando avviene la chiusura di un documento di tipo Allegato 4: 
     *  il valore del metadato Finalità operazione viene inserito nel campo Finalità della sezione Dati Contratto. 
+
+
+Alcuni campi presentati nella sezione CARATTERISTICHE OPERAZIONE -> OPERAZIONE PRESENTATA A BANCA /MCC della pagina di dettgalio fascicolo sono legati ai valori della sezione Dati contratto come di seguito descritto:
+....
