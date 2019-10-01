@@ -12,3 +12,11 @@ Quando i parametri della sezione Dati Contratto vengono modificati manualmente d
 *  Spread
 *  Preammortamento
 *  Parametro di riferimento
+
+I campi della sezione CARATTERISTICHE OPERAZIONE -> OPERAZIONE PRESENTATA A BANCA /MCC (colonna di sinistra) sopra indicati vengono anch'essi aggiornati da Gesdoc come di seguito indicato.
+*  Importo richiesto: quando viene validato il controllo incrociato del metadato Importo viene aggiornato con il valore selezionato dall'utente.
+*  Durata (mesi):  quando viene validato il controllo incrociato del metadato Durata viene aggiornato con il valore selezionato dall'utente.
+*  Finalità in domanda MCC: quando viene chiusa la raccolta dei metadati per un documento di tipo Allegato 4 viene aggiornato con il valore del metadato Finalità.
+*  Parametro di riferimento: quando viene chiusa la raccolta dei metadati per un documento di tipo Contratto NSA, viene aggiornato con il valore *Tasso fisso* se al metadato Tasso Fisso è stato assegnato il valore *SI*
+*  Spread: quando viene chiusa la raccolta dei metadati per un documento di tipo Contratto NSA, viene aggiornato con il valore del metadato Spread
+*  Preammortamento: quando viene chiusa la raccolta dei metadati per un documento di tipo Contratto NSA, viene aggiornato con il valore del metadato Preammortamento
