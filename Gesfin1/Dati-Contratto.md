@@ -5,7 +5,7 @@ I dati presentati nella sezione Dati Contratto della pagina di dettaglio fascico
 *  quando viene chiusa la raccolta dei metadati per un documento di tipo Allegato 4: 
     *  il valore del metadato Finalità operazione viene inserito nel campo Finalità della sezione Dati Contratto. 
 
-Quando i parametri della sezione Dati Contratto vengono salvati manualmente dalla pagina di dettaglio del fascicolo, vengono aggiornati automaticamente con i medesimi valori inseriti anche i seguenti campi della sezione CARATTERISTICHE OPERAZIONE -> OPERAZIONE PRESENTATA A BANCA /MCC (colonna di sinistra):
+Quando i parametri della sezione Dati Contratto vengono modificati manualmente dalla pagina di dettaglio del fascicolo, vengono aggiornati automaticamente con i medesimi valori inseriti anche i seguenti campi della sezione CARATTERISTICHE OPERAZIONE -> OPERAZIONE PRESENTATA A BANCA /MCC (colonna di sinistra):
 *  Importo richiesto
 *  Durata (mesi)
 *  Finalità in domanda MCC
