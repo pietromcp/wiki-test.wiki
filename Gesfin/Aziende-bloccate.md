@@ -33,5 +33,103 @@ N.B. A differenza delle altre tabelle, non è la _presenza_ dell'azienda nella t
 # Blocco aziende non contattabili
 Segue un esempio di codice SQL utilizzato per sbloccare/bloccare più aziende in base a un file fornito da NSA (issue #4453)
 ```sql
---TODO
+
+-- inserimento nuove motivazioni di blocco
+INSERT INTO MotivazioniBloccoAziendeContattabili
+	(Id, Description, DisplayOrder, Enabled)
+VALUES
+	(8, 'Indebitamento non sostenibile', 8, 1),
+	(9, 'Patrimonializzazione scarsa', 9, 1),
+	(10, 'Crediti elevati', 10, 1),
+	(11, 'Perdita eccessiva', 11, 1),
+	(12, 'Calo eccessivo del fatturato', 12, 1),
+	(13, 'Rimanenze eccessive', 13, 1)
+
+-- backup 
+SELECT * INTO Staging.AziendeNonContattabili_20191007
+FROM AziendeNonContattabili
+
+-- tabella di conversione
+CREATE TABLE Staging.AziendeDaBloccare_20191007
+(
+	BusinessName VARCHAR(MAX),
+	TaxCode VARCHAR(20),
+	DescrizioneMotivazioneBlocco VARCHAR(100)
+)
+GO
+
+BULK INSERT Staging.AziendeDaBloccare_20191007
+FROM 'D:\aziende_da_bloccare_20191007.csv'
+WITH
+(
+	FIELDTERMINATOR=';',
+	ROWTERMINATOR = '\n',
+	FIRSTROW= 2
+)
+
+ALTER TABLE Staging.AziendeDaBloccare_20191007 ADD 
+	CompanyId UNIQUEIDENTIFIER,
+	IdMotivazioneBlocco INT
+
+
+BEGIN TRANSACTION
+
+
+UPDATE A
+SET A.CompanyId = B.Id
+FROM
+	Staging.AziendeDaBloccare_20191007 A
+	INNER JOIN Companies B ON A.TaxCode = B.TaxCode
+
+UPDATE A
+SET A.IdMotivazioneBlocco  = B.Id
+FROM
+	Staging.AziendeDaBloccare_20191007 A
+	INNER JOIN MotivazioniBloccoAziendeContattabili B ON A.DescrizioneMotivazioneBlocco = B.[Description]
+
+-- check per eventuali errori
+SELECT * FROM Staging.AziendeDaBloccare_20191007 
+WHERE CompanyId IS NULL OR IdMotivazioneBlocco IS NULL
+
+--DELETE FROM Staging.AziendeDaBloccare_20191007 
+--WHERE CompanyId IS NULL OR IdMotivazioneBlocco IS NULL
+
+
+--check aziende da sbloccare
+SELECT * FROM 
+	AziendeNonContattabili A
+	INNER JOIN MotivazioniBloccoAziendeContattabili M ON A.IdMotivazioneBlocco = M.Id
+	INNER JOIN Companies C on A.CompanyId = C.Id
+	INNER JOIN CorporateDesignations CD ON CD.Id = C.CorporateDesignationId
+	INNER JOIN Macrofamiglie MF on MF.Id = CD.IdMacrofamiglia
+WHERE 
+	M.Id = 6 --Problemi su compagine societaria
+	 OR MF.Id = 5 --Altro
+	 OR MF.Id = 2 --Società di persone
+
+
+DELETE FROM AziendeNonContattabili WHERE CompanyId NOT IN
+(
+	SELECT CompanyId FROM AziendeNonContattabili A
+		INNER JOIN MotivazioniBloccoAziendeContattabili M ON A.IdMotivazioneBlocco = M.Id
+		INNER JOIN Companies C on A.CompanyId = C.Id
+		INNER JOIN CorporateDesignations CD ON CD.Id = C.CorporateDesignationId
+		INNER JOIN Macrofamiglie MF on MF.Id = CD.IdMacrofamiglia
+	WHERE 
+		M.Id = 6 --Problemi su compagine societaria
+		 OR MF.Id = 5 --Altro
+		 OR MF.Id = 2 --Società di persone
+)
+
+-- blocco aziende
+INSERT INTO AziendeNonContattabili
+	(CompanyId, IdMotivazioneBlocco, DataBlocco)
+SELECT 
+	CompanyId, IdMotivazioneBlocco, GETDATE()
+FROM 
+	Staging.AziendeDaBloccare_20191007
+WHERE 
+	CompanyId not in (SELECT CompanyId FROM AziendeNonContattabili)
+
+ROLLBACK TRANSACTION
 ```
