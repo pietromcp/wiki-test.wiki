@@ -57,6 +57,7 @@ Indice:
  - [Assegnare una posizione in archivio / impostare posizione in archivio non necessaria ](Gesdoc/assegnareRimuoverePosizioneArchivio)
  - [Sbloccare documenti](Gesdoc/Sbloccare documenti)
  - [Importazione delle email](Gesdoc/Importazione delle email)
+ - [Configurazione nuova tipologia documento](Gesdoc/ConfigurazioneNuovaTipologiaDocumento)
  
 
 ## Littlejohn - Applicativo consulenti
