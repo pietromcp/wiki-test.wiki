@@ -33,10 +33,11 @@ Per poter creare una nuova tipologia documento bisogna essere in possesso delle 
 }
 ``` 
 
-4. Migrator RobinHood: aggiungere una migration che effettui questo script (andando ad impostare il corretto Id e la corretta Description
+4. Migrator RobinHood: aggiungere una migration che effettui questo script (andando ad impostare il corretto Id e la corretta Description)
 
 ```
 INSERT INTO [Gesdoc].[DocumentsTypologies] (Id, Description) VALUES (112,'Dettaglio rateizzazioni tributarie')
 
 ```
 
+A livello di **documento di collaudo**, basta far verificare agli utenti che se accedono a Gesdoc -> Carica documenti -> identificano un fascicolo -> se nel "typeahead" in fondo alla pagina (chiamato `Documenti da caricare`) digitano la descrizione della nuova tipologia documento, essa compare nell'elenco
