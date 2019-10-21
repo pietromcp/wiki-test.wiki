@@ -4,9 +4,9 @@ In Gesfin è possibile "bloccare" le aziende in modo che non compaiano nelle lis
 La stored procedure `PrepareDataToReadModel` si occupa di escludere dalla tabella `AziendeContattabili` tutte le aziende che sono state "bloccate" per vari motivi.
 La versione attuale di `PrepareDataToReadModel` esegue le query qui riportate:
 ```sql
-
 -- Rimozione codici ateco non validi
-DELETE FROM #ComputedData WHERE Ateco2002 IN (SELECT Code FROM NotValidAteco2002) AND DossierCount = 0
+DELETE FROM #ComputedData WHERE Ateco2007 IN (SELECT Code FROM NotValidAteco2007) AND DossierCount = 0
+
 -- Rimozione aziende espressamente dichiarate "Non contattabili" (ticket 3150)
 DELETE FROM #ComputedData WHERE CompanyId IN (SELECT CompanyId FROM dbo.AziendeNonContattabili) AND DossierCount = 0
 
@@ -17,7 +17,14 @@ DELETE FROM #ComputedData WHERE CompanyId IN (SELECT CompanyId FROM dbo.AziendeN
 DELETE FROM #ComputedData WHERE CompanyId IN (SELECT CompanyId FROM dbo.CompaniesNegativita where Blocked = 1)
 
 ```
-Le aziende "non contattabili" si trovano quindi in tre tabelle diverse.
+Le informazioni relative ad aziende "non contattabili" si trovano quindi in quattro tabelle diverse.
+
+## Codici ateco non validi
+In seguito alla issue #4456, vengono bloccate le aziende il cui codice ateco _2007_ è tra quelli presenti nella tabella `NotValidAteco2007`. Prima di questa issue erano analogamente bloccate le aziende il cui codice ateco _2002_ si trovava nella tabella `NotValidAteco2002`.
+
+```
+//TODO gestione importazione file
+```
 
 ## Aziende non contattabili
 La tabella `AziendeNonContattabili` contiene le aziende bloccate tramite _inserimento manuale_ da parte di CodicePlastico su espressa richiesta di NSA. Solitamente NSA fornisce un elenco di aziende da bloccare. Vedi tutorial più avanti.
