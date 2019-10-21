@@ -5,6 +5,8 @@ La stored procedure `PrepareDataToReadModel` si occupa di escludere dalla tabell
 La versione attuale di `PrepareDataToReadModel` esegue le query qui riportate:
 ```sql
 
+-- Rimozione codici ateco non validi
+DELETE FROM #ComputedData WHERE Ateco2002 IN (SELECT Code FROM NotValidAteco2002) AND DossierCount = 0
 -- Rimozione aziende espressamente dichiarate "Non contattabili" (ticket 3150)
 DELETE FROM #ComputedData WHERE CompanyId IN (SELECT CompanyId FROM dbo.AziendeNonContattabili) AND DossierCount = 0
 
