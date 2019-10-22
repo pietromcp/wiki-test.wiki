@@ -5,7 +5,9 @@ La stored procedure `PrepareDataToReadModel` si occupa di escludere dalla tabell
 La versione attuale di `PrepareDataToReadModel` esegue le query qui riportate:
 ```sql
 -- Rimozione codici ateco non validi
-DELETE FROM #ComputedData WHERE Ateco2007 IN (SELECT Code FROM NotValidAteco2007) AND DossierCount = 0
+-- <WIP>
+DELETE FROM #ComputedData WHERE Ateco2002 IN (SELECT Code FROM NotValidAteco2002) AND DossierCount = 0
+-- </WIP>
 
 -- Rimozione aziende espressamente dichiarate "Non contattabili" (ticket 3150)
 DELETE FROM #ComputedData WHERE CompanyId IN (SELECT CompanyId FROM dbo.AziendeNonContattabili) AND DossierCount = 0
@@ -20,10 +22,12 @@ DELETE FROM #ComputedData WHERE CompanyId IN (SELECT CompanyId FROM dbo.Companie
 Le informazioni relative ad aziende "non contattabili" si trovano quindi in quattro tabelle diverse.
 
 ## Codici ateco non validi
+--- WIP--- 
 In seguito alla issue #4456, vengono bloccate le aziende il cui codice ateco _2007_ è tra quelli presenti nella tabella `NotValidAteco2007`. Prima di questa issue erano analogamente bloccate le aziende il cui codice ateco _2002_ si trovava nella tabella `NotValidAteco2002`.
 
 ```
-//TODO gestione importazione file
+//TODO gestione importazione file.
+//Da compilare in seguito a sviluppo issue 4456
 ```
 
 ## Aziende non contattabili
