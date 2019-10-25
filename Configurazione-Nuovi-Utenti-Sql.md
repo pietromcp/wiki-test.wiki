@@ -1,0 +1,82 @@
+La configurazione di nuovi utenti per il db SQL richiede azioni leggermente diverse tra l'ambiente di test e quello di produzione, dato che per il db di produzione è configurata la procedura di replica.
+
+# AMBIENTE DI TEST 
+  
+In ambiente di test è sufficiente modificare opportunamente questo script:
+
+```
+USE master
+GO
+CREATE LOGIN {nomeLogin} WITH PASSWORD=N'{passwordDiTest}', DEFAULT_DATABASE=RobinHood, 
+CHECK_EXPIRATION=OFF, CHECK_POLICY=OFF
+GO
+USE RobinHood
+GO
+CREATE USER {nomeLogin} FOR LOGIN {nomeLogin}
+GO
+USE RobinHood
+GO
+EXEC sp_addrolemember N'db_datareader', N'{nomeLogin}'
+EXEC sp_addrolemember N'db_datawriter', N'{nomeLogin}'
+GO
+```
+Sostituire:
+*  {nomeLogin} con il nome prescelto per l'utente;
+*  {passwordDiTest} con la password prescelta per l'accesso al db di test. Lo standard utilizzato prevede una password costituita da 20 caratteri alfanumerici maiuscoli o minuscoli (utilizzare un qualunque generatore di password online)
+ 
+Inserire tante invocazioni alla store procedure `sp_addrolemember` quanti sono i ruoli da attribuire all'utente.
+
+# AMBIENTE DI PRODUZIONE   
+ 
+In ambiente di produzione bisogna creare il nuovo utente sul db primario (tendenzialmente il db sulla vm PRODSQL01 - 192.168.1.145).   
+
+**DATABASE PRIMARIO**    
+Utilizzare lo stesso script utilizzato per l'ambiente di test, ricordandosi di utilizzare lo stesso nome utente e di generare una nuova password. 
+
+```
+USE master
+GO
+CREATE LOGIN {nomeLogin} WITH PASSWORD=N'{passwordDiProduzione}', DEFAULT_DATABASE=RobinHood, 
+CHECK_EXPIRATION=OFF, CHECK_POLICY=OFF
+GO
+USE RobinHood
+GO
+CREATE USER {nomeLogin} FOR LOGIN {nomeLogin}
+GO
+USE RobinHood
+GO
+EXEC sp_addrolemember N'db_datareader', N'{nomeLogin}'
+EXEC sp_addrolemember N'db_datawriter', N'{nomeLogin}'
+GO
+```
+
+**DATABASE REPLICA**    
+Per allineare l'utente anche sul db secondario *NON* si deve assolutamente eseguire lo stesso script sul nuovo db.
+
+Per fare in modo che l'utente creato sul db secondario corrisponda esattamente a quello creato sul db primario seguire i seguenti passi (passi standard*):
+
+*  Aprire una console powershell
+*  Eseguire questo script
+```
+$cred = Get-Credential
+Copy-DbaLogin -Source 192.168.1.145 -SourceSqlCredential $cred -Destination 192.168.1.138 -DestinationSqlCredential $cred -ExcludeSystemLogins
+
+```
+
+Se è **la prima volta** che si procede alla copia degli utenti è necessario:
+*  Aprire una console powershell con autorizzazioni di amministratore
+*  Eseguire questo script
+```
+# Install-Module dbatools
+```
+Si aprirà un pop up con richiesta di login, inserire le credenziali dell'utente `sa` del db di prod e proseguire.
+Potrebbero essere richieste un paio di conferme: dare sempre indicazioni per proseguire.
+*  Chiudere powershell
+*  Aprire una console powershell 
+*  Eseguire questo script per impostare SPGallery come trusted
+```
+Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
+```
+*  Passare quindi ai passi standard definiti sopra*
+
+Questa procedura si occupa di copiare le caratteristiche di tutti gli utenti che non sono già presenti sul nuovo db.
