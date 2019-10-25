@@ -1,4 +1,4 @@
-La configurazione di nuovi utenti per il db SQL richiede azioni leggermente diverse tra l'ambiente di test e quello di produzione, dato che per il db di produzione è configurata la procedura di replica.
+La configurazione di nuovi utenti di login per il db SQL richiede azioni leggermente diverse tra l'ambiente di test e quello di produzione, dato che per il db di produzione è configurata la procedura di replica.
 
 Creare una issue nel repo di backlog-nsa con questo standard:   
 *{NomeProgettoPerCuiSiRichiedeLaCreazioneUtente}: configurare utente specifico per accesso a SQL server*
