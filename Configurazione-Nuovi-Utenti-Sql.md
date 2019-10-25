@@ -1,5 +1,10 @@
 La configurazione di nuovi utenti per il db SQL richiede azioni leggermente diverse tra l'ambiente di test e quello di produzione, dato che per il db di produzione è configurata la procedura di replica.
 
+Creare una issue nel repo di backlog-nsa con questo standard:   
+*{NomeProgettoPerCuiSiRichiedeLaCreazioneUtente}: configurare utente specifico per accesso a SQL server*
+
+Nella issue allegare gli script effettivamente utilizzati (attenzione alle password e ai permessi) per la creazione dell'utente negli ambienti di test e produzione (es. https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/issues/4484): questo ci permette di poter recuperare facilmente l'utente e la password configurati.
+
 # AMBIENTE DI TEST 
   
 In ambiente di test è sufficiente modificare opportunamente questo script:
