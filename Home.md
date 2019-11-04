@@ -17,6 +17,10 @@ Indice:
 
 - [Importazione MarketSegments ](Gesfin2/ImportazioneMarketSegments)
 
+## Ufficio analisi
+
+- [Configurazione operatore](UfficioAnalisi/ConfigurazioneOperatore)
+
 ## Gesfin3
 
 - [Flusso territorio, assegnazioni e lista assegnazioni ](Gesfin3/flussoTerritorioAssegnazioniListaAssegnazioni)
