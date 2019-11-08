@@ -104,4 +104,6 @@ Testare la correttezza _sintattica_ delle regole dopo averle inserite nel propri
 ## Processing costi banca e costi cliente
 Nell'ApiService ci sono due diversi controller per i costi: il `BankCommissionAndMediationController` e il `CustomerCostsController`. In seguito a un refactoring introdotto nel giugno 2019, entrambi ricevono solamente l'id del fascicolo per il quale calcolare i costi e recuperano i dati necessari dal database.
 
+Collection Postman con richieste ad API per ricalcolare costi banca e costi cliente: [Robinhood_ApiService.postman_collection.json](uploads/dcba545f3338098a254d53ed6bd23e7b/Robinhood_ApiService.postman_collection.json)
+
 
