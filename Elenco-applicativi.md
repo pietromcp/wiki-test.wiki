@@ -28,8 +28,8 @@
 | GesFin.Documentation.DocumentProcessing.Host | http://192.168.1.162:8005 | http://192.168.1.158:8005
 | GesFin.Documentation.Scanner | 192.168.1.162 | 192.168.1.158
 | GesFin.Documentation.CervedGateway | http://192.168.1.162:8012 | http://192.168.1.158:8012
-| GesDoc (?) | 192.168.1.162 | 192.168.1.158
-| GesDoc.Service (?) | 192.168.1.162 | 192.168.1.158
+| GesDoc (in uso?) | 192.168.1.162 | 192.168.1.158
+| GesDoc.Service (in uso ?) | 192.168.1.162 | 192.168.1.158
 
 ## PrestiPro
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
@@ -61,21 +61,44 @@
 ## Sales
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| GesFin.SalesManagement.Backend.Api | http://192.168.1.162:8003
+| GesFin.SalesManagement.Backend.Api | http://192.168.1.162:8003 | http://192.168.1.158:8003
 | GesFin.SalesManagement.Frontend | http://192.168.1.162:3013 | http://192.168.1.158:3013 | IIS
 | GesFin.SalesManagement.Backend.Integration
 
 ## Portale BVS
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| Gesfin.Bank.Bvs | http://192.168.1.178:3000| | IIS
-| Gesfin.Banks.BVS.Integration
+| Gesfin.Bank.Bvs | http://192.168.1.178:3000| https://sviluppo.bvsnsa.it <br> (192.168.1.146) | IIS
+| Gesfin.Banks.BVS.Integration | 192.168.1.178 | 192.168.1.146
 
 ## Portale BPM
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| Gesfin.Bank.Bpm | http://192.168.1.178:8080 | | IIS
-| Gesfin.Banks.BPM.Integration
+| Gesfin.Bank.Bpm | http://192.168.1.178:8080 | https://sviluppo.bpmnsa.it <br> (192.168.1.146) | IIS
+| Gesfin.Banks.BPM.Integration | 192.168.1.178 | 192.168.1.146
+
+## Altro 
+| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
+| ---  | ---- | ---------- | -------- | 
+| GesFin.DocumentBuilder.Api | http://192.168.1.162:9010 | http://192.168.1.162:9010 
+| GesFin.Settings.Api | http://192.168.1.178:9000 | http://192.168.1.106:9001
+| GesFin.Business.Api | http://192.168.1.178:9001 | http://192.168.1.106:9001
+| Gesfin-Email-Api | http://192.168.1.182:9003 | http://192.168.1.103:9003 
+| Gesfin-Backoffice-Frontend | http://192.168.1.182:3000 | http://192.168.1.103:3000/ | Applicativo ufficio analisi
+| Gesfin.Launcher | http://192.168.1.178:1000 | | IIS
+| GesFin.Consultants.Server
+| RobinHood.Flows
+| Gesfin-Security
+| Runny.Server
+| GesFin.Professionisti (in uso?) | http://192.168.1.162:9000 | | IIS
+| Gesfin.CloudDocs (in uso?) | http://192.168.1.178:8080 | | IIS
+
+## Ammissibilità
+| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
+| ---  | ---- | ---------- | -------- | 
+| Corralsnake.Api
+| Rattlesnake.Backend
+| Rattlesnake.Frontend
 
 ## Gesfin 3
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
@@ -86,22 +109,3 @@
 | Bos.IO.Host.Service.ProcessRunner
 | Bos.Io.Host.IIS
 | Bos.Io.Host.Web
-
-## Altro 
-| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
-| ---  | ---- | ---------- | -------- | 
-| GesFin.Professionisti | http://192.168.1.162:9000 | http://192.168.1.158:9000 | IIS
-| GesFin.DocumentBuilder.Api
-| Gesfin.CloudDocs | http://192.168.1.178:8080 | | IIS
-| Gesfin.Launcher | http://192.168.1.178:1000 | | IIS
-| GesFin.Consultants.Server
-| GesFin.Business.Api | http://192.168.1.178:9001
-| GesFin.Settings.Api | http://192.168.1.178:9000
-| RobinHood.Flows
-| Corralsnake.Api
-| Rattlesnake.Backend
-| Gesfin-Backoffice-Frontend
-| Gesfin-Email-Api | http://192.168.1.182:9003
-| Gesfin-Security
-| Rattlesnake.Frontend
-| Runny.Server
