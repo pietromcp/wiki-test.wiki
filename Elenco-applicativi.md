@@ -11,7 +11,13 @@
 ## Gesfin
 | Nome | Test | Produzione | Percorso | Coda Rabbit | Deploy | Avvio |
 | ---  | ---- | ---------- | -------- | ----------- | ------ | ----- | 
-| GesFin.Consultants.Server
+| RobinHood.Web
+| CodicePlastico.RobinHood.ACL
+| CodicePlastico.RobinHood.ApiService
+| RobinHood.Evolution
+| RobinHood.G2Activations
+| RobinHood.Integration
+| RobinHood.Workflow
 
 ## Gesdoc
 | Nome | Test | Produzione | Percorso | Coda Rabbit | Deploy | Avvio |
@@ -19,9 +25,20 @@
 | GesFin.Documentation
 | GesFin.Documentation.Integration
 | GesFin.Documentation.Integration.Mail
+| GesDoc
+| GesFin.Documentation.DocumentProcessing.Host
+| GesFin.Documentation.Scanner
+| GesDoc.Service
+
+## PrestiPro
+| Nome | Test | Produzione | Percorso | Coda Rabbit | Deploy | Avvio |
+| ---  | ---- | ---------- | -------- | ----------- | ------ | ----- | 
+| GesFin.PrestiPro.Contact.Frontend
+| GesFin.PrestiPro.Integration.Api
+| GesFin.Integration.PrestiPro.Client
+| GesFin.PrestiPro.Contact.Backend
 
 ## Gesfin2
-
 | Nome | Test | Produzione | Percorso | Coda Rabbit | Deploy | Avvio |
 | ---  | ---- | ---------- | -------- | ----------- | ------ | ----- |   
 | Gesfin2.Web | http://192.168.1.147 | http://192.168.1.137
@@ -41,15 +58,49 @@
 | Nome | Test | Produzione | Percorso | Coda Rabbit | Deploy | Avvio |
 | ---  | ---- | ---------- | -------- | ----------- | ------ | ----- | 
 | GesFin.Integration.Softeco.Bridge
-| mGesFin.Integration.Softeco.Cache
+| GesFin.Integration.Softeco.Cache
+| GesFin.Integration.Softeco.Api
 
 ## Marketing
 | Nome | Test | Produzione | Percorso | Coda Rabbit | Deploy | Avvio |
 | ---  | ---- | ---------- | -------- | ----------- | ------ | ----- | 
 | GesFin.Marketing.Integration
+| GesFin.Marketing.Web
 
 ## Sales
 | Nome | Test | Produzione | Percorso | Coda Rabbit | Deploy | Avvio |
 | ---  | ---- | ---------- | -------- | ----------- | ------ | ----- | 
 | GesFin.SalesManagement.Backend.Api
+| GesFin.SalesManagement.Frontend
+| GesFin.SalesManagement.Backend.Integration
 
+## Portale BVS
+| Nome | Test | Produzione | Percorso | Coda Rabbit | Deploy | Avvio |
+| ---  | ---- | ---------- | -------- | ----------- | ------ | ----- | 
+| Gesfin.Bank.Bvs
+| Gesfin.Banks.BVS.Integration
+
+## Portale BPM
+| Nome | Test | Produzione | Percorso | Coda Rabbit | Deploy | Avvio |
+| ---  | ---- | ---------- | -------- | ----------- | ------ | ----- | 
+| Gesfin.Bank.Bpm
+| Gesfin.Banks.BPM.Integration
+
+## Altre 
+| Nome | Test | Produzione | Percorso | Coda Rabbit | Deploy | Avvio |
+| ---  | ---- | ---------- | -------- | ----------- | ------ | ----- | 
+| GesFin.Professionisti
+| GesFin.DocumentBuilder.Api
+| Gesfin.CloudDocs
+| Gesfin.Launcher
+| GesFin.Consultants.Server
+| GesFin.Business.Api
+| GesFin.Settings.Api
+| RobinHood.Flows
+| Corralsnake.Api
+| Rattlesnake.Backend
+| Gesfin-Backoffice-Frontend
+| Gesfin-Email-Api
+| Gesfin-Security
+| Rattlesnake.Frontend
+| Runny.Server
