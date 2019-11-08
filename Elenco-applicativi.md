@@ -11,7 +11,7 @@
 ## Gesfin
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| RobinHood.Web | http://192.168.1.178/ | http://192.168.1.106 <br> http://192.168.1.146
+| RobinHood.Web | http://192.168.1.178/ | http://192.168.1.106 <br> http://192.168.1.146 | IIS
 | CodicePlastico.RobinHood.ACL | 192.168.1.178 | 192.168.1.146
 | CodicePlastico.RobinHood.ApiService | http://192.168.1.178:8001 | http://192.168.1.106:8001
 | RobinHood.Evolution | 192.168.1.178 | 192.168.1.146
@@ -22,18 +22,19 @@
 ## Gesdoc
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| GesFin.Documentation | http://192.168.1.162:3000 | http://192.168.1.158:3000
+| GesFin.Documentation | http://192.168.1.162:3000 | http://192.168.1.158:3000 | IIS
 | GesFin.Documentation.Integration | 192.168.1.162 | 192.168.1.158
-| GesFin.Documentation.Integration.Mail | 192.168.1.162 | 192.168.1.158
-| GesFin.Documentation.DocumentProcessing.Host | 192.168.1.162 | 192.168.1.158
+| GesFin.Documentation.Integration.Mail | http://192.168.1.162:8002 | http://192.168.1.158:8002
+| GesFin.Documentation.DocumentProcessing.Host | http://192.168.1.162:8005 | http://192.168.1.158:8005
 | GesFin.Documentation.Scanner | 192.168.1.162 | 192.168.1.158
-| GesDoc | 192.168.1.162 | 192.168.1.158
-| GesDoc.Service | 192.168.1.162 | 192.168.1.158
+| GesFin.Documentation.CervedGateway | http://192.168.1.162:8012 | http://192.168.1.158:8012
+| GesDoc (?) | 192.168.1.162 | 192.168.1.158
+| GesDoc.Service (?) | 192.168.1.162 | 192.168.1.158
 
 ## PrestiPro
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| GesFin.PrestiPro.Contact.Frontend | http://192.168.1.162:4200 |  http://192.168.1.106:4200
+| GesFin.PrestiPro.Contact.Frontend | http://192.168.1.162:4200 |  http://192.168.1.106:4200 | IIS
 | GesFin.PrestiPro.Integration.Api | http://192.168.1.162:1919 | http://192.168.1.103:1919
 | GesFin.Integration.PrestiPro.Client | 192.168.1.162 | 192.168.1.103
 | GesFin.PrestiPro.Contact.Backend | http://192.168.1.162:1920 | http://192.168.1.106:1920 
@@ -42,7 +43,39 @@
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | Gesfin2.Web | http://192.168.1.147 | http://192.168.1.137
-| Gesfin2.Services | 192.168.1.147 | 192.168.1.137
+| Gesfin2.Services | http://192.168.1.147:8080 | http://192.168.1.137:8080
+
+## Softeco
+| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
+| ---  | ---- | ---------- | -------- | 
+| GesFin.Integration.Softeco.Bridge | 192.168.1.162 | 192.168.1.158
+| GesFin.Integration.Softeco.Cache | 192.168.1.162 | 192.168.1.158
+| GesFin.Integration.Softeco.Api | http://192.168.1.162:3030 | http://192.168.1.158:3030 | IIS
+
+## Marketing
+| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
+| ---  | ---- | ---------- | -------- | 
+| GesFin.Marketing.Integration | 192.168.1.162 | 192.168.1.158
+| GesFin.Marketing.Web | http://192.168.1.162:4000 | http://192.168.1.158:4000 | IIS 
+
+## Sales
+| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
+| ---  | ---- | ---------- | -------- | 
+| GesFin.SalesManagement.Backend.Api | http://192.168.1.162:8003
+| GesFin.SalesManagement.Frontend | http://192.168.1.162:3013 | http://192.168.1.158:3013 | IIS
+| GesFin.SalesManagement.Backend.Integration
+
+## Portale BVS
+| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
+| ---  | ---- | ---------- | -------- | 
+| Gesfin.Bank.Bvs | http://192.168.1.178:3000| | IIS
+| Gesfin.Banks.BVS.Integration
+
+## Portale BPM
+| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
+| ---  | ---- | ---------- | -------- | 
+| Gesfin.Bank.Bpm | http://192.168.1.178:8080 | | IIS
+| Gesfin.Banks.BPM.Integration
 
 ## Gesfin 3
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
@@ -54,45 +87,13 @@
 | Bos.Io.Host.IIS
 | Bos.Io.Host.Web
 
-## Softeco
-| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
-| ---  | ---- | ---------- | -------- | 
-| GesFin.Integration.Softeco.Bridge
-| GesFin.Integration.Softeco.Cache
-| GesFin.Integration.Softeco.Api
-
-## Marketing
-| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
-| ---  | ---- | ---------- | -------- | 
-| GesFin.Marketing.Integration
-| GesFin.Marketing.Web
-
-## Sales
-| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
-| ---  | ---- | ---------- | -------- | 
-| GesFin.SalesManagement.Backend.Api | http://192.168.1.162:8003
-| GesFin.SalesManagement.Frontend
-| GesFin.SalesManagement.Backend.Integration
-
-## Portale BVS
-| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
-| ---  | ---- | ---------- | -------- | 
-| Gesfin.Bank.Bvs
-| Gesfin.Banks.BVS.Integration
-
-## Portale BPM
-| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
-| ---  | ---- | ---------- | -------- | 
-| Gesfin.Bank.Bpm
-| Gesfin.Banks.BPM.Integration
-
 ## Altro 
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| GesFin.Professionisti
+| GesFin.Professionisti | http://192.168.1.162:9000 | http://192.168.1.158:9000 | IIS
 | GesFin.DocumentBuilder.Api
-| Gesfin.CloudDocs
-| Gesfin.Launcher
+| Gesfin.CloudDocs | http://192.168.1.178:8080 | | IIS
+| Gesfin.Launcher | http://192.168.1.178:1000 | | IIS
 | GesFin.Consultants.Server
 | GesFin.Business.Api | http://192.168.1.178:9001
 | GesFin.Settings.Api | http://192.168.1.178:9000
