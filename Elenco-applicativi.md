@@ -96,7 +96,8 @@
 ## Ammissibilità
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| Corralsnake.Api
+| Corralsnake.Api | http://192.168.1.182:8005 | http://192.168.1.103:8005
+| Greensnake
 | Rattlesnake.Backend
 | Rattlesnake.Frontend
 
