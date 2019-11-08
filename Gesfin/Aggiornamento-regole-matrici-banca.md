@@ -106,4 +106,6 @@ Nell'ApiService ci sono due diversi controller per i costi: il `BankCommissionAn
 
 Collection Postman con richieste ad API per ricalcolare costi banca e costi cliente: [Robinhood_ApiService.postman_collection.json](uploads/dcba545f3338098a254d53ed6bd23e7b/Robinhood_ApiService.postman_collection.json)
 
+I risultati dei costi calcolati vengono salvati nelle tabelle di SQL Server `BankCommissionAndMediationHistory` e `CustomerCostsHistory` e sono visibili nella sezione FATTURAZIONE della pagina di dettaglio del fascicolo (campi *Incarico a banca*, *Mediazione a banca*, *Costi di garanzia suggeriti per verifica costi contratto*, *Costi istruttoria banca* e *Costi fissi a cliente*).
+
 
