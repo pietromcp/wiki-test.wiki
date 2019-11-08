@@ -84,14 +84,14 @@
 | GesFin.Settings.Api | http://192.168.1.178:9000 | http://192.168.1.106:9001
 | GesFin.Business.Api | http://192.168.1.178:9001 | http://192.168.1.106:9001
 | Gesfin-Email-Api | http://192.168.1.182:9003 | http://192.168.1.103:9003 
-| Gesfin-Backoffice-Frontend | http://192.168.1.182:3000 | http://192.168.1.103:3000/ | Applicativo ufficio analisi
-| GesFin.Consultants.Server
-| Gesfin-Security
-| Runny.Server
+| Gesfin-Backoffice-Frontend | http://192.168.1.182:3000 | http://192.168.1.103:3000 | Applicativo ufficio analisi
+| GesFin.Consultants.Server | 192.168.1.162 | 192.168.1.158 | Servizio windows
+| Runny.Server | | http://192.168.1.137:10016 | IIS
 | GesFin.Professionisti (in uso?) | http://192.168.1.162:9000 | | IIS
 | Gesfin.CloudDocs (in uso?) | http://192.168.1.178:8080 | | IIS
 | Gesfin.Launcher (in uso?) | http://192.168.1.178:1000 | | IIS
-| RobinHood.Flows (in uso?) | 
+| Gesfin-Security (in uso?) | 192.168.1.182
+| RobinHood.Flows (in uso?) | 192.168.1.178
 
 ## Ammissibilità
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
