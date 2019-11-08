@@ -27,7 +27,7 @@ Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIO
 
 |Tipo Costo| Voce Gesfin             | Foglio excel                   | Tabella                                       |
 |----------|-------------------------|--------------------------------|-----------------------------------------------|
-| Banca    | **Incarico a banca**       | INCARICO A BANCA               | BankCommissionCostCalculationRules            |
+| Banca    | **Incarico a banca**       | INCARICO A BANCA CONSULENTE    | BankCommissionCostCalculationRules            |
 | Banca    | **Incarico a banca**       | INCARICO A BANCA SERVICE\*     | BankCommissionCostUserSystemCalculationRules  |
 | Banca    | **Mediazione a banca**     | MEDIAZIONE A BANCA 662 CONS    | MediationAtBankCostCalculationRules           |
 | Banca    | **Mediazione a banca**     | MEDIAZIONE A BANCA 662 NO CONS | MediationAtBankCostCalculationRules           |
