@@ -2,7 +2,7 @@
 
 Per configurare un nuovo sviluppatore è necessario effettuare attività in Gesfin e sul relativo portale banca.
 
-## Gesfin
+### Gesfin
 *  inserire lo sviluppatore nella tabella `BanksSupervisors` -> la colonna Descrizione è popolata con il *COGNOME* *NOME* dello sviluppatore (attenzione: mantenere lo standard per cui viene inserito prima il cognome e poi il nome!).    
 La colonna Email è popolata con la mail dello sviluppatore: attualmente non viene utilizzata da Gesfin.
 
@@ -13,7 +13,15 @@ Uno sviluppatore può essere legato a più banche e per ciascuno potrebbe essere
 
 L'associazione degli utenti alle aree ed alle filiali della banca viene gestita da NSA tramite le apposite funzioni di esportazione/importazione degli utenti presenti nella pagina di gestione delle aree della banca (Gestione > Gestione banche > Visualizza (colonna Aree) > Azioni).
 
-## Portale Banca
+Esempi di query:  
+```
+INSERT INTO [dbo].[BanksSupervisors] ([Description], [EMail]) VALUES ('<COGNOME NOME>', '<EMAIL>')
+
+INSERT INTO [dbo].[BanksSupervisorsRelationships] ([SupervisorId], [BankId],[Enabled]) 
+VALUES (<SUPERVISORID>, <BANKID>, 1)
+```
+
+### Portale Banca
 A livello di portale banca è necessario configurare l'utenza di accesso per il nuovo sviluppatore.  
 L'utenza di uno sviluppatore è memorizzata nella collection *Utente* del db mongo del portale (db bpm per Portale BancoBpm e db bvs per portale Banca BVS).  
 L'utenza di ciascuno sviluppatore è caratterizzata dalla mail utilizzata come username e dal nome configurato come password (standard adottato per entrambi i portali banca).  
@@ -27,7 +35,7 @@ Dopo aver configurato gli sviluppatori, effettuare a campione delle prove di log
 
 Per configurare un nuovo sviluppatore è necessario effettuare attività in Gesfin e sul relativo portale banca.
 
-## Gesfin
+### Gesfin
 
 *  Nella tabella `BanksSupervisorsRelationships` impostare 'Enabled =0' nella riga che rappresenta l'associazione tra utente e banca 
 *  Nella tabella `BanksSupervisorsAreasRelationships` cancellare ogni eventuale associazione dell'utente con aree della banca
@@ -40,5 +48,5 @@ DELETE FROM BanksSupervisorsAreasRelationships where SupervisorId = xx and BankI
 DELETE FROM BanksSupervisorsSubsidiariesRelationships where SupervisorId = xx and BankId = yy
 ```
 
-## Portale Banca
+### Portale Banca
 Nella collection `Utente` del mongodb del portale cancellare il documento relativo all'utente che deve essere disattivato.
