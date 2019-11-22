@@ -9,6 +9,7 @@
 | RabbitMQ | http://192.168.1.162:15672 <br> http://192.168.1.174:15672 | http://192.168.1.104:15672 <br> http://192.168.1.158:15672 | 
 
 ## Gesfin (repository: RobinHood)
+
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | RobinHood.Web | http://192.168.1.178/ | http://192.168.1.106 <br> http://192.168.1.146 | IIS
@@ -37,20 +38,20 @@
 | GesFin.Integration.PrestiPro.Client | 192.168.1.162 | 192.168.1.103 | repository: GesFin.Integration.PrestiPro |
 | GesFin.PrestiPro.Contact.Backend | http://192.168.1.162:1920 | http://192.168.1.106:1920 | repository: GesFin.PrestiPro.Contact.Backend |
 
-## Gesfin2
+## Gesfin2 (repository: Gesfin2)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | Gesfin2.Web | http://192.168.1.147 | http://192.168.1.137
 | Gesfin2.Services | http://192.168.1.147:8080 | http://192.168.1.137:8080
 
-## Softeco
+## Softeco (repository: GesFin.Integration.Softeco)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | GesFin.Integration.Softeco.Bridge | 192.168.1.162 | 192.168.1.158
 | GesFin.Integration.Softeco.Cache | 192.168.1.162 | 192.168.1.158
 | GesFin.Integration.Softeco.Api | http://192.168.1.162:3030 | http://192.168.1.158:3030 | IIS
 
-## Marketing
+## Marketing (repository: GesFin.Marketing)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | GesFin.Marketing.Integration | 192.168.1.162 | 192.168.1.158
@@ -59,17 +60,17 @@
 ## Sales
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| GesFin.SalesManagement.Backend.Api | http://192.168.1.162:8003 | http://192.168.1.158:8003
-| GesFin.SalesManagement.Frontend | http://192.168.1.162:3013 | http://192.168.1.158:3013 | IIS
-| GesFin.SalesManagement.Backend.Integration
+| GesFin.SalesManagement.Backend.Api | http://192.168.1.162:8003 | http://192.168.1.158:8003 | repository: GesFin.SalesManagement.Backend |
+| GesFin.SalesManagement.Frontend | http://192.168.1.162:3013 | http://192.168.1.158:3013 | IIS <br> repository: GesFin.SalesManagement.Frontend |
+| GesFin.SalesManagement.Backend.Integration | 192.168.1.162 | 192.168.1.158 | repository: GesFin.SalesManagement.Backend |
 
-## Portale BVS
+## Portale BVS (repository: GesFin.Bank.Bvs)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | Gesfin.Bank.Bvs | http://192.168.1.178:3000| https://sviluppo.bvsnsa.it <br> (192.168.1.146) | IIS
 | Gesfin.Banks.BVS.Integration | 192.168.1.178 | 192.168.1.146
 
-## Portale BPM
+## Portale BPM (repository: GesFin.Bank.Bpm)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | Gesfin.Bank.Bpm | http://192.168.1.178:8080 | https://sviluppo.bpmnsa.it <br> (192.168.1.146) | IIS
@@ -78,7 +79,7 @@
 ## Altro 
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| GesFin.DocumentBuilder.Api | http://192.168.1.162:9010 | http://192.168.1.158:9010 
+| GesFin.DocumentBuilder.Api | http://192.168.1.162:9010 | http://192.168.1.158:9010 |repository: GesFin.DocumentBuilder.Api |
 | GesFin.Settings.Api | http://192.168.1.178:9000 | http://192.168.1.106:9001
 | GesFin.Business.Api | http://192.168.1.178:9001 | http://192.168.1.106:9001
 | Gesfin-Email-Api | http://192.168.1.182:9003 | http://192.168.1.103:9003 
@@ -92,8 +93,6 @@
 | RobinHood.Flows (in uso?) | 192.168.1.178
 | GesDoc (in uso?) | http://192.168.1.162:10016 | 192.168.1.158 | IIS
 | GesDoc.Service (in uso ?) | 192.168.1.162 | 192.168.1.158
-
-
 
 ## Ammissibilità
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
