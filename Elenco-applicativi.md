@@ -80,8 +80,8 @@
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | GesFin.DocumentBuilder.Api | http://192.168.1.162:9010 | http://192.168.1.158:9010 |repository: GesFin.DocumentBuilder.Api |
-| GesFin.Settings.Api | http://192.168.1.178:9000 | http://192.168.1.106:9001
-| GesFin.Business.Api | http://192.168.1.178:9001 | http://192.168.1.106:9001
+| GesFin.Settings.Api | http://192.168.1.178:9000 | http://192.168.1.106:9001 | repository: GesFin.Api
+| GesFin.Business.Api | http://192.168.1.178:9001 | http://192.168.1.106:9001 | repository: GesFin.Api
 | Gesfin-Email-Api | http://192.168.1.182:9003 | http://192.168.1.103:9003 
 | Gesfin-Backoffice-Frontend | http://192.168.1.182:3000 | http://192.168.1.103:3000 | Applicativo ufficio analisi
 | GesFin.Consultants.Server | 192.168.1.162 | 192.168.1.158 | Servizio windows
