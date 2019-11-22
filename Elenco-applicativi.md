@@ -32,14 +32,13 @@
 ## PrestiPro
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| GesFin.PrestiPro.Contact.Frontend | http://192.168.1.162:4200 |  http://192.168.1.106:4200 | IIS <br> repository: 
-GesFin.PrestiPro.Contact.Frontend
+| GesFin.PrestiPro.Contact.Frontend | http://192.168.1.162:4200 |  http://192.168.1.106:4200 | IIS <br> repository: GesFin.PrestiPro.Contact.Frontend |
 | GesFin.PrestiPro.Integration.Api | http://192.168.1.162:1919 | http://192.168.1.103:1919 | repository: 
-GesFin.Integration.PrestiPro
+GesFin.Integration.PrestiPro |
 | GesFin.Integration.PrestiPro.Client | 192.168.1.162 | 192.168.1.103 | repository: 
-GesFin.Integration.PrestiPro
+GesFin.Integration.PrestiPro |
 | GesFin.PrestiPro.Contact.Backend | http://192.168.1.162:1920 | http://192.168.1.106:1920 | repository: 
-GesFin.PrestiPro.Contact.Backend
+GesFin.PrestiPro.Contact.Backend |
 
 ## Gesfin2
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
