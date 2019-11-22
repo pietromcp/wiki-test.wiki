@@ -8,6 +8,7 @@ Indice:
 ## Varie
 
  - [Lista server](Infrastruttura/Index)
+ - [Elenco applicativi](Elenco-applicativi)
  - [Configurazione istanze mongoDb](Infrastruttura/MongoDb)
  - [Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test](RipristinoBackupProduzione)
  - [Configurazione nuovi utenti SQL](Configurazione Nuovi Utenti Sql)
