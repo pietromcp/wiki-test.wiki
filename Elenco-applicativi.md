@@ -8,7 +8,7 @@
 | Octopus Deploy Server | | 192.168.1.134 |
 | RabbitMQ | http://192.168.1.162:15672 <br> http://192.168.1.174:15672 | http://192.168.1.104:15672 <br> http://192.168.1.158:15672 | 
 
-## Gesfin
+## Gesfin (repository: RobinHood)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | RobinHood.Web | http://192.168.1.178/ | http://192.168.1.106 <br> http://192.168.1.146 | IIS
@@ -19,7 +19,7 @@
 | RobinHood.Integration | 192.168.1.178 | 192.168.1.146
 | RobinHood.Workflow | 192.168.1.178 | 192.168.1.106
 
-## Gesdoc
+## Gesdoc (repository: Gesfin.Documentation)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | GesFin.Documentation | http://192.168.1.162:3000 | http://192.168.1.158:3000 | IIS
@@ -28,16 +28,18 @@
 | GesFin.Documentation.DocumentProcessing.Host | http://192.168.1.162:8005 | http://192.168.1.158:8005
 | GesFin.Documentation.Scanner | 192.168.1.162 | 192.168.1.158
 | GesFin.Documentation.CervedGateway | http://192.168.1.162:8012 | http://192.168.1.158:8012
-| GesDoc (in uso?) | 192.168.1.162 | 192.168.1.158
-| GesDoc.Service (in uso ?) | 192.168.1.162 | 192.168.1.158
 
 ## PrestiPro
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| GesFin.PrestiPro.Contact.Frontend | http://192.168.1.162:4200 |  http://192.168.1.106:4200 | IIS
-| GesFin.PrestiPro.Integration.Api | http://192.168.1.162:1919 | http://192.168.1.103:1919
-| GesFin.Integration.PrestiPro.Client | 192.168.1.162 | 192.168.1.103
-| GesFin.PrestiPro.Contact.Backend | http://192.168.1.162:1920 | http://192.168.1.106:1920 
+| GesFin.PrestiPro.Contact.Frontend | http://192.168.1.162:4200 |  http://192.168.1.106:4200 | IIS <br> repository: 
+GesFin.PrestiPro.Contact.Frontend
+| GesFin.PrestiPro.Integration.Api | http://192.168.1.162:1919 | http://192.168.1.103:1919 | repository: 
+GesFin.Integration.PrestiPro
+| GesFin.Integration.PrestiPro.Client | 192.168.1.162 | 192.168.1.103 | repository: 
+GesFin.Integration.PrestiPro
+| GesFin.PrestiPro.Contact.Backend | http://192.168.1.162:1920 | http://192.168.1.106:1920 | repository: 
+GesFin.PrestiPro.Contact.Backend
 
 ## Gesfin2
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
@@ -92,6 +94,10 @@
 | Gesfin.Launcher (in uso?) | http://192.168.1.178:1000 | | IIS
 | Gesfin-Security (in uso?) | 192.168.1.182
 | RobinHood.Flows (in uso?) | 192.168.1.178
+| GesDoc (in uso?) | http://192.168.1.162:10016 | 192.168.1.158 | IIS
+| GesDoc.Service (in uso ?) | 192.168.1.162 | 192.168.1.158
+
+
 
 ## Ammissibilità
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
@@ -104,9 +110,9 @@
 ## Gesfin 3
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| Bos.IO.Host.Service.Caronte
-| Bos.IO.Host.Service.Denormalizer
-| Bos.IO.Host.Service.LongProcessRunner
-| Bos.IO.Host.Service.ProcessRunner
-| Bos.Io.Host.IIS
-| Bos.Io.Host.Web
+| Bos.IO.Host.Service.Caronte | 192.168.1.162 | 192.168.1.158
+| Bos.IO.Host.Service.Denormalizer | 192.168.1.162 | 192.168.1.158
+| Bos.IO.Host.Service.LongProcessRunner | 192.168.1.162 | 192.168.1.158
+| Bos.IO.Host.Service.ProcessRunner | 192.168.1.162 | 192.168.1.158
+| Bos.Io.Host.IIS | http://192.168.1.162:8080 | 192.168.1.158
+| Bos.Io.Host.Web | http://192.168.1.162:80 | 192.168.1.158
