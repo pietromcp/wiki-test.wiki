@@ -37,4 +37,4 @@ END
 ![Capture1](uploads/79abfa186964a70cbafe73b5add442b6/Capture1.PNG)
 ![Capture2](uploads/cc5c578f390a4c08dc21e3b80042c6c8/Capture2.PNG)
 
-L'errore scatenato in caso di esecuzione job su db secondario ha un livello di gravità basso. Con queste configurazioni noi potremo discernere, osservando la history di esecuzione di un job, quando è andato "giustamente" in errore perchè è stato eseguito su un db secondario (icona **gialla** di warning e all'interno icona rossa sullo step di verifica replica) da quando sono andati in errore pur essendo eseguiti sul db primario (icona **rossa** di errore e all'interno icona rossa sullo step andato in errore)
+L'errore scatenato in caso di esecuzione job su db secondario ha un livello di gravità basso. Con queste configurazioni noi potremo discernere, osservando la history di esecuzione di un job, quando è andato "giustamente" in errore perchè è stato eseguito su un db secondario (icona **gialla** di warning e all'interno icona rossa sullo step di verifica replica) da quando è andato in errore pur essendo stato eseguito sul db primario (icona **rossa** di errore e all'interno icona rossa sullo step andato in errore)
