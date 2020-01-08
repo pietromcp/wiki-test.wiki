@@ -1,3 +1,3 @@
 **SQL**
 
- - [SQL Server replica e configurazione utenze/jobs](SQL/SQL-server-replica-configuration)
+ - [SQL Server replica configuration](SQL/SQL-server-replica-configuration)
