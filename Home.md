@@ -1,3 +1,3 @@
 SQL:
 
- - [SQL/Replica](SQL/Replicaaaa)
+ - [SQL Server replica e configurazione utenze/jobs](SQL/Replica)
