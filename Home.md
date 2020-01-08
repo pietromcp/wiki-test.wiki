@@ -1,3 +1,3 @@
-Indice:
+SQL:
 
- - [Gesfin/Index](Gesfin/Index)
+ - [SQL/Replica](SQL/Replica)
