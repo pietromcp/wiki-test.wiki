@@ -11,4 +11,16 @@
 *  I db di sistema **non** sono sincronizzabili, quindi vanno eseguite su **entrambe** le istanze di SQL server. Esempi di operazioni che eseguiamo sui db di sistema, che ci interessano:
    - Creazione/modifica di login
    - Creazione/modifica di job
-*  **Quindi ricordarsi, qualora si crei/modifichi una nuova login/job, di crearla/modificarla anche sul db secondario**
+*  **Quindi ricordarsi, qualora si crei/modifichi una nuova login/job sul server primario, di crearla/modificarla anche sul db secondario**
+
+## JOB
+
+*  Per la licenza SQL Server di NSA abbiamo visto che non è possibile eseguire letture/scritture sul db secondario. Quindi l'esecuzione dei job correttamente configurati sul db secondario andrebbero sempre in errore. Ma noi vorremmo poter discernere, osservando la history di esecuzione di tali job, quando sono andati "giustamente" in errore perchè sono stati eseguiti su un db secondario da quando sono andati in errore pur essendo eseguiti sul db primario. Gianluca ci ha suggerito due strade da poter percorrere:
+   -  Per ogni job, per ogni step, wrappare il contenuto dello step nella seguente istruzione
+
+```
+IF (sys.fn_hadr_is_primary_replica('RobinHood')=1)
+BEGIN
+	_istruzioni originarie dello step_
+END
+```
