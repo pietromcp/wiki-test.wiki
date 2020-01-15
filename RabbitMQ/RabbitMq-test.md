@@ -2,12 +2,22 @@ In ambiente di **test** RabbitMQ è configurato su due macchine
 
 ## VM 192.168.1.112
 
-* L'istanza è installata in un container docker
+* L'istanza è installata in un container docker (denominato `universe_broker_1`)
 * La versione installata è: RabbitMQ 3.2.2, Erlang 18
 * Plugins installati: `rabbitmq_shovel` e `rabbitmq_management`
 * Shovels: definiti staticamente nel file di configurazione, denominato `rabbitmq.config`
 
-### Come accedere al filesystem del container docker (ad esempio per accedere al file `rabbitmq.config`)
+### Come accedere al filesystem del container docker
+
+* Accedere al filesystem del container docker può servire, ad esempio, per accedere al file `rabbitmq.config`
+
+### Come riavviare il container docker
+
+* Riavviare il container docker può servire, ad esempio, per rendere effettive le modifiche apportate al file `rabbitmq.config`
+* Collegarsi in SSH al server 112 `ssh codiceplastico@192.168.1.112`
+* Accedere alla folder `universe`: `cd universe`
+* Il comando `docker stop universe_broker_1` stoppa il container docker
+* Il comando `docker start universe_broker_1` avvia il container docker
 
 ## VM 192.168.1.174
 
