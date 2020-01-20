@@ -77,8 +77,8 @@ Indice:
 
 ## Portali Banca
 
- - [Eliminazione sviluppatore da Gesfin e cancellazione pratica da portale BPM ](Gesfin1/EliminazioneSviluppatore)
- - [Configurazione nuovo sviluppatore ](PortaleBanca/ConfigurazioneSviluppatore)
+ - [Rimozione sviluppatore da fascicolo Gesfin e cancellazione pratica da portale BPM ](Gesfin1/EliminazioneSviluppatore)
+ - [Aggiunta e rimozione sviluppatori ](PortaleBanca/ConfigurazioneSviluppatore)
 
 ## Softeco
 
