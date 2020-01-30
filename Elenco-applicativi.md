@@ -87,7 +87,7 @@
 | GesFin.Consultants.Server | 192.168.1.162 | 192.168.1.158 | Servizio windows <br> repository: GesFin.Consultants |
 | Chiron | 192.168.1.112 | 192.168.117 |
 | Eris | 192.168.1.112 | 192.168.117 |
-| Boa.Frontend | 192.168.1.112 | 192.168.117 |
+| Boa.Frontend | https://test.boa.nsa.local (192.168.1.112) | https://clienti.nsaservizi.com (192.168.1.117) |
 | Boa.Backend| 192.168.1.112 | 192.168.117 |
 | Anaconda.Frontend |  |  |
 | Anaconda.Backend |  |  |
