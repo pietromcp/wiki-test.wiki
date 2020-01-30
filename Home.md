@@ -3,6 +3,7 @@
 ### SQL
 
  - [SQL Server replica configuration](SQL/SQL-server-replica-configuration)
+ - [SQL Server manual failover](SQL/SQL-server-manual-failover)
 
 ### RabbitMQ
 
