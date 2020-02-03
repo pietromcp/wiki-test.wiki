@@ -4,6 +4,21 @@ Si tratta di uno scenario tipicamente di *Disaster Recovery* dove qualcuno (tipi
 
 Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibile effettuare un ***failover*** controllato senza perdere eventuali modifiche.
 
-**Failover manuale pianificato (per manutenzione)**
+Nota bene: negli frammenti di codice che seguono, la direttiva `CONNECT:` non è un comando T-SQL ma un comando di tipo SQLCMD mode che in SQL Server Management Studio va attivata selezionando il menu **Query** e poi l'elemento **SQLCMD Mode**
 
+
+
+**Failover manuale pianificato (per manutenzione)**
+1.  Impostare la replica del database in modalità sincrona
+    ```sql
+    USE [master]
+    GO
+    ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD]
+    MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
+    GO
+    ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD]
+    MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
+    GO
+    ```
+2.  Effettuare il *failover*
 **Failover manuale non pianificato (con perdita dati)**
