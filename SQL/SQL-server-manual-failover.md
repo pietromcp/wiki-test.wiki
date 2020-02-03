@@ -32,7 +32,6 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
 2.  Impostare la replica del database in modalità sincrona eseguendo la seguente query:
     ```sql
     :CONNECT PRODSQL01
-    USE [master]
     ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
     ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
     ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
@@ -54,8 +53,7 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
 6.  Opzionale: se le attività di manutenzione dovessero protrarsi per più tempo del previsto, o più semplicemente se l'impatto della modalità di replica sincrona dovesse essere troppo alto, potrebbe essere necessario impostare temporaneamente le repliche in modalità asincrona eseguendo la seguente query:
     ```sql
     :CONNECT PRODSQL02
-    USE [master]
-    ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
+     ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
     ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
     ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
     ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
@@ -65,7 +63,6 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
     Al termine delle attività di manutenzione, reimpostare le repliche in modalità sincrona con la seguente query:
     ```sql
     :CONNECT PRODSQL02
-    USE [master]
     ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
     ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
     ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
@@ -80,6 +77,26 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
     ALTER AVAILABILITY GROUP [AGPRODSQLGTA] FAILOVER;
     ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] FAILOVER;
     ALTER AVAILABILITY GROUP [AGPRODSQLSA] FAILOVER;
+    ```
+9.  Verificare che le repliche siano sincronizzate eseguendo la query di controllo, tutte le repliche devono essere in stato `SYNCHRONIZED`, nel caso ce ne siano una o più in stato `NOT SYNCHRONIZING` verificare che non sia `is_suspended=1` altrimenti la replica potrebbe essere stata sospesa a causa di qualche errore, segue un esempio di sospensione manuale:
+    ![image](uploads/8ad00530250b489c9768a061cd796f83/image.png)
+    Può capitare che l'errore che ha portato alla sospensione sia stato di natura transitoria, nel qual caso è possibile provare a ripristinare la sincronizzazione eseguendo dalla replica secondaria la seguente query:
+    ```sql
+    :CONNECT PRODSQL02
+    ALTER DATABASE [GTA-P] SET HADR RESUME
+    ALTER DATABASE [NSASA] SET HADR RESUME
+    ALTER DATABASE [RobinHood] SET HADR RESUME
+    ```
+    Se invece si tratta di un errore permanente, questo ricercato nel file `ERRORLOG` dell'istanza che ospita la replica secondaria.
+10. Ripristinare la modalità di replica asincrona eseguendo la seguente query:
+    ```sql
+    :CONNECT PRODSQL01
+     ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
+    ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
+    ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
+    ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
+    ALTER AVAILABILITY GROUP [AGPRODSQLSA] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
+    ALTER AVAILABILITY GROUP [AGPRODSQLSA] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
     ```
 
 **Failover manuale non pianificato (con perdita dati)**
