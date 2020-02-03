@@ -5,9 +5,7 @@ Si tratta di uno scenario tipicamente di *Disaster Recovery* dove qualcuno (tipi
 Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibile effettuare un ***failover*** controllato senza perdere eventuali modifiche.
 
 **Note**
-*  Nei frammenti di codice che seguono, la direttiva `:CONNECT` non è un comando T-SQL ma un comando di tipo SQLCMD mode che in SQL Server Management Studio va attivata selezionando il menu **Query** e poi l'elemento **SQLCMD Mode**
-
-![image](uploads/be1999fec2b1c0c9258affbb507e14da/image.png)
+*  Nei frammenti di codice che seguono, la direttiva `:CONNECT` non è un comando T-SQL ma un comando di tipo SQLCMD mode che in SQL Server Management Studio va attivata selezionando il menu **Query** e poi l'elemento **SQLCMD Mode** ![image](uploads/be1999fec2b1c0c9258affbb507e14da/image.png)
 
 **Failover manuale pianificato (per manutenzione)**
 
