@@ -100,3 +100,18 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
     ```
 
 **Failover manuale non pianificato (con perdita dati)**
+
+L'operazione di *failover* forzato si effettua dalla replica secondaria eseguendo la seguente query:
+    ```sql
+    :CONNECT PRODSQL02
+    ALTER AVAILABILITY GROUP [AGPRODSQLGTA] FORCE_FAILOVER_ALLOW_DATA_LOSS
+    ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] FORCE_FAILOVER_ALLOW_DATA_LOSS
+    ALTER AVAILABILITY GROUP [AGPRODSQLSA] FORCE_FAILOVER_ALLOW_DATA_LOSS
+    ```
+Successivamente, occorre fare una valutazione della situazione per determinare il da farsi, per esempio:
+*  se è possibile ripristinare l'operatività dell'istanza di SQL potrebbe essere sufficiente ripristinare la replica con il comando `ALTER DATABASE [...] SET HADR RESUME` con perdita di alcune modifiche;
+*  potrebbe dover essere necessario rimuovere la definizione delle replica dalla configurazione, reinstallare una nuova istanza, configurarla per poter essere usata come replica e inizializzarla.
+
+**Risorse per approfondimenti**
+https://docs.microsoft.com/en-us/sql/database-engine/availability-groups/windows/failover-and-failover-modes-always-on-availability-groups#ManualFailover
+https://docs.microsoft.com/en-us/sql/database-engine/availability-groups/windows/failover-and-failover-modes-always-on-availability-groups#ForcedFailover
