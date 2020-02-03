@@ -65,6 +65,7 @@ Nota bene: negli frammenti di codice che seguono, la direttiva `:CONNECT` non è
             [database_name], replica_server_name
     ```
     Tutte le repliche devono essere in stato `SYNCHRONIZED`.
+    ![image](uploads/2297270811ef09eba26737156988bd58/image.png)
 4.  Effettuare il *failover*
 
 **Failover manuale non pianificato (con perdita dati)**
