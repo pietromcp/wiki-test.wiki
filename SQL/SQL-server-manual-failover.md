@@ -4,4 +4,6 @@ Si tratta di uno scenario tipicamente di *Disaster Recovery* dove qualcuno (tipi
 
 Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibile effettuare un ***failover*** controllato senza perdere eventuali modifiche.
 
-**Failover manuale pianificato**
+**Failover manuale pianificato (per manutenzione)**
+
+**Failover manuale non pianificato (con perdita dati)**
