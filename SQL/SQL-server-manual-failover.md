@@ -29,11 +29,11 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
 
 1.  Verificare che i database siano sincronizzati correttamente eseguendo query di controllo, le repliche primarie (`is_primary_replica=1`) devono essere in stato `SYNCHRONIZED` mentre quelle secondarie (`is_primary_replica=0`) devono essere in stato `SYNCHRONIZING`.
     ![image](uploads/433c1f360e6ecb1aaeed3417fea5d09c/image.png)    
-2.  Impostare la replica del database in modalità sincrona eseguendo la seguente query:```sql
+2.  Impostare la replica del database in modalità sincrona eseguendo la seguente query:
+    ```sql
     :CONNECT PRODSQL01
     USE [master]
-    ALTER AVAILABILITY GROUP [AGPRODSQLGTA]
-    MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
+    ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
     ALTER AVAILABILITY GROUP [AGPRODSQLGTA]
     MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
     ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD]
