@@ -87,7 +87,7 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
     ALTER DATABASE [NSASA] SET HADR RESUME
     ALTER DATABASE [RobinHood] SET HADR RESUME
     ```
-    Se invece si tratta di un errore permanente, questo ricercato nel file `ERRORLOG` dell'istanza che ospita la replica secondaria.
+    Se invece si tratta di un errore permanente, questo va ricercato nel file `ERRORLOG` dell'istanza che ospita la replica secondaria.
 10. Ripristinare la modalità di replica asincrona eseguendo la seguente query:
     ```sql
     :CONNECT PRODSQL01
