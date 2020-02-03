@@ -4,7 +4,8 @@ Si tratta di uno scenario tipicamente di *Disaster Recovery* dove qualcuno (tipi
 
 Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibile effettuare un ***failover*** controllato senza perdere eventuali modifiche.
 
-**Nota**: negli frammenti di codice che seguono, la direttiva `:CONNECT` non è un comando T-SQL ma un comando di tipo SQLCMD mode che in SQL Server Management Studio va attivata selezionando il menu **Query** e poi l'elemento **SQLCMD Mode**
+**Note**
+*  Nei frammenti di codice che seguono, la direttiva `:CONNECT` non è un comando T-SQL ma un comando di tipo SQLCMD mode che in SQL Server Management Studio va attivata selezionando il menu **Query** e poi l'elemento **SQLCMD Mode**
 
 ![image](uploads/be1999fec2b1c0c9258affbb507e14da/image.png)
 
@@ -70,6 +71,8 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
     ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] FAILOVER;
     ALTER AVAILABILITY GROUP [AGPRODSQLSA] FAILOVER;
     ```
-
+    A questo punto, rieseguendo la query precedente per vedere lo stato delle repliche, quelle secondarie saranno per un breve tempo in stato `NOT SYNCHRONIZING` per passare poi a `SYNCHRONIZING` e infine a `SYNCHRONIZED`.
+5.  Effettuare le attività di manutenzione
+6.  Effettuare il *failover* inverso per riportare la replica primaria dove era in origine
 
 **Failover manuale non pianificato (con perdita dati)**
