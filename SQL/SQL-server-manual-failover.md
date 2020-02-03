@@ -53,7 +53,7 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
 5.  Effettuare le attività di manutenzione.
 6.  Opzionale: se le attività di manutenzione dovessero protrarsi per più tempo del previsto, o più semplicemente se l'impatto della modalità di replica sincrona dovesse essere troppo alto, potrebbe essere necessario impostare temporaneamente le repliche in modalità asincrona eseguendo la seguente query:
     ```sql
-    :CONNECT PRODSQL01
+    :CONNECT PRODSQL02
     USE [master]
     ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
     ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
@@ -62,6 +62,24 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
     ALTER AVAILABILITY GROUP [AGPRODSQLSA] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
     ALTER AVAILABILITY GROUP [AGPRODSQLSA] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = ASYNCHRONOUS_COMMIT)
     ```
-7.  Effettuare il *failover* inverso per riportare le repliche primarie dove erano in origine
+    Al termine delle attività di manutenzione, reimpostare le repliche in modalità sincrona con la seguente query:
+    ```sql
+    :CONNECT PRODSQL02
+    USE [master]
+    ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
+    ALTER AVAILABILITY GROUP [AGPRODSQLGTA] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
+    ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
+    ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
+    ALTER AVAILABILITY GROUP [AGPRODSQLSA] MODIFY REPLICA ON N'PRODSQL01' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
+    ALTER AVAILABILITY GROUP [AGPRODSQLSA] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
+    ```
+7.  Verificare che le repliche siano sincronizzate eseguendo la query di controllo, tutte le repliche devono essere in stato `SYNCHRONIZED`.
+8.  Effettuare il *failover* inverso eseguendo la seguente query dalla vecchia replica primaria (ora secondaria)
+    ```sql
+    :CONNECT PRODSQL01
+    ALTER AVAILABILITY GROUP [AGPRODSQLGTA] FAILOVER;
+    ALTER AVAILABILITY GROUP [AGPRODSQLROBINHOOD] FAILOVER;
+    ALTER AVAILABILITY GROUP [AGPRODSQLSA] FAILOVER;
+    ```
 
 **Failover manuale non pianificato (con perdita dati)**
