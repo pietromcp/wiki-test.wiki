@@ -113,5 +113,5 @@ Successivamente, occorre fare una valutazione della situazione per determinare i
 *  potrebbe dover essere necessario rimuovere la definizione delle replica dalla configurazione, reinstallare una nuova istanza, configurarla per poter essere usata come replica e inizializzarla.
 
 **Risorse per approfondimenti**
-https://docs.microsoft.com/en-us/sql/database-engine/availability-groups/windows/failover-and-failover-modes-always-on-availability-groups#ManualFailover
-https://docs.microsoft.com/en-us/sql/database-engine/availability-groups/windows/failover-and-failover-modes-always-on-availability-groups#ForcedFailover
+[Planned Manual Failover (Without Data Loss)](https://docs.microsoft.com/en-us/sql/database-engine/availability-groups/windows/failover-and-failover-modes-always-on-availability-groups#ManualFailover)
+[Forced Failover (with Possible Data Loss)](https://docs.microsoft.com/en-us/sql/database-engine/availability-groups/windows/failover-and-failover-modes-always-on-availability-groups#ForcedFailover)
