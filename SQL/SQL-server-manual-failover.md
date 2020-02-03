@@ -7,6 +7,22 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
 **Note**
 *  Nei frammenti di codice che seguono, la direttiva `:CONNECT` non è un comando T-SQL ma un comando di tipo SQLCMD mode che in SQL Server Management Studio va attivata selezionando il menu **Query** e poi l'elemento **SQLCMD Mode**
    ![image](uploads/be1999fec2b1c0c9258affbb507e14da/image.png)
+*  Nell'elenco delle attività che seguono, quando si indica l'esecuzione della query di controllo, eseguire la seguente
+   ```sql
+   SELECT	
+   	DB_NAME(DS.database_id) AS [database_name]
+   ,	AG.[name] AS ag_name, AR.replica_server_name
+   ,	AR.availability_mode_desc, DS.is_primary_replica
+   ,	DS.synchronization_state_desc, DS.synchronization_health_desc
+   ,	DS.is_suspended, DS.suspend_reason_desc
+   FROM    sys.dm_hadr_database_replica_states AS DS
+   JOIN    sys.availability_groups AS AG
+     ON    DS.group_id = AG.group_id
+   JOIN    sys.availability_replicas AS AR
+     ON    DS.replica_id = AR.replica_id
+   ORDER BY
+           [database_name], replica_server_name
+   ```
 
 **Failover manuale pianificato (per manutenzione)**
 
