@@ -26,7 +26,7 @@ Nota bene: negli frammenti di codice che seguono, la direttiva `:CONNECT` non è
     ORDER BY
             [database_name], replica_server_name
     ```
-    le repliche primarie (`is_primary_replica=1`) devono essere in stato `SYNCHRONIZED` mentre quelle secondarie (`is_primary_replica=0`) devono essere in stato `SYNCRHONIZING`.
+    Le repliche primarie (`is_primary_replica=1`) devono essere in stato `SYNCHRONIZED` mentre quelle secondarie (`is_primary_replica=0`) devono essere in stato `SYNCRHONIZING`.
     ![image](uploads/433c1f360e6ecb1aaeed3417fea5d09c/image.png)    
 2.  Impostare la replica del database in modalità sincrona
     ```sql
@@ -48,5 +48,23 @@ Nota bene: negli frammenti di codice che seguono, la direttiva `:CONNECT` non è
     ALTER AVAILABILITY GROUP [AGPRODSQLSA]
     MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
     GO    ```
-3.  Effettuare il *failover*
+3.  Verificare che le repliche siano sincronizzate eseguendo la precedente query
+    ```sql
+    SELECT	
+    	DB_NAME(DS.database_id) AS [database_name]
+    ,	AG.[name] AS ag_name, AR.replica_server_name
+    ,	AR.availability_mode_desc, DS.is_primary_replica
+    ,	DS.synchronization_state_desc, DS.synchronization_health_desc
+    ,	DS.is_suspended, DS.suspend_reason_desc
+    FROM    sys.dm_hadr_database_replica_states AS DS
+    JOIN    sys.availability_groups AS AG
+      ON    DS.group_id = AG.group_id
+    JOIN    sys.availability_replicas AS AR
+      ON    DS.replica_id = AR.replica_id
+    ORDER BY
+            [database_name], replica_server_name
+    ```
+    Tutte le repliche devono essere in stato `SYNCHRONIZED`.
+4.  Effettuare il *failover*
+
 **Failover manuale non pianificato (con perdita dati)**
