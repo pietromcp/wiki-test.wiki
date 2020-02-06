@@ -1,8 +1,6 @@
-# Aggiornamento bilanci liste contact
-## Intro
-La richiesta da parte di NSA di aggiornare la voce "Anni Bilanci" all'interno dei filtri delle liste contact fa riferimento alla sezione
-**Calls > Gestione filtri **
-----> *selezionare _Azioni > Modifica_ dal menu a tendina di uno dei filtri in elenco* per entrare nella pagina di dettaglio
+# Aggiornamento anni bilanci liste contact
+## Contesto
+La richiesta da parte di NSA di aggiornare la voce _Anni Bilanci_ all'interno dei filtri delle liste contact fa riferimento alla sezione _Calls > Gestione filtri_ e in particolare agli _Anni bilanci_ impostati nella pagina di dettaglio di un filtro (selezionare _Azioni > Modifica_ dal menu a tendina di uno dei filtri in elenco)
 
 ## Procedimento
 NSA invia un file excel come quello in allegato, dove per ogni filtro (indicato per nome) viene specificato se deve essere aggiornato o no.
@@ -83,7 +81,8 @@ WHERE daaggiornare = 'SI' AND hasAnnoBilancioInQuery = 1
 
 --NB: PER I FILTRI CON DAAGGIORNARE = 1 E HASANNOBILANCIOINQUERY = 0 INVIARE ESTRAZIONE AD NSA E CHIEDERE CONFERMA A PROCEDERE
 
---uso la query precedente per andare a sostituire l'xml nella colonna 'Query' di CustomFilters
+--uso la query precedente per andare a sostituire l'xml nella colonna 'Query' di CustomFilters (sostituendo opportunamente gli anni bilancio)
+
 BEGIN TRANSACTION
 UPDATE CF SET Query = 
     CAST(REPLACE(CAST(CF.Query as Varchar(MAX)),'<AnnoBilancio>2015;2016</AnnoBilancio>', '<AnnoBilancio>2016;2017</AnnoBilancio>') AS Text)
@@ -93,7 +92,7 @@ WHERE lc.daaggiornare = 'si' and hasAnnoBilancioInQuery = 1
 --commit transaction
 
 
--- dove il tag "AnnoBilancio" non è presente lo inserisco dopo il tag Nome (si potrebbe inserire dopo qualsiasi altro tag)
+-- dove il tag "AnnoBilancio" non è presente lo inserisco dopo il tag Nome (si potrebbe inserire dopo qualsiasi altro tag) e adeguare opportunamente gli anni bilancio
 UPDATE CustomFilters SET Query = (
     SELECT CAST(REPLACE(CAST(Query as Varchar(MAX)),'</Nome>', '</Nome>    <AnnoBilancio>2016;2017</AnnoBilancio>') AS Text)
 ) 
