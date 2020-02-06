@@ -1,3 +1,5 @@
+Query inserita da Marco 4 anni fa
+
 ```
 SELECT 
 	C.BusinessName AS RagioneSociale,
