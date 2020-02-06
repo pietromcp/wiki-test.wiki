@@ -1,4 +1,4 @@
- - [Aggiornamento bilanci liste contact](Gesfin/Aggiornamento-bilanci-liste-contact)
+ - [Aggiornamento bilanci liste contact](Gesfin/Aggiornamento-bilanci-filtri-liste-contact)
  - [Aggiornamento regole matrici banca](Gesfin/Aggiornamento-regole-matrici-banca)
  - [Aggiornamento clienti](Gesfin/AggiornamentoClienti)
  - [Aggiornare staging bilanci per report](Gesfin/Aggiornare-Staging-Bilanci-per-report)
