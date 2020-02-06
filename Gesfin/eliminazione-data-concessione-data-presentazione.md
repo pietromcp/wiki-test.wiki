@@ -1,8 +1,6 @@
 ### N.B.
 Wiki creata in seguito a un'assistenza riportata nella issue #4093
-In corso di valutazione la possibilità di fornire all'utente i mezzi per inserire date vuote in modo da non dover richiedere assistenza.
-
-** Aggiornare questa wiki in base alle decisioni prese **
+Se la frequenza di questo tipo di richiesta dovesse aumentare, valutare la possibilità di fornire all'utente i mezzi per inserire date vuote.
 
 ## Istruzioni
 Nel caso venga richiesta l'eliminazione manuale di data concessione/data presentazione è bene ricordare che queste date sono "duplicate", nelle tabelle relative ai fascicoli, quindi vanno eliminate più colonne.
