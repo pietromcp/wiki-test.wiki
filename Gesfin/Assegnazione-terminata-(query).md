@@ -1,3 +1,4 @@
+```
 SELECT 
 	C.BusinessName AS RagioneSociale,
 	C.TaxCode AS CodiceFiscale,
@@ -11,4 +12,4 @@ FROM
 WHERE
 	T.IsNew = 1
 	AND A.Id IS NULL
-	
+```
