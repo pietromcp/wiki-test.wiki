@@ -1,8 +1,8 @@
-Ciao Marco,
-ho pensato ad una possibile query che possa darti la possibilita' di valutare se il processo di assegnazione e' terminato sulle aziende importate con il flusso di aida.
+(pagina creata 16 giugno 2015)
 
-Questa dovrebbe essere ok:
+Query che possa dare la possibilita' di valutare se il processo di assegnazione e' terminato sulle aziende importate con il flusso di aida.
 
+```
 SELECT 
 	C.BusinessName AS RagioneSociale,
 	C.TaxCode AS CodiceFiscale,
@@ -16,5 +16,6 @@ FROM
 WHERE
 	T.IsNew = 1
 	AND A.Id IS NULL
+```
 	
-Quando non ti torna alcun record vuol dire che il processo e' terminato	
+Quando non torna alcun record vuol dire che il processo e' terminato	
