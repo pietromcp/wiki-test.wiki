@@ -4,6 +4,9 @@ In Gesfin è possibile "bloccare" le aziende in modo che non compaiano nelle lis
 La stored procedure `PrepareDataToReadModel` si occupa di escludere dalla tabella `AziendeContattabili` tutte le aziende che sono state "bloccate" per vari motivi.
 La versione attuale (alla data del 06/02/2020) di `PrepareDataToReadModel` esegue, tra le altri, le query qui riportate:
 ```sql
+-- Rimozione codici ateco 2007 non validi (issue 4456)
+DELETE FROM #ComputedData WHERE Ateco2007 IN (SELECT A.Code FROM NotValidAteco2007 NV INNER JOIN Ateco2007Codes A on A.Id = NV.Ateco2007Id) 
+
 -- Rimozione aziende espressamente dichiarate "Non contattabili" (ticket 3150)
 DELETE FROM #ComputedData WHERE CompanyId IN (SELECT CompanyId FROM dbo.AziendeNonContattabili)
 
