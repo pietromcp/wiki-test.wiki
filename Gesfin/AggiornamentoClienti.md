@@ -1,4 +1,4 @@
-i passi per lanciare correttamente la Stored Procedure "ImportaClientiBanche".
+Passi per lanciare correttamente la Stored Procedure "ImportaClientiBanche" (Nota: abbiamo dato ad NSA i permessi per poter eseguire questa SP in autonomia)
 
 *  Il file Excel della banca deve essere convertito in formato CSV. Il separatore dei campi deve essere ';' e la prima riga del file deve contenere i nomi (header) delle colonne. Il file CSV deve avere le seguenti colonne:
 1.	Ragione Sociale
