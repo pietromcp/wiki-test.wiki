@@ -14,9 +14,18 @@ Passi per lanciare correttamente la Stored Procedure "ImportaClientiBanche" (Not
 *  I valori della colonna "Autorizzato per il contatto" vengono copiati nella colonna AutorizzazioneBanca di AssignedBanks nel modo seguente: se "Autorizzato per il contatto" e' SI, AutorizzazioneBanca e' 1; se "Autorizzato per il contatto" e' NO, AutorizzazioneBanca e' 2; altrimenti, AutorizzazioneBanca e' 0.
 *  I valori SI e NO devono essere scritti in maiuscolo.
 
-
 SE INDICATO TIPO CLIENTE "SI" VERIFICARE DCHE IL CAMPO DELLA RELATIVA FILIALE SIA SEMPRE COMPILATO.
 VERIFICARE BENE IL FILE PRIMA DI PROCEDERE.
+
+
+Se NSA ci chiede un "supporto" durante l'esecuzione di questa query, come prima cosa possiamo ricordare loro un riassunto dei passi elencati sopra:
+_Ciao
+prima di procedere con importazione del file
+ti chiederei di verificare che:
+- il file Excel della banca sia stato convertito in formato CSV, con separatore dei campi ; e che la prima riga del file contenga i nomi delle colonne
+- siano presenti 6 colonne (Ragione sociale, Codice fiscale, Cliente banca (con valori maiuscoli SI/NO/EX), Autorizzato per il contatto (con valori maiuscoli SI/NO), Area e Filiale 
+- se la colonna Cliente Banca presenta il valore SI, accertarsi che il campo della relativa filiale sia sempre compilato_
+
 
 ## Query di controllo per verificare che, in AssignedBanks, le colonne BankSubsidiaryId e BankId siano coerenti ##
 
