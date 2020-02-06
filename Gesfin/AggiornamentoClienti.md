@@ -18,13 +18,11 @@ SE INDICATO TIPO CLIENTE "SI" VERIFICARE DCHE IL CAMPO DELLA RELATIVA FILIALE SI
 VERIFICARE BENE IL FILE PRIMA DI PROCEDERE.
 
 
-Se NSA ci chiede un "supporto" durante l'esecuzione di questa query, come prima cosa possiamo ricordare loro un riassunto dei passi elencati sopra:
-_Ciao
-prima di procedere con importazione del file
-ti chiederei di verificare che:
-- il file Excel della banca sia stato convertito in formato CSV, con separatore dei campi ; e che la prima riga del file contenga i nomi delle colonne
-- siano presenti 6 colonne (Ragione sociale, Codice fiscale, Cliente banca (con valori maiuscoli SI/NO/EX), Autorizzato per il contatto (con valori maiuscoli SI/NO), Area e Filiale 
-- se la colonna Cliente Banca presenta il valore SI, accertarsi che il campo della relativa filiale sia sempre compilato_
+Se NSA ci chiede un "supporto" durante l'esecuzione di questa query, come prima cosa possiamo ricordare loro un *riassunto* dei passi elencati sopra:
+> Ciao, prima di procedere con importazione del file ti chiederei di verificare che:
+> - il file Excel della banca sia stato convertito in formato CSV, con separatore dei campi ; e che la prima riga del file contenga i nomi delle colonne
+> - siano presenti 6 colonne (Ragione sociale, Codice fiscale, Cliente banca (con valori maiuscoli SI/NO/EX), Autorizzato per il contatto (con valori maiuscoli SI/NO), Area e Filiale 
+> - se la colonna Cliente Banca presenta il valore SI, accertarsi che il campo della relativa filiale sia sempre compilato_
 
 
 ## Query di controllo per verificare che, in AssignedBanks, le colonne BankSubsidiaryId e BankId siano coerenti ##
