@@ -17,16 +17,16 @@ DELETE FROM #ComputedData WHERE CompanyId IN (SELECT CompanyId FROM dbo.AziendeN
 DELETE FROM #ComputedData WHERE CompanyId IN (SELECT CompanyId FROM dbo.CompaniesNegativita where Blocked = 1)
 
 ```
+
 Le informazioni relative ad aziende "non contattabili" si trovano quindi in quattro tabelle diverse.
 
 ## Codici ateco non validi
---- WIP--- 
 In seguito alla issue #4456, vengono bloccate le aziende il cui codice ateco _2007_ è tra quelli presenti nella tabella `NotValidAteco2007`. Prima di questa issue erano analogamente bloccate le aziende il cui codice ateco _2002_ si trovava nella tabella `NotValidAteco2002`.
 
-```
-//TODO gestione importazione file.
-//Da compilare in seguito a sviluppo issue 4456
-```
+Per poter aggiornare i codici ateco 2007 non più validi procedere nel seguente modo:
+- partendo dal file excel che NSA ci invierà, trasformarlo in file .csv, con questa struttura: [codiciAtecoNonValidi.csv](uploads/b5c5069740586e95244c6f34d7bd4fd0/codiciAtecoNonValidi.csv)
+- posizionare tale file, con nome _codiciAtecoNonValidi.csv_, nella cartella `D:\\CodiciAteco2007NonValidi` sul server ove risiede l'istanza di SQL
+- eseguire la SP `dbo.ImportaCodiciAteco2007NonValidi`: tale SP, oltre a censire i codici ateco 2007 non ancora censiti in Gesfin, va a "troncare" e ri-popolare ex-novo la tabella che `dbo.NotValidAteco2007` che contiene i codici ateco 2007 non validi.
 
 ## Aziende non contattabili
 La tabella `AziendeNonContattabili` contiene le aziende bloccate tramite _inserimento manuale_ da parte di CodicePlastico su espressa richiesta di NSA. Solitamente NSA fornisce un elenco di aziende da bloccare. Vedi tutorial più avanti.
