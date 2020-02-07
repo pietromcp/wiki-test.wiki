@@ -17,4 +17,3 @@
  - [Assegnazione terminata](Gesfin/assegnazione-terminata)
  - [Elimina data concessione/presentazione](Gesfin/eliminazione-data-concessione-data-presentazione)
  - [Prevalutazione report](Gesfin/prevalutazione-report)
- - [Staging.bilanci per report aggiungere voce](Gesfin/staging.bilanci-per-report-aggiungere-voce)
