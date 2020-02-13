@@ -89,11 +89,11 @@
 | Eris | 192.168.1.112 | 192.168.117 |
 | Boa.Frontend | https://test.boa.nsa.local (192.168.1.112) | https://clienti.nsaservizi.com (192.168.1.117) |
 | Boa.Backend| 192.168.1.112 | 192.168.117 |
-| Anaconda.Frontend |  |  |
-| Anaconda.Backend |  |  |
+| Anaconda.Frontend | http://test.anaconda.nsa.local/ |  |
+| Anaconda.Backend | 192.168.1.112 |  |
 | Jupiter |  |  |
-| KingCobra.Frontend |  |  |
-| KingCobra.Backend |  |  |
+| KingCobra.Frontend | http://test.kingcobra.nsa.local/ |  |
+| KingCobra.Backend | 192.168.1.112 |  |
 | Runny.Server | | http://192.168.1.137:10016 | IIS
 | GesFin.Professionisti (in uso?) | http://192.168.1.162:9000 | | IIS
 | Gesfin.CloudDocs (in uso?) | http://192.168.1.178:8080 | | IIS
