@@ -95,6 +95,15 @@ Gli "zuccheri sintattici" che si possono utilizzare nelle regole si trovano nell
 Per evitare problemi confrontare sempre le regole che si inseriscono in una tabella con quelle già presenti nella tabella. 
 Esempio per i costi _cliente_ viene utilizzato il parametro `ModPresentazioneMccId`, mentre lo stesso dato viene indicato con il parametro `Mcc` nelle regole dei costi _banca_.
 
+### Nota sui COSTI FISSI NSA
+Nel foglio dei costi fissi, NSA specifica sempre, per i costi "calcolati", la formula "completa".
+Per esempio:  
+`Costi verifica ammissibilità L. 662/96 - (importo contratto x 1,25%) - (importo contratto x 80% x commissione al fondo %)`
+
+In realtà la prima parentesi contiene la formula specificata per i _costi istruttoria banca_ nel corrispettivo foglio excel, mentre la seconda parentesi contiene la formula del _costo garanzia_. I costi fissi vengono infatti calcolati come somma/differenza degli altri costi, cioè la formula sopra riportata sarà tradotta, nella tabella `CustomerCommissionCostCalculationRules`, come:  
+`Eligibility662VerificationCost - BankPreliminaryCost - WarrantyCost` (cioè "_Costi esposti sul contratto_ - _costi istruttoria banca_ - _costo garanzia_").  
+`BankPreliminaryCost` e `WarrantyCost` sono due variabili che contengono rispettivamente i costi istruttoria banca e i costi garanzia calcolati automaticamente, oppure, se presenti, quelli inseriti dall'utente.
+
 ### Stile nuove migration
 Recentemente è stato introdotto nel migrator l'utilizzo di file CSV. I file utilizzati finora per salvare le regole si trovano nelle cartelle del tipo `CsvResources\RulesYYYYMMDD` dove la data non è la data di "sviluppo" ma la data di attivazione delle regole contenute nel file csv. 
 
@@ -108,6 +117,6 @@ Nell'ApiService ci sono due diversi controller per i costi: il `BankCommissionAn
 
 Collection Postman con richieste ad API per ricalcolare costi banca e costi cliente: [Robinhood_ApiService.postman_collection.json](uploads/dcba545f3338098a254d53ed6bd23e7b/Robinhood_ApiService.postman_collection.json)
 
-I risultati dei costi calcolati vengono salvati nelle tabelle di SQL Server `BankCommissionAndMediationHistory` e `CustomerCostsHistory` e sono visibili nella sezione FATTURAZIONE della pagina di dettaglio del fascicolo (campi *Incarico a banca*, *Mediazione a banca*, *Costi di garanzia suggeriti per verifica costi contratto*, *Costi istruttoria banca* e *Costi fissi a cliente*).
+I risultati dei costi calcolati vengono salvati nelle tabelle `BankCommissionAndMediationHistory` e `CustomerCostsHistory` e sono visibili nella sezione FATTURAZIONE della pagina di dettaglio del fascicolo (campi *Incarico a banca*, *Mediazione a banca*, *Costi di garanzia suggeriti per verifica costi contratto*, *Costi istruttoria banca* e *Costi fissi a cliente*).
 
 
