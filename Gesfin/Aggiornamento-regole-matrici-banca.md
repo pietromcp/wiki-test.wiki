@@ -18,7 +18,11 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
  * File per regole introdotte a novembre 2019 con data di attivazione 2019-10-23 (vedi issue #4480 per le modifiche introdotte rispetto alla versione precedente) [20191023_MatriceCosti.xlsx](uploads/a49a157463bf12348056e5af271bac59/20191023_MatriceCosti.xlsx)
 
- * Ultimo file - regole introdotte a febbraio 2020 con data di attivazione 2020-02-07 (vedi issue #4593 per le modifiche introdotte rispetto alla versione precedente) [20202006_MatriceCosti.xlsx](uploads/78f91d73aadd004d7041763c9b0cec10/20202006_MatriceCosti.xlsx)
+ * File per regole introdotte a febbraio 2020 con data di attivazione 2020-02-07 (vedi issue #4593 per le modifiche introdotte rispetto alla versione precedente) [20202006_MatriceCosti.xlsx](uploads/78f91d73aadd004d7041763c9b0cec10/20202006_MatriceCosti.xlsx)
+
+ * File per regole introdotte a febbraio 2020 con data di attivazione 2020-02-12 (vedi issue #4608 per le modifiche introdotte rispetto alla versione precedente) [20202012_MatriceCosti.xlsx](uploads/8fb30bcffd8f53ecb360bbaa20b0bf94/20202012_MatriceCosti.xlsx)
+
+ * Ultima versione - File per regole introdotte a marzo 2020 con data di attivazione 2020-03-02 (vedi issue #4629 per le modificihe introdotte rispetto alla versione precedente) [20203002_MatriceCosti__1_.xlsx](uploads/44a9f455626d86783d2dbfb7af171a0c/20203002_MatriceCosti__1_.xlsx)
 
 ## Tipi di costo
 Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIONE" si trovano i costi. Nella tabella di seguito sono in relazione:
