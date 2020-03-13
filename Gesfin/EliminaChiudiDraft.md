@@ -53,6 +53,3 @@ where
 
 delete BackOffice.Activities where SourceId = XXX
 ```
-
-## TODO
-Aggiornare wiki in relazione alla prossima introduzione delle **tabelle calcolate**
