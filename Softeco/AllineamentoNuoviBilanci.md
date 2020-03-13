@@ -5,7 +5,7 @@ I bilanci si allineano in automatico grazie al fatto che vengono inseriti nella 
 
 Il job SQL che gira in produzione "RobinHood - SetUp ReadModel inserisce, per ognuno dei bilanci presenti in Staging.ComputeRatings, un messaggio di tipo "BalanceCreatedMessage" nella tabella "WorkflowMessages"-> pertanto il bilancio verrà processato e notificato a softeco
 
-# VECCHIO SITUAZIONE
+# VECCHIA SITUAZIONE
 
 **Breve contesto**
 
