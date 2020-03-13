@@ -89,6 +89,5 @@ Al termine dell'esecuzione è possibile verificare, nella cronologia del job, ch
 Dopo aver completato l'importazione Aida, è necessario eseguire tre cose:
 
    - la geolocalizzazione Roma-Milano [link](GeolocROMI)
-   - Non più necessario ~~allineamento nuovi bilancio per Softeco~~ [link](Softeco/AllineamentoNuoviBilanci)
    - ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco [link](Softeco/RicalcoloAziende)
 
