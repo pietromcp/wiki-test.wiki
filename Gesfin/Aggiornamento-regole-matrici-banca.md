@@ -24,6 +24,8 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
  * Ultima versione - File per regole introdotte a marzo 2020 con data di attivazione 2020-03-02 (vedi issue #4629 per le modificihe introdotte rispetto alla versione precedente) [20203002_MatriceCosti__1_.xlsx](uploads/44a9f455626d86783d2dbfb7af171a0c/20203002_MatriceCosti__1_.xlsx)
 
+* HOTFIX IN PRODUZIONE - File per aggiornamento regole costi garanzia (issue #4645) N.B. **dal seguente file sono state aggiornate le sole regole relative ai COSTI GARANZIA, quindi gli altri fogli potrebbero non essere allineati alle regole attualmente in test/prod** [20203018_MatriceCosti.xlsx](uploads/0bc4acacfd3f72a0c1e22b274833df6f/20203018_MatriceCosti.xlsx)
+
 ## Tipi di costo
 Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIONE" si trovano i costi. Nella tabella di seguito sono in relazione:
 
