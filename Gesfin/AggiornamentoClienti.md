@@ -30,4 +30,26 @@ JOIN BankAreas BA on BA.Id = BS.BankAreaId
 WHERE AB.BankId <> BA.BankId
 ```
 
+```
+SELECT 
+	C.TaxCode AS CodiceFiscale,
+	C.BusinessName AS RagioneSociale,
+	B1.Code AS BancaAssegnazione,
+	BS.[Description] AS FilialeAssegnazione,
+	B2.Code AS BancaFiliale, 
+	AB.AutorizzazioneBanca,
+	AB.IsCustomer,
+	AB.TipoCliente,
+	AB.AssegnazioneManuale,
+	AB.DataAssegnazione,
+	AB.DataAggiornamentoBanca
+FROM AssignedBanks AB
+JOIN BankSubsidiaries BS on BS.Id = AB.BankSubsidiaryId
+JOIN BankAreas BA on BA.Id = BS.BankAreaId
+JOIN Banks B1 ON AB.BankId = B1.Id
+JOIN Banks B2 ON BA.BankId = B2.Id
+JOIN Companies C ON C.Id = AB.CompanyId
+WHERE AB.BankId <> BA.BankId
+```
+
 Per verificare che la Stored Procedure non "sporchi" i dati di AssignedBanks (introducendo filiali che puntano a banche sbagliate), e' utile far girare la query prima e dopo l'esecuzione della SP.
