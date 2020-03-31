@@ -26,7 +26,9 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
  * File per regole introdotte a marzo 2020 con data di attivazione 2020-03-16 (vedi issue #4642 per le modificihe introdotte rispetto alla versione precedente) [20203017_MatriceCosti.xlsx](uploads/d58923f157ca09f06c4e56fa9ce5fc0b/20203017_MatriceCosti.xlsx)
 
- * Ultima versione - File per aggiornamento regole costi garanzia (issue #4645) (N.B. in fase di hotfix dal seguente file sono state aggiornate le sole regole relative ai COSTI GARANZIA. Le altre modifiche sono state successivamente introdotte con la issue #4642; questo file contiene anche le modifiche relative a tale issue) [20203018_MatriceCosti.xlsx](uploads/0bc4acacfd3f72a0c1e22b274833df6f/20203018_MatriceCosti.xlsx)
+ * File per aggiornamento regole costi garanzia (issue #4645) (N.B. in fase di hotfix dal seguente file sono state aggiornate le sole regole relative ai COSTI GARANZIA. Le altre modifiche sono state successivamente introdotte con la issue #4642; questo file contiene anche le modifiche relative a tale issue) [20203018_MatriceCosti.xlsx](uploads/0bc4acacfd3f72a0c1e22b274833df6f/20203018_MatriceCosti.xlsx)
+ 
+ * ULTIMA VERSIONE - File per regole introdotte a Marzo 2020 dopo l'introduzione del prodotto _Finanziamento 5daYes_ (issue #4650) con data di attivazione 2020-03-23. [20203023_MatriceCosti.xlsx](uploads/b14354a0072ccda8fd208cb09bf6749b/20203023_MatriceCosti.xlsx)
 
 ## Tipi di costo
 Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIONE" si trovano i costi. Nella tabella di seguito sono in relazione:
