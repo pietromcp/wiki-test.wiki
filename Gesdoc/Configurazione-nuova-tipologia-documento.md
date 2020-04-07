@@ -1,3 +1,32 @@
+## Contesto
+La gestione di tipologie documenti e documenti dovrà essere in carico al contesto [Neptune](https://gitlab.com/codiceplastico/NsaGroup/neptune).    
+L'obiettivo è (a tendere) di avere un unico owner dei documenti, andando ad eliminare le diverse gestioni di Gesdoc, Gesfin, applicativo ufficio analisi, etc..
+La transizione non sarà immediata e verrà completata per step successivi.
+
+Lo step 0 si è concretizzato con i seguenti passaggi: 
+*  configurazione di tutte le tipologie documento (sia quelle attualmente presenti in Gesfin sia quelle presenti in Gesdoc) in Neptune. 
+
+*  aggiunta del rispettivo codice Neptune nel modello della tipologia documento Gesdoc;
+
+*  creazione e configurazione della tabella `Neptune.DocumentsTypologiesMap` per mappare gli id delle tipologie documento gesfin con il rispettivo codice Neptune. (Fino a che in Gesfin saranno gestite le tipologie documento, bisognerà inserire in questa tabella un nuovo record per ogni nuova tipologia configurata)
+
+La configurazione di una nuova tipologia documento (sia che venga chiesta per Gesfin sia che venga richiesta per Gesdoc) dovrà quindi tenere in considerazione anche la presenza del progetto Neptune.      
+**La creazione della tipologia in Neptune è il primo step da eseguire per configurare una nuova tipologia documento!**
+
+## Procedura per creazione nuova tipologia documento in Neptune
+
+Il progetto mette a disposizione l'api POST `/api/v1/templates` per la creazione di nuove tipologie documento.      
+Il body è composto da descrizione e codice:
+
+```
+{
+   "code": "All4",
+   "description": "Allegato 4"
+}
+```
+
+La descrizione è fornita da Nsa; il codice deve essere composto in modo che sia univoco e richiami la descrizione della tipologia.
+
 ## Procedura per creazione nuova tipologia documento in Gesdoc
 
 Per poter creare una nuova tipologia documento bisogna essere in possesso delle seguenti informazioni:
@@ -5,6 +34,7 @@ Per poter creare una nuova tipologia documento bisogna essere in possesso delle 
 - Presenza o meno di controlli visivi
 - Presenza o meno di metadati da gestire
 - Gestione esterna o meno
+- Codice della nuova tipologia configurata in Neptune 
 
 **Per ora** riporto la procedura **solo** in caso in cui la tipologia non richieda di gestire nè controlli visivi nè metadati e che la gestione non sia esterna.
 
@@ -15,6 +45,7 @@ Per poter creare una nuova tipologia documento bisogna essere in possesso delle 
 {
     "ControlliVisivi" : [],
     "Descrizione" : "Dettaglio rateizzazioni tributarie",
+    "Codice" : "DettRateiTrib",
     "IsExtra" : false,
     "IsKofax" : false,
     "Metadati" : [],
@@ -22,7 +53,7 @@ Per poter creare una nuova tipologia documento bisogna essere in possesso delle 
 }
 ```
 
-3.  db `gesfin`, collection `configTipologieDocumentoGestioneEsterna`: inserire un record con questa struttura (andando ad impostare il corretto _id
+3.  db `gesfin`, collection `configTipologieDocumentoGestioneEsterna`: inserire un record con questa struttura (andando ad impostare il corretto _id)
 
 ```
 {
@@ -33,7 +64,7 @@ Per poter creare una nuova tipologia documento bisogna essere in possesso delle 
 }
 ``` 
 
-4. Migrator RobinHood: aggiungere una migration che effettui questo script (andando ad impostare il corretto Id e la corretta Description)
+4. Migrator RobinHood: aggiungere una migration che effettui questo script (andando ad impostare il corretto Id, la corretta Description)
 
 ```
 INSERT INTO [Gesdoc].[DocumentsTypologies] (Id, Description) VALUES (112,'Dettaglio rateizzazioni tributarie')
