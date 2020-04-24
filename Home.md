@@ -96,6 +96,9 @@ Indice:
 ## Corralsnake
 - [Api Get per risultato nuova ammissibilità](Corralsnake/Api)
 
+## Gesfin.Cloud
+- [Modifica Mail](Gesfin.Cloud/ModificaMail)
+
 ## Analisi funzionale
 - [Analisi](Analisi/Index)
 
