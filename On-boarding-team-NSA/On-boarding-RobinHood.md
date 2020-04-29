@@ -1,5 +1,5 @@
 ## Applicazioni software necessarie
-* Visual Studio 2017 o superiori
+* Visual Studio 2017 o superiori. Visual Studio può essere scaricato da [MSDN](https://login.microsoftonline.com/): per accedere utilizzare le credenziali presenti in [LastPass](https://www.lastpass.com/) utilizzando come chiave di ricerca *visual studio*.
 * Docker Desktop for Windows
 * Terminale con Git (ad esempio, PowerShell con [posh-git](PoshGit per PowerShell))
 * SQL Server Management Studio
