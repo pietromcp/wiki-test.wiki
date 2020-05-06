@@ -12,6 +12,10 @@ PS: il presente elenco di applicazioni è relativo al setup in ambiente Microsof
 ### Repository
 Clonare il [repo GesFin.Documentation](https://gitlab.com/codiceplastico/NsaGroup/gesfin.documentation). Non è necessaria una specifica gerarchia di cartelle per il funzionamento del progetto.
 
+### Nuget Origin in Visual Studio
+Da Visual Studio, prima di compilare la solution, è necessario configurare l'origine dei pacchetti Nuget di NSA dal menù *Strumenti > Opzioni*, selezionando la voce *gestione pacchetti Nuget* ed impostando i valori mostrati nell'immagine seguente 
+![nugetNSA](uploads/25a3af2021045b286f631fe68848f6d8/nugetNSA.JPG)
+
 ### RabbitMQ
 * Scaricare immagine `docker pull rabbitmq:3.6.6`
 * Creare container `docker run -d -p 15672:15672 -p 5672:5672 --hostname rabbit_nsa --name rabbit_nsa rabbitmq:3.6.6-management`
@@ -78,3 +82,4 @@ Per la corretta esecuzione dell'applicativo è necessario creare il virtual host
         ]
     }
     ```
+* 
