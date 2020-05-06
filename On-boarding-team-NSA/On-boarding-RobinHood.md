@@ -12,6 +12,8 @@ Clonare il [repo RobinHood](https://gitlab.com/codiceplastico/NsaGroup/robinhood
 * Scaricare immagine `docker pull rabbitmq:3.6.6`
 * Creare container `docker run -d -p 15672:15672 -p 5672:5672 --hostname rabbit_nsa --name rabbit_nsa rabbitmq:3.6.6-management`
 * Verificare che il container sia up&running accedendo alla pagina di gestione `http://localhost:15672/#/`
+#### Creazione virtual host
+Per poter eseguire l'applicativo è necessario creare il virtual host *evolution*. I passi necessari sono i seguenti:
 * Creare il virtualhost *evolution* connettendosi al container col comando `docker exec -it 24e9cbd34b4e bash` e lanciando il comando `rabbitmqctl add_vhost evolution`
 * Accedere alla [console di gestione](http://localhost:15672/#/) con le credenziali di default (*guest*/*guest*). Verificare che il virtualhost sia stato creato
 
