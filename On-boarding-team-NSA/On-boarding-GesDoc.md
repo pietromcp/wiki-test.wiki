@@ -8,11 +8,18 @@
 PS: il presente elenco di applicazioni è relativo al setup in ambiente Microsoft Windows.
 
 ## Configurazione locale ##
+
 ### Repository
 Clonare il [repo GesFin.Documentation](https://gitlab.com/codiceplastico/NsaGroup/gesfin.documentation). Non è necessaria una specifica gerarchia di cartelle per il funzionamento del progetto.
-### Rabbit
+
+### RabbitMQ
 * Scaricare immagine `docker pull rabbitmq:3.6.6`
 * Creare container `docker run -d -p 15672:15672 -p 5672:5672 --hostname rabbit_nsa --name rabbit_nsa rabbitmq:3.6.6-management`
 * Verificare che il container sia up&running accedendo alla pagina di gestione `http://localhost:15672/#/`
+
 #### Creazione virtual host
 Per la corretta esecuzione dell'applicativo è necessario creare il virtual host *gesfin.full*. I passi dettagliati per creare un virtual host sono documentati [qui](https://gitlab.com/codiceplastico/NsaGroup/tech/-/wikis/On-boarding-team-NSA/On-boarding-RobinHood#creazione-virtual-host): seguire la procedura sostituendo il termine *evolution* con *gesfin.full*.
+
+### MongoDB
+* Scaricare immagine e creare container con il comando `docker run --name mongo-gesdoc -p 27300:27017 -d mongo:2.4.10`
+
