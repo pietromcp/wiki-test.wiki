@@ -49,4 +49,32 @@ Per la corretta esecuzione dell'applicativo è necessario creare il virtual host
     sostituendo i campi:
     * <machine_name> con il nome della macchina
     * <current_user> con il nome utente con cui ci si è loggati sulla macchina
-
+* Selezionare la collection *impostazioni* e ed effettuare l'insert del documento
+    ```
+    {
+        "_id" : "Notifiche",
+        "Nome" : "Notifiche",
+        "StatiFascicoloDaEscludere" : [
+            {
+                "_id" : 8,
+                "Description" : "non ammessa"
+            },
+            {
+                "_id" : 9,
+                "Description" : "rinuncia"
+            },
+            {
+                "_id" : 12,
+                "Description" : "non presentata"
+            },
+            {
+                "_id" : 15,
+                "Description" : "respinta da banca"
+            },
+            {
+                "_id" : 16,
+                "Description" : "garanzia scaduta"
+            }
+        ]
+    }
+    ```
