@@ -3,7 +3,7 @@
 * Docker Desktop for Windows
 * Terminale con Git
 * MongoDB 2.4
-* Client per MongoDb (se si utilizza Robo3T, per motivi di compatibilità con la versione 2.4, si consiglia di utilizzare la versione Robo3T 1.2.1 disponibile [qui](https://www.filehorse.com/download-robo-3t-robomongo/41167/))
+* Client per MongoDb (se si utilizza Robo3T, per motivi di compatibilità con la versione 2.4, si consiglia di utilizzare la versione Robo3T 1.2.1 disponibile [qui](https://www.filehorse.com/download-robo-3t-robomongo/41167/): la versione, ahimè, è datata, ma tenuto conto che in PROD è in esecuzione la 2.4.6 è necessario utilizzare un client compatibile, altrimenti potrebbero verificarsi malfunzionamenti sul caricamento delle collections)
 
 PS: il presente elenco di applicazioni è relativo al setup in ambiente Microsoft Windows.
 
@@ -21,5 +21,29 @@ Clonare il [repo GesFin.Documentation](https://gitlab.com/codiceplastico/NsaGrou
 Per la corretta esecuzione dell'applicativo è necessario creare il virtual host *gesfin.full*. I passi dettagliati per creare un virtual host sono documentati [qui](https://gitlab.com/codiceplastico/NsaGroup/tech/-/wikis/On-boarding-team-NSA/On-boarding-RobinHood#creazione-virtual-host): seguire la procedura sostituendo il termine *evolution* con *gesfin.full*.
 
 ### MongoDB
-* Scaricare immagine e creare container con il comando `docker run --name mongo-gesdoc -p 27300:27017 -d mongo:2.4.10`
+* Scaricare immagine e creare container con il comando `docker run --name mongo-gesdoc -p 27300:27017 -d mongo:2.4.10`. La versione, ahimè, è datata, ma tenuto conto che in PROD è in esecuzione la 2.4.6 è necessario utilizzare anche in locale una versione compatibile, altrimenti potrebbero verificarsi malfunzionamenti sull'importazione delle collections.
+* Collegarsi col client MongoDB all'istanza e creare i database 
+    * *gesfin*
+    * *gesfin_cache*
+    * *gesfin_audit*
+* Su database *gesfin* creare le collections
+    * *utenti*
+    * *impostazioni*
+* Selezionare la collection *utenti* e ed effettuare l'insert del documento
+`{
+    "_id" : 9998,
+    "Account" : "<current_user>",
+    "Dominio" : "<machine_name>",
+    "Ruoli" : [
+        "Scansionatore",
+        "Gestore",
+        "GestoreMetadati",
+        "GestoreMetadatiEsterno",
+        "GestoreControlloDocumentiEsterno",
+        "Admin",
+        "GestoreDocumentiEsterni"
+    ]
+}` sostituendo i campi:
+    * <machine_name> con il nome della macchina
+    * <current_user> con il nome utente con cui ci si è loggati sulla macchina
 
