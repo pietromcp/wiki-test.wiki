@@ -12,13 +12,5 @@ Clonare il [repo GesFin.Documentation](https://gitlab.com/codiceplastico/NsaGrou
 * Scaricare immagine `docker pull rabbitmq:3.6.6`
 * Creare container `docker run -d -p 15672:15672 -p 5672:5672 --hostname rabbit_nsa --name rabbit_nsa rabbitmq:3.6.6-management`
 * Verificare che il container sia up&running accedendo alla pagina di gestione `http://localhost:15672/#/`
-* Creare il virtualhost *evolution* connettendosi al container col comando `docker exec -it 24e9cbd34b4e bash` e lanciando il comando `rabbitmqctl add_vhost evolution`
-* Accedere alla [console di gestione](http://localhost:15672/#/) con le credenziali di default (*guest*/*guest*). Verificare che il virtualhost sia stato creato
-
-    ![onboarding_rabbit_vh_evolution](uploads/91938a9216a4cf6c13e25d5469abe7c8/onboarding_rabbit_vh_evolution.jpg)
-* Per associare l'utente *guest* al virtualhost *evolution*, selezionare la voce *Admin* dal menù in alto, *Virtual Hosts* dal menù di destra e cliccare su *evolution* nella tabella
-
-    ![onboarding_rabbit_vh_evolution_user](uploads/f07592cd0a51b4a193476493496e69ba/onboarding_rabbit_vh_evolution_user.jpg)
-Una volta entrati nella pagina del virtualhost, premere il pulsante *Set permission* l'associazione dell'utente
-
-    ![onboarding_rabbit_vh_evolution_adduser](uploads/4205b79f8dc200ecc1a8dbc220ce66a6/onboarding_rabbit_vh_evolution_adduser.jpg)
+#### Creazione virtual host
+Per la corretta esecuzione dell'applicativo è necessario creare il virtua host *gesfin.full*. I passi dettagliati per creare un virtual host sono documentati [qui](On-boarding-RobinHood#creazione-virtual-host): seguire la procedura sostituendo il termine *evolution* con *gesfin.full*.
