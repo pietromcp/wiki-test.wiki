@@ -4,6 +4,7 @@
 * Terminale con Git
 * MongoDB 2.4
 * Client per MongoDb (se si utilizza Robo3T, per motivi di compatibilità con la versione 2.4, si consiglia di utilizzare la versione Robo3T 1.2.1 disponibile [qui](https://www.filehorse.com/download-robo-3t-robomongo/41167/))
+
 PS: il presente elenco di applicazioni è relativo al setup in ambiente Microsoft Windows.
 
 ## Configurazione locale ##
