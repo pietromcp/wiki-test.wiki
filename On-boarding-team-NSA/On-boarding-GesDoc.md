@@ -30,20 +30,23 @@ Per la corretta esecuzione dell'applicativo è necessario creare il virtual host
     * *utenti*
     * *impostazioni*
 * Selezionare la collection *utenti* e ed effettuare l'insert del documento
-`{
-    "_id" : 9998,
-    "Account" : "<current_user>",
-    "Dominio" : "<machine_name>",
-    "Ruoli" : [
-        "Scansionatore",
-        "Gestore",
-        "GestoreMetadati",
-        "GestoreMetadatiEsterno",
-        "GestoreControlloDocumentiEsterno",
-        "Admin",
-        "GestoreDocumentiEsterni"
-    ]
-}` sostituendo i campi:
+    ```
+    {
+        "_id" : 9998,
+        "Account" : "<current_user>",
+        "Dominio" : "<machine_name>",
+        "Ruoli" : [
+            "Scansionatore",
+            "Gestore",
+            "GestoreMetadati",
+            "GestoreMetadatiEsterno",
+            "GestoreControlloDocumentiEsterno",
+            "Admin",
+            "GestoreDocumentiEsterni"
+        ]
+    }
+    ```
+    sostituendo i campi:
     * <machine_name> con il nome della macchina
     * <current_user> con il nome utente con cui ci si è loggati sulla macchina
 
