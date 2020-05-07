@@ -28,7 +28,9 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
  * File per aggiornamento regole costi garanzia (issue #4645) (N.B. in fase di hotfix dal seguente file sono state aggiornate le sole regole relative ai COSTI GARANZIA. Le altre modifiche sono state successivamente introdotte con la issue #4642; questo file contiene anche le modifiche relative a tale issue) [20203018_MatriceCosti.xlsx](uploads/0bc4acacfd3f72a0c1e22b274833df6f/20203018_MatriceCosti.xlsx)
  
- * ULTIMA VERSIONE - File per regole introdotte a Marzo 2020 dopo l'introduzione del prodotto _Finanziamento 5daYes_ (issue #4650) con data di attivazione 2020-03-23. [20203023_MatriceCosti.xlsx](uploads/b14354a0072ccda8fd208cb09bf6749b/20203023_MatriceCosti.xlsx)
+ * File per regole introdotte a Marzo 2020 dopo l'introduzione del prodotto _Finanziamento 5daYes_ (issue #4650) con data di attivazione 2020-03-23. [20203023_MatriceCosti.xlsx](uploads/b14354a0072ccda8fd208cb09bf6749b/20203023_MatriceCosti.xlsx)
+
+ * ULTIMA VERSIONE - File per regole introdotte a Maggio 2020 esclusivamente per Pop Sondrio (issue #4678) con data di attivazione 2020-05-06. Il file contiene anche le regole aggiornate per Banco Desio che saranno importate nell'ambito della issue #4656 [20200506_MatriceCosti.xlsx](uploads/9b6ec16e995914659da4400cdab0070d/20200506_MatriceCosti.xlsx)
 
 ## Tipi di costo
 Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIONE" si trovano i costi. Nella tabella di seguito sono in relazione:
