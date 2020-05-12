@@ -112,3 +112,13 @@ Per la corretta esecuzione dell'applicativo è necessario creare il virtual host
     docker container inspect <containerid>
     ```
 docker container exec -it mongo-gesdoc mongoexport --host 192.168.1.147:27200 --db gesfin --collection statisticheFascicoliAttivi --out statisticheFascicoliAttivi.json
+* importare la collezione *draftExternalDocuments* dall'istanza di *TEST* di MongoDB. Per eseguire questa operazione eseguire i comandi
+    ```
+    docker container exec -it mongo-gesdoc mongoexport --host 192.168.1.147:27200 --db gesfin --collection draftExternalDocuments --out draftExternalDocuments.json  
+    docker container exec -it mongo-gesdoc mongoimport --host 172.17.0.2:27017 --db gesfin --collection draftExternalDocuments --file draftExternalDocuments.json
+    ```  
+    dove 172.17.0.2:27017 è l'indirizzo della macchina all'interno del container e può essere recuperato col comando 
+    ```
+    docker container inspect <containerid>
+    ```
+docker container exec -it mongo-gesdoc mongoexport --host 192.168.1.147:27200 --db gesfin --collection statisticheFascicoliAttivi --out statisticheFascicoliAttivi.json
