@@ -120,4 +120,3 @@ Per la corretta esecuzione dell'applicativo è necessario creare il virtual host
     ```
     docker container inspect <containerid>
     ```
-docker container exec -it mongo-gesdoc mongoexport --host 192.168.1.147:27200 --db gesfin --collection statisticheFascicoliAttivi --out statisticheFascicoliAttivi.json
