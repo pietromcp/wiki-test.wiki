@@ -14,7 +14,7 @@ Clonare il [repo RobinHood](https://gitlab.com/codiceplastico/NsaGroup/robinhood
 * Verificare che il container sia up&running accedendo alla pagina di gestione `http://localhost:15672/#/`
 #### Creazione virtual host
 Per poter eseguire l'applicativo è necessario creare il virtual host *evolution*. I passi necessari sono i seguenti:
-* Creare il virtualhost *evolution* connettendosi al container col comando `docker exec -it 24e9cbd34b4e bash` e lanciando il comando `rabbitmqctl add_vhost evolution`
+* Creare il virtualhost *evolution* connettendosi al container col comando `docker exec -it 24e9cbd34b4e bash` e lanciando il comando `rabbitmqctl add_vhost evolution` oppure accedere alla [console di gestione](http://localhost:15672/#/) con le credenziali di default (*guest*/*guest*), espandere la sezione *Add new virtual host* sotto la voce Admin -> Virtual Hosts
 * Accedere alla [console di gestione](http://localhost:15672/#/) con le credenziali di default (*guest*/*guest*). Verificare che il virtualhost sia stato creato
 
     ![onboarding_rabbit_vh_evolution](uploads/91938a9216a4cf6c13e25d5469abe7c8/onboarding_rabbit_vh_evolution.jpg)
