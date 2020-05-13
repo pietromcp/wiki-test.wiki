@@ -21,7 +21,7 @@ NB: per scaricare i pacchetti Nuget di NSA si dovrà essere connessi alla VPN di
 ### RabbitMQ
 * Scaricare immagine `docker pull rabbitmq:3.6.6`
 * Creare container `docker run -d -p 15672:15672 -p 5672:5672 --restart always --hostname rabbit_nsa --name rabbit-nsa rabbitmq:3.6.6-management`
-* Verificare che il container sia up&running accedendo alla pagina di gestione `http://localhost:15672/#/`
+* Verificare che il container sia up&running accedendo alla pagina di gestione `http://localhost:15672/#/` (credenziali: guest/guest)
 
 #### Creazione virtual host
 Per la corretta esecuzione dell'applicativo è necessario creare il virtual host *gesfin.full*. I passi dettagliati per creare un virtual host sono documentati [qui](https://gitlab.com/codiceplastico/NsaGroup/tech/-/wikis/On-boarding-team-NSA/On-boarding-RobinHood#creazione-virtual-host): seguire la procedura sostituendo il termine *evolution* con *gesfin.full*.
