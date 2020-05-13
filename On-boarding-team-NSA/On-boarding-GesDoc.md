@@ -27,7 +27,7 @@ NB: per scaricare i pacchetti Nuget di NSA si dovrà essere connessi alla VPN di
 Per la corretta esecuzione dell'applicativo è necessario creare il virtual host *gesfin.full*. I passi dettagliati per creare un virtual host sono documentati [qui](https://gitlab.com/codiceplastico/NsaGroup/tech/-/wikis/On-boarding-team-NSA/On-boarding-RobinHood#creazione-virtual-host): seguire la procedura sostituendo il termine *evolution* con *gesfin.full*.
 
 ### MongoDB
-* Scaricare immagine e creare container con il comando `docker run --name mongo-gesdoc -p 27300:27017 -d mongo:2.4.10`. La versione, ahimè, è datata, ma tenuto conto che in PROD è in esecuzione la 2.4.6 è necessario utilizzare anche in locale una versione compatibile, altrimenti potrebbero verificarsi malfunzionamenti sull'importazione delle collections.
+* Scaricare immagine e creare container con il comando `docker run --name mongo-gesdoc -p 27300:27017 --restart always -d mongo:2.4.10`. La versione, ahimè, è datata, ma tenuto conto che in PROD è in esecuzione la 2.4.6 è necessario utilizzare anche in locale una versione compatibile, altrimenti potrebbero verificarsi malfunzionamenti sull'importazione delle collections.
 * Collegarsi col client MongoDB all'istanza e creare i database 
     * *gesfin*
     * *gesfin_cache*
