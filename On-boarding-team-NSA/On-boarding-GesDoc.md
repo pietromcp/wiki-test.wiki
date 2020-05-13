@@ -20,7 +20,7 @@ NB: per scaricare i pacchetti Nuget di NSA si dovrà essere connessi alla VPN di
 
 ### RabbitMQ
 * Scaricare immagine `docker pull rabbitmq:3.6.6`
-* Creare container `docker run -d -p 15672:15672 -p 5672:5672 --hostname rabbit_nsa --name rabbit_nsa rabbitmq:3.6.6-management`
+* Creare container `docker run -d -p 15672:15672 -p 5672:5672 --restart always --hostname rabbit_nsa --name rabbit-nsa rabbitmq:3.6.6-management`
 * Verificare che il container sia up&running accedendo alla pagina di gestione `http://localhost:15672/#/`
 
 #### Creazione virtual host
