@@ -37,4 +37,4 @@ db.getCollection('parameters').find({_id:"<ID_AZIENDA>"})
 
 Eliminare azienda dal mongodb di Softeco (softeco)
 *  Dalla collection `cache.companies` si elimina in automatico
-*  Dalla collection `api.companies` va eliminata manualmente
+*  Dalla collection `api.companies` va eliminata manualmente tramite Id azienda
