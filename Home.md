@@ -15,5 +15,6 @@
  - [Cluster docker swarm](Docker/Docker-swarm-cluster)
 
 ## On boarding team NSA
+ - [Configurazione VPN](On-boarding-team-NSA/On-boarding-Configurazione-VPN)
  - [RobinHood](On-boarding-team-NSA/On-boarding-RobinHood)
  - [GesDoc](On-boarding-team-NSA/On-boarding-GesDoc)
