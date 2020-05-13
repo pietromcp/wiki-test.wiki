@@ -32,5 +32,5 @@ Una volta entrati nella pagina del virtualhost, premere il pulsante *Set permiss
     
     ![onboarding_sql_docker_drive](uploads/e7ac2312e3165af673179064805a1c4b/onboarding_sql_docker_drive.jpg)
 * Creare il container col comando `Creare container 
-docker run --name sqlserver-robinhood -d -p 1433:1433 -e "SA_PASSWORD=#C0dicePlastic0#" -e "ACCEPT_EULA=Y" -e 'MSSQL_PID=Developer' -v C:\DockerLinux\Volumes\SQLServer:/var/opt/mssql mcr.microsoft.com/mssql/server:2017-CU7-ubuntu
+docker run --name sqlserver-robinhood -d --restart always -p 1433:1433 -e "SA_PASSWORD=#C0dicePlastic0#" -e "ACCEPT_EULA=Y" -e 'MSSQL_PID=Developer' -v C:\DockerLinux\Volumes\SQLServer:/var/opt/mssql mcr.microsoft.com/mssql/server:2017-CU7-ubuntu
 `
