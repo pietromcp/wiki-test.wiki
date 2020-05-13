@@ -10,7 +10,7 @@ PS: il presente elenco di applicazioni è relativo al setup in ambiente Microsof
 Clonare il [repo RobinHood](https://gitlab.com/codiceplastico/NsaGroup/robinhood). Non è necessaria una specifica gerarchia di cartelle per il funzionamento del progetto.
 ### Rabbit
 * Scaricare immagine `docker pull rabbitmq:3.6.6`
-* Creare container `docker run -d -p 15672:15672 -p 5672:5672 --hostname rabbit_nsa --name rabbit_nsa rabbitmq:3.6.6-management`
+* Creare container `docker run -d -p 15672:15672 -p 5672:5672 --restart always --hostname rabbit_nsa --name rabbit-nsa rabbitmq:3.6.6-management`
 * Verificare che il container sia up&running accedendo alla pagina di gestione `http://localhost:15672/#/`
 #### Creazione virtual host
 Per poter eseguire l'applicativo è necessario creare il virtual host *evolution*. I passi necessari sono i seguenti:
