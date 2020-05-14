@@ -15,7 +15,7 @@
  - [Cluster docker swarm](Docker/Docker-swarm-cluster)
 
 ### MongoDB
- - [Installazione e configurazione](MongoDB/Installazione-configurazione)
+ - [Installazione e configurazione](MongoDB/Installazione-e-configurazione)
 
 ## On boarding team NSA
  - [Configurazione VPN](On-boarding-team-NSA/On-boarding-Configurazione-VPN)
