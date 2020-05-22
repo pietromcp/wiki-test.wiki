@@ -1,13 +1,12 @@
 ## Configurazioni
 
-### SQL
-
- - [SQL Server replica configuration](SQL/SQL-server-replica-configuration)
- - [SQL Server manual failover](SQL/SQL-server-manual-failover)
-
 ### RabbitMQ
 
  - [RabbitMq Test](RabbitMQ/RabbitMq-test)
+
+### Linux
+
+ - [Share di rete](Linux/mount-win-shares-permanently)
 
 ### Docker
 
@@ -16,6 +15,11 @@
 
 ### MongoDB
  - [Installazione e configurazione](MongoDB/Installazione-e-configurazione)
+
+### SQL
+
+ - [SQL Server replica configuration](SQL/SQL-server-replica-configuration)
+ - [SQL Server manual failover](SQL/SQL-server-manual-failover)
 
 ## On boarding team NSA
  - [Configurazione VPN](On-boarding-team-NSA/On-boarding-Configurazione-VPN)
