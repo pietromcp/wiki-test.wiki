@@ -30,7 +30,14 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
  
  * File per regole introdotte a Marzo 2020 dopo l'introduzione del prodotto _Finanziamento 5daYes_ (issue #4650) con data di attivazione 2020-03-23. [20203023_MatriceCosti.xlsx](uploads/b14354a0072ccda8fd208cb09bf6749b/20203023_MatriceCosti.xlsx)
 
- * ULTIMA VERSIONE - File per regole introdotte a Maggio 2020 esclusivamente per Pop Sondrio (issue #4678) con data di attivazione 2020-05-06. Il file contiene anche le regole aggiornate per Banco Desio che saranno importate nell'ambito della issue #4656 [20200506_MatriceCosti.xlsx](uploads/9b6ec16e995914659da4400cdab0070d/20200506_MatriceCosti.xlsx)
+ * File per regole introdotte a Maggio 2020 esclusivamente per Pop Sondrio (issue #4678) con data di attivazione 2020-05-06. Il file contiene anche le regole aggiornate per Banco Desio che saranno importate nell'ambito della issue #4656 [20200506_MatriceCosti.xlsx](uploads/9b6ec16e995914659da4400cdab0070d/20200506_MatriceCosti.xlsx)
+
+ * ULTIMA VERSIONE - File per regole introdotte a Giugno 2020 - [20200603_MatriceCosti.xlsx](uploads/5c87f5b50160a0460b555e589e61a87b/20200603_MatriceCosti.xlsx) - include modifiche relative alle issue
+    * #4656 (nuove regole per finalità attive dal 21/05/2020)
+    * #4765 (regole attive dal 03/06/2020)
+    * #4782 (regole attive dal 01/06/2020)
+
+
 
 ## Tipi di costo
 Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIONE" si trovano i costi. Nella tabella di seguito sono in relazione:
