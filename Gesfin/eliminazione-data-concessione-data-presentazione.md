@@ -14,7 +14,7 @@ select DataConcessione, DataPresentazione, * from CompanyFilesExtension where id
 
 
 begin transaction
-update companyfiles set ConcessionDate = null where id = 'XXX'
+update companyfiles set ConcessionDate = null,  DataConcessione = null where id = 'XXX'
 update companyfilesExtension set DataConcessione = null where id = 'XXX'
 update companyfiles set ExhibitionDate = null where id = 'XXX'
 update companyfilesExtension set DataPresentazione = null where id = 'XXX'
