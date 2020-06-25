@@ -21,6 +21,7 @@ update companyfiles set ExhibitionDate = null where id = 'XXX'
 update companyfilesExtension set DataPresentazione = null where id = 'XXX'
 	
 rollback transaction
+--commit transaction
 ```
 
 Valutare anche cosa fare con le mail di cambio data generate in fase di inserimento.
