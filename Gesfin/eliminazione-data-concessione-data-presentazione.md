@@ -9,6 +9,7 @@ Nello specifico la "data concessione"/"concession date" è presente in 3 colonne
 La "data presentazione"/"exhibition date" in 2 colonne diverse.
 
 ```sql
+select id from companyfiles where code = 'XXX'
 select DataConcessione, ConcessionDate, ExhibitionDate, * from companyfiles  where id = 'XXX'
 select DataConcessione, DataPresentazione, * from CompanyFilesExtension where id = 'XXX'
 
