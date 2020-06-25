@@ -32,11 +32,12 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
  * File per regole introdotte a Maggio 2020 esclusivamente per Pop Sondrio (issue #4678) con data di attivazione 2020-05-06. Il file contiene anche le regole aggiornate per Banco Desio che saranno importate nell'ambito della issue #4656 [20200506_MatriceCosti.xlsx](uploads/9b6ec16e995914659da4400cdab0070d/20200506_MatriceCosti.xlsx)
 
- * ULTIMA VERSIONE - File per regole introdotte a Giugno 2020 - [20200603_MatriceCosti.xlsx](uploads/5c87f5b50160a0460b555e589e61a87b/20200603_MatriceCosti.xlsx) - include modifiche relative alle issue
+ * File per regole introdotte a Giugno 2020 - [20200603_MatriceCosti.xlsx](uploads/5c87f5b50160a0460b555e589e61a87b/20200603_MatriceCosti.xlsx) - include modifiche relative alle issue
     * #4656 (nuove regole per finalità attive dal 21/05/2020)
     * #4765 (regole attive dal 03/06/2020)
     * #4782 (regole attive dal 01/06/2020)
 
+ * ULTIMA VERSIONE - File per regole introdotte a Giugno 2020 - [20200619_MatriceCosti.xlsx](uploads/17dead15fe173053758a62df8f6f3fc3/20200619_MatriceCosti.xlsx) con la issue #4817 (nuove regole per dimensione MidCap, attive dal 22/06/2020)
 
 
 ## Tipi di costo
