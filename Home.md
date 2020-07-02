@@ -69,6 +69,7 @@ Indice:
  - [Sbloccare documenti](Gesdoc/Sbloccare documenti)
  - [Importazione delle email](Gesdoc/Importazione delle email)
  - [Configurazione nuova tipologia documento](Gesdoc/Configurazione-nuova-tipologia-documento)
+ - [Sezione verifica allegato 4 - flusso validazione/scarta](Gesdoc/flusso-validazione-scarta-allegato4)
  
 
 ## Littlejohn - Applicativo consulenti
