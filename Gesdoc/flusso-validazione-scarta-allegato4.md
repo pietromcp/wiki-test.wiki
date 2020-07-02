@@ -1,6 +1,6 @@
 Nota: per poter abilitare i pulsanti di Scarta/Valida, è necessario raggiungere l'ultima pagina del documento.
 
-## Flusso valida allegato 4
+## Flusso valida allegato 4 (rif. 4775)
 
 Dalla pagina di dettaglio allegato 4, se l'operatore ritiene che l'allegato 4 sia corretto, procederà con la validazione. 
 
@@ -90,7 +90,27 @@ Con gli id dei pdf degli allegati da allegare alla mail in mano, il servizio di 
 
 Nel caso l'utente scelga il flusso B (Namirial in cui manca o telefono o doc identità o entrambi), abbiamo visto che viene impostata la proprietà StandBy = true. Questo comporta che l'allegato 4 venga visualizzato nella tab *Integrazioni richieste* nella sezione di *Verifica allegato 4*. L'operatore, quando avrà recuperato in modo autonomo i documenti mancanti, accederà, tramite questa sezione, nuovamente al dettaglio dell'allegato 4 e procederà nuovamente con la validazione. Poichè questa gestione dello standby era stata una nostra proposta e quindi avevamo "carta bianca" a riguardo, abbiamo pensato di valorizzare di default, quando utente clicca su Valida a partire da un allegato 4 in standby, l'opzione Namirial e di impostare come disponibili entrambi i documenti. Ovviamente poi l'utente potrà impostare ciò che desidererà, ma era un modo per velocizzare l'operatività. 
 
-## Flusso scarta allegato 4
+#### Blocco validazione per dati TAEG incompleti (rif. 4808)
+
+Nella pagina di dettaglio allegato 4, nel caso il documento banca *TAEG* (compenso mediazione) sia previsto per il fascicolo (le regole si possono trovare nel *GenerazioneDichiarazioneTaegService*), viene mostrato un riquadro con i seguenti valori, in sola lettura, recuperati dalla sezione fatturazione di gesfin:
+
+- Tipo premio + importo premio
+
+- Costo consulenza a cliente
+
+- Costi fissi a cliente (valore inserito dall'operatore + valore matrice)
+
+Inoltre, se il documento è previsto per il fascicolo, viene verificato se ci sono dati incompleti oppure la generazione di tale documento TAEG è possibile. In particolare la logica per determinare se ci sono dati incompleti si trova nel metodo *RequiredDataAreSet* del service. In particolare le condizioni in presenza delle quali ci troviamo di fronte a dati incompleti sono le seguenti (almeno una deve essere verificata):
+
+- tutti i valori siano null
+
+- se il costo fisso a cliente non è valorizzato e il valore della matrice è di tipo testuale (mostrare risultato della matrice)
+
+- il tipo premio è specificato, ma l'importo è nullo
+
+In caso di dati incompleti, viene mostrato un avviso all'utente *ATTENZIONE: la generazione della documentazione è disabilitata; verifica i costi di fatturazione e mandato* e viene inibito il pulsante di **VALIDA**.
+
+## Flusso scarta allegato 4 (rif. 4828)
 
 Dalla pagina di dettaglio allegato 4, se l'operatore ritiene che l'allegato 4 non sia corretto, procederà con scartare tale documento. Viene chiesta conferma all'operatore tramite una popup. Se l'operatore decide di confermare, il sistema scaricherà in automatico l'allegato 4 in formato word (tramite chiamata al builder), quindi verranno impostate le seguenti proprietà sul "*documento allegato 4*":
 
@@ -110,7 +130,4 @@ Una volta chiuso il *FileUploader*, il file selezionato viene persistito sul fil
 Durante le operazioni che seguono, all'operatore viene mostrato un messaggio di *"Caricamento documento in corso..."* per diversi secondi:
 
 - viene creato un nuovo *document*  (di tipo allegato4, relativo allo stesso fascicolo dell'allegato 4 scartato, non originale, con tutti i controlli visivi superati, con i metadati dell'allegato4, in stato *NonVerificato*) + *external document,* impostando sul document direttamente le proprietà pdf e pdfLight (*documentsService.CreaDocumentFromPdfWithImages*)
-- per il recupero delle immagini a partire dal pdf, nell'altro metodo simile (creato sempre per il flusso validazione e per il flusso sync gesfin->gesdoc), chiamato *documentsService.CreaDocumentFromPdf*, il recupero delle immagini avviene tramite messaggi e un consumer dedicato che possiede la logica (un primo sms per recupero del token dal DocumentProcessing, un sms eventualmente rischedulato per chiedere se sono pronte le immagini, un sms ad attività conclusa). Ma nel nostro caso, non vogliamo che il processo sia asincrono perchè obiettivo è poter avere nel minor tempo possibile le immagini per poter caricare il dettaglio del nuovo allegato 4 e avere il viewer che visualizza le immagini. Allora abbiamo introdotto il metodo *CreaDocumentFromPdfWithImages*, in cui proviamo a recuperare prima il token, e poi le immagini, tramite un nuovo metodo GetImages, in cui andiamo a fare N tentativi di recupero immagini (i parametri di retry e delay sono stati introdotti ex novo nel web.config). Se non riusciamo nel tempo stabilito a recuperare le immagini (mi aspetto che sia un caso limite), allora facciamo fall back sul metodo classico a messaggi, in modo da poter però liberare l'utente.
-- a fronte del messaggio di *DocumentoModificato* che viene buttato fuori dal metodo *AggiornaStato*, che chiamiamo nel *CreaDocumentFromPdfWithImages*, in modo asincrono verrà creato (tramite il consumer *GestisciDocumentoAllegato4Consumer*), un record di *DocumentoAllegato4*, di default senza presa in carico. Ma noi vogliamo che tale record abbia direttamente la presa in carico con l'utente che ha scartato il documento. Allora, sempre nel controller, dopo aver eseguito il punto precedente, andiamo a creare manualmente un nuovo record di DocumentoAllegato4 e ne facciamo l'upsert. Poi chiamiamo subito il metodo che ne imposta la presa in carico.
-- avvertiamo l'utente che il caricamento si è concluso correttamente e ricarichiamo la pagina, modificando ad hoc l'url per poter caricare il dettaglio del nuovo allegato 4 caricato. 
-
+- per il recupero delle immagini a partire dal pdf, nell'altro metodo simile (creato sempre per il flusso validazione e per il flusso sync gesfin->gesdoc), chiamato *documentsService.CreaDocumentFromPdf*, il recupero delle immagini avviene tramite messaggi e un consumer dedicato che possiede la logica (un primo sms per recupero del token dal DocumentProcessing, un sms eventualmente rischedulato per chiedere se sono pronte le immagini, un sms ad attività conclusa). Ma nel nostro caso, non vogliamo che il processo sia asincrono perchè obiettivo è poter avere nel minor tempo possibile le immagini per poter caricare il dettaglio del nuovo 
