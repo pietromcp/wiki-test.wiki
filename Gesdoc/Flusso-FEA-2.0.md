@@ -1,8 +1,12 @@
 # Flusso FEA 2.0  
-## Stato del progetto
-POC
-{: .alert .alert-info .text-justify}
-La prima implementazione del FEA risale al 2018 quando
+
+| | |
+| ------ | ------ |
+| *Stato del progetto* | POC |
+| *Persone coinvolte NSA* | *Salemi Francesco* (AD), *Calzoni Giordano* (Responsabile Ufficio Presentazione Pratiche), *Zanaglio Marco* (IT Manager) |
+| *Persone coinvolte CodicePlastico* | Maffi Alessandro, Bossini Gianni Bortolo, Fusar Alberto |
+
+[[_TOC_]]
 
 ## Glossario
 - **FdG**: acronimo di **F**ondo **d**i **G**aranzia, il Fondo garantisce tutte le operazioni finanziarie direttamente finalizzate all'attività d'impresa concesse da un soggetto finanziatore (banca o altro intermediario finanziario).     
@@ -18,6 +22,8 @@ La presentazione delle domande di finanziamento ad MCC possono essere effettuate
 - *automatico*: caricando sul portale un file XML contenente tutte le informazioni necessarie alla richiesta di finanziamento. Questa modalità precompilerà i campi del portale, che eventualmente potranno essere modificati prima di effettuare l'effettiva presentazione della pratica.   
 
 Lo scopo del progetto FEA è quello di consentire ad NSA di accedere alla modalità *automatica* di presentazione della richiesta di finanziamento, generando da Gesfin un file XML precompilato con i dati presenti nell'applicativo (o reperiti da altri servizi come Novigo) per velocizzare la presentazione della pratica.
+
+### Storia del progetto
 
 ## Flussi
 Su richiesta di NSA sono stati implementati 3 flussi, presentati in ordine crescente di complessità e di quantità di informazioni necessarie:   
