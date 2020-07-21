@@ -1,0 +1,25 @@
+# Flusso FEA 2.0  
+## Descrizione del progetto
+La presentazione delle domande di finanziamento ad MCC (acronimo di **M**edio **C**redito **C**entrale) possono essere effettuate  da NSA, oppure dalle banche, in modalità:  
+- *manuale*, accedendo al portale di MCC e compilando i campi con le informazioni necessarie alla richiesta di finanziamento
+![image](uploads/07a0b1a7169402524811ddff24808e27/image.png)   
+- *automatico*: caricando sul portale un file XML contenente tutte le informazioni necessarie alla richiesta di finanziamento. Questa modalità precompilerà i campi del portale, che eventualmente potranno essere modificati prima di effettuare l'effettiva presentazione della pratica.   
+
+Lo scopo del progetto FEA (acronimo di **F**lussi **E**lettronici **A**gevolati) è quello di consentire ad NSA di accedere alla modalità *automatica* di presentazione della richiesta di finanziamento, generando da Gesfin un file XML precompilato con i dati presenti nell'applicativo (o reperiti da altri servizi come Novigo) per velocizzare la presentazione della pratica.
+
+## Flussi
+Su richiesta di NSA sono stati implementati 3 flussi, presentati in ordine crescente di complessità e di quantità di informazioni necessarie:   
+- *Dossier25k*: per le pratiche da 25k che NSA gestisce per conto di Banca Valsabbina (BVS) sarà possibile generare un file XML contenente le sole informazioni necessarie alla presentazione della pratica 25k. Il caricamento del file sul portale sarà effettuato da NSA.   
+- *Semplificato*: flusso di presentazione per pratiche di Banco Popolare di Sondrio. Questo flusso non prevede la presentazione della pratica da parte di NSA, bensì sarà la banca ad effettuare le operazioni di presentazione. NSA fornirà a Banco Popolare di Sondrio i dati in proprio possesso in moda da avere un tracciato precompilato che poi la banca completerà con i dati in proprio possesso. Il caricamento del file sul portale verrà effettuato dalla banca, non da NSA.     
+ATTENZIONE: il nome *Semplificato* deriva dal fatto che il file XML generato tramite Gesfin non conterrà tutte le informazioni necessarie alla presentazione della richiesta di finanziamento, ma solo quelle in possesso di NSA e che consentiranno di *semplificare* le operazioni a Banco Popolare di Sondrio. Il nome potrebbe trarre in inganno e portare a pensare che è in qualche modo collegato ai bilanci semplificati.
+- *Completo*: questo flusso, *attualmente non presente in Gesfin*, consente di generare un file XML con tutte le informazioni necessarie per la presentazione al FdG (acronimo di **F**ondo **d**i **G**aranzia) di una pratica generica. 
+
+## Issues di riferimento
+- Flusso Semplificato: https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4749
+- Flusso Dossier25k: https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4829
+
+## Meeting notes
+Meeting notes e documenti sono disponibili qui: https://drive.google.com/drive/folders/1Us0MldYhY4sjH7_OCAK2-2dbS-g5iN7H?usp=sharing
+
+## Risorse esterne
+Per ulteriori informazioni fare riferimento all'indirizzo: https://www.fondidigaranzia.it/normativa-e-modulistica/guide-e-manuali/
