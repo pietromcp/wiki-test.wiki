@@ -24,6 +24,8 @@ La presentazione delle domande di finanziamento ad MCC possono essere effettuate
 Lo scopo del progetto FEA è quello di consentire ad NSA di accedere alla modalità *automatica* di presentazione della richiesta di finanziamento, generando da Gesfin un file XML precompilato con i dati presenti nell'applicativo (o reperiti da altri servizi come Novigo) per velocizzare la presentazione della pratica.
 
 ### Storia del progetto
+Il primo sviluppo del progetto risale al 2018 quando viene implementato da Alberto Fusar e Alessandro Maffi il flusso *Completo* di presentazione secondo la versione 17 del tracciato.  
+La funzionalità è rimasta inutilizzata fino a Maggio 2020 quando, in seguito alla richiesta di Banco Popolare di Sondrio ed all'introduzione dei finanziamenti 25k per il problema Covid, NSA ha deciso di richiedere l'aggiornamento della funzionalità alla versione 24 del tracciato secondo i flussi che verranno presentati nel prossimi paragrafi.   
 
 ## Flussi
 Su richiesta di NSA sono stati implementati 3 flussi, presentati in ordine crescente di complessità e di quantità di informazioni necessarie:   
