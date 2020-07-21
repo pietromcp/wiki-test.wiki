@@ -26,6 +26,13 @@ Lo scopo del progetto FEA è quello di consentire ad NSA di accedere alla modali
 ### Storia del progetto
 Il primo sviluppo del progetto risale al 2018 quando viene implementato da Alberto Fusar e Alessandro Maffi il flusso *Completo* di presentazione secondo la versione 17 del tracciato.  
 La funzionalità è rimasta inutilizzata fino a Maggio 2020 quando, in seguito alla richiesta di Banco Popolare di Sondrio ed all'introduzione dei finanziamenti 25k per il problema Covid, NSA ha deciso di richiedere l'aggiornamento della funzionalità alla versione 24 del tracciato secondo i flussi che verranno presentati nel prossimi paragrafi.   
+Si è deciso quindi di realizzare un POC per raccogliere feedback e testare che la funzionalità venga utilizzata.   
+
+### Sviluppi futuri
+In una call con Gianni Bossini, Alessandro Maffi ed Alessandro Melciori si è deciso che, alla prima richiesta di estensione/modifica della funzionalità si provvederà a stimare un refactoring del codice per creare un microservizio che 
+- isolerà la logica    
+- ci consentirà di rilasciare modifiche senza necessariamente dover rilasciare Gesfin    
+- si creerà un automatismo per monitorare ed allineare future versioni dei tracciati XML    
 
 ## Flussi
 Su richiesta di NSA sono stati implementati 3 flussi, presentati in ordine crescente di complessità e di quantità di informazioni necessarie:   
