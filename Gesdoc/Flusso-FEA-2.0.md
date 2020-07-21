@@ -56,7 +56,28 @@ La pagina conterrà le seguenti informazioni:
 1. l'indicazione della tipologia di flusso della domanda: come spiegato in precedenza, differenti flussi richiedono un maggior o minor numero di dati per completare con successo la presentazione della domanda. Inoltre a seconda del flusso associato al fascicolo dal sistema la domanda verrà generata con una quantità di campi precompilati e modificabili più o meno ampio.    
 2. le informazioni sono suddivise in sezioni che corrispondono ai nodi principali del tracciato XML    
 3. in qualsiasi istante è possibile salvare la domanda, anche se incompleta     
-4. cliccando sul bottone *SALVA* solo una volta superato il processo di validazione dei campi obbligatori e delle condizioni necessarie a garantire la validità dei dati presentati, viene attivato il bottone *GENERA DOMANDA* che consentirà la generazione delle domande.
+4. cliccando sul bottone *SALVA* solo una volta superato il processo di validazione dei campi obbligatori e delle condizioni necessarie a garantire la validità dei dati presentati, viene attivato il bottone *GENERA DOMANDA* che consentirà la generazione delle domande.    
+
+Se la domanda non conterrà tutte le informazioni necessarie alla generazione della domanda verrà mostrato il seguente messaggio:    
+![image](uploads/dbde477952fcc46b0edc811bc0647180/image.png)     
+
+Espandendo le sezioni verrà mostrato quale campo obbligatorio risulta mancante:   
+![image](uploads/1ea232ad48363cbb76ac35ee92958ffd/image.png)       
+
+Una volta completata la pagina con tutte le informazioni necessarie sarà possibile generare la domanda cliccando sul bottone *GENERA DOMANDA*    
+![image](uploads/aa67a60d7b6f52627d7ae97f3bda4a15/image.png)      
+
+Dopo aver premuto su *GENERA DOMANDA*, sarà possibile includere questa ed altre domande in una distinta accedendo alla sezione *Gestione distinte*     
+![image](uploads/28b5bb7210577f63d0ecc54cef911796/image.png)     
+
+Selezionando la voce di menu *Gestione distinte* verrà mostrato il pulsante per generare nuove *distinte*    
+![image](uploads/55daf936909bf5d9cf9c4649adb949da/image.png)     
+
+
+Una volta generata la *distinta* sarà possibile scaricare l'XML da caricare sul portale MCC ed impostare la data di presentazione delle distinta      
+![image](uploads/99b63bec81f1348d80b9a693bfb25656/image.png)       
+
+Quest'ultima operazione genererà un numero progressivo di pratica ed il codice univoco da associare alla distinta.
 
 
 
