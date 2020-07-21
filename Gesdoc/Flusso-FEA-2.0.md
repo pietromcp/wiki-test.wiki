@@ -97,7 +97,6 @@ che ci consentirà di creare una nuova domanda per il fascicolo
 
 ### Codice
 
-#### Pagina creazione/visualizzazione pratica
 - Controller Angular: CodicePlastico.RobinHood.Web > Scripts > App > editXmlMccDomandaCtrl.js    
 - Pagina HTML: CodicePlastico.RobinHood.Web > Areas > Evo > Views > XmlMccDomanda > Edit.cshtml 
     - Componenti della pagina: CodicePlastico.RobinHood.Web > Areas > Evo > Views > XmlMccDomanda > Partials > ...    
@@ -106,8 +105,6 @@ che ci consentirà di creare una nuova domanda per il fascicolo
 - Model del tracciato: CodicePlastico.RobinHood.Web > Services > XmlMccNew > Data > Data.cs (creata a partire dal file xsd del tracciato tramite il comando `xsd your.xsd /classes` )
 - View model: CodicePlastico.RobinHood.Web > Areas > Evo > Models > XmlMccDomandaModels > DataModels.cs
 - File di validazione: CodicePlastico.RobinHood.Web > Areas > Evo > Models > XmlMccDomandaModels > Validators > ...
-
-####
 
 ### Database
 Le tabelle coinvolte sono le seguenti:  
