@@ -1,4 +1,9 @@
 # Flusso FEA 2.0  
+## Stato del progetto
+POC
+{: .alert .alert-info .text-justify}
+La prima implementazione del FEA risale al 2018 quando
+
 ## Glossario
 - **FdG**: acronimo di **F**ondo **d**i **G**aranzia, il Fondo garantisce tutte le operazioni finanziarie direttamente finalizzate all'attività d'impresa concesse da un soggetto finanziatore (banca o altro intermediario finanziario).     
 - **MCC**: acronimo di **M**edio**C**redito **C**entrale, è un'istituzione finanziaria con socio unico Invitalia Spa, che ha la missione di concorrere allo sviluppo del sistema economico.      
@@ -16,14 +21,18 @@ Lo scopo del progetto FEA è quello di consentire ad NSA di accedere alla modali
 
 ## Flussi
 Su richiesta di NSA sono stati implementati 3 flussi, presentati in ordine crescente di complessità e di quantità di informazioni necessarie:   
-- *Dossier25k*: per le pratiche da 25k che NSA gestisce per conto di Banca Valsabbina (BVS) sarà possibile generare un file XML contenente le sole informazioni necessarie alla presentazione della pratica 25k. Il caricamento del file sul portale sarà effettuato da NSA.   
+- *Dossier25k*: per le pratiche da 25k che NSA gestisce per conto di Banca Valsabbina (BVS) sarà possibile generare un file XML contenente le sole informazioni necessarie alla presentazione della pratica 25k. Il caricamento del file sul portale sarà effettuato da NSA.    
 - *Semplificato*: flusso di presentazione per pratiche di Banco Popolare di Sondrio. Questo flusso non prevede la presentazione della pratica da parte di NSA, bensì sarà la banca ad effettuare le operazioni di presentazione. NSA fornirà a Banco Popolare di Sondrio i dati in proprio possesso in moda da avere un tracciato precompilato che poi la banca completerà con i dati in proprio possesso. Il caricamento del file sul portale verrà effettuato dalla banca, non da NSA.     
-ATTENZIONE: il nome *Semplificato* deriva dal fatto che il file XML generato tramite Gesfin non conterrà tutte le informazioni necessarie alla presentazione della richiesta di finanziamento, ma solo quelle in possesso di NSA e che consentiranno di *semplificare* le operazioni a Banco Popolare di Sondrio. Il nome potrebbe trarre in inganno e portare a pensare che è in qualche modo collegato ai bilanci semplificati.
-- *Completo*: questo flusso, *attualmente non presente in Gesfin*, consente di generare un file XML con tutte le informazioni necessarie per la presentazione al FdG di una pratica generica. 
+ATTENZIONE: il nome *Semplificato* deriva dal fatto che il file XML generato tramite Gesfin non conterrà tutte le informazioni necessarie alla presentazione della richiesta di finanziamento, ma solo quelle in possesso di NSA e che consentiranno di *semplificare* le operazioni a Banco Popolare di Sondrio. Il nome potrebbe trarre in inganno e portare a pensare che è in qualche modo collegato ai bilanci semplificati.      
+- *Completo*: questo flusso, *attualmente non presente in Gesfin*, consente di generare un file XML con tutte le informazioni necessarie per la presentazione al FdG di una pratica generica.     
 
 ## Sviluppo
 
 ### Gesfin
+In Gesfin è possibile generare domande secondo il flusso:    
+- *Dossier25k* se il fascicolo è contraddistinto dalla proprietà `IdPresentazioneMcc = 13` nella tabella *CompanyFiles*      
+- *Semplificato* se al fascicolo è associato ad un `BankId = 182` (a partire dal campo BankSubsidiaryId presente nella CompanyFilesExtension in join con le tabelle BankSubidiaries e BankAreas)     
+- *Completo* se non ricade nei casi precedenti. Attualmente non è possibile generare domande secondo il flusso *Completo* perchè, per richiesta di NSA, ci si è concentrati sui flussi *Semplificato* e *Dossier25k*.
 
 ### Database
 
