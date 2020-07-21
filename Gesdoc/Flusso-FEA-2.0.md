@@ -79,7 +79,16 @@ Cliccando su *Nuova distinta* si aprirà una modale per la selezione delle doman
 Una volta generata la *distinta* sarà possibile scaricare l'XML da caricare sul portale MCC ed impostare la data di presentazione delle distinta      
 ![image](uploads/99b63bec81f1348d80b9a693bfb25656/image.png)       
 
-Quest'ultima operazione genererà un *numero progressivo* di pratica ed il *codice univoco* associato alla distinta.
+Quest'ultima operazione genererà un *numero progressivo* di pratica ed il *codice univoco* associato alla distinta.      
+
+Una volta che la domanda associata ad un fascicolo verrà inserita in una distinta, tornando a visualizzare la domanda associata al fascicolo nella pagina apparirà il seguente messaggio    
+![image](uploads/842fdef4414bea7b45736e3a056c2e60/image.png)     
+
+che ci consentirà di creare una nuova domanda per il fascicolo   
+- partendo da una domanda vuota, oppure     
+- generando la domanda copiando i dati presenti in quella precedentemente generata      
+![image](uploads/c26f7c83ed9ee02f6406cd7077e42746/image.png)
+
 
 ### Database
 
