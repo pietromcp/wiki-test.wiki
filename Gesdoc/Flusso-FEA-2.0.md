@@ -41,9 +41,7 @@ Su richiesta di NSA sono stati implementati 3 flussi, presentati in ordine cresc
 ATTENZIONE: il nome *Semplificato* deriva dal fatto che il file XML generato tramite Gesfin non conterrà tutte le informazioni necessarie alla presentazione della richiesta di finanziamento, ma solo quelle in possesso di NSA e che consentiranno di *semplificare* le operazioni a Banco Popolare di Sondrio. Il nome potrebbe trarre in inganno e portare a pensare che è in qualche modo collegato ai bilanci semplificati.      
 - *Completo*: questo flusso, *attualmente non presente in Gesfin*, consente di generare un file XML con tutte le informazioni necessarie per la presentazione al FdG di una pratica generica.     
 
-## Sviluppo
-
-### Gesfin
+## Funzionalità in Gesfin
 
 In Gesfin è possibile generare domande secondo il flusso:    
 - *Dossier25k* se il fascicolo è contraddistinto dalla proprietà `IdPresentazioneMcc = 13` nella tabella *CompanyFiles*      
@@ -96,6 +94,22 @@ che ci consentirà di creare una nuova domanda per il fascicolo
 - generando la domanda copiando i dati presenti in quella precedentemente generata   
    
 ![image](uploads/c26f7c83ed9ee02f6406cd7077e42746/image.png)
+
+## Sviluppo
+
+### Codice
+
+#### Pagina creazione/visualizzazione pratica
+- Controller Angular: CodicePlastico.RobinHood.Web > Scripts > App > editXmlMccDomandaCtrl.js    
+- Pagina HTML: CodicePlastico.RobinHood.Web > Areas > Evo > Views > XmlMccDomanda > Edit.cshtml 
+    - Componenti della pagina: CodicePlastico.RobinHood.Web > Areas > Evo > Views > XmlMccDomanda > Partials > ...    
+- Controller .Net: CodicePlastico.RobinHood.Web > Areas > Evo > Controllers > XmlMccDomandaController.cs    
+- Tracciato xsd: CodicePlastico.RobinHood.Web > Services > XmlMccNew > Data > xsd > FEA20_InputValidation_VXX.xsd
+- Model del tracciato: CodicePlastico.RobinHood.Web > Services > XmlMccNew > Data > Data.cs (creata a partire dal file xsd del tracciato tramite il comando `xsd your.xsd /classes` )
+- View model: CodicePlastico.RobinHood.Web > Areas > Evo > Models > XmlMccDomandaModels > DataModels.cs
+- File di validazione: CodicePlastico.RobinHood.Web > Areas > Evo > Models > XmlMccDomandaModels > Validators > ...
+
+####
 
 ### Database
 Le tabelle coinvolte sono le seguenti:  
