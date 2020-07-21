@@ -1,5 +1,3 @@
-# Flusso FEA 2.0  
-
 | | |
 | ------ | ------ |
 | *Stato del progetto* | POC |
