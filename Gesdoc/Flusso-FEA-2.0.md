@@ -93,12 +93,19 @@ Una volta che la domanda associata ad un fascicolo verrà inserita in una distin
 
 che ci consentirà di creare una nuova domanda per il fascicolo   
 - partendo da una domanda vuota, oppure     
-- generando la domanda copiando i dati presenti in quella precedentemente generata      
+- generando la domanda copiando i dati presenti in quella precedentemente generata   
+   
 ![image](uploads/c26f7c83ed9ee02f6406cd7077e42746/image.png)
 
-
 ### Database
-
+Le tabelle coinvolte sono le seguenti:  
+- *dbo.XmlMccCodiceSoggettoEnte*: tabella di lookup per mappare la banca al relativo codiceSoggettoEnte;      
+- *dbo.XmlMccDatiReferenteRichiedente*: tabella contenente il referente generico associato alla presentazione della pratica o quello specifico identificato dalla banca      
+- dbo.XmlMccDistinte: tabella delle distinte     
+- dbo.XmlMccDistinteStream: tabella dei file delle distinte      
+- dbo.XmlMccDomande: tabella delle domande    
+- dbo.XmlMccTipologieFlussi: tabella dei flussi implementati    
+- dbo.XmlMccFlussoSemplificatoBanks: tabella delle banche associate al flusso semplificato
 
 ## Issues di riferimento
 - Flusso Semplificato: https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4749
