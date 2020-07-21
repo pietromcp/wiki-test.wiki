@@ -101,11 +101,11 @@ che ci consentirà di creare una nuova domanda per il fascicolo
 Le tabelle coinvolte sono le seguenti:  
 - *dbo.XmlMccCodiceSoggettoEnte*: tabella di lookup per mappare la banca al relativo codiceSoggettoEnte;      
 - *dbo.XmlMccDatiReferenteRichiedente*: tabella contenente il referente generico associato alla presentazione della pratica o quello specifico identificato dalla banca      
-- dbo.XmlMccDistinte: tabella delle distinte     
-- dbo.XmlMccDistinteStream: tabella dei file delle distinte      
-- dbo.XmlMccDomande: tabella delle domande    
-- dbo.XmlMccTipologieFlussi: tabella dei flussi implementati    
-- dbo.XmlMccFlussoSemplificatoBanks: tabella delle banche associate al flusso semplificato
+- *dbo.XmlMccDistinte*: tabella delle distinte     
+- *dbo.XmlMccDistinteStream*: tabella dei file delle distinte      
+- *dbo.XmlMccDomande*: tabella delle domande    
+- *dbo.XmlMccTipologieFlussi*: tabella dei flussi implementati    
+- *dbo.XmlMccFlussoSemplificatoBanks*: tabella delle banche associate al flusso semplificato
 
 ## Issues di riferimento
 - Flusso Semplificato: https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4749
