@@ -70,7 +70,7 @@ Indice:
  - [Importazione delle email](Gesdoc/Importazione delle email)
  - [Configurazione nuova tipologia documento](Gesdoc/Configurazione-nuova-tipologia-documento)
  - [Sezione verifica allegato 4 - flusso validazione/scarta](Gesdoc/flusso-validazione-scarta-allegato4)
- 
+ - [Flusso FEA 2.0](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/wikis/Gesdoc/Flusso-FEA-2.0)
 
 ## Littlejohn - Applicativo consulenti
 
