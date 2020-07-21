@@ -73,13 +73,13 @@ Dopo aver premuto su *GENERA DOMANDA*, sarà possibile includere questa ed altre
 Selezionando la voce di menu *Gestione distinte* verrà mostrato il pulsante per generare nuove *distinte*    
 ![image](uploads/55daf936909bf5d9cf9c4649adb949da/image.png)     
 
+Cliccando su *Nuova distinta* si aprirà una modale per la selezione delle domande e la creazione (ed il download) del file zip che conterrà le domande da presentare
+![image](uploads/0fd7512ed9acf9b1019cb0db918206fb/image.png)
 
 Una volta generata la *distinta* sarà possibile scaricare l'XML da caricare sul portale MCC ed impostare la data di presentazione delle distinta      
 ![image](uploads/99b63bec81f1348d80b9a693bfb25656/image.png)       
 
-Quest'ultima operazione genererà un numero progressivo di pratica ed il codice univoco da associare alla distinta.
-
-
+Quest'ultima operazione genererà un *numero progressivo* di pratica ed il *codice univoco* associato alla distinta.
 
 ### Database
 
