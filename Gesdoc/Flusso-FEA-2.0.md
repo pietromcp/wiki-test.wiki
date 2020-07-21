@@ -29,18 +29,36 @@ La funzionalità è rimasta inutilizzata fino a Maggio 2020 quando, in seguito a
 
 ## Flussi
 Su richiesta di NSA sono stati implementati 3 flussi, presentati in ordine crescente di complessità e di quantità di informazioni necessarie:   
-- *Dossier25k*: per le pratiche da 25k che NSA gestisce per conto di Banca Valsabbina (BVS) sarà possibile generare un file XML contenente le sole informazioni necessarie alla presentazione della pratica 25k. Il caricamento del file sul portale sarà effettuato da NSA.    
-- *Semplificato*: flusso di presentazione per pratiche di Banco Popolare di Sondrio. Questo flusso non prevede la presentazione della pratica da parte di NSA, bensì sarà la banca ad effettuare le operazioni di presentazione. NSA fornirà a Banco Popolare di Sondrio i dati in proprio possesso in moda da avere un tracciato precompilato che poi la banca completerà con i dati in proprio possesso. Il caricamento del file sul portale verrà effettuato dalla banca, non da NSA.     
+- *Dossier25k*: per le pratiche da 25k che NSA gestisce per conto di Banca Valsabbina (BVS) sarà possibile generare un file XML contenente le sole informazioni necessarie alla presentazione della pratica 25k. Il caricamento del file sul portale sarà effettuato da NSA. Le regole di presentazione della pagina e di validazione sono state implmentate a partire da quando NSA ci ho indicato in questo file: https://drive.google.com/file/d/1ISUvBMtOBtWtlyHnrTFElrJv6WCo9R_u/view?usp=sharing         
+- *Semplificato*: flusso di presentazione per pratiche di Banco Popolare di Sondrio. Questo flusso non prevede la presentazione della pratica da parte di NSA, bensì sarà la banca ad effettuare le operazioni di presentazione. NSA fornirà a Banco Popolare di Sondrio i dati in proprio possesso in moda da avere un tracciato precompilato che poi la banca completerà con i dati in proprio possesso. Il caricamento del file sul portale verrà effettuato dalla banca, non da NSA. Le regole di presentazione della pagina e di validazione sono state implmentate a partire da quando NSA ci ho indicato in questo file: https://drive.google.com/file/d/1oMBlNnhahiag0rr4ZEblUh-jJ7AtxQ-O/view?usp=sharing  
 ATTENZIONE: il nome *Semplificato* deriva dal fatto che il file XML generato tramite Gesfin non conterrà tutte le informazioni necessarie alla presentazione della richiesta di finanziamento, ma solo quelle in possesso di NSA e che consentiranno di *semplificare* le operazioni a Banco Popolare di Sondrio. Il nome potrebbe trarre in inganno e portare a pensare che è in qualche modo collegato ai bilanci semplificati.      
 - *Completo*: questo flusso, *attualmente non presente in Gesfin*, consente di generare un file XML con tutte le informazioni necessarie per la presentazione al FdG di una pratica generica.     
 
 ## Sviluppo
 
 ### Gesfin
+
 In Gesfin è possibile generare domande secondo il flusso:    
 - *Dossier25k* se il fascicolo è contraddistinto dalla proprietà `IdPresentazioneMcc = 13` nella tabella *CompanyFiles*      
 - *Semplificato* se al fascicolo è associato ad un `BankId = 182` (a partire dal campo BankSubsidiaryId presente nella CompanyFilesExtension in join con le tabelle BankSubidiaries e BankAreas)     
-- *Completo* se non ricade nei casi precedenti. Attualmente non è possibile generare domande secondo il flusso *Completo* perchè, per richiesta di NSA, ci si è concentrati sui flussi *Semplificato* e *Dossier25k*.
+- *Completo* se non ricade nei casi precedenti. Attualmente non è possibile generare domande secondo il flusso *Completo* perchè, per richiesta di NSA, ci si è concentrati sui flussi *Semplificato* e *Dossier25k*.    
+
+In Gesfin ci sono 2 modi per creare e, una volta creata, visualizzare la domanda associata ad un fascicolo:   
+- dalla menu *Azioni* della pagina di *dettaglio fascicolo*     
+![image](uploads/f7fe549b11e63bbd51d8e3b2741d31bf/image.png)
+- dalla menu *Azioni* di ciascuna item all'interno della pagina delle *pratiche da presentare*    
+![image](uploads/29274149b0b08ba3bcd7a74b5eaa3b02/image.png)    
+
+Dopo aver clickato su *Crea/Visualizza una domanda per il flusso Dossier25k/Semplificato*, tramite la seguente pagina è possibile inserire i dati necessari alla presentazione della domanda      
+![image](uploads/24fd62ace9ee06141cf46ff219b44868/image.png)     
+
+La pagina conterrà le seguenti informazioni:
+1. l'indicazione della tipologia di flusso della domanda: come spiegato in precedenza, differenti flussi richiedono un maggior o minor numero di dati per completare con successo la presentazione della domanda. Inoltre a seconda del flusso associato al fascicolo dal sistema la domanda verrà generata con una quantità di campi precompilati e modificabili più o meno ampio.    
+2. le informazioni sono suddivise in sezioni che corrispondono ai nodi principali del tracciato XML    
+3. in qualsiasi istante è possibile salvare la domanda, anche se incompleta     
+4. cliccando sul bottone *SALVA* solo una volta superato il processo di validazione dei campi obbligatori e delle condizioni necessarie a garantire la validità dei dati presentati, viene attivato il bottone *GENERA DOMANDA* che consentirà la generazione delle domande.
+
+
 
 ### Database
 
