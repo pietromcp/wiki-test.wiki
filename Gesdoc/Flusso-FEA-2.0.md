@@ -105,7 +105,14 @@ Le tabelle coinvolte sono le seguenti:
 - *dbo.XmlMccDistinteStream*: tabella dei file delle distinte      
 - *dbo.XmlMccDomande*: tabella delle domande    
 - *dbo.XmlMccTipologieFlussi*: tabella dei flussi implementati    
-- *dbo.XmlMccFlussoSemplificatoBanks*: tabella delle banche associate al flusso semplificato
+- *dbo.XmlMccFlussoSemplificatoBanks*: tabella delle banche associate al flusso semplificato     
+
+La vista *[ViewModel].[PraticheDaPresentare]* è stata modificata per mostrare il flusso dell'ultima domanda associata ad un fascicolo    
+`(SELECT TOP 1 XMLTF.Flusso 
+  FROM XmlMccDomande XMLD WITH (NOLOCK)
+       INNER JOIN XmlMccTipologieFlussi XMLTF WITH (NOLOCK) ON XMLD.TipologiaFlusso = XMLTF.Id
+  WHERE CompanyFileId = CF.Id 
+  ORDER BY CreationDate DESC) AS FlussoPresentazioneMcc,`  
 
 ## Issues di riferimento
 - Flusso Semplificato: https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4749
