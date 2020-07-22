@@ -66,7 +66,7 @@ La logica per invio mail è all'interno del consumer del messaggio *InviaMailVal
 
 Il responsabile degli allegati da includere alla mail validazione è il *AllegatiMailAllegato4ValidatoService*. Esso, in base al template della mail, ha la logica su cosa deve essere allegato. In particolare, nel caso del flusso B e D, nulla verrà allegato.
 
-Nel caso del flusso A viene allegato l'allegato4 (di cui siamo sicuri di avere già id pdf), i documenti di identità in uno stato positivo (di cui abbiamo già id pdf) e i documenti banca, se l'utente ha confermato dalla popup di invio mail di volerli generare.
+Nel caso del flusso A viene allegato l'allegato4 (di cui siamo sicuri di avere già id pdf), i documenti di identità selezionati dall'operatore (di default la modale dell'allegato A mostra tutti i documenti di identità selezionati) e i documenti banca, se l'utente ha confermato dalla popup di invio mail di volerli generare.
 
 Nel caso del flusso C viene allegato l'allegato4 (di cui siamo sicuri di avere già id pdf) e i documenti banca, se l'utente ha confermato dalla popup di invio mail di volerli generare.
 
