@@ -11,8 +11,8 @@ Tramite il pulsante di Valida, il sistema propone all'operatore 4 alternative:
 - Il documento è già correttamente timbrato e firmato (flusso D)
 - Desidero inviare il documento per firma olografa (flusso C)
 - Desidero inviare il documento a Namirial per firma digitale:
-  - se ho sia telefono che documenti identità (cioè se imposto entrambe le checkbox): flusso A
-  - manca o telefono o doc identità, dobbiamo chiedere integrazioni al cliente: flusso B
+  - se ho telefono, documenti identità e email del legale rappresentante (cioè se imposto entrambe le checkbox): flusso A
+  - manca o telefono o doc identità o email del legale rappresentante, dobbiamo chiedere integrazioni al cliente: flusso B
 
 In base alla scelta effettuata, viene recuperato il template della mail. Sono stati creati nel progetto *Emails* 4 nuovi template:
 
