@@ -27,7 +27,9 @@ Nel *MailValidazioneAllegato4Service* vengono popolati alcuni placeholder necess
 
 All'operatore viene mostrata una popup contenente i dettagli della mail che il sistema ha predisposto (mittente/destinatario/cc/oggetto/testo). L'operatore può a piacimento modificare i dati della mail. Tutti i campi, ad eccezione del CC, sono obbligatori. 
 
-In fase di invio email, come vedremo poi, per due flussi (A e C), dovremo generare e allegare alla mail anche i documenti banca. Ma per alcuni fascicoli, quando il sistema andrà in produzione, i documenti sono stati già generati e inviati al cliente, quindi non devono essere ri-generati e inviati. È l'operatore che ha le conoscenze per sapere se per il tal fascicolo i documenti banca devono o meno essere generati. A questo proposito, nella popup di invio mail, in occorrenza del flusso A e C, viene mostrata anche una checkbox, selezionata di default, che mostra indicazione di "Genera documenti banca". Deselezionandola, l'operatore ha la possibilità di inibire la generazione dei documenti in fase di invio mail.
+In fase di invio email, come vedremo poi, per due flussi (A e C), dovremo generare e allegare alla mail anche i documenti banca. Ma per alcuni fascicoli, quando il sistema andrà in produzione, i documenti sono stati già generati e inviati al cliente, quindi non devono essere ri-generati e inviati. È l'operatore che ha le conoscenze per sapere se per il tal fascicolo i documenti banca devono o meno essere generati. A questo proposito, nella popup di invio mail, in occorrenza del flusso A e C, viene mostrata anche una checkbox, selezionata di default, che mostra indicazione di "Genera documenti banca". Deselezionandola, l'operatore ha la possibilità di inibire la generazione dei documenti in fase di invio mail.   
+
+Per quanto riguarda esclusivamente il flusso A, se sono presenti documenti di identità, verranno mostrati nella modale di invio. Tutti i documenti, di default, saranno selezionati e sarà cura dell'operatore deselezionare eventuali documenti da non allegate alla mail.
 
 Quando l'operatore invia procede con l'invio della mail, vengono dapprima effettuati delle validazioni riguardanti la mail e la correttezza degli indirizzi inseriti. Nel caso la validazione non desse risultato positivo, la popup non viene chiusa e viene mostrato un messaggio di errore in rosso, in modo che l'operatore abbia la possibilità di risolvere il problema e procedere nuovamente con l'invio.
 
@@ -66,7 +68,7 @@ La logica per invio mail è all'interno del consumer del messaggio *InviaMailVal
 
 Il responsabile degli allegati da includere alla mail validazione è il *AllegatiMailAllegato4ValidatoService*. Esso, in base al template della mail, ha la logica su cosa deve essere allegato. In particolare, nel caso del flusso B e D, nulla verrà allegato.
 
-Nel caso del flusso A viene allegato l'allegato4 (di cui siamo sicuri di avere già id pdf), i documenti di identità selezionati dall'operatore (di default la modale dell'allegato A mostra tutti i documenti di identità selezionati) e i documenti banca, se l'utente ha confermato dalla popup di invio mail di volerli generare.
+Nel caso del flusso A viene allegato l'allegato4 (di cui siamo sicuri di avere già id pdf), i documenti di identità selezionati dall'operatore (di default la modale di invio del modello A mostra tutti i documenti di identità selezionati) e i documenti banca, se l'utente ha confermato dalla popup di invio mail di volerli generare.
 
 Nel caso del flusso C viene allegato l'allegato4 (di cui siamo sicuri di avere già id pdf) e i documenti banca, se l'utente ha confermato dalla popup di invio mail di volerli generare.
 
