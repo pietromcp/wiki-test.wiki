@@ -18,6 +18,8 @@ Indice:
 ## Gesfin2
 
 - [Importazione MarketSegments ](Gesfin2/ImportazioneMarketSegments)
+- [Attivazione Fascicolo Gesfin 2](Gesfin2/AttivazioneFascicolo)
+
 
 ## Ufficio analisi
 
