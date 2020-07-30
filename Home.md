@@ -14,6 +14,7 @@ Indice:
  - [Configurazione nuovi utenti SQL](Configurazione Nuovi Utenti Sql)
  - [Errori Elmah DB](uploads/d9c1521d7f7716a28243286a793f453f/count_errori_elmah.sql)
  - [Mancata sincronizzazione singole tabelle db report](Mancata-sincronizzazione-singole-tabelle-db-report)
+ - [Estrazione dati contabilità](Estrazione-dati-contabilità)
 
 ## Gesfin2
 
