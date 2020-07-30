@@ -1,0 +1,54 @@
+Ultimamente capita spesso che l'attivazione dei fascicoli Gesfin2 vada in errore a causa dell'elevato numero di aziende collegate  (partecipate/partecipanti) alla richiedente. Ciò che manda in errore la creazione del fascicolo è la creazione dell'immagine del grafico iniziale. Anche se questo passaggio non andasse in errore, il grafico sarebbe in ogni caso talmente grande da essere ingestibile.
+
+In questi casi andiamo ad attivare _manualmente_ il fascicolo, facendo in modo che nella struttura dell'azienda resti solo l'azienda stessa. Saranno poi gli operatori di NSA ad aggiungere al grafico le aziende di interesse.
+
+Per attivare manualmente il fascicolo Gesfin2 è necessario aprire in locale la solution **Gesfin2.Full** ed avviare il progetto **CodicePlastico.Gesfin2.Services**.
+
+A tale scopo è stato creato il branch `attivazione-fascicolo-anche-se-errori-creazione-immagine`, in cui sono state commentate alcune parti del metodo 
+```csharp
+private void GeneraStrutturaAzienda(FascicoloModel model, bool simplified){...}
+```
+della classe `IntegrationService`. La struttura dell'azienda (collection `StrutturaModel`) è direttamente collegata al grafico. Non è possibile generare il grafico con la sola richiedente mantenendo anche la struttura completa a db.
+
+**N.B.** Nel branch potrebbero essere commentate anche altre parti di codice che vengono eseguite all'interno del metodo 
+```csharp
+public void InitializeDossierRelatedCollections(FascicoloModel model, bool preserveGraph = false)
+```
+in quanto ogni caso è a sé stante (per esempio, in alcuni casi potrebbero voler aggiornare il grafico senza eliminare gli altri dati già presenti in G2). Verificare quindi se il metodo
+```csharp
+public void DropDossierRelatedCollections(string fascicoloId, bool preserveGraph = false)
+```
+va eseguito, così come 
+```csharp
+
+            GeneraTrattativa(model, false);
+            GeneraAzienda(model);
+            GeneraBilanci(model);
+            GeneraBackOffice(model);
+            ComputeIndexes(model);
+            ComputeBilancioRiclassificato(model);
+            ComputeCapitaleCircolante(model);
+            ComputeStrengthsAndWeaknesses(model);
+            ComputeBusinessOutlook(model);
+            GeneraParametriModel(model);
+            ComputeCompanyDossierIndexes(model);
+```
+
+Per attivare manualmente un fascicolo: 
+ * fare checkout del branch `attivazione-fascicolo-anche-se-errori-creazione-immagine`
+ * **verificare quali parti di codice commentare/scommentare a seconda del caso** (vedi sopra)
+ * nel file _Web.config_ del progetto **CodicePlastico.Gesfin2.Services** scommentare le stringhe di connessione che puntano ai db di produzione
+ * avviare il progetto
+ * effettuare una chiamata SOAP (es.con Postman) al servizio **FascicoloService.svc** specificando l'id del fascicolo da attivare (o del draft) e con opzione (ovviamente) mantieni grafico ("preserve graph") a falso (collection Postman per effettuare le chiamate: [Gesfin2.postman_collection.json](uploads/b8f9bc0d16b18b8f76acea181a861bd7/Gesfin2.postman_collection.json))
+ * Aggiornare lo stato di attivazione di Gesfin2 sul fascicolo (o draft) in modo che nelle pagine di dettaglio sia visibile il link verso Gesfin2:
+```sql
+UPDATE CompanyFilesExtension SET AttivatoGesfin2 = 1 where Id = @CompanyFileId
+```
+o, per i draft,
+```sql
+UPDATE dbo.FascicoliDraft SET AttivatoGesfin2 = 1 where Id = @CompanyFileId
+```
+(vedi CodicePlastico.RobinHood.Workflow.Dispatcher.MessageObservers.AttivaGesfin2Observer o CodicePlastico.RobinHood.Workflow.Dispatcher.MessageObservers.AttivaFascicoloDraftGesfin2Observer per riferimento)
+
+ * Verificare che il grafico si apra e che contenga la sola azienda richiedente (N.B. necessario utilizzare Firefox)
+
