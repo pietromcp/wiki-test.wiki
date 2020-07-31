@@ -25,8 +25,8 @@
 | ---  | ---- | ---------- | -------- | 
 | GesFin.Documentation | http://192.168.1.162:3000 | http://192.168.1.158:3000 | IIS
 | GesFin.Documentation.Integration | 192.168.1.162 | 192.168.1.158
-| GesFin.Documentation.Integration.EMail | http://192.168.1.162:8002 | prod-win-node02.nsa.local:8002 (prima http://192.168.1.158:8002)
-| GesFin.Documentation.DocumentProcessing.Host | http://192.168.1.162:8005 | prod-win-node02.nsa.local:8005 (prima http://192.168.1.158:8005)
+| GesFin.Documentation.Integration.EMail | http://192.168.1.162:8002 | http://prod-win-node02.nsa.local:8002 (prima http://192.168.1.158:8002)
+| GesFin.Documentation.DocumentProcessing.Host | http://192.168.1.162:8005 | http://prod-win-node02.nsa.local:8005 (prima http://192.168.1.158:8005)
 | GesFin.Documentation.Scanner | 192.168.1.162 | 192.168.1.158
 | GesFin.Documentation.CervedGateway | http://192.168.1.162:8012 | http://192.168.1.158:8012
 
