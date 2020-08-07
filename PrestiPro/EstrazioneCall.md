@@ -1,4 +1,4 @@
-Script da eseguire sul db Mongo PrestiPro.Contact per estrarre i dati delle chiamate:
+Script da eseguire sul db Mongo PrestiPro.Contact per estrarre i dati delle chiamate in formato csv:
 
 ```
 var callResults = [];
@@ -21,6 +21,7 @@ db.getCollection('users').find({}).forEach(o => {
     operators.push(o);
 });
 
+var i = 0;
 db.getCollection('calls').aggregate(
    [
      { $sort : { "SessionId" : 1, "RegistrationDate": -1 } }
@@ -31,7 +32,7 @@ db.getCollection('calls').aggregate(
     var operator = operators.filter(o => o._id == c.OperatorId)[0];
     var callResult = callResults.filter(cr => cr._id == c.Result._id)[0];
 
-/*
+    /*
     var callToExport = {};
     callToExport.SessionId = c.SessionId;
     callToExport.RegistrationDate = c.RegistrationDate;
@@ -42,7 +43,13 @@ db.getCollection('calls').aggregate(
     callToExport.BusinessName = callSessionView ? callSessionView.Company.BusinessName : '';
     callToExport.TaxCode = callSessionView ? callSessionView.Company.TaxCode : '';
     */
-	
+    
+    var columns = ["Id Call","Id Sessione (gruppo di call)","Data chiamata","Consulente PrestiPro","Esito della Call","Tipo Call","Id Fascicolo","Ragione Sociale","Codice Fiscale"];
+    if (i == 0) {
+        print('"' + columns.join('";"') + '"');        
+    }
+    i++;
+    
     var date = new Date(c.RegistrationDate).toISOString();    
     var callToExport = '';    
     callToExport+= '"';
