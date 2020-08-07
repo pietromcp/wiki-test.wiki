@@ -2,25 +2,26 @@ In ambiente di **test** RabbitMQ è configurato su due macchine
 
 ## VM 192.168.1.112
 
-* L'istanza è installata in un container docker (denominato `universe_broker_1`)
+* L'istanza è installata in un container docker (denominato `testrabbit01`)
 * La **versione** installata è: RabbitMQ 3.2.2, Erlang 18
 * **Plugins** installati: `rabbitmq_shovel` e `rabbitmq_management`
-* **Shovels**: definiti staticamente nel file di configurazione, denominato `rabbitmq.config`, che si trova, nel filesystem del container, al path `etc/rabbitmq/`
+* **Shovels**: definiti staticamente nel file di configurazione, denominato `rabbitmq.config`, che si trova, nel filesystem del container, al path `/home/codiceplastico/universe/testrabbit01/config`
 
 ### Come accedere al filesystem del container docker
 
 * Accedere al filesystem del container docker può servire, ad esempio, per accedere al file `rabbitmq.config`
 * Collegarsi in SSH al server 112 `ssh codiceplastico@192.168.1.112` (la password è presente sul LastPass aziendale, folder NSA)
-* Accedere alla folder `universe`: `cd universe`
-* Accedere al container con il comando `docker exec -it universe_broker_1 /bin/bash`
+* Accedere alla folder `universe`: `cd /home/codiceplastico/universe`
+* Accedere al container con il comando `docker exec -it testrabbit01 /bin/bash`
+* In alternativa è possibile accedere tramite ad esempio WinSPC (o programmi simili), in modo da poter editare il file config in maniera più veloce
 
 ### Come riavviare il container docker
 
 * Riavviare il container docker può servire, ad esempio, per rendere effettive le modifiche apportate al file `rabbitmq.config`
 * Collegarsi in SSH al server 112 `ssh codiceplastico@192.168.1.112` (la password è presente sul LastPass aziendale, folder NSA)
 * Accedere alla folder `universe`: `cd universe`
-* Il comando `docker stop universe_broker_1` stoppa il container docker
-* Il comando `docker start universe_broker_1` avvia il container docker
+* Il comando `docker stop testrabbit01` stoppa il container docker
+* Il comando `docker start testrabbit01` avvia il container docker
 
 ## VM 192.168.1.174
 
