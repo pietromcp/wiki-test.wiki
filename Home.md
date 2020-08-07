@@ -105,6 +105,9 @@ Indice:
 ## Gesfin.Cloud
 - [Modifica Mail](Gesfin.Cloud/ModificaMail)
 
+## PrestiPro
+- [Estrazione call](PrestiPro/EstrazioneCall)
+
 ## Analisi funzionale
 - [Analisi](Analisi/Index)
 
