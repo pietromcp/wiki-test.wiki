@@ -74,3 +74,73 @@ db.getCollection('calls').aggregate(
     print(callToExport);
 });
 ```
+
+Script aggiornato utilizzato da Valeria in data 11/08 
+
+```
+var callResults = [];
+db.getCollection('callResults').find({}).forEach(cr => {
+    callResults.push(cr);
+});
+
+var callSessionsView = [];
+db.getCollection('callsSessionsFilterView').find({}).forEach(csv => {
+    callSessionsView.push(csv);
+});
+
+var calls = [];
+db.getCollection('calls').find({}).forEach(cs => {
+    calls.push(cs);
+});
+
+var operators = [];
+db.getCollection('users').find({}).forEach(o => {
+    operators.push(o);
+});
+
+var i = 0;
+db.getCollection('callsSessions').find({}).forEach(callSession => {
+
+    var callSessionView = callSessionsView.filter(cs => cs._id == callSession._id)[0];
+    var lastSessionCall = calls.filter(c => c.SessionId == callSession._id).sort((a, b) => b.RegistrationDate - a.RegistrationDate)[0];
+    var lastSessionCallResult = lastSessionCall ? callResults.filter(cr => cr._id == lastSessionCall.Result._id)[0] : '';
+   
+    
+    var columns = ["Id Sessione (gruppo di call)","Consulente PrestiPro sessione","Data ultima chiamata","Esito ultima chiamata","Tipo esito ultima chiamata","Data prossima recall", "Tipo prossima recall", "Id Fascicolo","Ragione Sociale","Codice Fiscale"];
+    if (i == 0) {
+        print('"' + columns.join('";"') + '"');        
+    }
+    i++;
+
+    
+    var lastSessionCallDate = lastSessionCall ? new Date(lastSessionCall.RegistrationDate).toISOString() : null;
+    var nextRecallScheduleDate = callSessionView ? (callSessionView.NextRecallScheduleDate ? new Date(callSessionView.NextRecallScheduleDate).toISOString() : null) : null;
+
+    var callToExport = '';    
+    callToExport+= '"';
+    callToExport+= callSession._id;  //identificativo sessione
+    callToExport+= '";"';
+    callToExport+= callSessionView ? (callSessionView.CurrentAssignee ? callSessionView.CurrentAssignee.Account : '') : ''; //operatore attuale assegnatario della sessione
+    callToExport+= '";"';
+    callToExport+= lastSessionCall ? lastSessionCallDate.substring(0,10) + ' ' + lastSessionCallDate.substring(11,19) : '';    //data ultima chiamata
+    callToExport+= '";"';
+    callToExport+= lastSessionCallResult ? lastSessionCallResult.Description : '';   // esito ultima chiamata
+    callToExport+= '";"';
+    callToExport+= lastSessionCallResult ? lastSessionCallResult.CallType : '';   //tipo esito ultima chiamata (che equivale a quanto ha richiesto chiara)
+    callToExport+= '";"';
+
+    callToExport+= callSessionView ? (callSessionView.NextRecallScheduleDate ? nextRecallScheduleDate.substring(0,10) + ' ' + nextRecallScheduleDate.substring(11,19) : '') : '';   // data prossima recall
+    callToExport+= '";"';
+    callToExport+= callSessionView ? (callSessionView.NextRecallType ? callSessionView.NextRecallType : '') : '';   //tipo prossima recall
+    callToExport+= '";"';
+
+    callToExport+= callSession.CompanyFileId ? callSession.CompanyFileId : '';  //fascicolo
+    callToExport+= '";"';
+    callToExport+= callSessionView ? callSessionView.Company.BusinessName : '';  //dati azienda
+    callToExport+= '";"';
+    callToExport+= callSessionView ? callSessionView.Company.TaxCode : '';  //dati azienda
+    callToExport+= '"';
+    print(callToExport);
+});
+
+```
