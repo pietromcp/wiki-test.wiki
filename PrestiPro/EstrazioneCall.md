@@ -144,3 +144,34 @@ db.getCollection('callsSessions').find({}).forEach(callSession => {
 });
 
 ```
+
+estrazione richieste (seconda estrazione richiesta da chiara in data 11/8)
+
+```
+var i = 0;
+db.getCollection('prestiProRequests').find({}).forEach(request => {
+
+   
+    var columns = ["Id lead","Id azienda","Data richiesta","Banca"];
+    if (i == 0) {
+        print('"' + columns.join('";"') + '"');        
+    }
+    i++;
+
+    
+    var requestDate = new Date(request.DataRichiesta).toISOString();
+
+    var callToExport = '';    
+    callToExport+= '"';
+    callToExport+= request.LeadId;
+    callToExport+= '";"';
+    callToExport+= request.CompanyId;
+    callToExport+= '";"';
+    callToExport+= requestDate.substring(0,10);
+    callToExport+= '";"';
+    callToExport+= request.CodiceBanca;
+    callToExport+= '"';
+    print(callToExport);
+});
+
+```
