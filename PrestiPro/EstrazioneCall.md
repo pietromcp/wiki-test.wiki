@@ -1,4 +1,4 @@
-Script da eseguire sul db Mongo PrestiPro.Contact per estrarre i dati delle chiamate in formato csv:
+Script da eseguire sul db Mongo PrestiPro.Contact per estrarre i dati delle chiamate in formato csv (prima versione utilizzata da Enrico)
 
 ```
 var callResults = [];
