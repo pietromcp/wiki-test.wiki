@@ -122,14 +122,14 @@ db.getCollection('callsSessions').find({}).forEach(callSession => {
     callToExport+= '";"';
     callToExport+= callSessionView ? (callSessionView.CurrentAssignee ? callSessionView.CurrentAssignee.Account : '') : ''; //operatore attuale assegnatario della sessione
     callToExport+= '";"';
-    callToExport+= lastSessionCall ? lastSessionCallDate.substring(0,10) + ' ' + lastSessionCallDate.substring(11,19) : '';    //data ultima chiamata
+    callToExport+= lastSessionCall ? lastSessionCallDate.substring(0,10)  : '';    //data ultima chiamata
     callToExport+= '";"';
     callToExport+= lastSessionCallResult ? lastSessionCallResult.Description : '';   // esito ultima chiamata
     callToExport+= '";"';
     callToExport+= lastSessionCallResult ? lastSessionCallResult.CallType : '';   //tipo esito ultima chiamata (che equivale a quanto ha richiesto chiara)
     callToExport+= '";"';
 
-    callToExport+= callSessionView ? (callSessionView.NextRecallScheduleDate ? nextRecallScheduleDate.substring(0,10) + ' ' + nextRecallScheduleDate.substring(11,19) : '') : '';   // data prossima recall
+    callToExport+= callSessionView ? (callSessionView.NextRecallScheduleDate ? nextRecallScheduleDate.substring(0,10)  : '') : '';   // data prossima recall
     callToExport+= '";"';
     callToExport+= callSessionView ? (callSessionView.NextRecallType ? callSessionView.NextRecallType : '') : '';   //tipo prossima recall
     callToExport+= '";"';
