@@ -106,7 +106,7 @@ db.getCollection('callsSessions').find({}).forEach(callSession => {
     var lastSessionCallResult = lastSessionCall ? callResults.filter(cr => cr._id == lastSessionCall.Result._id)[0] : '';
    
     
-    var columns = ["Id Sessione (gruppo di call)","Consulente PrestiPro sessione","Data ultima chiamata","Esito ultima chiamata","Tipo esito ultima chiamata","Data prossima recall", "Tipo prossima recall", "Id Fascicolo","Ragione Sociale","Codice Fiscale"];
+    var columns = ["Id Sessione (gruppo di call)","Consulente PrestiPro sessione","Data ultima chiamata","Esito ultima chiamata","Tipo esito ultima chiamata","Data prossima recall", "Tipo prossima recall", "Id Fascicolo","Id azienda", "Ragione Sociale","Codice Fiscale"];
     if (i == 0) {
         print('"' + columns.join('";"') + '"');        
     }
@@ -135,6 +135,8 @@ db.getCollection('callsSessions').find({}).forEach(callSession => {
     callToExport+= '";"';
 
     callToExport+= callSession.CompanyFileId ? callSession.CompanyFileId : '';  //fascicolo
+    callToExport+= '";"';
+    callToExport+= callSessionView ? callSessionView.Company._id : '';  //dati azienda
     callToExport+= '";"';
     callToExport+= callSessionView ? callSessionView.Company.BusinessName : '';  //dati azienda
     callToExport+= '";"';
