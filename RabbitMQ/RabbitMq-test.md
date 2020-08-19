@@ -28,4 +28,4 @@ In ambiente di **test** RabbitMQ è configurato su due macchine
 * L'instanza è installata fisicamente sulla VM
 * La **versione** installata è: RabbitMQ 3.6.6, Erlang 19.1
 * **Plugins** installati: `rabbitmq_shovel` e `rabbitmq_management`
-* **Shovels**: definiti dinamicamente da UI
+* **Shovels**: definiti dinamicamente da UI, tramite il pannello `Admin` -> `Shovel management`. La creazione di uno shovel tramite questo pannello ha effetto immediato, non è necessario alcun riavvio. Non è possibile modificare uno shovel esistente; è invece possibile eliminarlo e ricrearlo qualora dovesse essere modificato.
