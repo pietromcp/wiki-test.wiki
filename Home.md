@@ -3,6 +3,7 @@
 ### RabbitMQ
 
  - [RabbitMq Test](RabbitMQ/RabbitMq-test)
+ - [RabbitMq Prod](RabbitMQ/RabbitMq-prod)
 
 ### Linux
 
