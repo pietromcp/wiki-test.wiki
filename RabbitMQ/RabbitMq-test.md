@@ -5,7 +5,7 @@ In ambiente di **test** RabbitMQ è configurato su due macchine
 * L'istanza è installata in un container docker (denominato `testrabbit01`)
 * La **versione** installata è: RabbitMQ 3.2.2, Erlang 18
 * **Plugins** installati: `rabbitmq_shovel` e `rabbitmq_management`
-* **Shovels**: definiti staticamente nel file di configurazione, denominato `rabbitmq.config`, che si trova, nel filesystem del container, al path `/home/codiceplastico/universe/testrabbit01/config`
+* **Shovels**: definiti staticamente nel file di configurazione, denominato `rabbitmq.config`, che si trova, nel filesystem del container, al path `/home/codiceplastico/universe/testrabbit01/config`. Per rendere effettive le modifiche al file config, è necessario un riavvio di Rabbit (vedi sotto)
 
 ### Come accedere al filesystem del container docker
 
@@ -28,4 +28,4 @@ In ambiente di **test** RabbitMQ è configurato su due macchine
 * L'instanza è installata fisicamente sulla VM
 * La **versione** installata è: RabbitMQ 3.6.6, Erlang 19.1
 * **Plugins** installati: `rabbitmq_shovel` e `rabbitmq_management`
-* **Shovels**: definiti dinamicamente da UI, tramite il pannello `Admin` -> `Shovel management`. La creazione di uno shovel tramite questo pannello ha effetto immediato, non è necessario alcun riavvio di RabbitMq. Non è possibile modificare uno shovel esistente; è invece possibile eliminarlo e ricrearlo qualora dovesse essere modificato.
+* **Shovels**: definiti dinamicamente da UI, tramite il pannello `Admin` -> `Shovel management`. Gli shovel dinamici non richiedono un riavvio di RabbitMq per essere "effettivi". Non è possibile modificare uno shovel esistente; è invece possibile eliminarlo e ricrearlo qualora dovesse essere modificato.
