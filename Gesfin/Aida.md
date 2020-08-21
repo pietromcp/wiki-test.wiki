@@ -1,6 +1,29 @@
 # N.B. Importazione manuale VS Importazione tramite job SQL
 Le ultime importazioni sono state eseguite tramite l'esecuzione di un job SQL pianificata per il fine settimana, non più "manualmente" come in passato.
 
+# Fase di test/verifica dei files da importare
+1. Collegarsi al server 192.168.1.176
+2. Copiare dal server 192.168.1.145 la cartella contenente i file `.csv` da importare si trova sul desktop (viene predisposta da NSA) con un nome "parlante". 
+3. Cancellare da  `D:/Robinhood.Server/Data` i file già presenti nella cartella relativi a un'importazione precedente (vedi nomi file al punto 5) 
+4. Copiare i file seguenti (tralasciare file non in elenco) in `D:/Robinhood.Server/Data`:  
+    * `anagrafica.csv`
+    * `bilancio.csv`
+    * `esponenti.csv`
+    * `ownershipEntities.csv`
+    * `ownershipLinks.csv`
+    * `ownershipLinksControl.csv`
+    * `ownershipLinksIndiv.csv`  
+5. Rinominare i file nel seguente modo (i nomi devono corrispondere a quelli utilizzati dalle SP) (**è possibile utilizzare il file `prepare.cmd` per rinominare i file**):  
+    * anagrafica --> `C_SQL.csv`
+    * bilancio --> `B_SQL.csv`
+    * esponenti --> `ESP_SQL.csv`
+    * ownershipEntities --> `E_SQL.csv`
+    * ownershipLinks --> `L_SQL.csv`
+    * ownershipLinksControl --> `LC_SQL.csv`
+    * ownershipLinksIndiv --> `LI_SQL.csv`     
+NB: il file CCIAA_precedenti.csv non viene rinominato
+6. Accedere al SQL SERVER 192.168.1.176 e lanciare il job *AIDA*. Se il job, che normalmente impiega ore a completare l'esecuzione, termina con successo è possibile procedere con la schedulazione del job in produzione (vedi punto successivo).
+
 # Fase preparatoria
 1. Collegarsi al server 192.168.1.145 (PRODSQL01.nsa.local)  
 2.  La cartella contenente i file `.csv` da importare si trova sul desktop (viene predisposta da NSA) con un nome "parlante".  
@@ -22,9 +45,26 @@ Le ultime importazioni sono state eseguite tramite l'esecuzione di un job SQL pi
     * ownershipEntities --> `E_SQL.csv`
     * ownershipLinks --> `L_SQL.csv`
     * ownershipLinksControl --> `LC_SQL.csv`
-    * ownershipLinksIndiv --> `LI_SQL.csv`
+    * ownershipLinksIndiv --> `LI_SQL.csv`    
+
 
 # Passaggi
+
+## Importazione tramite job eseguito nel weekend (modalità correntemente utilizzata)
+Tramite Microsoft SQL Management Studio pianificare una esecuzione del job **AIDA** per il fine settimana.   
+Solitamente viene eseguito il **sabato pomeriggio alle 15.30**.
+
+Non ci sarà bisogno di alcun intervento manuale, in quanto gli step del job corrispondono alle varie fasi della SP `dbo.BulkImportTask`
+
+Al termine dell'esecuzione è possibile verificare, nella cronologia del job, che i passaggi siano terminati correttamente.
+
+# Passaggi successivi
+Dopo aver completato l'importazione Aida, è necessario eseguire due cose:
+
+   - la geolocalizzazione Roma-Milano [link](GeolocROMI)
+   - ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco [link](Softeco/RicalcoloAziende)
+
+
 ## Importazione _manuale_ flusso AIDA (deprecated)
 ### **N.B.** 
 Prima di inziare l'importazione avvisare Marco, così come al termine dell'importazione. In questo modo Marco può informare gli operatori che ci sono delle modifiche in corso e che potrebbero visualizzare dei dati "parziali" (l'importazione avviene gradualmente e può capitare che gli operatori "interferiscano" con l'importazione dei nuovi dati relativi ad aziende e bilanci andando, per esempio, a modificare bilanci non ancora del tutto inseriti)
@@ -77,17 +117,4 @@ Prima di inziare l'importazione avvisare Marco, così come al termine dell'impor
  select * from CompanyPartners
  order by CreationDate desc
 ```
-## Importazione tramite job eseguito nel weekend (modalità correntemente utilizzata)
-Tramite Microsoft SQL Management Studio pianificare una esecuzione del job **AIDA** per il fine settimana.   
-Solitamente viene eseguito il **sabato pomeriggio alle 15.30**.
-
-Non ci sarà bisogno di alcun intervento manuale, in quanto gli step del job corrispondono alle varie fasi della SP `dbo.BulkImportTask`
-
-Al termine dell'esecuzione è possibile verificare, nella cronologia del job, che i passaggi siano terminati correttamente.
-
-# Passaggi successivi
-Dopo aver completato l'importazione Aida, è necessario eseguire tre cose:
-
-   - la geolocalizzazione Roma-Milano [link](GeolocROMI)
-   - ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco [link](Softeco/RicalcoloAziende)
 
