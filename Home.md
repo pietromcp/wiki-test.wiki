@@ -57,6 +57,7 @@ Indice:
  - [Riportare pratica da stato 7.erogazione a stato precedente](Gesfin/Riportare-pratica-da-stato-7.erogazione-a-stato-precedente)
  - [Sezione Dati Contratto](Gesfin1/Dati Contratto)
  - [Aziende bloccate](Gesfin/Aziende-bloccate)
+ - [Flusso FEA 2.0](Gesdoc/Flusso-FEA-2.0)
 
 ## Contact center
  - [Contact center](Contact-center)
@@ -73,7 +74,6 @@ Indice:
  - [Importazione delle email](Gesdoc/Importazione delle email)
  - [Configurazione nuova tipologia documento](Gesdoc/Configurazione-nuova-tipologia-documento)
  - [Sezione verifica allegato 4 - flusso validazione/scarta](Gesdoc/flusso-validazione-scarta-allegato4)
- - [Flusso FEA 2.0](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/wikis/Gesdoc/Flusso-FEA-2.0)
 
 ## Littlejohn - Applicativo consulenti
 
