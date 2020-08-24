@@ -106,7 +106,7 @@ Indice:
 - [Modifica Mail](Gesfin.Cloud/ModificaMail)
 
 ## Taipan - Portale 25/30K
-- [Esportazione pratiche (mongo shell script)](Taipan/EsportazionePraticheMongo)
+- [Esportazione pratiche (mongo shell script)](Taipan/Esportazione-pratiche-25K)
 
 ## PrestiPro
 - [Estrazione call](PrestiPro/EstrazioneCall)
