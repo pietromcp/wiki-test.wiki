@@ -1,5 +1,3 @@
-# Programma di modifica importo/durata finanziamento per dossier 25k
-
 ## Scopo del progetto
 La richiesta di NSA è quella di sviluppare un tool che permetta, a fronte di un elenco di pratiche fornite da BVS tramite file Excel:
 - generare il file XML da caricare sul portale per effettuare la presentazione della distinta
