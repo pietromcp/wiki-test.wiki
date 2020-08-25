@@ -1,3 +1,5 @@
+# Programma di modifica importo/durata finanziamento per dossier 25k
+
 ## Scopo del progetto
 La richiesta di NSA è quella di sviluppare un tool che permetta, a fronte di un elenco di pratiche fornite da BVS tramite file Excel:
 - generare il file XML da caricare sul portale per effettuare la presentazione della distinta
@@ -69,16 +71,19 @@ https://gitlab.com/codiceplastico/NsaGroup/CodicePlastico.RobinHood.Cli
 
 ## Deploy   
 
-Sul progetto **CodicePlastico.RobinHood.Cli.Dossier25k**:
-- tasto destro
-- seleziona *publish*
-- selezionare    
+- Aprire la solution **CodicePlastico.RobinHood.Cli**
+- Tasto destro sul progetto **CodicePlastico.RobinHood.Cli.Dossier25k**:
+- Selezionare *Pubblica*
+- Selezionare    
 	- *TEST Deploy* per il rilascio in TEST
 	- *PROD Deploy* per il rilascio in PROD
-- copiare il file eseguibile nella cartella 
+- In base all'ambiente di deploy, prendere il file eseguibile dalla cartella locale
+	- *\CodicePlastico.RobinHood.Cli.Dossier25k\bin\Release\netcoreapp3.1\publish\TEST* per deploy in *TEST*
+	- *\CodicePlastico.RobinHood.Cli.Dossier25k\bin\Release\netcoreapp3.1\publish\PROD* per deploy in *PROD*
+- Copiare il file eseguibile nella cartella 
 	- **D:\SCAMBIO\Import25K\VariazioniImport25K-PROD** per importazioni in ambiente di *PROD*
 	- **D:\SCAMBIO\Import25K\VariazioniImport25K-TEST** per importazioni in ambiente di *TEST*
-- non modificare, cancellare altri files o sotto-cartelle presenti nelle cartelle al punto precedente
+- Non modificare, cancellare altri files o sotto-cartelle presenti nelle cartelle indicate al punto precedente
 
 ## Integrazione con Slack
 L'esecuzione delle importazioni notificherà ciascun passo dell'importazione sul canale slack **#nsa-import-25k**.
