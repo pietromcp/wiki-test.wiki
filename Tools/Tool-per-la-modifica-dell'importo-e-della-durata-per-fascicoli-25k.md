@@ -47,7 +47,7 @@ L'esito della presentazione è asincrono e non immediato, è necessario attender
 	- quali fascicoli del file sono presenti in Gesfin ma non sono dossier25k. Questa caratteristica la si evince dal valore del campo *idModalitaPresentazioneMcc* della tabella *CompanyFilesExtension* che per i dossier25k dev'essere valorizzata col valore *13*.
 
 ATTENZIONE: questo step *modifica* i valori di importoPostDelibera e durataPostDelibera della tabella GestioneFascicoliDeliberati, ed aggiunge una nota a ciacun fascicolo presentato **con esito positivo**, cioè col campo *esito* valorizzato a **ACQUISITA CON SUCCESSO.** associato alla posizione nel file di Output oggetto di questa importazione.    
-Inoltre verranno inviati i messaggi sulla coda rabbit per il ricalcolo dei costi dei fascicoli presenti in Gesfin associabili tramite idMCC. 
+Inoltre verranno inviati i messaggi sulla coda rabbit per il ricalcolo dei costi per quei fascicoli di cui è stata trovata la posizioneAsm. 
 
 ## Database
 Il progetto coinvolge 2 tabelle:
