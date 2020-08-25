@@ -114,6 +114,9 @@ Indice:
 ## Analisi funzionale
 - [Analisi](Analisi/Index)
 
+## Tools
+- [Tool di modifica importo/durata per fascicoli 25k](/Tools/tool-modifica-importo-durata-dossier25k)
+
 ## [Kubernetes](K8s/Index)
 
 ## [Sistema di monitoraggio](Monitoring/Index)
