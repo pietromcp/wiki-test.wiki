@@ -5,7 +5,7 @@ La richiesta di NSA è quella di sviluppare un tool che permetta, a fronte di un
 
 BVS identificherà i fascicoli mediante l'idMCC, o posizioneAsm.
 
-NSA comunica che il tool è temporaneo e dovrebbe servire a modificare un migliaio di fascicoli: per questo è stato implementato un tool da riga di comando.
+NSA comunica che il tool è temporaneo e dovrebbe servire a modificare un migliaio di fascicoli: per questo è stato implementato un tool da riga di comando. Inoltre viene richiesto di tenere traccia dei valori prima e dopo la modifica per eventuali verifiche future: in un primo step è sufficiente tenere traccia nel DB e non è richiesta alcuna visualizzazione delle modifiche apportate nel dettaglio fascicolo in Gesfin.
 
 ## Operatività
 La presentazione ed il successivo allineamento di Gesfin comporta i seguenti passi.
@@ -50,8 +50,18 @@ ATTENZIONE: questo step *modifica* i valori di importoPostDelibera e durataPostD
 
 ## Database
 Il progetto coinvolge 2 tabelle:
-- ImportazioneVariazioni25K
-- ImportazioneVariazioni25KEsitoMcc
+- *Staging.ImportazioneVariazioni25K*
+Contiene informazioni che caratterizzano lo step di *gererazione della distinta*, quali:
+	- id importazione
+	- data di inizio e fine quest'ultima valorizzata SOLO se l'importazione è andata a buon fine
+	- numero e data distinta
+	- id fascicolo, idModalitàPresentazioneMcc, valori di importo e durata post delibera associati a ciascuna posizione
+- *Staging.ImportazioneVariazioni25KEsitoMcc*
+Contiene informazioni che caratterizzano lo step di *allineamento Gesfin*, quali:
+	- id importazione
+	- data di inizio e fine quest'ultima valorizzata SOLO se l'importazione è andata a buon fine
+	- numero e data distinta
+	- id fascicolo, idModalitàPresentazioneMcc, valori di importo e durata post delibera associati a ciascuna posizione aggiornati all'istante in cui viene eseguito questo step
 
 ## Repository
 
@@ -65,4 +75,10 @@ Sul progetto **CodicePlastico.RobinHood.Cli.Dossier25k**:
 - selezionare    
 	- *TEST Deploy* per il rilascio in TEST
 	- *PROD Deploy* per il rilascio in PROD
-- 
+- copiare il file eseguibile nella cartella 
+	- **D:\SCAMBIO\Import25K\VariazioniImport25K-PROD** per importazioni in ambiente di *PROD*
+	- **D:\SCAMBIO\Import25K\VariazioniImport25K-TEST** per importazioni in ambiente di *TEST*
+- non modificare, cancellare altri files o sotto-cartelle presenti nelle cartelle al punto precedente
+
+## Integrazione con Slack
+L'esecuzione delle importazioni notificherà ciascun passo dell'importazione sul canale slack **#nsa-import-25k**.
