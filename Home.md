@@ -115,7 +115,7 @@ Indice:
 - [Analisi](Analisi/Index)
 
 ## Tools
-- [Tool di modifica importo/durata per fascicoli 25k](Tools/Tool-per-la-modifica-dell'importo-e/o-della-durata-per-fascicoli-25k)
+- [Tool di modifica importo/durata per fascicoli 25k](Tools/Tool-per-la-modifica-dell'importo-e-della-durata-per-fascicoli-25k)
 
 ## [Kubernetes](K8s/Index)
 
