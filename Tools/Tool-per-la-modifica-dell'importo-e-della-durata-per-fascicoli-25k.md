@@ -1,5 +1,3 @@
-# Programma di modifica importo/durata finanziamento per dossier 25k
-
 ## Scopo del progetto
 La richiesta di NSA è quella di sviluppare un tool che permetta, a fronte di un elenco di pratiche fornite da BVS tramite file Excel:
 - generare il file XML da caricare sul portale per effettuare la presentazione della distinta
@@ -48,7 +46,8 @@ L'esito della presentazione è asincrono e non immediato, è necessario attender
 	- quali fascicoli del file non corrispondono ad un idMCC presente in Gesfin. La relazione è tra la colonna *posizioneAsm* del foglio Excel e la colonna *MCC* della tabella *CompanyFiles* dela database *RobinHood*
 	- quali fascicoli del file sono presenti in Gesfin ma non sono dossier25k. Questa caratteristica la si evince dal valore del campo *idModalitaPresentazioneMcc* della tabella *CompanyFilesExtension* che per i dossier25k dev'essere valorizzata col valore *13*.
 
-ATTENZIONE: questo step *modifica* i valori di importoPostDelibera e durataPostDelibera della tabella GestioneFascicoliDeliberati, ed aggiunge una nota a ciacun fascicolo presentato **con esito positivo**, cioè con *esito* **ACQUISITA CON SUCCESSO.** associato alla posizione nel file di Output oggeto di questa importazione. 
+ATTENZIONE: questo step *modifica* i valori di importoPostDelibera e durataPostDelibera della tabella GestioneFascicoliDeliberati, ed aggiunge una nota a ciacun fascicolo presentato **con esito positivo**, cioè col campo *esito* valorizzato a **ACQUISITA CON SUCCESSO.** associato alla posizione nel file di Output oggetto di questa importazione.    
+Inoltre verranno inviati i messaggi sulla coda rabbit per il ricalcolo dei costi dei fascicoli presenti in Gesfin associabili tramite idMCC. 
 
 ## Database
 Il progetto coinvolge 2 tabelle:
