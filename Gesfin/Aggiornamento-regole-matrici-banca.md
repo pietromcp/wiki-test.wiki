@@ -41,7 +41,10 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
  * File per regole introdotte a Luglio 2020 - [20200722_MatriceCosti.xlsx](uploads/18f3458d8f03975be74058b54bccfdcf/20200722_MatriceCosti.xlsx) con la issue #4866 (nuove regole per SACE e GaranziaISMEA per BVS, BPC, POP SONDRIO e BPFELICE, attive dal 07/07/2020)
 
- * ULTIMA VERSIONE - File per regole introdotte a agosto 2020 - [20200824_MatriceCosti.xlsx](uploads/d23b602c1da8dbb02e0011a2b88b1415/20200824_MatriceCosti.xlsx) con la issue #4885 (nuove regole Finanziamento5DAYES per BVS, attive dal 24/08/2020)
+ * File per regole introdotte a agosto 2020 - [20200824_MatriceCosti.xlsx](uploads/d23b602c1da8dbb02e0011a2b88b1415/20200824_MatriceCosti.xlsx) con la issue #4885 (nuove regole Finanziamento5DAYES per BVS, attive dal 24/08/2020)
+
+ * ULTIMA VERSIONE - File per regole introdotte a agosto 2020 - [20200826_MatriceCosti.xlsx](uploads/c60027392d136e041f8d277c0c729ea1/20200826_MatriceCosti.xlsx) con la issue #4887 (nuove regole per banca FININT, attive dal 27/08/2020)
+
 
 
 ## Tipi di costo
