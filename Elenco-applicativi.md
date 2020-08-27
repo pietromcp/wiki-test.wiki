@@ -87,15 +87,15 @@
 | GesFin.Consultants.Server | 192.168.1.162 | 192.168.1.158 | Servizio windows <br> repository: GesFin.Consultants **NOTA** a maggio 2020 abbiamo dovuto rimuovere un progetto da Octopus, poichè è stata "rivalutata" la nostra licenza e il numero massimo di progetti gestibili è 5, mentre noi ne avevamo sei. Abbiamo deciso di "sacrificare" il progetto "Gesfin.Consultants", in quanto è un progetto su cui interveniamo raramente. Quindi ricordarsi che per effettuare deploy di modifiche a questo repo è necessario intervenire manualmente!|
 | Chiron | 192.168.1.112 | 192.168.117 |
 | Eris | 192.168.1.112 | 192.168.117 |
-| Boa.Frontend | https://test.boa.nsa.local (192.168.1.112) | https://clienti.nsaservizi.com (192.168.1.117) |
+| Boa.Frontend | https://test.boa.nsa.local (192.168.1.111) | https://clienti.nsaservizi.com (192.168.1.117) |
 | Boa.Backend| 192.168.1.112 | 192.168.117 |
 | Anaconda.Frontend | http://test.anaconda.nsa.local/ |  |
-| Anaconda.Backend | 192.168.1.112 |  |
+| Anaconda.Backend | 192.168.1.111 |  |
 | Jupiter |  |  |
 | Neptune |  | 192.168.1.92 |
 | KingCobra.Frontend | http://test.kingcobra.nsa.local/ |  |
 | KingCobra.Backend | 192.168.1.112 |  |
-| Taipan (Portale 25K) | https://test.taipan.nsa.local/ | https://bvs.nsaservizi.com/ |
+| Taipan (Portale 25K) | https://test.taipan.nsa.local/ (192.168.1.111) | https://bvs.nsaservizi.com/ (192.168.1.117) |
 | Runny.Server | | http://192.168.1.137:10016 | IIS
 | GesFin.Professionisti (in uso?) | http://192.168.1.162:9000 | | IIS
 | Gesfin.CloudDocs (in uso?) | http://192.168.1.178:8080 | | IIS
