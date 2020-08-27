@@ -92,6 +92,7 @@
 | Anaconda.Frontend | http://test.anaconda.nsa.local/ |  |
 | Anaconda.Backend | 192.168.1.112 |  |
 | Jupiter |  |  |
+| Neptune |  | 192.168.1.92 |
 | KingCobra.Frontend | http://test.kingcobra.nsa.local/ |  |
 | KingCobra.Backend | 192.168.1.112 |  |
 | Runny.Server | | http://192.168.1.137:10016 | IIS
