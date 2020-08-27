@@ -95,7 +95,7 @@
 | Neptune |  | 192.168.1.92 |
 | KingCobra.Frontend | http://test.kingcobra.nsa.local/ |  |
 | KingCobra.Backend | 192.168.1.112 |  |
-| Taipan (Portale 25K) | https://test.taipan.nsa.local/ | bvs.nsaservizi.com/ |
+| Taipan (Portale 25K) | https://test.taipan.nsa.local/ | https://bvs.nsaservizi.com/ |
 | Runny.Server | | http://192.168.1.137:10016 | IIS
 | GesFin.Professionisti (in uso?) | http://192.168.1.162:9000 | | IIS
 | Gesfin.CloudDocs (in uso?) | http://192.168.1.178:8080 | | IIS
