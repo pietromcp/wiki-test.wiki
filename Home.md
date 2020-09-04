@@ -116,6 +116,7 @@ Indice:
 
 ## Tools
 - [Tool di modifica importo/durata per fascicoli 25k (aka FEA Variazioni25k)](Tools/Tool-per-la-modifica-dell'importo-e-della-durata-per-fascicoli-25k)
+- [Tool per la aggiornamento stato delibera fascicoli per Pop Sondrio](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/wikis/Tools/Tool-per-la-aggiornamento-stato-delibera-fascicoli-per-Pop-Sondrio)
 
 ## [Kubernetes](K8s/Index)
 
