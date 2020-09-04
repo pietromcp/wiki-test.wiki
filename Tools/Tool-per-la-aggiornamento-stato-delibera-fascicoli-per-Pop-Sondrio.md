@@ -5,7 +5,7 @@ La richiesta di NSA è quella di sviluppare un tool che permetta, a fronte di un
 	- con importo, ma con altri parametri come parametro di riferimento, spread, durata, garanzia, preammortamento, valore e descrizione garanzia integrativa mancanti
 - le finalità.
 
-BVS identificherà i fascicoli mediante l'identificativo del fascicolo.
+Pop Sondrio identificherà i fascicoli mediante l'identificativo del fascicolo.
 
 ## Operatività
 La presentazione ed il successivo allineamento di Gesfin comporta i seguenti passi.
