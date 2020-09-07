@@ -85,4 +85,14 @@ https://gitlab.com/codiceplastico/NsaGroup/CodicePlastico.RobinHood.Cli
 - Non modificare, cancellare altri files o sotto-cartelle presenti nelle cartelle indicate al punto precedente
 
 ## Integrazione con Slack
-L'esecuzione delle importazioni notificherà ciascun passo dell'importazione sul canale slack **#nsa-import-25k**.
+L'esecuzione delle importazioni notificherà ciascun passo dell'importazione sul canale slack **#nsa-import-25k**.     
+
+## Gestione    
+### Il campo *Fonte dato* contiene un valore errato     
+Se viene mostrato il seguente errore    
+![image](uploads/d985734c7f39a880f428e017a6b0b799/image.png)       
+è necessario modificare il valore contenuto alla riga 3, campo *Fonte dato*. I valori ammessi sono i seguenti:   
+- Ultimo Bilancio Depositato
+- Ultima Dichiarazione Fiscale Presentata
+- Autocertificazione Ai Sensi Dell'art. 47 Del Dpr 28 Dicembre 2000 N. 445
+- Altra Idonea Documentazione
