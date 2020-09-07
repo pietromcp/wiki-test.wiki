@@ -87,7 +87,7 @@ https://gitlab.com/codiceplastico/NsaGroup/CodicePlastico.RobinHood.Cli
 ## Integrazione con Slack
 L'esecuzione delle importazioni notificherà ciascun passo dell'importazione sul canale slack **#nsa-import-25k**.     
 
-## Gestione    
+## Gestione errori    
 ### Il campo *Fonte dato* contiene un valore errato     
 Se viene mostrato il seguente errore    
 ![image](uploads/d985734c7f39a880f428e017a6b0b799/image.png)       
