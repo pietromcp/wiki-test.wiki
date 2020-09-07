@@ -2,7 +2,7 @@ Nota: per poter abilitare i pulsanti di Scarta/Valida, è necessario raggiungere
 
 In fondo ho inserito alcune indicazioni pratiche per come fare setup dell'infrastruttura per poter provare tutto il giro.
 
-## Flusso valida allegato 4 (rif. 4775)
+## Flusso valida allegato 4 (rif. [4775](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4775))
 
 Dalla pagina di dettaglio allegato 4, se l'operatore ritiene che l'allegato 4 sia corretto, procederà con la validazione. 
 
