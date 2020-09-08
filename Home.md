@@ -35,11 +35,9 @@ Indice:
  - [Rimozione file temporanei in Gesfin1 ](Gesfin1/FileTemporanei)
  - [Traduttore italiano/inglese Gesfin1](Gesfin1/ItalianoInglese)
  - [Importazione flusso Aida ](Gesfin/Aida)
-
    - [Geolocalizzazione RO - MI ](GeolocROMI)
    - [Allineamento nuovi bilancio per Softeco (ACL Zero) ](Softeco/AllineamentoNuoviBilanci)
    - [Ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco ](Softeco/RicalcoloAziende)
-
  - [Eliminazione bilancio](Gesfin/EliminazioneBilancio)  (_procedura non più richiesta_)
  - [Configurazione Elmah ](Gesfin/Configurazione Elmah)
  - [Eliminazione/Chiusura draft ](Gesfin/EliminaChiudiDraft)
@@ -51,7 +49,6 @@ Indice:
  - [Eliminazione data check analisi](Gesfin/eliminazione-data-check-analisi)
  - [Importazione file di rating bancario](Gesfin/importazione-rating-bancario)
  - [Refresh clienti banca](Gesfin/AggiornamentoClienti) 
-
  - [Prevalutazione report](Gesfin/prevalutazione-report)
  - [Cancellare un'azienda](Gesfin/Cancellazione Azienda)
  - [Riportare pratica da stato 7.erogazione a stato precedente](Gesfin/Riportare-pratica-da-stato-7.erogazione-a-stato-precedente)
