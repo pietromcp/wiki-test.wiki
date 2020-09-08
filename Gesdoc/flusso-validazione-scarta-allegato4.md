@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 Nota: per poter abilitare i pulsanti di Scarta/Valida, è necessario raggiungere l'ultima pagina del documento.
 
 In fondo ho inserito alcune indicazioni pratiche per come fare setup dell'infrastruttura per poter provare tutto il giro.
@@ -169,6 +171,11 @@ Durante le operazioni che seguono, all'operatore viene mostrato un messaggio di 
 - per il recupero delle immagini a partire dal pdf, nell'altro metodo simile (creato sempre per il flusso validazione e per il flusso sync gesfin->gesdoc), chiamato *documentsService.CreaDocumentFromPdf*, il recupero delle immagini avviene tramite messaggi e un consumer dedicato che possiede la logica (un primo sms per recupero del token dal DocumentProcessing, un sms eventualmente rischedulato per chiedere se sono pronte le immagini, un sms ad attività conclusa). Ma nel nostro caso, non vogliamo che il processo sia asincrono perchè obiettivo è poter avere nel minor tempo possibile le immagini per poter caricare il dettaglio del nuovo allegato 4 e avere il viewer che visualizza le immagini. Allora abbiamo introdotto il metodo *CreaDocumentFromPdfWithImages*, in cui proviamo a recuperare prima il token, e poi le immagini, tramite un nuovo metodo GetImages, in cui andiamo a fare N tentativi di recupero immagini (i parametri di retry e delay sono stati introdotti ex novo nel web.config). Se non riusciamo nel tempo stabilito a recuperare le immagini (mi aspetto che sia un caso limite), allora facciamo fall back sul metodo classico a messaggi, in modo da poter però liberare l'utente.
 - a fronte del messaggio di *DocumentoModificato* che viene buttato fuori dal metodo *AggiornaStato*, che chiamiamo nel *CreaDocumentFromPdfWithImages*, in modo asincrono verrà creato (tramite il consumer *GestisciDocumentoAllegato4Consumer*), un record di *DocumentoAllegato4*, di default senza presa in carico. Ma noi vogliamo che tale record abbia direttamente la presa in carico con l'utente che ha scartato il documento. Allora, sempre nel controller, dopo aver eseguito il punto precedente, andiamo a creare manualmente un nuovo record di DocumentoAllegato4 e ne facciamo l'upsert. Poi chiamiamo subito il metodo che ne imposta la presa in carico.
 - avvertiamo l'utente che il caricamento si è concluso correttamente e ricarichiamo la pagina, modificando ad hoc l'url per poter caricare il dettaglio del nuovo allegato 4 caricato. 
+
+## Effetti collaterali
+Questi interventi hanno portato ad alcuni effetti collaterali:        
+- Il cliente ha perso l’univocità del contatto vedendosi recapitare email da diversi uffici che operavano all’oscuro dello stato di avanzamento della pratica per attività effettuate di altri uffici       
+-  L’introduzione di funzionalità direttamente disponibili al cliente ha consentito il verificarsi di interazioni che hanno portato alla generazione multipla di documenti Allegato 4 con conseguente necessità di sincronizzazione tra uffici.
 
 ## Indicazioni pratiche per setup in locale
 
