@@ -10,6 +10,11 @@ Durante il ciclo di vita del fascicolo la competenza veniva ricalcolata in caso 
 Il documento Allegato 4 poteva essere generato:        
 - da GesDoc, all’interno della pagina di Dettaglio Fascicolo, quando di competenza dell’Ufficio Raccolta Documenti      
 - da Gesfin2 quando di competenza dell’Ufficio Report     
+Durante il periodo dell’emergenza Covid il flusso ha subito 2 variazioni:        
+- in una prima fase venne richiesto di assegnare la competenza dell’Allegato 4 unicamente all’Ufficio Report per sgravare l’Ufficio Raccolta Documenti, al tempo oberato di lavoro. Questo intervento ha consentito di sbloccare lo stato di avanzamento delle pratiche. L’intervento consisteva nell’impedire la generazione dell’Allegato 4 a partire dalla pagina di Dettaglio Fascicolo all’interno dell’applicativo GesDoc.      
+- in una seconda fase si è ritenuto necessario ricorrere all’Ufficio Analisi per velocizzare ulteriormente l’avanzamento delle pratiche, il cui numero cresceva costantemente. L’intervento è stato duplice:       
+- consentire la generazione dell’Allegato 4 direttamente al cliente da GesfinCloud       
+- implementare un flusso di verifica, validazione e richiesta di documenti Allegato 4 all’interno dell’applicazione GesDoc, implementando la sezione Verifica Allegato 4, che aveva lo scopo di isolare questi documenti e non mostrarli nelle sezioni Verifica Documenti Cloud e Documenti da verificare, diminuendo così i documenti in carico all’Ufficio Raccolta Documenti.
 
 
 ## Flusso valida allegato 4 (rif. [4775](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4775))
