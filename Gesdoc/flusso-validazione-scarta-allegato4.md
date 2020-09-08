@@ -23,16 +23,31 @@ L’implementazione della nuova sezione di validazione del documento Allegato 4 
 
 ## Flusso valida allegato 4 (rif. [4775](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4775))
 
+### Requisiti funzionali
 Dalla pagina di dettaglio allegato 4, se l'operatore ritiene che l'allegato 4 sia corretto, procederà con la validazione. 
 
 Tramite il pulsante di Valida, il sistema propone all'operatore 4 alternative:
 
-- Il documento è già correttamente timbrato e firmato (flusso D)
-- Desidero inviare il documento per firma olografa (flusso C)
+- Il documento è già correttamente timbrato e firmato (flusso D). Questo flusso invierà una mail direttamente all’operatore Ufficio Raccolta Documenti che ha in carico la pratica con mittente valorizzato con l’indirizzo dell’operatore dell’Ufficio Analisi che ha in carico la gestione del documento.         
+- Desidero inviare il documento per firma olografa (flusso C). Questo flusso invierà una mail direttamente al contatto principale del cliente con mittente firma@grupponsa.it       
 - Desidero inviare il documento a Namirial per firma digitale:
-  - se ho telefono, documenti identità e email del legale rappresentante (cioè se imposto entrambe le checkbox): flusso A
-  - manca o telefono o doc identità o email del legale rappresentante, dobbiamo chiedere integrazioni al cliente: flusso B
+  - se ho telefono, documenti identità e email del legale rappresentante (cioè se imposto entrambe le checkbox): flusso A. Questo flusso invierà una mail a mailnamirial@grupponsa.it con mittente valorizzato con l’indirizzo dell’operatore dell’Ufficio Analisi che ha in carico la gestione del documento.     
+  - manca o telefono o doc identità o email del legale rappresentante, dobbiamo chiedere integrazioni al cliente: flusso B. Il documento rimane in standby nella corrispondente sezione, in modo che non appena sono disponibili queste informazioni, l'utente possa "riprendere" il flusso Namirial. Questo flusso invierà una mail direttamente al contatto principale del cliente con mittente valorizzato con l’indirizzo dell’operatore dell’Ufficio Analisi che ha in carico la gestione del documento.
 
+Nei flussi A e C vengono allegati alla mail dei documenti. Nel caso di       
+- flusso A viene allegato l'Allegato4, i documenti di identità selezionati dall'operatore (di default la piattaforma mostra tutti i documenti di identità selezionati) e i documenti banca       
+- flusso C viene allegato l'Allegato4 e i documenti banca      
+
+E’ onere dell’operatore, che sa se i documenti banca sono già stati inviati al cliente, esplicitare se devono essere inviati o meno.     
+
+I documenti inviati dal cliente via mail o tramite busta (in seguito, ad esempio, ai flussi C e D) seguirebbero il flusso GesDoc standard, perché in questo scenario è necessario che tali documenti vengano validati per verificare quanto inviato dal cliente (ad es., ha opportunamente timbrato e firmato, ha modificato i valori, etc...).
+E’ opportuno ricordare che per tutti e quattro i flussi il sistema effettua una pre-compilazione di mittente e destinatario, ma l'operatore può modificare a piacimento tali indirizzi e contenuto della mail.
+Se il documento Allegato 4 risultasse incompleto o contenesse dati errati l’operatore potrà scartare il documento che può essere scaricato in formato Word e       
+- corretto e caricato nuovamente nel sistema se la modifica è fattibile lato operatore      
+- gestito come un nuovo documento da inviare al cliente    
+
+
+### Soluzione tecnica
 In base alla scelta effettuata, viene recuperato il template della mail. Sono stati creati nel progetto *Emails* 4 nuovi template:
 
 - ValidazioneAllegato4NamirialModelloA
@@ -41,8 +56,6 @@ In base alla scelta effettuata, viene recuperato il template della mail. Sono st
 - ValidazioneAllegato4TimbratoFirmatoModelloD
 
 Nel *MailValidazioneAllegato4Service* vengono popolati alcuni placeholder necessari e, dopo aver recuperato il template, vengono popolati alcuni mittenti/destinatari dinamici.
-
-... [ approfondire ]...
 
 All'operatore viene mostrata una popup contenente i dettagli della mail che il sistema ha predisposto (mittente/destinatario/cc/oggetto/testo). L'operatore può a piacimento modificare i dati della mail. Tutti i campi, ad eccezione del CC, sono obbligatori. 
 
