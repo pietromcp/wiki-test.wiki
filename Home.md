@@ -47,7 +47,7 @@ Indice:
  - [Bloccare un'azienda alle call ](Gesfin/BloccareAziendaAlleCall)
  - [Aggiornamento regole matrici banca ](Gesfin/Aggiornamento regole matrici banca)
  - [Aggiornamento bilanci liste contact ](Gesfin/Aggiornamento bilanci liste contact)
- - [Eliminazione data concessione/data presentazione ](Gesfin/eliminazione-data-concessione-data-presentazione)
+ - [Eliminazione data concessione/data presentazione ](Gesfin/eliminazione-data-concessione-data-presentazione) (_operazione non più richiesta per la data concessione in quanto abbiamo dato loro possibilità di farlo tramite UI_
  - [Eliminazione data check analisi](Gesfin/eliminazione-data-check-analisi)
  - [Importazione file di rating bancario](Gesfin/importazione-rating-bancario)
  - [Refresh clienti banca](Gesfin/AggiornamentoClienti) 
