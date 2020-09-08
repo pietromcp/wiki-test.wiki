@@ -2,6 +2,16 @@ Nota: per poter abilitare i pulsanti di Scarta/Valida, è necessario raggiungere
 
 In fondo ho inserito alcune indicazioni pratiche per come fare setup dell'infrastruttura per poter provare tutto il giro.
 
+## Contesto di utilizzo    
+Fino a Febbraio 2020, prima dell’insorgere dell’emergenza Covid-19, l’Allegato4 veniva generato dall’Ufficio Raccolta Documenti o dall’Ufficio Report. L’assegnazione della generazione di tale documento ad uno o all’altro ufficio era demandata ad un calcolo, effettuato dalla piattaforma, che prendeva in considerazione parametri legati a fascicolo e azienda. Semplificando, le condizioni che consentivano l’assegnazione della generazione di un fascicolo ad un ufficio o all’altro erano legate a:        
+- Ufficio Raccolta Documenti per fascicoli il cui importo non era troppo alto oppure l’azienda non troppo grande.       
+- Ufficio Report per scenari di maggior complessità in cui erano richieste competenze specifiche in tema per consentire l’avanzamento della pratica. Tali competenze era presenti in questo ufficio.         
+Durante il ciclo di vita del fascicolo la competenza veniva ricalcolata in caso di modifiche.
+Il documento Allegato 4 poteva essere generato:        
+- da GesDoc, all’interno della pagina di Dettaglio Fascicolo, quando di competenza dell’Ufficio Raccolta Documenti      
+- da Gesfin2 quando di competenza dell’Ufficio Report     
+
+
 ## Flusso valida allegato 4 (rif. [4775](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4775))
 
 Dalla pagina di dettaglio allegato 4, se l'operatore ritiene che l'allegato 4 sia corretto, procederà con la validazione. 
