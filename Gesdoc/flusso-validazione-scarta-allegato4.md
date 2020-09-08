@@ -18,7 +18,7 @@ Durante il periodo dell’emergenza Covid il flusso ha subito 2 variazioni:
     - consentire la generazione dell’Allegato 4 direttamente al cliente da GesfinCloud       
     - implementare un flusso di verifica, validazione e richiesta di documenti Allegato 4 all’interno dell’applicazione GesDoc, implementando la sezione Verifica Allegato 4, che aveva lo scopo di isolare questi documenti e non mostrarli nelle sezioni Verifica Documenti Cloud e Documenti da verificare, diminuendo così i documenti in carico all’Ufficio Raccolta Documenti.       
 
-L’implementazione della nuova sezione di validazione del documento Allegato 4 in GesDoc è stata progettata per rispondere ai questi requisiti.
+L’implementazione della nuova sezione di validazione del documento Allegato 4 in GesDoc è stata progettata per rispondere a queste necessità.
 
 
 ## Flusso valida allegato 4 (rif. [4775](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4775))
