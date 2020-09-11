@@ -1,5 +1,6 @@
-### Nuget Origin in Visual Studio
+### Nuget sources in Visual Studio
 
-Da Visual Studio, prima di compilare la solution, è necessario configurare l'origine dei pacchetti Nuget di NSA dal menù *Strumenti > Opzioni*, selezionando la voce *gestione pacchetti Nuget* ed impostando i valori mostrati nell'immagine seguente ![nugetNSA](https://gitlab.com/codiceplastico/NsaGroup/tech/-/wikis/uploads/25a3af2021045b286f631fe68848f6d8/nugetNSA.JPG)
+Da Visual Studio, prima di compilare la solution, è necessario configurare l'origine dei pacchetti Nuget di NSA dal menù *Strumenti > Opzioni > Gestione pacchetti Nuget* (*Tools > Options > Nuget package manager > Package sources*) ed impostando i seguenti valori:
 
-NB: per scaricare i pacchetti Nuget di NSA si dovrà essere connessi alla VPN di NSA per effettuare con successo la prima compilazione.
+1. http://192.168.1.134:8081/nuget (per scaricare i pacchetti si dovrà essere connession alla VPN di NSA)
+2. https://www.myget.org/F/codiceplastico/api/v3/index.json (VS 2015+) o https://www.myget.org/F/codiceplastico/api/v2 (VS 2012+)
