@@ -25,8 +25,10 @@
 
 ## On boarding team NSA
  - [Configurazione VPN](On-boarding-team-NSA/On-boarding-Configurazione-VPN)
+ - [Nuget origins VS](On-boarding-team-NSA/On-boarding-Nuget-origins)
  - [RobinHood](On-boarding-team-NSA/On-boarding-RobinHood)
  - [GesDoc](On-boarding-team-NSA/On-boarding-GesDoc)
+
 
 ## Job manutenzione db
  - [Manutenzione db mongo](JobManutenzioneDb/Job-di-manutenzione-dei-db-mongo)
