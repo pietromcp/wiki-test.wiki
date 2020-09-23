@@ -92,7 +92,7 @@
 | Anaconda.Frontend | http://test.anaconda.nsa.local/ |  |
 | Anaconda.Backend | 192.168.1.111 |  |
 | Jupiter |  |  |
-| Neptune | test.neptune.nsa.local | 192.168.1.92 |
+| Neptune | test.neptune.nsa.local | neptune.nsa.local (192.168.1.92) |
 | KingCobra.Frontend | http://test.kingcobra.nsa.local/ |  |
 | KingCobra.Backend | 192.168.1.111 |  |
 | Taipan (Portale 25K) | https://test.taipan.nsa.local/ (192.168.1.111) | https://bvs.nsaservizi.com/ (192.168.1.117) |
