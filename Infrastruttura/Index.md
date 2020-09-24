@@ -54,7 +54,7 @@ ________________________________________________________________________________
 
  - Portale banca BPM/BancoPop - *https://sviluppo.bpmnsa.it/* (in IIS sito GesfinBank) - deploy manuale
 
- - Portale banca BVS - *https://sviluppo.bvsnsa.it/* (in IIS sito GesFin.Bank.BVS) - deploy manuale
+ - Portale banca BVS - *http://192.168.1.146:3000* (in IIS sito GesFin.Bank.BVS) - deploy manuale
 
  - ACL (servizio di pubblicazione messaggi modifiche db Robinhood verso l'esterno) *D:\Services\CodicePlastico.RobinHood.ACL\CodicePlastico.RobinHood.ACL.exe* - deploy manuale
 
@@ -63,8 +63,6 @@ ________________________________________________________________________________
  - Integration (servizio di ricezione messaggi di interesse per aggiornare dati di Robinhood dal mondo esterno) *D:\Services\RobinHood.Integration\CodicePlastico.RobinHood.Integration.exe* - deploy manuale
 
  -  GesFin.Banks.BPM.Integration (servizio di ricezione messaggi dal mondo esterno per aggiornamento portale BPM/BancoPop) *D:\Services\Gesfin.Banks.BPM.Integration\GesfinBank.Integration.Runner.exe* - deploy manuale
-
- - GesFin.Banks.BVS.Integration (servizio di ricezione messaggi dal mondo esterno per aggiornamento portale BVS) *D:\Services\Gesfin.Banks.Bvs.Integration\GesfinBank.Integration.Runner.exe* - deploy manuale
 
  - G2Activations (attivazione notturna di G2 per i nuovi appuntamenti) *D:\Services\G2Activations\CodicePlastico.RobinHood.G2Activations.exe* - deploy manuale
 
