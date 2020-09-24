@@ -1,19 +1,34 @@
 In data 24/09/2020 è stato dismesso l'acceso esterno alla rete Nsa del portale BVS.
-Il portale (sia di produzione sia di test) è ancora raggiunbile dalla rete interna ([qui i puntamenti](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/wikis/Elenco-applicativi))
+Il portale (sia di produzione sia di test) è ancora raggiunbile dalla rete interna ([qui i link](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/wikis/Elenco-applicativi))
 
- [x] disattivazione utenze banca di accesso al portale (db `bvs` cancellazione documenti da collection Mongo `utenti`)
+Gli step eseguiti sono stati:
 
-- [ ] rimozione di tutte le configurazioni di sincronizzazione     
-   **RABBIT 192.168.1.158 - VH gesfin1**   
-    - [x] eliminare binding di tutti i messaggi (`GesFin.ChangeTracking.Global.Messages:ICompanyFileExtensionRowModified_v1`, `GesFin.ChangeTracking.Global.Messages:ICompanyFileRowModified_v1`, `GesFin.ChangeTracking.Global.Messages:IListReportBancheRowModified_v1`) della coda `bankBVS.integration.shovel`
-     - [ ] cancellare shovel `gesfin1ToBankBVS_integration`  
-     - [ ] cancellare coda `bankBVS.integration.shovel`     
-      **RABBIT 192.168.1.104**    
-     - [ ] eliminare virtual host `bank.BVS` 
-     - [ ] cancellare utente `bvs`
+- disattivazione utenze banca di accesso al portale (db `bvs` cancellazione documenti da collection Mongo `utenti`)
 
-- [x] stoppare servizio `GesFin.Banks.BVS.Integration` (VM .146 - il servizio non sarà più necessario) 
+- **RABBIT 192.168.1.158 - VH gesfin1**   
+    - cancellazione binding di tutti i messaggi (`GesFin.ChangeTracking.Global.Messages:ICompanyFileExtensionRowModified_v1`, `GesFin.ChangeTracking.Global.Messages:ICompanyFileRowModified_v1`, `GesFin.ChangeTracking.Global.Messages:IListReportBancheRowModified_v1`) della coda `bankBVS.integration.shovel`
+     -  cancellazione shovel `gesfin1ToBankBVS_integration`  
+```
+{gesfin1ToBankBVS_integration,
+      [{sources, [{broker,"amqp://guest@/gesfin1"}, {declarations, [{'queue.declare', [{queue, <<"bankBVS.integration.shovel">>}, durable]}]}]},
+       {destinations, [{broker, "amqp://bvs:bvs_prod@192.168.1.104/bank.BVS"}, {declarations, [{'exchange.declare', [{exchange, <<"integration">>}, {type, <<"fanout">>}, durable]}]}]},
+       {queue, <<"bankBVS.integration.shovel">>},
+       {ack_mode, on_confirm},
+       {publish_properties, [{delivery_mode, 2}]},
+       {publish_fields, [{exchange, <<"integration">>}]},
+       {reconnect_delay, 5}
+      ]}
+```
+     - eliminazione coda `bankBVS.integration.shovel`     
 
-- [x] disattivazione dell'indirizzo https://sviluppo.bvsnsa.it (per questo chiederemo a Massimo Scarabelli di rimuovere la registrazione del DNS). Il portale resterà raggiungibile per utente admin Nsa dalla rete interna Nsa.
+- **RABBIT 192.168.1.104**    
+     - eliminazione virtual host `bank.BVS` 
+     - cancellazione utente `bvs`
 
-- [x] cancellazione BVS dalle banche abilitate al portale (migration 878 - db robinhood)
+- eliminazione servizio `GesFin.Banks.BVS.Integration` (VM .146) 
+
+- cancellazione configurazione IIS per binding indirizzo https://sviluppo.bvsnsa.it 
+
+- configurazione IIS per binding su nuovo indirizzo http
+
+- cancellazione BVS dalle banche abilitate al portale (migration 878 - db robinhood)
