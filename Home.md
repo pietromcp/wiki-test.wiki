@@ -82,6 +82,7 @@ Indice:
 
  - [Rimozione sviluppatore da fascicolo Gesfin e cancellazione pratica da portale BPM ](Gesfin1/EliminazioneSviluppatore)
  - [Aggiunta e rimozione sviluppatori ](PortaleBanca/ConfigurazioneSviluppatore)
+ - [Dismissione accesso portale BVS](Portale/DismissionePortaleBVS)
 
 ## Softeco
 
