@@ -1,4 +1,4 @@
-In data 24/09/2020 è stato dismesso l'acceso esterno alla rete Nsa del portale BVS.
+In data 24/09/2020 è stato dismesso l'acceso esterno alla rete Nsa del portale BVS.       
 Il portale (sia di produzione sia di test) è ancora raggiunbile dalla rete interna ([qui i link](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/wikis/Elenco-applicativi))
 
 Gli step eseguiti sono stati:
