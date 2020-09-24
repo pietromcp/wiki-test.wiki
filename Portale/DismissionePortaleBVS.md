@@ -5,9 +5,10 @@ Gli step eseguiti sono stati:
 
 - disattivazione utenze banca di accesso al portale (db `bvs` cancellazione documenti da collection Mongo `utenti`)
 
-- **RABBIT 192.168.1.158 - VH gesfin1**   
+- RABBIT 192.168.1.158 - VH gesfin1      
     - cancellazione binding di tutti i messaggi (`GesFin.ChangeTracking.Global.Messages:ICompanyFileExtensionRowModified_v1`, `GesFin.ChangeTracking.Global.Messages:ICompanyFileRowModified_v1`, `GesFin.ChangeTracking.Global.Messages:IListReportBancheRowModified_v1`) della coda `bankBVS.integration.shovel`
-     -  cancellazione shovel `gesfin1ToBankBVS_integration`  
+    - eliminazione coda `bankBVS.integration.shovel`    
+    -  cancellazione shovel `gesfin1ToBankBVS_integration`  
 ```
 {gesfin1ToBankBVS_integration,
       [{sources, [{broker,"amqp://guest@/gesfin1"}, {declarations, [{'queue.declare', [{queue, <<"bankBVS.integration.shovel">>}, durable]}]}]},
@@ -18,10 +19,9 @@ Gli step eseguiti sono stati:
        {publish_fields, [{exchange, <<"integration">>}]},
        {reconnect_delay, 5}
       ]}
-```
-     - eliminazione coda `bankBVS.integration.shovel`     
+```    
 
-- **RABBIT 192.168.1.104**    
+- RABBIT 192.168.1.104       
      - eliminazione virtual host `bank.BVS` 
      - cancellazione utente `bvs`
 
