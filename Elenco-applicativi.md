@@ -67,7 +67,7 @@
 ## Portale BVS (repository: GesFin.Bank.Bvs)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| Gesfin.Bank.Bvs | http://192.168.1.178:3000| http://192.168.1.146:3000/#/home | IIS
+| Gesfin.Bank.Bvs | http://192.168.1.178:3000| http://192.168.1.146:3000 | IIS
 
 ## Portale BPM (repository: GesFin.Bank.Bpm)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
