@@ -18,6 +18,7 @@ Indice:
 
 ## Gesfin2
 
+- [Introduzione al progetto e modalità di attivazione](Gesfin2/Intro-ed-attivazione)
 - [Importazione MarketSegments ](Gesfin2/ImportazioneMarketSegments)
 - [Attivazione manuale fascicolo Gesfin2 in caso di errori](Gesfin2/Attivazione-manuale-fascicolo-Gesfin2-in-caso-di-errori)
 
