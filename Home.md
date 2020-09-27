@@ -15,6 +15,7 @@ Indice:
  - [Errori Elmah DB](uploads/d9c1521d7f7716a28243286a793f453f/count_errori_elmah.sql)
  - [Mancata sincronizzazione singole tabelle db report](Mancata-sincronizzazione-singole-tabelle-db-report)
  - [Estrazione dati contabilità](Estrazione-dati-contabilità)
+ - [Elenco controlli post riavvio macchine di PRODUZIONE](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/wikis/)Elenco-controlli-post-riavvio-macchine-di-PRODUZIONE)
 
 ## Gesfin2
 
