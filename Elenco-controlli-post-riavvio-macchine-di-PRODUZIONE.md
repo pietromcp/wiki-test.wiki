@@ -6,7 +6,7 @@ In particolare è necessario controllare che:
     - 192.168.1.133
 
 - 192.168.1.103: 
-    - lanciare **NELL'ORDINE** _come amministratore_ i seguenti "servizi" con _avvio manuale_:  
+    - lanciare **NELL'ORDINE** _come amministratore_ i seguenti "applicativi "servizi" con _avvio manuale_:  
         - D:\services\GesFin.PrestiPro.Contact.Backend\GesFin.PrestiPro.Contact.Backend.exe
         - D:\services\GesFin.Integration.PrestiPro.Client\GesFin.Integration.PrestiPro.Client.exe
         - D:\services\GesFin.Integration.PrestiPro.Api\GesFin.PrestiPro.Integration.Api.exe  GesFin.PrestiPro.Integration.Api 
@@ -28,7 +28,14 @@ In particolare è necessario controllare che:
         - Rattlesnake.Backend
 
 
-- 106: vedi file sul desktop
+- 192.168.1.106:
+    - lanciare _come amministratore_ i seguenti "servizi" con _avvio manuale_:  
+        - D:\services\CodicePlastico.RobinHood.ApiService\CodicePlastico.RobinHood.ApiService.exe
+        - D:\services\GesFin.Settings.Api\GesFin.Settings.Api.exe
+        - D:\services\GesFin.Business.Api\GesFin.Business.Api.exe
+    - lanciare _senza i privilegi di amministratore_ il seguente "servizio" con _avvio manuale_:  
+        - D:\services\RobinHood.Server\CodicePlastico.RobinHood.WorkflowRunner.exe
+
 - 146: vedi file sul desktop
 - 145: check sql
 - 158: vedi file sul desktop + controllare che i servizi di gesdoc a riavvio automatico siano partiti
