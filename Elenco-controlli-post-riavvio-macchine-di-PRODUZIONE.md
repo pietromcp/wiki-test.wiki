@@ -45,7 +45,30 @@ In particolare è necessario:
         - D:\Services\Gesfin.Banks.BPM.Integration\GesfinBank.Integration.Runner.exe
         - D:\Services\RobinHood.Evolution\CodicePlastico.RobinHood.EvolutionRunner
         - D:\Services\RobinHood.Integration\CodicePlastico.RobinHood.Integration.exe
-- 158: vedi file sul desktop + controllare che i servizi di gesdoc a riavvio automatico siano partiti
+
+- accedere in desktop remoto al server **192.168.1.158** e: 
+    - lanciare _come amministratore_ i seguenti "servizi" con _avvio manuale_:  
+        - E:\services\GeFin.Documentation.DocumentProcessing\GesFin.Documentation.DocumentProcessing.Host.exe
+        - E:\services\GesFin.DocumentBuilder.Api\GesFin.DocumentBuilder.Api.exe
+    - lanciare _senza i privilegi di amministratore_ i seguenta "servizi" con _avvio manuale_:  
+        - E:\services\Gesdoc.Scanner\GesFin.Documentation.Scanner.exe
+        - E:\services\Gesdoc.Scanner.ScanGesdoc2\GesFin.Documentation.Scanner.exe
+        - E:\services\Gesdoc.Scanner.ScanGesdoc3\GesFin.Documentation.Scanner.exe
+        - E:\services\GesFin.SalesManagement.Backend.Integration\GesFin.SalesManagement.Backend.Integration.exe
+    - verificare che siano attivi i seguenti servizi con _avvio automatico_:
+        - Bos.IO.Host.Service.Caronte
+        - Bos.IO.Host.Service.Denormalizers
+        - Bos.IO.Host.Service.LongProcessRunner
+        - Bos.IO.Host.Service.ProcessRunner
+        - GesFin.Consultants.Server
+        - GesFin.Documentation.CervedGateway
+        - GesFin.Documentation.Integration
+        - GesFin.Documentation.Integration.EMail
+        - GesFin.Integration.Softeco.Bridge
+        - GesFin.Integration.Softeco.Cache
+        - GesFin.Marketing.Integration
+        - GesFin.SalesManagement.Backend.Api
+    - verificare che  servizi di GesDoc a riavvio automatico siano partiti
 - 175: controllare servizio email di gesdoc che sia ripartito automaticamente (GesFin.Documentation.Integration.EMail) + far ripartire a mano Services/GeFin.Documentation.DocumentProcessing
 controllare nuovi applicativi docker su macchina 117
 - al termine avvisare Massimo
