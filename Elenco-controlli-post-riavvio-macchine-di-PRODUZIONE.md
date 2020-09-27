@@ -36,7 +36,12 @@ In particolare è necessario:
     - lanciare _senza i privilegi di amministratore_ il seguente "servizio" con _avvio manuale_:  
         - D:\services\RobinHood.Server\CodicePlastico.RobinHood.WorkflowRunner.exe
 
-- 146: vedi file sul desktop
+- accedere in desktop remoto al server **192.168.1.146** e: 
+    - lanciare i seguenti "servizi" con _avvio manuale_:  
+        - D:\Services\CodicePlastico.RobinHood.ACL\CodicePlastico.RobinHood.ACL.exe
+        - D:\Services\Gesfin.Banks.BPM.Integration\GesfinBank.Integration.Runner.exe
+        - D:\Services\RobinHood.Evolution\CodicePlastico.RobinHood.EvolutionRunner
+        - D:\Services\RobinHood.Integration\CodicePlastico.RobinHood.Integration.exe
 - 145: check sql
 - 158: vedi file sul desktop + controllare che i servizi di gesdoc a riavvio automatico siano partiti
 - 175: controllare servizio email di gesdoc che sia ripartito automaticamente (GesFin.Documentation.Integration.EMail) + far ripartire a mano Services/GeFin.Documentation.DocumentProcessing
