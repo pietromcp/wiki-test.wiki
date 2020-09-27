@@ -4,7 +4,30 @@ In particolare è necessario controllare che:
     - 192.168.1.91:27200
     - 192.168.1.132
     - 192.168.1.133
-- 103: vedi file sul desktop
+
+- 192.168.1.103: 
+    - lanciare **NELL'ORDINE** _come amministratore_ i seguenti "servizi" con _avvio manuale_:  
+        - D:\services\GesFin.PrestiPro.Contact.Backend\GesFin.PrestiPro.Contact.Backend.exe
+        - D:\services\GesFin.Integration.PrestiPro.Client\GesFin.Integration.PrestiPro.Client.exe
+        - D:\services\GesFin.Integration.PrestiPro.Api\GesFin.PrestiPro.Integration.Api.exe  GesFin.PrestiPro.Integration.Api 
+
+    - Aprire una cmd come amministratore e verificare se i servizi eseguiti da pm2 sono in esecuzione con il seguente comando:
+        - pm2 list     
+
+      se nessun servizio risulta online, eseguire il seguente comando per attivarli:
+        - pm2 resurrect        
+
+      se tutto viene eseguito correttamente, risultano attivi:
+        - Backoffice.Frontend
+        - Email
+        - Rattlesnake.Frontend
+
+    - verificare che siano attivi i seguenti servizi con _avvio automatico_:
+        - Corralsnake.Api
+        - Greensnake
+        - Rattlesnake.Backend
+
+
 - 106: vedi file sul desktop
 - 146: vedi file sul desktop
 - 145: check sql
