@@ -5,7 +5,8 @@ In particolare è necessario:
     - 192.168.1.132
     - 192.168.1.133
 
-- 145: check sql
+- controllare che rispondano le istanze SQL Server sulle macchine
+    - 192.168.1.145
 
 - accedere in desktop remoto al server **192.168.1.103** e: 
     - lanciare **NELL'ORDINE** _come amministratore_ i seguenti "applicativi "servizi" con _avvio manuale_:  
