@@ -5,6 +5,8 @@ In particolare è necessario:
     - 192.168.1.132
     - 192.168.1.133
 
+- 145: check sql
+
 - accedere in desktop remoto al server **192.168.1.103** e: 
     - lanciare **NELL'ORDINE** _come amministratore_ i seguenti "applicativi "servizi" con _avvio manuale_:  
         - D:\services\GesFin.PrestiPro.Contact.Backend\GesFin.PrestiPro.Contact.Backend.exe
@@ -42,7 +44,6 @@ In particolare è necessario:
         - D:\Services\Gesfin.Banks.BPM.Integration\GesfinBank.Integration.Runner.exe
         - D:\Services\RobinHood.Evolution\CodicePlastico.RobinHood.EvolutionRunner
         - D:\Services\RobinHood.Integration\CodicePlastico.RobinHood.Integration.exe
-- 145: check sql
 - 158: vedi file sul desktop + controllare che i servizi di gesdoc a riavvio automatico siano partiti
 - 175: controllare servizio email di gesdoc che sia ripartito automaticamente (GesFin.Documentation.Integration.EMail) + far ripartire a mano Services/GeFin.Documentation.DocumentProcessing
 controllare nuovi applicativi docker su macchina 117
