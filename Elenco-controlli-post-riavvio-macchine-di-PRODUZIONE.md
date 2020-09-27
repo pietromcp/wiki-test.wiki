@@ -76,5 +76,5 @@ In particolare è necessario:
     - lanciare _come amministratore_ i seguenti "servizi" con _avvio manuale_:  
         - E:/Services/GesFin.Documentation.DocumentProcessing.Host.exe
 
-- accedere in desktop remoto al server **192.168.1.117** e controllare nuovi applicativi docker
+- accedere in SSH al server **192.168.1.117** (ssh codiceplastico@192.168.1.117, password molto simile allo username con un paio di maiuscole di più)
 - al termine avvisare Massimo
