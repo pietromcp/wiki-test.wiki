@@ -50,7 +50,7 @@ In particolare è necessario:
     - lanciare _come amministratore_ i seguenti "servizi" con _avvio manuale_:  
         - E:\services\GeFin.Documentation.DocumentProcessing\GesFin.Documentation.DocumentProcessing.Host.exe
         - E:\services\GesFin.DocumentBuilder.Api\GesFin.DocumentBuilder.Api.exe
-    - lanciare _senza i privilegi di amministratore_ i seguenta "servizi" con _avvio manuale_:  
+    - lanciare _senza i privilegi di amministratore_ i seguenti "servizi" con _avvio manuale_:  
         - E:\services\Gesdoc.Scanner\GesFin.Documentation.Scanner.exe
         - E:\services\Gesdoc.Scanner.ScanGesdoc2\GesFin.Documentation.Scanner.exe
         - E:\services\Gesdoc.Scanner.ScanGesdoc3\GesFin.Documentation.Scanner.exe
@@ -69,6 +69,12 @@ In particolare è necessario:
         - GesFin.Marketing.Integration
         - GesFin.SalesManagement.Backend.Api
     - verificare che  servizi di GesDoc a riavvio automatico siano partiti
-- 175: controllare servizio email di gesdoc che sia ripartito automaticamente (GesFin.Documentation.Integration.EMail) + far ripartire a mano Services/GeFin.Documentation.DocumentProcessing
-controllare nuovi applicativi docker su macchina 117
+- accedere in desktop remoto al server **192.168.1.175** e: 
+    - verificare che sia attivo il seguente servizio con _avvio automatico_:
+        - GesFin.Documentation.Integration.EMail
+    
+    - lanciare _come amministratore_ i seguenti "servizi" con _avvio manuale_:  
+        - E:/Services/GesFin.Documentation.DocumentProcessing.Host.exe
+
+- accedere in desktop remoto al server **192.168.1.117** e controllare nuovi applicativi docker
 - al termine avvisare Massimo
