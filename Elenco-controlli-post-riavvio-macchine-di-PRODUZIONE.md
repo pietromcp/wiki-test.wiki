@@ -2,8 +2,8 @@ Periodicamente Scarabelli esegue la manutenzione dei server. Al termine delle op
 In particolare è necessario: 
 - controllare che rispondano le istanze MongoDB sulle macchine
     - 192.168.1.91:27200
-    - 192.168.1.132
-    - 192.168.1.133
+    - 192.168.1.132:27300
+    - 192.168.1.133:27100
 
 - controllare che rispondano le istanze SQL Server sulle macchine
     - 192.168.1.145 (Robinhood)
