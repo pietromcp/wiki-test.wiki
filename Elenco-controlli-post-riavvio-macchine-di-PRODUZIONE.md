@@ -1,7 +1,7 @@
 Periodicamente Scarabelli esegue la manutenzione dei server. Al termine delle operazioni ci invia una mail. In seguito a questa mail sono necessari dei controlli da parte nostra per verificare che gli applicativi siano ripartiti.      
 In particolare è necessario controllare che: 
 - rispondano le istanze MongoDB sulle macchine
-    - 192.168.1.91
+    - 192.168.1.91:27200
     - 192.168.1.132
     - 192.168.1.133
 - 103: vedi file sul desktop
