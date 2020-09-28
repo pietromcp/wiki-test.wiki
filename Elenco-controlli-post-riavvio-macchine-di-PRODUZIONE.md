@@ -63,7 +63,6 @@ In particolare è necessario:
         - GesFin.Consultants.Server
         - GesFin.Documentation.CervedGateway
         - GesFin.Documentation.Integration
-        - GesFin.Documentation.Integration.EMail
         - GesFin.Integration.Softeco.Bridge
         - GesFin.Integration.Softeco.Cache
         - GesFin.Marketing.Integration
