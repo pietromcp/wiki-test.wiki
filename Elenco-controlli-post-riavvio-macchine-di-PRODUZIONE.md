@@ -48,7 +48,6 @@ In particolare è necessario:
 
 - accedere in desktop remoto al server **192.168.1.158** e: 
     - lanciare _come amministratore_ i seguenti "servizi" con _avvio manuale_:  
-        - E:\services\GeFin.Documentation.DocumentProcessing\GesFin.Documentation.DocumentProcessing.Host.exe
         - E:\services\GesFin.DocumentBuilder.Api\GesFin.DocumentBuilder.Api.exe
     - lanciare _senza i privilegi di amministratore_ i seguenti "servizi" con _avvio manuale_:  
         - E:\services\Gesdoc.Scanner\GesFin.Documentation.Scanner.exe
