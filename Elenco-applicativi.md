@@ -4,8 +4,9 @@
 | ---  | ---- | ---------- | ----- | 
 | MongoDB | 192.168.1.147  | 192.168.1.91 <br> 192.168.1.132 <br> 192.168.1.133 <br> Vedi [Configurazione istanze mongoDb](Infrastruttura/MongoDb) | 27100, 27200, 27300   |
 | SQL Server| 192.168.1.176  | 192.168.1.145 <br> 192.168.1.131 (DB report) |
-| Team City | | 192.168.1.134 |
-| Octopus Deploy Server | | 192.168.1.134 |
+| Team City | | http://192.168.1.134/overview.html |
+| Octopus Deploy Server | | http://192.168.1.134:8080/app#/ |
+| Octopus Deploy Cloud | | https://gruppo-nsa.octopus.app/app |
 | RabbitMQ | http://192.168.1.162:15672 <br> http://192.168.1.174:15672 | http://192.168.1.104:15672 <br> http://192.168.1.158:15672 | 
 
 ## Gesfin (repository: RobinHood)
@@ -88,8 +89,8 @@
 | Eris | 192.168.1.111 | 192.168.117 |
 | Boa.Frontend | https://test.boa.nsa.local (192.168.1.111) | https://clienti.nsaservizi.com (192.168.1.117) |
 | Boa.Backend| 192.168.1.111 | 192.168.117 |
-| Anaconda.Frontend | http://test.anaconda.nsa.local/ |  |
-| Anaconda.Backend | 192.168.1.111 |  |
+| Anaconda.Frontend | http://test.anaconda.nsa.local/ | Non ancora presente in ambiente di produzione |
+| Anaconda.Backend | 192.168.1.111 | Non ancora presente in ambiente di produzione |
 | Jupiter |  |  |
 | Neptune | http://test.neptune.nsa.local | http://neptune.nsa.local (192.168.1.92) |
 | KingCobra.Frontend | http://test.kingcobra.nsa.local/ |  |
@@ -107,17 +108,17 @@
 ## Ammissibilità
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| Corralsnake.Api | http://192.168.1.182:8005 | http://192.168.1.103:8005
-| Greensnake
-| Rattlesnake.Backend
-| Rattlesnake.Frontend
+| Corralsnake.Api | http://192.168.1.182:8005 | http://192.168.1.103:8005 | |
+| Greensnake | http://192.168.1.182 | http://192.168.1.103 | |
+| Rattlesnake.Backend | http://192.168.1.182:8004 | http://192.168.1.103:8004 | |
+| Rattlesnake.Frontend | http://192.168.1.182 | http://192.168.1.103 | |
 
 ## Gesfin 3
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
-| Bos.IO.Host.Service.Caronte | 192.168.1.162 | 192.168.1.158
-| Bos.IO.Host.Service.Denormalizer | 192.168.1.162 | 192.168.1.158
-| Bos.IO.Host.Service.LongProcessRunner | 192.168.1.162 | 192.168.1.158
-| Bos.IO.Host.Service.ProcessRunner | 192.168.1.162 | 192.168.1.158
-| Bos.Io.Host.IIS | http://192.168.1.162:8080 | 192.168.1.158
-| Bos.Io.Host.Web | http://192.168.1.162:80 | 192.168.1.158
+| Bos.IO.Host.Service.Caronte | 192.168.1.162 | 192.168.1.158 | |
+| Bos.IO.Host.Service.Denormalizer | 192.168.1.162 | 192.168.1.158 | |
+| Bos.IO.Host.Service.LongProcessRunner | 192.168.1.162 | 192.168.1.158 | |
+| Bos.IO.Host.Service.ProcessRunner | 192.168.1.162 | 192.168.1.158 | |
+| Bos.Io.Host.IIS | http://192.168.1.162:8080 | 192.168.1.158 | |
+| Bos.Io.Host.Web | http://192.168.1.162:80 | 192.168.1.158 | |
