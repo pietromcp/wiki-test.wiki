@@ -109,9 +109,9 @@
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | Corralsnake.Api | http://192.168.1.182:8005 | http://192.168.1.103:8005 | |
-| Greensnake | http://192.168.1.182 | http://192.168.1.103 | |
+| Greensnake | 192.168.1.182 | 192.168.1.103 | |
 | Rattlesnake.Backend | http://192.168.1.182:8004 | http://192.168.1.103:8004 | |
-| Rattlesnake.Frontend | http://192.168.1.182 | http://192.168.1.103 | |
+| Rattlesnake.Frontend | 192.168.1.182 | 192.168.1.103 | |
 
 ## Gesfin 3
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
