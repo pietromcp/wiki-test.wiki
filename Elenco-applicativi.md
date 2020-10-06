@@ -92,7 +92,7 @@
 | Anaconda.Frontend | http://test.anaconda.nsa.local/ | Non ancora presente in ambiente di produzione |
 | Anaconda.Backend | 192.168.1.111 | Non ancora presente in ambiente di produzione |
 | Jupiter |  |  |
-| Neptune | http://test.neptune.nsa.local | http://neptune.nsa.local (192.168.1.92) |
+| Neptune | http://test.neptune.nsa.local | http://neptune.nsa.local (192.168.1.92) |repository: neptune <br> swagger: /swagger/index.html |
 | KingCobra.Frontend | http://test.kingcobra.nsa.local/ |  |
 | KingCobra.Backend | 192.168.1.111 |  |
 | Taipan (Portale 25K) | https://test.taipan.nsa.local/ (192.168.1.111) | https://bvs.nsaservizi.com/ (192.168.1.117) |
