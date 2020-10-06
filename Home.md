@@ -79,7 +79,7 @@ Indice:
 ### GesfinTech.Consulenti (**in progress**)
 ..._coming soon_...
 
-### Littlejohn (old)
+### Littlejohn (In dismissione al 15 Dicembre)
  - [Attivazione di nuovi consulenti per applicativo consulenti ](Attivazione di nuovi consulenti per applicativo consulenti)
  - [Generazione token per Google Calendar dei consulenti ](Gesfin/TokenGoogleCalendar)
  - [Alleggerimento db consulente](AlleggerimentoDbConsulente) (_procedura non più richiesta_) 
