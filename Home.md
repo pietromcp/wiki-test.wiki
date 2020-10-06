@@ -74,8 +74,12 @@ Indice:
  - [Configurazione nuova tipologia documento](Gesdoc/Configurazione-nuova-tipologia-documento)
  - [Sezione verifica allegato 4 - flusso validazione/scarta](Gesdoc/flusso-validazione-scarta-allegato4)
 
-## Littlejohn - Applicativo consulenti
+## Applicativo consulenti
 
+### GesfinTech.Consulenti (**in progress**)
+..._coming soon_...
+
+### Littlejohn (old)
  - [Attivazione di nuovi consulenti per applicativo consulenti ](Attivazione di nuovi consulenti per applicativo consulenti)
  - [Generazione token per Google Calendar dei consulenti ](Gesfin/TokenGoogleCalendar)
  - [Alleggerimento db consulente](AlleggerimentoDbConsulente) (_procedura non più richiesta_) 
