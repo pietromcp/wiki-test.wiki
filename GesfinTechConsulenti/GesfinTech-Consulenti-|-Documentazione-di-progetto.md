@@ -31,6 +31,7 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 
 ## Prioritized Requirements List (PRL)
 ..._Work in progress_...      
+
 | Release | MoSCoW | Story |      
 | ------ | ------ | ------ |      
 | 1 | MUST HAVE | COME Consulente      
