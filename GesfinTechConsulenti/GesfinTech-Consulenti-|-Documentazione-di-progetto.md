@@ -34,10 +34,12 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 
 | Release | MoSCoW | Story |      
 | ------ | ------ | ------ |      
-| 1 | MUST HAVE | COME Consulente      
-DOVREI avere la possibilità di gestire il mio calendario, in base agli appuntamenti definiti dal contact center ed alle mie annotazioni personali     
-IN MODO DA avere tutta la gestione dei clienti in un unico applicativo della piattaforma |     
-| cell | cell | cell |     
+| 1 | MUST HAVE | Come Consulente, devo poter essere allineato sul calendario dei miei appuntamenti |     
+| 1 | MUST HAVE | Come consulente, devo poter loggarmi nell'applicazione e vedere informazioni del mio profilo |     
+| 1 | MUST HAVE | Come consulente, devo poter visualizzare e gestire le note, personali e di sistema, legate a fascicoli (attività) ed aziende |     
+| 1 | MUST HAVE | Come consulente, devo poter visualizzare e gestire gli stati del fascicolo (attività) e poter collaborare con il backoffice |
+| 1 | MUST HAVE | Come consulente, devo poter visualizzare e gestire i dati dell'azienda del cliente |     
+| 1 | MUST HAVE | Come Consulente devo poter visualizzare le informazioni legate alle filiali delle banche associate a fascicoli (attività) in gestione |     
  
 ## Delivery plan
 [Release 1 - 15 Dicembre 2020](GesfinTechConsulenti/Documentazione-di-progetto-GesfinTech-Consulenti/Release1)
