@@ -77,7 +77,8 @@ Indice:
 ## Applicativo consulenti
 
 ### GesfinTech.Consulenti (**in progress**)
-..._coming soon_...
+ - [Documentazione di progetto](GesfinTechConsulenti/Documentazione-di-progetto)
+..._work in pregress_...
 
 ### Littlejohn (In dismissione al 15 Dicembre)
  - [Attivazione di nuovi consulenti per applicativo consulenti ](Attivazione di nuovi consulenti per applicativo consulenti)
