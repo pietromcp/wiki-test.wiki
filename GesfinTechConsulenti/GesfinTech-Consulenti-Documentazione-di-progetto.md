@@ -1,0 +1,10 @@
+## Terms of Reference
+Nell'ottica di implementare una piattaforma in Cloud, NSA ha l'esigenza di implementare una web application che consenta ai propri consulenti di avere tutte le informazioni per la gestione del cliente in modo semplice e veloce. Essendo l'applicazione web verrà data la possibilità ai consulenti di gestire il cliente mediante dispositivi laptop e tablet.     
+I consulenti sono coloro che  hanno il primo contatto un contatto diretto con il cliente e, seguendo lo stato di avanzamento della pratica in carico agli uffici di backend, lo tengono informato.    
+
+## Business case
+Attualmente i consulenti utilizzano un'applicazione desktop (Codice Plastico codename [LittleJohn](https://gitlab.com/codiceplastico/NsaGroup/littlejohn)) che consente la gestione del cliente.     
+L'obiettivo di questo progetto è quello di fornire al consulente un'applicazione web che inizialmente fornisca al consulente le funzionalità del vecchio applicativo con l'aggiunta del modulo _preventivatore_. Il _preventivatore_ consente al consulente di produrre diverse proposte di contratto. Oggi il consulente utilizza i file di rating (la versione in uso al 08-10-2020 è la seguente: [NUOVO_Rating_AMMISSIBILE____CD.xlsx](uploads/bf14e29f840f6ff9a4e9e186f2c79be8/NUOVO_Rating_AMMISSIBILE____CD.xlsx)) che opportunamente configurato fornisce al consulente tutti i dati necessari a formulare una proposta. Purtroppo le logiche del file di rating sono ben note a consulenti inseriti da anni nelle logiche di NSA Group, mentre sono un ostacolo per i nuovi consulenti. Da qui la necessità di inserire il preventivatore, rivisto a livello di utilizzo ma non di logiche, già all'interno della prima versione.
+
+## Delivery plan
+[Rilascio 1 - 15 Dicembre 2020](GesfinTechConsulenti/Documentazione-di-progetto-GesfinTech-Consulenti/Release1)
