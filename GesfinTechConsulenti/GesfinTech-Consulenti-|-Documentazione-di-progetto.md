@@ -27,6 +27,7 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 - [ ] Dove scriviamo che test fare?
 - [ ] Tool utilizzati (backend e frontend)
 - [ ] Definizione best practice per l'implementazione frontend, api backend e gateway
+- [ ] Boards
 
 ## Delivery plan
 [Rilascio 1 - 15 Dicembre 2020](GesfinTechConsulenti/Documentazione-di-progetto-GesfinTech-Consulenti/Release1)
