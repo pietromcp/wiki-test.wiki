@@ -39,7 +39,7 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 | 1 | MUST HAVE | Come consulente, devo poter visualizzare e gestire le note, personali e di sistema, legate a fascicoli (attività) ed aziende |     
 | 1 | MUST HAVE | Come consulente, devo poter visualizzare e gestire gli stati del fascicolo (attività) e poter collaborare con il backoffice |
 | 1 | MUST HAVE | Come consulente, devo poter visualizzare e gestire i dati dell'azienda del cliente |     
-| 1 | MUST HAVE | Come Consulente devo poter visualizzare le informazioni legate alle filiali delle banche associate a fascicoli (attività) in gestione |     
+| 1 | MUST HAVE | Come Consulente, devo poter visualizzare le informazioni legate alle filiali delle banche associate a fascicoli (attività) in gestione |     
  
 ## Delivery plan
 [Release 1 - 15 Dicembre 2020](GesfinTechConsulenti/Documentazione-di-progetto-GesfinTech-Consulenti/Release1)
