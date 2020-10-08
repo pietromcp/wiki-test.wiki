@@ -33,10 +33,9 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 ..._Work in progress_...      
 | Release | MoSCoW | Story |      
 | ------ | ------ | ------ |      
-| 1 | MUST HAVE | COME Consulente 
-DOVREI avere la possibilità di gestire il mio calendario, in base agli appuntamenti definiti dal contact center ed alle mie annotazioni personali
-IN MODO DA avere tutta la gestione dei clienti in un unico applicativo della piattaforma
- |     
+| 1 | MUST HAVE | COME Consulente      
+DOVREI avere la possibilità di gestire il mio calendario, in base agli appuntamenti definiti dal contact center ed alle mie annotazioni personali     
+IN MODO DA avere tutta la gestione dei clienti in un unico applicativo della piattaforma |     
 | cell | cell | cell |     
  
 ## Delivery plan
