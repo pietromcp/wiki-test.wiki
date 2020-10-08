@@ -18,7 +18,7 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 ## Solution Architecture Definition (SAD)
 ..._Work in progress_...    
 - [ ] Frontend - Gateway - API backend?
-- [ ] Messaggi?
+- [ ] Service Bus?
 - [ ] Allineamento/dipendenze da altri applicativi?
 
 ## Development Approach Definition (DAD)
@@ -29,5 +29,12 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 - [ ] Definizione best practice per l'implementazione frontend, api backend e gateway
 - [ ] Boards
 
+## Prioritized Requirements List (PRL)
+..._Work in progress_...      
+| Release | MoSCoW | Story |
+| ------ | ------ | ------ |
+| 1 | <span style="color:red">MUST HAVE</span> | cell |
+| cell | cell | cell |
+
 ## Delivery plan
-[Rilascio 1 - 15 Dicembre 2020](GesfinTechConsulenti/Documentazione-di-progetto-GesfinTech-Consulenti/Release1)
+[Release 1 - 15 Dicembre 2020](GesfinTechConsulenti/Documentazione-di-progetto-GesfinTech-Consulenti/Release1)
