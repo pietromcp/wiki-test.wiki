@@ -33,7 +33,7 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 ..._Work in progress_...      
 
 | Release | MoSCoW | Stato | Story |      
-| ------ | ------ | ------ |      
+| ------ | ------ | ------ | ------ |      
 | 1 | MUST HAVE | TODO | Come Consulente, devo poter essere allineato sul calendario dei miei appuntamenti |     
 | 1 | MUST HAVE | TODO | Come consulente, devo poter loggarmi nell'applicazione e vedere informazioni del mio profilo |     
 | 1 | MUST HAVE | TODO | Come consulente, devo poter visualizzare e gestire le note, personali e di sistema, legate a fascicoli (attività) ed aziende |     
