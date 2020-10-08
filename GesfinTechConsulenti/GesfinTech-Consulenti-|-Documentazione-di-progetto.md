@@ -33,7 +33,7 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 ..._Work in progress_...      
 | Release | MoSCoW | Story |
 | ------ | ------ | ------ |
-| 1 | <span style="color:red">MUST HAVE</span> | cell |
+| 1 | MUST HAVE | cell |
 | cell | cell | cell |
 
 ## Delivery plan
