@@ -34,7 +34,7 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 
 | Release | MoSCoW | Status | Story | Description|      
 | ------ | ------ | ------ | ------ | ------ |      
-| 1 | MUST HAVE | TODO | [US1](GesfinTechConsulenti/GesfinTech-Consulenti-%7C-Documentazione-di-progetto/PRL/US1) | Come Consulente, devo poter essere allineato sul calendario dei miei appuntamenti |     
+| 1 | MUST HAVE | TODO | [US1](GesfinTechConsulenti/GesfinTech-Consulenti-%7C-Documentazione-di-progetto/PRL/GesfinTech-Consulenti-%7C-US1) | Come Consulente, devo poter essere allineato sul calendario dei miei appuntamenti |     
 | 1 | MUST HAVE | TODO | US2 | Come consulente, devo potermi loggare nell'applicazione e vedere informazioni del mio profilo |     
 | 1 | MUST HAVE | TODO | US3 | Come consulente, devo poter visualizzare e gestire le note, personali e di sistema, legate a fascicoli (attività) ed aziende |     
 | 1 | MUST HAVE | TODO | US4 | Come consulente, devo poter visualizzare e gestire gli stati del fascicolo (attività) e poter collaborare con il backoffice |
