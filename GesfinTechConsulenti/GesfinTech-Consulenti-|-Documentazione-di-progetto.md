@@ -8,11 +8,19 @@ Attualmente i consulenti utilizzano un'applicazione desktop (Codice Plastico cod
 L'obiettivo di questo progetto è quello di fornire al consulente un'applicazione web che inizialmente fornisca al consulente le funzionalità del vecchio applicativo con l'aggiunta del modulo _preventivatore_. Il _preventivatore_ consente al consulente di produrre diverse proposte di contratto. Oggi il consulente utilizza i _file di rating_ (la versione in uso al 08-10-2020 è la seguente: [NUOVO_Rating_AMMISSIBILE____CD.xlsx](uploads/bf14e29f840f6ff9a4e9e186f2c79be8/NUOVO_Rating_AMMISSIBILE____CD.xlsx)) che opportunamente configurato fornisce al consulente tutti i dati necessari a formulare una proposta. Purtroppo le logiche del file di rating sono ben note a consulenti inseriti da anni nelle logiche di NSA Group, mentre sono un ostacolo per i nuovi consulenti. Da qui la necessità di inserire il preventivatore, rivisto a livello di utilizzo ma non di logiche, già all'interno della prima release.
 
 ## Management Approach Definition (MAD)
+
+### Analisi e Presentazioni
+DI seguito il link all cartella che contiene le presentazioni e le analisi condivise con il cliente:
+https://docs.google.com/document/d/1Z53CVf9peYHCeiPJzG1vKowD6cAXz96BMohcVnbMupE/edit?usp=sharing
+
+### Canali di comunicazione
+Per la comunicazione con il cliente si utilizzerà il canale Email.   
+Per comunicazioni interne per lo sviluppo, i chiarimenti, il coordinamento e qualunque attività relativa al progetto è stato creato il seguente canale Slack: **#nsa-release-applicativoconsulenti**
+
 ..._Work in progress_...    
 - [ ] Canali di comunicazione
 - [ ] Stakeholder
 - [ ] Constraints
-- [ ] Analisi
 - [ ] Meeting notes
 
 ## Solution Architecture Definition (SAD)
