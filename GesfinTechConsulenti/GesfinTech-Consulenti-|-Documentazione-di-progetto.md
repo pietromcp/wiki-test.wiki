@@ -18,7 +18,6 @@ Per la comunicazione con il cliente si utilizzerà il canale Email.
 Per comunicazioni interne per lo sviluppo, i chiarimenti, il coordinamento e qualunque attività relativa al progetto è stato creato il seguente canale Slack: **#nsa-release-applicativoconsulenti**
 
 ..._Work in progress_...    
-- [ ] Canali di comunicazione
 - [ ] Stakeholder
 - [ ] Constraints
 - [ ] Meeting notes
