@@ -43,6 +43,15 @@ https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2W
 - Backend2: Alessandro Maffi ed Antonio       
 - Backend3: Gianni ed Enrico       
 
+### Tecnologie
+
+#### Backend
+
+- Versione .net utilizzata: [5.0.100-rc.1.20452.10](https://dotnet.microsoft.com/download/dotnet/5.0)
+- [GitLab Pipeline](https://gitlab.com/codiceplastico/NsaGroup/caiman.backend/-/pipelines) 
+- Docker & Docker Swarm      
+- ClosedXML.Excel
+
 ..._Work in progress_...      
 - [ ] Chi farà i test?
 - [ ] Dove scriviamo che test fare?
