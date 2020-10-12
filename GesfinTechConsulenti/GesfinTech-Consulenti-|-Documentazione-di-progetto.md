@@ -32,7 +32,6 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 - [ ] Dove scriviamo che test fare?
 - [ ] Tool utilizzati (backend e frontend)
 - [ ] Definizione best practice per l'implementazione frontend, api backend e gateway
-- [ ] Boards
 
 ## Prioritized Requirements List (PRL)
 [Stories](GesfinTechConsulenti/GesfinTech-Consulenti-%7C-Documentazione-di-progetto/PRL)
