@@ -11,7 +11,7 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 
 ### Analisi e Presentazioni
 DI seguito il link all cartella che contiene le presentazioni e le analisi condivise con il cliente:
-https://docs.google.com/document/d/1Z53CVf9peYHCeiPJzG1vKowD6cAXz96BMohcVnbMupE/edit?usp=sharing
+https://drive.google.com/drive/folders/1PEdF3emnzf_Lq57z3kDCj8SGtl2E4mwc?usp=sharing
 
 ### Canali di comunicazione
 Per la comunicazione con il cliente si utilizzerà il canale Email.   
