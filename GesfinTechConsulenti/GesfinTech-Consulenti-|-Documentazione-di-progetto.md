@@ -10,7 +10,7 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 ## Management Approach Definition (MAD)
 
 ### Analisi e Presentazioni
-DI seguito il link all cartella che contiene le presentazioni e le analisi condivise con il cliente:
+Di seguito il link all cartella che contiene le presentazioni e le analisi condivise con il cliente:
 https://drive.google.com/drive/folders/1PEdF3emnzf_Lq57z3kDCj8SGtl2E4mwc?usp=sharing
 
 ### Canali di comunicazione
@@ -51,6 +51,9 @@ https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2W
 - [GitLab Pipeline](https://gitlab.com/codiceplastico/NsaGroup/caiman.backend/-/pipelines) 
 - Docker & Docker Swarm      
 - ClosedXML.Excel
+
+#### Frontend
+...
 
 ..._Work in progress_...      
 - [ ] Chi farà i test?
