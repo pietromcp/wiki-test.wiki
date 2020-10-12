@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## Terms of Reference
 Nell'ottica di implementare una piattaforma in Cloud, NSA ha l'esigenza di implementare una web application che consenta ai propri consulenti di avere tutte le informazioni per la gestione del cliente in modo semplice e veloce. Essendo l'applicazione web verrà data la possibilità ai consulenti di gestire il cliente mediante dispositivi laptop e tablet.    
 Inoltre, l'applicativo consentirè un allineamento quasi in tempo reale tra consulenti e backoffice: ciò dovrebbe ridurre i tempi legati a chiamate, email e messaggi in chat necessari per mantenere l'allineamento tra i reparti.     
