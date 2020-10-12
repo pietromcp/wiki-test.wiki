@@ -37,6 +37,12 @@ https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2W
 - Frontend: https://gitlab.com/codiceplastico/NsaGroup/caiman.frontend      
 - Backend: https://gitlab.com/codiceplastico/NsaGroup/caiman.backend
 
+### Teams
+Frontend: Claudio e Maddalena
+Backend1: Valeria ed Anna Maria
+Backend2: Alessandro Maffi ed Antonio
+Backend3: Gianni ed Enrico
+
 ..._Work in progress_...      
 - [ ] Chi farà i test?
 - [ ] Dove scriviamo che test fare?
