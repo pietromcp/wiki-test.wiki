@@ -17,10 +17,13 @@ https://drive.google.com/drive/folders/1PEdF3emnzf_Lq57z3kDCj8SGtl2E4mwc?usp=sha
 Per la comunicazione con il cliente si utilizzerà il canale Email.   
 Per comunicazioni interne per lo sviluppo, i chiarimenti, il coordinamento e qualunque attività relativa al progetto è stato creato il seguente canale Slack: **#nsa-release-applicativoconsulenti**
 
+### Meeting notes
+Le meeting notes specifiche del progetto o quelle in cui il progetto viene menzionato sono disponibili qui:
+https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2WL9TfcrphRvIskiPOM7PNiQTXwzS
+
 ..._Work in progress_...    
 - [ ] Stakeholder
 - [ ] Constraints
-- [ ] Meeting notes
 
 ## Solution Architecture Definition (SAD)
 ..._Work in progress_...    
