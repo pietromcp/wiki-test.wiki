@@ -22,6 +22,11 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 - [ ] Allineamento/dipendenze da altri applicativi?
 
 ## Development Approach Definition (DAD)
+
+### Boards
+- Frontend: https://gitlab.com/codiceplastico/NsaGroup/caiman.frontend      
+- Backend: https://gitlab.com/codiceplastico/NsaGroup/caiman.backend
+
 ..._Work in progress_...      
 - [ ] Chi farà i test?
 - [ ] Dove scriviamo che test fare?
