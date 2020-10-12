@@ -37,7 +37,7 @@ https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2W
 - Frontend: https://gitlab.com/codiceplastico/NsaGroup/caiman.frontend      
 - Backend: https://gitlab.com/codiceplastico/NsaGroup/caiman.backend
 
-### Teams
+### Solution Development Team
 - Frontend: Claudio e Maddalena        
 - Backend1: Valeria ed Anna Maria       
 - Backend2: Alessandro Maffi ed Antonio       
