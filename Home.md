@@ -76,7 +76,7 @@ Indice:
 
 ## Applicativo consulenti
 
-### GesfinTech.Consulenti (**in progress**)
+### Nuovo Applicativo Consulenti - Codename: Caiman (**in progress**)
  - [Documentazione di progetto](GesfinTechConsulenti/GesfinTech-Consulenti-%7C-Documentazione-di-progetto)
 ..._work in progress_...
 
