@@ -43,6 +43,13 @@ https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2W
 - Frontend: https://gitlab.com/codiceplastico/NsaGroup/caiman.frontend      
 - Backend: https://gitlab.com/codiceplastico/NsaGroup/caiman.backend
 
+### Mockups
+I mockups condivisi col cliente sono disponibili qui:     
+https://drive.google.com/drive/folders/1bx_kfZgIaE8_0R8-9yjCWDcPawWE0Azt?usp=sharing
+
+Il progetto Figma è disponibile qui:        
+https://www.figma.com/file/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7
+
 ### Solution Development Team
 - Frontend: Claudio e Maddalena        
 - Backend1: Valeria ed Anna Maria       
