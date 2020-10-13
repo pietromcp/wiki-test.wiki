@@ -40,6 +40,7 @@ https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2W
 ## Development Approach Definition (DAD)
 
 ### Boards
+- "Epics" in backlog: https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/boards?scope=all&utf8=%E2%9C%93&label_name[]=NuovoApplicativoConsulenti
 - Frontend: https://gitlab.com/codiceplastico/NsaGroup/caiman.frontend      
 - Backend: https://gitlab.com/codiceplastico/NsaGroup/caiman.backend
 
