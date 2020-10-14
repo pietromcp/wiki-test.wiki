@@ -55,7 +55,7 @@ https://www.figma.com/file/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7
 - Frontend: Claudio e Maddalena        
 - Backend1: Valeria ed Anna Maria       
 - Backend2: Alessandro Maffi ed Antonio       
-- Backend3: Gianni ed Enrico       
+- Backend3: Gianni, Enrico e Gaetano       
 
 ### Tecnologie
 
