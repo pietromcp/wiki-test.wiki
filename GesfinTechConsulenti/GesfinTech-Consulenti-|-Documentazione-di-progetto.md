@@ -51,6 +51,10 @@ https://drive.google.com/drive/folders/1bx_kfZgIaE8_0R8-9yjCWDcPawWE0Azt?usp=sha
 Il progetto Figma è disponibile qui:        
 https://www.figma.com/file/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7
 
+### Gantt
+Il Gantt del progetto è disponibile qui:     
+https://docs.google.com/spreadsheets/d/14Vm_4aJL6l4KJe_z9PrRTdhoyLwAfKf23SCqF9VWFTw/edit?usp=sharing
+
 ### Solution Development Team
 - Frontend: Claudio e Maddalena        
 - Backend1: Valeria ed Anna Maria       
