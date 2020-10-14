@@ -12,11 +12,11 @@ L'obiettivo di questo progetto è quello di fornire al consulente un'applicazion
 ## Management Approach Definition (MAD)
 
 ### Roadmap
-Di seguito la roadmap definita e presentata al cliente:
+Di seguito la roadmap definita e presentata al cliente:      
 https://docs.google.com/presentation/d/1D78dhF9OeKRnl-x92U9oesyHLCU7CQmTp2L2kwdj810/edit#slide=id.g9a344bcb44_0_376
 
 ### Analisi e Presentazioni
-Di seguito il link all cartella che contiene le presentazioni e le analisi condivise con il cliente:
+Di seguito il link all cartella che contiene le presentazioni e le analisi condivise con il cliente:      
 https://drive.google.com/drive/folders/1PEdF3emnzf_Lq57z3kDCj8SGtl2E4mwc?usp=sharing
 
 ### Canali di comunicazione
@@ -24,8 +24,8 @@ Per la comunicazione con il cliente si utilizzerà il canale Email.
 Per comunicazioni interne per lo sviluppo, i chiarimenti, il coordinamento e qualunque attività relativa al progetto è stato creato il seguente canale Slack: **#nsa-release-applicativoconsulenti**
 
 ### Meeting notes
-Le meeting notes specifiche del progetto o quelle in cui il progetto viene menzionato sono disponibili qui:
-https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2WL9TfcrphRvIskiPOM7PNiQTXwzS
+Le meeting notes specifiche del progetto o quelle in cui il progetto viene menzionato sono disponibili qui:      
+https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2WL9TfcrphRvIskiPOM7PNiQTXwzS 
 
 ### Gantt
 Il Gantt del progetto è disponibile qui:     
