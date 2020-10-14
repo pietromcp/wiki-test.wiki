@@ -27,6 +27,10 @@ Per comunicazioni interne per lo sviluppo, i chiarimenti, il coordinamento e qua
 Le meeting notes specifiche del progetto o quelle in cui il progetto viene menzionato sono disponibili qui:
 https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2WL9TfcrphRvIskiPOM7PNiQTXwzS
 
+### Gantt
+Il Gantt del progetto è disponibile qui:     
+https://docs.google.com/spreadsheets/d/14Vm_4aJL6l4KJe_z9PrRTdhoyLwAfKf23SCqF9VWFTw/edit?usp=sharing
+
 ..._Work in progress_...    
 - [ ] Stakeholder
 - [ ] Constraints
@@ -50,10 +54,6 @@ https://drive.google.com/drive/folders/1bx_kfZgIaE8_0R8-9yjCWDcPawWE0Azt?usp=sha
 
 Il progetto Figma è disponibile qui:        
 https://www.figma.com/file/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7
-
-### Gantt
-Il Gantt del progetto è disponibile qui:     
-https://docs.google.com/spreadsheets/d/14Vm_4aJL6l4KJe_z9PrRTdhoyLwAfKf23SCqF9VWFTw/edit?usp=sharing
 
 ### Solution Development Team
 - Frontend: Claudio e Maddalena        
