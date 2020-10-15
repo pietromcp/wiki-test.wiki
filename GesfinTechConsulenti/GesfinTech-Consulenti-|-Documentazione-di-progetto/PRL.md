@@ -9,3 +9,4 @@
 | 1 | MUST HAVE | TODO | US7 | Come Consulente, devo poter, in autonomia, generare preventivi differenti basati su logiche aziendali (_preventivatore_) | 
 | 1 | MUST HAVE | TODO | US8 | Come Consulente, devo poter generare i documenti banca firmati tramite Namirial |      
 | 1 | MUST HAVE | TODO | US9 | Come Consulente, devo poter generare ed inviare la _bozza_ del mandato via email |      
+| 1 | MUST HAVE | TODO | backlog-nsa#4930 | Come Consulente, devo poter avere tutte le informazioni per una gestione ad alto livello delle mie visite |      
