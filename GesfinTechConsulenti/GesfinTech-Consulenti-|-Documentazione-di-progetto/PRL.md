@@ -5,6 +5,7 @@
 | 1 | MUST HAVE | TODO | US3 | Come consulente, devo poter visualizzare e gestire le note, personali e di sistema, legate a fascicoli (attività) ed aziende |     
 | 1 | MUST HAVE | TODO | US4 | Come consulente, devo poter visualizzare e gestire gli stati del fascicolo (attività) e poter collaborare con il backoffice | 
 | 1 | MUST HAVE | IN PROGRESS | backlog-nsa#4929 | Come consulente, devo poter visualizzare e gestire i dati dell'azienda associati ad un fascicolo |     
+| 1 | MUST HAVE | TODO | backlog-nsa#4932 | Come consulente, devo poter visualizzare i dati dell'azienda |     
 | 1 | MUST HAVE | IN PROGRESS | backlog-nsa#4928 | Come Consulente, devo poter visualizzare le informazioni legate alle filiali delle banche associate a fascicoli (attività) in gestione |     
 | 1 | MUST HAVE | TODO | US7 | Come Consulente, devo poter, in autonomia, generare preventivi differenti basati su logiche aziendali (_preventivatore_) | 
 | 1 | MUST HAVE | TODO | US8 | Come Consulente, devo poter generare i documenti banca firmati tramite Namirial |      
