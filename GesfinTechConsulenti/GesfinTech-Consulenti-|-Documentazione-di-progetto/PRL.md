@@ -1,8 +1,8 @@
 | Release | MoSCoW | Status BE | Status FE | Story | Section | Description|  
 | ------ | ------ | ------ | ------ |------ | ------ | ------ |      
 | 1 | MUST HAVE | **IN PROGRESS** | backlog-nsa#4927 | | Calendario | Come Consulente, devo poter visualizzare e gestire il calendario dei miei appuntamenti |  
-| 1 | MUST HAVE | TODO | US2 | | Login | Come consulente, devo potermi loggare nell'applicazione e vedere informazioni del mio profilo |      
-| 1 | MUST HAVE | TODO | US3 | | | Come consulente, devo poter visualizzare e gestire le note, personali e di sistema, legate a fascicoli (attività) ed aziende |     
+| 1 | MUST HAVE | TODO | | US2 | Login | Come consulente, devo potermi loggare nell'applicazione e vedere informazioni del mio profilo |      
+| 1 | MUST HAVE | TODO | | US3 | | Come consulente, devo poter visualizzare e gestire le note, personali e di sistema, legate a fascicoli (attività) ed aziende |     
 | 1 | MUST HAVE | TODO | US4 | | | Come consulente, devo poter visualizzare e gestire gli stati del fascicolo (attività) e poter collaborare con il backoffice | 
 | 1 | MUST HAVE | **IN PROGRESS** | | backlog-nsa#4929 | Attività | Come consulente, devo poter visualizzare e gestire i dati dell'azienda associati ad un fascicolo |     
 | 1 | MUST HAVE | TODO | | backlog-nsa#4932 | Clienti | Come consulente, devo poter visualizzare i dati dell'azienda |     
