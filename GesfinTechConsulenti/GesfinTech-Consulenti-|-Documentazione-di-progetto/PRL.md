@@ -15,6 +15,7 @@
 | 1 | MUST HAVE | TODO | | US8 | Firma Digitale | Come Consulente, devo poter generare i documenti banca firmati tramite Namirial |      
 | 1 | MUST HAVE | TODO | | US9 | Generazione Documenti | Come Consulente, devo poter generare ed inviare la _bozza_ del mandato via email |      
 | 1 | MUST HAVE | TODO | | backlog-nsa#4930 | Visite | Come Consulente, devo poter avere tutte le informazioni per una gestione ad alto livello delle mie visite |      
+| 1 | MUST HAVE | TODO | | backlog-nsa#4942 | Visite | Come consulente, devo poter avere, in testa alla sezione Visite, le informazioni che riguardano ragione sociale, città, taxcode, numero di contatti, banca di riferimento e lo stato delle mie attività sul fascicolo |      
 | 1 | MUST HAVE | TODO | | backlog-nsa#4935 | Ricerca Globale | Come consulente, devo poter avere un overview dei fascicoli/delle pratiche che sto seguendo suddivisi per azienda, con informazioni relativi allo stato di avanzamento per ciascuna e info globali a livello di azienda. |      
   
 
