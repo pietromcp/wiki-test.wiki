@@ -5,7 +5,7 @@
 | 1 | MUST HAVE | TODO | | US3 | | Come consulente, devo poter visualizzare e gestire le note, personali e di sistema, legate a fascicoli (attività) ed aziende |     
 | 1 | MUST HAVE | TODO | | US4 | | Come consulente, devo poter visualizzare e gestire gli stati del fascicolo (attività) e poter collaborare con il backoffice | 
 | 1 | MUST HAVE | **IN PROGRESS** | | backlog-nsa#4929 | Attività | Come consulente, devo poter visualizzare e gestire i dati dell'azienda associati ad un fascicolo |     
-| 1 | MUST HAVE | TODO | | backlog-nsa#4941 | Clienti | Come consulente, devo poter avere, in testa alla sezione, le informazioni che riguardano ragione sociale, città, taxcode e numero di contatti  |     
+| 1 | MUST HAVE | TODO | | backlog-nsa#4941 | Clienti | Come consulente, devo poter avere, in testa alla sezione Clienti, le informazioni che riguardano ragione sociale, città, taxcode e numero di contatti  |     
 | 1 | MUST HAVE | TODO | | backlog-nsa#4932 | Clienti | Come consulente, devo poter visualizzare i dati dell'azienda |     
 | 1 | MUST HAVE | TODO | | backlog-nsa#4931 | Clienti | Come Consulente, devo poter visualizzare gli appuntamenti relativi ad un'azienda, con la possibilità di vedere anche appuntamenti non assegnati a me, ma in carico a colleghi, senza che venga visualizzato il loro nome |      
 | 1 | MUST HAVE | TODO | | backlog-nsa#4939 | Clienti | Come consulente, devo poter avere un overview dei miei clienti. |      
