@@ -1,4 +1,4 @@
-| Release | MoSCoW | Status | Story | Description|  
+| Release | MoSCoW | Status | Story | Section | Description|  
 | ------ | ------ | ------ | ------ | ------ |     
 | 1 | MUST HAVE | **IN PROGRESS** | backlog-nsa#4927 | Calendario | Come Consulente, devo poter visualizzare e gestire il calendario dei miei appuntamenti |  
 | 1 | MUST HAVE | TODO | US2 | | Come consulente, devo potermi loggare nell'applicazione e vedere informazioni del mio profilo |      
