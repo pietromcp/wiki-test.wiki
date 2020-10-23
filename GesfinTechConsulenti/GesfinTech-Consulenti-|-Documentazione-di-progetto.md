@@ -72,7 +72,8 @@ https://www.figma.com/file/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7
 - ClosedXML.Excel
 
 #### Frontend
-...
+- (Readme Caiman Frontend)[https://gitlab.com/codiceplastico/NsaGroup/caiman.frontend/-/blob/master/README.md]
+- (Pratiche generali di Angular)[https://gitlab.com/codiceplastico/angular-practices]
 
 ..._Work in progress_...      
 - [ ] Chi farà i test?
