@@ -50,7 +50,7 @@ https://docs.google.com/spreadsheets/d/14Vm_4aJL6l4KJe_z9PrRTdhoyLwAfKf23SCqF9VW
 
 ### Mockups
 I mockups condivisi col cliente sono disponibili qui:     
-https://drive.google.com/drive/folders/1bx_kfZgIaE8_0R8-9yjCWDcPawWE0Azt?usp=sharing
+https://drive.google.com/drive/folders/1dVsHrAWswMSOvsXeXpXliIMNU1TTZTHm?usp=sharing
 
 Il progetto Figma è disponibile qui:        
 https://www.figma.com/file/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7
