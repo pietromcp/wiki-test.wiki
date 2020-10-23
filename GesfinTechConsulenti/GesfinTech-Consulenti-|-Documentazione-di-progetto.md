@@ -65,7 +65,8 @@ https://www.figma.com/file/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7
 
 #### Backend
 
-- Versione .net utilizzata: [5.0.100-rc.1.20452.10](https://dotnet.microsoft.com/download/dotnet/5.0)
+- Versione .net utilizzata: [5.0.100-rc.1.20452.10](https://dotnet.microsoft.com/download/dotnet/5.0)   
+- [Visual Studio 2019 Preview 16.8](https://visualstudio.microsoft.com/it/thank-you-downloading-visual-studio/?sku=professional&ch=pre&rel=16)   
 - [GitLab Pipeline](https://gitlab.com/codiceplastico/NsaGroup/caiman.backend/-/pipelines) 
 - Docker & Docker Swarm      
 - ClosedXML.Excel
