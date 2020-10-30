@@ -17,7 +17,7 @@ https://drive.google.com/drive/folders/1dVsHrAWswMSOvsXeXpXliIMNU1TTZTHm?usp=sha
 
 ### Analisi e Presentazioni
 Di seguito il link all cartella che contiene le presentazioni e le analisi condivise con il cliente:      
-https://drive.google.com/drive/folders/1PEdF3emnzf_Lq57z3kDCj8SGtl2E4mwc?usp=sharing
+https://drive.google.com/drive/folders/1zr-hTNJd5qxVEr_tjNnN8A1-mRlQ59sX?usp=sharing
 
 ### Canali di comunicazione
 Per la comunicazione con il cliente si utilizzerà il canale Email.   
