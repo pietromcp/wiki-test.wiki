@@ -62,11 +62,14 @@ Per fare in modo che l'utente creato sul db secondario corrisponda esattamente a
 
 *  Aprire una console powershell
 *  Eseguire questo script
-```
+```ps
 $cred = Get-Credential
-Copy-DbaLogin -Source 192.168.1.145 -SourceSqlCredential $cred -Destination 192.168.1.138 -DestinationSqlCredential $cred -ExcludeSystemLogins
+Copy-DbaLogin -Source 192.168.1.145 -SourceSqlCredential $cred -Destination PRODSQL02.nsa.local -DestinationSqlCredential $cred -ExcludeSystemLogins
 
 ```
+
+N.B. La replica (PRODSQL02.nsa.local) si trova sull'ip 192.168.201.138
+
 
 Se è **la prima volta** che si procede alla copia degli utenti è necessario:
 *  Aprire una console powershell con autorizzazioni di amministratore
