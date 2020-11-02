@@ -38,7 +38,7 @@ Per poter creare una nuova tipologia documento bisogna essere in possesso delle 
 - Presenza o meno di metadati da gestire
 - Gestione esterna o meno
 - Codice della nuova tipologia configurata in Neptune 
-- Contesti di utilizzo della nuova tipologia documento: con la modifica che introduce la issue 4876 (https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4876), è stato aggiunto un ulteriore parametro, `Contesti`, di tipo array, da valorizzare di default con la stringa "NSA". Attualmente solo per una tipologia documento (contratto ala, oggetto della issue 4876) è stato impostato il contesto "ALA".
+- Contesti di utilizzo della nuova tipologia documento: con la modifica che introduce la issue 4876 (https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4876), è stato aggiunto un ulteriore parametro, `Contesti`, di tipo array, da valorizzare di default con la stringa "NSA". Attualmente solo per una tipologia documento (`Contratto Ala`, oggetto della issue 4876) è stato impostato il contesto "ALA".
 
 **Per ora** riporto la procedura **solo** in caso in cui la tipologia non richieda di gestire nè controlli visivi nè metadati e che la gestione non sia esterna.
 
