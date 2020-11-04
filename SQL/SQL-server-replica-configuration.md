@@ -1,6 +1,6 @@
 *  In ambiente di **produzione** sono state configurate due istanze di SQL Server, rispettivamente sui server:
    -  `PRODSQL01` (IP: 192.168.1.145)
-   -  `PRODSQL02`
+   -  `PRODSQL02` (IP: 192.168.201.138)
 *  Per entrambe le istanze è stata configurata la feature `Always On` che permette di replicare in automatico le modifiche eseguite su un db primario nel/i db secondario/i.
 *  È stato scelto di rendere l'istanza sul server `PRODSQL01` primaria perchè l'hardware del server `PRODSQL01` è migliore rispetto al server `PRODSQL02`
 *  Vi sono due modalità differenti di replicare le modifiche:
