@@ -27,10 +27,6 @@ Per comunicazioni interne per lo sviluppo, i chiarimenti, il coordinamento e qua
 Le meeting notes specifiche del progetto o quelle in cui il progetto viene menzionato sono disponibili qui:      
 https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2WL9TfcrphRvIskiPOM7PNiQTXwzS 
 
-### Gantt
-Il Gantt del progetto è disponibile qui:     
-https://docs.google.com/spreadsheets/d/14Vm_4aJL6l4KJe_z9PrRTdhoyLwAfKf23SCqF9VWFTw/edit?usp=sharing
-
 ..._Work in progress_...    
 - [ ] Stakeholder
 - [ ] Constraints
@@ -39,7 +35,11 @@ https://docs.google.com/spreadsheets/d/14Vm_4aJL6l4KJe_z9PrRTdhoyLwAfKf23SCqF9VW
 ..._Work in progress_...    
 - [ ] Frontend - Gateway - API backend?
 - [ ] Service Bus?
-- [ ] Allineamento/dipendenze da altri applicativi?
+
+### Dipendenze da altri applicativi
+- Gesfin2, per la sezione Scheda Cliente    
+- Mercury, per la firma con Namirial      
+- Vega, per la generazione dei documenti
 
 ## Development Approach Definition (DAD)
 
