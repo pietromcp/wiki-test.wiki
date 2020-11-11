@@ -86,9 +86,15 @@ https://www.figma.com/file/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7
 [Stories](GesfinTechConsulenti/GesfinTech-Consulenti-%7C-Documentazione-di-progetto/PRL)
  
 ## Delivery plan
-### Sprint 1
+### Release 1
 - Data di rilascio: 18 Novembre 2020
 - Environment: TEST
 - Features:
     - Sezione Calendario
     - Sezione Filiali
+
+### Release 2
+- Data di rilascio: ...
+- Environment: TEST
+- Features:
+    - ...
