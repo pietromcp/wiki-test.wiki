@@ -40,6 +40,7 @@ https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2W
 - Gesfin2, per la sezione Scheda Cliente    
 - Mercury, per la firma con Namirial      
 - Vega, per la generazione dei documenti
+- Universe, per la raccolta dei DockerFile
 
 ## Development Approach Definition (DAD)
 
