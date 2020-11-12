@@ -74,5 +74,5 @@ In particolare è necessario:
     - lanciare _come amministratore_ i seguenti "servizi" con _avvio manuale_:  
         - E:/Services/GesFin.Documentation.DocumentProcessing.Host.exe
 
-- accedere in SSH al server **192.168.1.117** (ssh codiceplastico@192.168.1.117, password molto simile allo username con un paio di maiuscole di più)
+- accedere in SSH al server **192.168.1.117** (ssh codiceplastico@192.168.1.117, password molto simile allo username con un paio di maiuscole di più) e controllare stato degli applicativi docker
 - al termine avvisare Massimo
