@@ -16,7 +16,7 @@ Di seguito la roadmap definita e presentata al cliente:
 https://drive.google.com/drive/folders/1dVsHrAWswMSOvsXeXpXliIMNU1TTZTHm?usp=sharing
 
 ### Analisi e Presentazioni
-Di seguito il link all cartella che contiene le presentazioni e le analisi condivise con il cliente:      
+Di seguito il link alla cartella che contiene le presentazioni e le analisi condivise con il cliente:      
 https://drive.google.com/drive/folders/1zr-hTNJd5qxVEr_tjNnN8A1-mRlQ59sX?usp=sharing
 
 ### Canali di comunicazione
@@ -55,6 +55,9 @@ https://drive.google.com/drive/folders/1dVsHrAWswMSOvsXeXpXliIMNU1TTZTHm?usp=sha
 
 Il progetto Figma è disponibile qui:        
 https://www.figma.com/file/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7    
+
+La presentazione Figma è disponibile qui:        
+https://www.figma.com/proto/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7    
 
 ### Solution Development Team
 - Frontend: Claudio e Maddalena        
