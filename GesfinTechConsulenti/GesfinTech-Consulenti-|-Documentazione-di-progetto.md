@@ -67,7 +67,7 @@ https://www.figma.com/proto/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7
 - TEST: [https://test.caiman.nsa.local/swagger](https://test.caiman.nsa.local/swagger)
 
 ### Solution Development Team
-- Frontend: Claudio e Maddalena        
+- Frontend: Claudio, Davide e Maddalena        
 - Backend1: Valeria ed Anna Maria       
 - Backend2: Alessandro Maffi ed Antonio       
 - Backend3: Gianni, Enrico e Gaetano       
