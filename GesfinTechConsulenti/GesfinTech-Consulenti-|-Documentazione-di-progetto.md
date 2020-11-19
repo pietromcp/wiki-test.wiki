@@ -36,6 +36,10 @@ https://drive.google.com/drive/search?q=applicativo%20consulenti%20parent:1P4Z2W
 - [ ] Frontend - Gateway - API backend?
 - [ ] Service Bus?
 
+### Indirizzi applicazione
+- TEST: [https://test.caiman.nsa.local/](https://test.caiman.nsa.local/)
+- PROD: ...
+
 ### Dipendenze da altri applicativi
 - Gesfin2, per la sezione Scheda Cliente    
 - Mercury, per la firma con Namirial      
@@ -58,6 +62,9 @@ https://www.figma.com/file/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7
 
 La presentazione Figma è disponibile qui:        
 https://www.figma.com/proto/lLn9tx3MrnCWCpjTDNA1Ya/Applicativo-Consulenti-7    
+
+### Swagger
+- TEST: [https://test.caiman.nsa.local/swagger](https://test.caiman.nsa.local/swagger)
 
 ### Solution Development Team
 - Frontend: Claudio e Maddalena        
