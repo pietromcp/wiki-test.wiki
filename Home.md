@@ -58,6 +58,9 @@ Indice:
  - [Aziende bloccate](Gesfin/Aziende-bloccate)
  - [Flusso FEA 2.0](Gesdoc/Flusso-FEA-2.0)
 
+## Marketing (Applicativo campagne)
+ - [Eliminazione massiva aziende da campagna](Marketing/Eliminazione-massiva-aziende)
+
 ## Contact center
  - [Contact center](Contact-center)
 
