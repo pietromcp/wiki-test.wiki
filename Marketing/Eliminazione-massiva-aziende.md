@@ -1,4 +1,4 @@
-È stato richiesto in alcune assistenze (ex. https://gitlab.com/codiceplastico/NsaGroup/help-desk/-/issues/1599) è stato richiesto di eliminare massivamente aziende da una o più campagne `bancarie`.
+È stato richiesto in alcune assistenze (ex. https://gitlab.com/codiceplastico/NsaGroup/help-desk/-/issues/1599) è di eliminare massivamente aziende da una o più campagne `bancarie`.
 
 Da UI è possibile eliminare le aziende da una campagna, ma è necessario selezionare manualmente le aziende. In caso di eliminazione massiva, sarebbe un'operazione onerosa da fare manualmente.
 
