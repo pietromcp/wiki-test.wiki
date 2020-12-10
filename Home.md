@@ -57,6 +57,7 @@ Indice:
  - [Sezione Dati Contratto](Gesfin1/Dati Contratto)
  - [Aziende bloccate](Gesfin/Aziende-bloccate)
  - [Flusso FEA 2.0](Gesdoc/Flusso-FEA-2.0)
+ - [Aggiunta ChangeTracking ad una tabella di SQL Server](gesfin1/Aggiunta-ChangeTracking-ad-una-tabella-di-SQL-Server) 
 
 ## Marketing (Applicativo campagne)
  - [Eliminazione massiva aziende da campagna](Marketing/Eliminazione-massiva-aziende)
