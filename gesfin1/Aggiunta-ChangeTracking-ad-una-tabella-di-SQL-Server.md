@@ -1,4 +1,4 @@
-Per aggiungere il change tracking ad una tabella SQL e rendere possibile la pubblicazione di messaggi su coda RabbitMQ, è necessario seguire i seguenti 3 steps: 
+Per aggiungere il change tracking ad una tabella SQL e rendere possibile la pubblicazione di messaggi su coda RabbitMQ in seguito all'insert, update o delete di righe, è necessario seguire i seguenti 3 steps: 
 
 ## Step 1 - Script modifica database
 1. Aprire la solution `RobinHood.Database`
