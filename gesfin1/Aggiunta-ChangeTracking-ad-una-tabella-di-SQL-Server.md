@@ -146,3 +146,12 @@ Per aggiungere il change tracking ad una tabella SQL e rendere possibile la pubb
          .Use<CodicePlastico.RobinHood.ACL.Runtime.Jobs.<nome_tabella>.<nome_tabella>ChangeTrackingJob.Configuration>();
    }
    ```
+## Step 4 - Testare il flusso in local
+Per testare sulla propria macchina questo flusso seguire i seguenti passaggi:
+- collegarsi al proprio RabbitMQ locale
+- creare una coda di prova in virtual host gesfin1
+- creare esplicitamente exchange di tipo fanout con nome `GesFin.ChangeTracking.Global.Messages:I<nome_tabella_singolare>RowModified_v1`  (sostituire opportunamente <nome_tabella_singolare>)
+- creare binding tra tale exchange e la coda creata al primo punto
+- fare un insert/update su una o più righe della tabella interessata dal change tracking
+lanciare ACL
+- ci aspettiamo nella coda N messaggi di tipo `CodicePlastico.RobinHood.ACL.Runtime.Jobs.<nome_tabella>:<nome_tabella_singolare>RowModified`
