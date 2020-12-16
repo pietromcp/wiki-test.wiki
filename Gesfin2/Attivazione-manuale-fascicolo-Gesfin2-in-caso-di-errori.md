@@ -1,3 +1,5 @@
+NB: i due branch sotto elencati sono stati pushata in data 4 dicembre. Se si effettuano nuove modifiche a Gesfin2 che impattano sull'attivazione, ricordarsi di rebasare questi due branch!
+
 ### Primo scenario: attivazione Gesfin2 va in errore per struttura società troppo grande
 
 Ultimamente capita spesso che l'attivazione dei fascicoli Gesfin2 vada in errore a causa dell'elevato numero di aziende collegate  (partecipate/partecipanti) alla richiedente. Ciò che manda in errore la creazione del fascicolo è la creazione dell'immagine del grafico iniziale. Anche se questo passaggio non andasse in errore, il grafico sarebbe in ogni caso talmente grande da essere ingestibile.
