@@ -1,42 +1,25 @@
+### Primo scenario: attivazione Gesfin2 va in errore per struttura società troppo grande
+
 Ultimamente capita spesso che l'attivazione dei fascicoli Gesfin2 vada in errore a causa dell'elevato numero di aziende collegate  (partecipate/partecipanti) alla richiedente. Ciò che manda in errore la creazione del fascicolo è la creazione dell'immagine del grafico iniziale. Anche se questo passaggio non andasse in errore, il grafico sarebbe in ogni caso talmente grande da essere ingestibile.
 
 In questi casi andiamo ad attivare _manualmente_ il fascicolo, facendo in modo che nella struttura dell'azienda resti solo l'azienda stessa. Saranno poi gli operatori di NSA ad aggiungere al grafico le aziende di interesse.
 
 Per attivare manualmente il fascicolo Gesfin2 è necessario aprire in locale la solution **Gesfin2.Full** ed avviare il progetto **CodicePlastico.Gesfin2.Services**.
 
-A tale scopo è stato creato il branch `attivazione-fascicolo-anche-se-errori-creazione-immagine`, in cui sono state commentate alcune parti del metodo 
+A tale scopo è stato creato il branch `attivazioneConGraficoLight` (creato da vale e pushato in data 4 dicembre e che sostituisce il vecchio branch di Ale Maffi denominato ~~`attivazione-fascicolo-anche-se-errori-creazione-immagine`~~), in cui sono state commentate alcune parti del metodo 
 ```csharp
 private void GeneraStrutturaAzienda(FascicoloModel model, bool simplified){...}
 ```
 della classe `IntegrationService`. La struttura dell'azienda (collection `StrutturaModel`) è direttamente collegata al grafico. Non è possibile generare il grafico con la sola richiedente mantenendo anche la struttura completa a db.
 
-**N.B.** Nel branch potrebbero essere commentate anche altre parti di codice che vengono eseguite all'interno del metodo 
-```csharp
-public void InitializeDossierRelatedCollections(FascicoloModel model, bool preserveGraph = false)
-```
-in quanto ogni caso è a sé stante (per esempio, in alcuni casi potrebbero voler aggiornare il grafico senza eliminare gli altri dati già presenti in G2). Verificare quindi se il metodo
-```csharp
-public void DropDossierRelatedCollections(string fascicoloId, bool preserveGraph = false)
-```
-va eseguito, così come 
-```csharp
+### Secondo scenario: attivazione Gesfin2 va a buon fine, ma il grafico non è consultabile in quanto troppo grande
 
-            GeneraTrattativa(model, false);
-            GeneraAzienda(model);
-            GeneraBilanci(model);
-            GeneraBackOffice(model);
-            ComputeIndexes(model);
-            ComputeBilancioRiclassificato(model);
-            ComputeCapitaleCircolante(model);
-            ComputeStrengthsAndWeaknesses(model);
-            ComputeBusinessOutlook(model);
-            GeneraParametriModel(model);
-            ComputeCompanyDossierIndexes(model);
-```
+Talvolta il fascicolo Gesfin2 si attiva correttamente ma il grafico contiene così tanti riquadri che non riescono ad essere visualizzati nella pagina. Nsa chiede in alcuni casi di snellire il grafico, andando ad eliminare tutti i riquadri ad eccezione del riquadro della richiedente. In questo caso bisogna solamente snellire il grafico (e il relativo record della struttura della società, che sono strettamente legati). 
 
-Per attivare manualmente un fascicolo: 
- * fare checkout del branch `attivazione-fascicolo-anche-se-errori-creazione-immagine`
- * **verificare quali parti di codice commentare/scommentare a seconda del caso** (vedi sopra)
+A tale scopo è stato creato il branch `alleggerimentoGraficoEsistente` che, oltre ad applicare le modifiche introdotte dal branch precedente (cioè riduce la struttura della società alla sola richiedente), va a commentare tutte le parti dell'attivazione vera e propria, ad eccezione dei metodi legati al grafico e alla struttura società. Quindi effettueremo una attivazione (cioè chiameremo il metodo di attivazione), ma nella sostanza verranno eseguiti solo i metodi che ci interessano.
+
+### Passi per attivare manualmente un fascicolo (per entrambi gli scenari):
+ * fare checkout del branch `attivazioneConGraficoLight` o `alleggerimentoGraficoEsistente`, a seconda dello scenario
  * nel file _Web.config_ del progetto **CodicePlastico.Gesfin2.Services** scommentare le stringhe di connessione che puntano ai db di produzione
  * avviare il progetto
  * effettuare una chiamata SOAP (es.con Postman) al servizio **FascicoloService.svc** specificando l'id del fascicolo da attivare (o del draft) e con opzione (ovviamente) mantieni grafico ("preserve graph") a falso (collection Postman per effettuare le chiamate: [Gesfin2.postman_collection.json](uploads/b8f9bc0d16b18b8f76acea181a861bd7/Gesfin2.postman_collection.json))
