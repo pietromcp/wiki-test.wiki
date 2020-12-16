@@ -1,4 +1,4 @@
-NB: i due branch sotto elencati sono stati pushata in data 4 dicembre. Se si effettuano nuove modifiche a Gesfin2 che impattano sull'attivazione, ricordarsi di rebasare questi due branch!
+NB: i due branch sotto elencati sono stati pushati in data 4 dicembre. Se si effettuano nuove modifiche a Gesfin2 che impattano sull'attivazione, ricordarsi di rebasare questi due branch!
 
 ### Primo scenario: attivazione Gesfin2 va in errore per struttura società troppo grande
 
