@@ -1,5 +1,5 @@
 Per eliminare un documento Gesdoc, bisogna innanzitutto verificare che il documento non sia stato sincronizzato con Gesfin (mai sincronizzato per tipologie **Allegato4** o **Visura**).
-Per la verifica, si può eseguire la seguente query sul db RobinHood:
+Per la verifica, si può eseguire la seguente query sul db SQL _RobinHood_:
 
 `SELECT * FROM CompanyFileOtherAttachments WHERE DocumentId = [[doc_id]]`
 
