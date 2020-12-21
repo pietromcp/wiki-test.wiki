@@ -1,5 +1,9 @@
-Per eliminare un documento Gesdoc, bisogna verificare che il documento non sia stato sincronizzato con Gesfin (tipologia **Allegato4** o **Visura**). 
-In caso positivo, si può cancellare il documento dalle collection `documents` e `externalDocuments` sul db mongo _gesfin_, con le seguenti istruzioni:
+Per eliminare un documento Gesdoc, bisogna innanzitutto verificare che il documento non sia stato sincronizzato con Gesfin (mai sincronizzato per tipologie **Allegato4** o **Visura**).
+Per la verifica, si può eseguire la seguente query sul db RobinHood:
+
+`SELECT * FROM CompanyFileOtherAttachments WHERE DocumentId = [[doc_id]]`
+
+Nel caso non vi sia nessun record corrispondente, si può cancellare il documento dalle collection `documents` e `externalDocuments` sul db mongo _gesfin_, con le seguenti istruzioni:
 
 ```
 db.getCollection('externalDocuments').remove({"_id": [[doc_id]]})
