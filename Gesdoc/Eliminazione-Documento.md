@@ -1,0 +1,15 @@
+Per eliminare un documento Gesdoc, bisogna verificare che il documento non sia stato sincronizzato con Gesfin. 
+In caso positivo, si può cancellare il documento dalle collection `documents` e `externalDocuments`, con le seguenti istruzioni:
+
+```
+db.getCollection('externalDocuments').remove({"_id": [[doc_id]]})
+db.getCollection('documents').remove({"_id":  [[doc_id]]})
+```
+
+### Allegato 4
+Nel caso il documento sia di tipo **Allegato 4**, andrà cancellato dalle collection `draftExternalDocuments` e `documentiAllegato4`, con le istruzioni:
+
+```
+db.getCollection('draftExternalDocuments').remove({"_id": [[doc_id]]})
+db.getCollection('documentiAllegato4').remove({"_id":  [[doc_id]]})
+```
