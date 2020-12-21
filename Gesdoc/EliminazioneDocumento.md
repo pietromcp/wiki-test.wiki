@@ -1,5 +1,5 @@
 Per eliminare un documento Gesdoc, bisogna verificare che il documento non sia stato sincronizzato con Gesfin. 
-In caso positivo, si può cancellare il documento dalle collection `documents` e `externalDocuments`, con le seguenti istruzioni:
+In caso positivo, si può cancellare il documento dalle collection `documents` e `externalDocuments` sul db mongo _gesfin_, con le seguenti istruzioni:
 
 ```
 db.getCollection('externalDocuments').remove({"_id": [[doc_id]]})
