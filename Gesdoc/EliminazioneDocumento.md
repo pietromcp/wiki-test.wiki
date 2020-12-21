@@ -1,4 +1,4 @@
-Per eliminare un documento Gesdoc, bisogna verificare che il documento non sia stato sincronizzato con Gesfin (tipologia Allegato 4 o Visura). 
+Per eliminare un documento Gesdoc, bisogna verificare che il documento non sia stato sincronizzato con Gesfin (tipologia **Allegato4** o **Visura**). 
 In caso positivo, si può cancellare il documento dalle collection `documents` e `externalDocuments` sul db mongo _gesfin_, con le seguenti istruzioni:
 
 ```
