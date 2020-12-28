@@ -43,8 +43,10 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
  * File per regole introdotte a agosto 2020 - [20200824_MatriceCosti.xlsx](uploads/d23b602c1da8dbb02e0011a2b88b1415/20200824_MatriceCosti.xlsx) con la issue #4885 (nuove regole Finanziamento5DAYES per BVS, attive dal 24/08/2020)
 
- * ULTIMA VERSIONE - File per regole introdotte a agosto 2020 - [20200826_MatriceCosti.xlsx](uploads/c60027392d136e041f8d277c0c729ea1/20200826_MatriceCosti.xlsx) con la issue #4887 (nuove regole per banca FININT, attive dal 27/08/2020)
+ * File per regole introdotte a agosto 2020 - [20200826_MatriceCosti.xlsx](uploads/c60027392d136e041f8d277c0c729ea1/20200826_MatriceCosti.xlsx) con la issue #4887 (nuove regole per banca FININT, attive dal 27/08/2020)
 
+ * ULTIMA VERSIONE - File per regole introdotte a dicembre 2020 [20201223_MatriceCosti.xlsx](uploads/0cb8cbe49ec14b73073fd9c23cb2db5d/20201223_MatriceCosti.xlsx)
+ con la issue #5002 (nuove regole per BVS attive dal 01/01/2021)
 
 
 ## Tipi di costo
