@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## Creazione nuovo utente
 1. Accedere all'indirizzo https://test.boa.nsa.local/ (ambiente di test della piattaforma). Potrebbe comparire un messaggio per cui il sito non è sicuro: è una segnalazione legata al solo ambiente di test che non ha impatto sull'utilizzo di produzione. Cliccare sul bottone "Avanzate" e scegliere di proseguire.
 
