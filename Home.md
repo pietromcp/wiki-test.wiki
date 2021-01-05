@@ -116,6 +116,9 @@ Indice:
 ## Gesfin.Cloud
 - [Modifica Mail](Gesfin.Cloud/ModificaMail)
 
+## GesfinTec
+- [Creazione e configurazione utente](GesfinTec/CreazioneConfigurazioneUtente)
+
 ## Taipan - Portale 25/30K
 - [Esportazione pratiche (mongo shell script)](Esportazione-pratiche-25K)
 
