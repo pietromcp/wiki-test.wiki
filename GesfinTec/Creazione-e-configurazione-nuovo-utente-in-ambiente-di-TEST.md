@@ -13,7 +13,7 @@
 
 6. Copiare il codice nel campo "Codice di verifica".
 
-7. Cliccare il pulsante "Verifica Codice".
+7. Cliccare il pulsante "Verifica Codice".        
     ![image](uploads/c244193552ffec31fc3a164e7cda2266/image.png)
 
 8. Proseguire con l'inserimento dei dati richiesti e cliccare il pulsante "Crea" per accedere alla piattaforma.
