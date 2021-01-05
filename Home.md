@@ -117,7 +117,7 @@ Indice:
 - [Modifica Mail](Gesfin.Cloud/ModificaMail)
 
 ## GesfinTec
-- [Creazione e configurazione utente in ambiente di TEST](GesfinTec/CreazioneConfigurazioneUtenteAmbienteTest)
+- [Creazione e configurazione utente in ambiente di TEST](GesfinTec/Creazione-e-configurazione-nuovo-utente-in-ambiente-di-TEST)
 
 ## Taipan - Portale 25/30K
 - [Esportazione pratiche (mongo shell script)](Esportazione-pratiche-25K)
