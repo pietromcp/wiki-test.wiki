@@ -25,7 +25,7 @@ I documenti arrivano cartacei, allora dalla sezione di carica documenti gli oper
 
 ## Possibili scenari
 
-## Aggiornamento delle statistiche del fascicolo
+### Aggiornamento delle statistiche del fascicolo
 
 Durante gli sviluppi della card backlog-nsa#5005, avevamo la necessità di verificare che un fascicolo con esito check analisi _negativo_, privo di gestore, non venisse visualizzato nella tabella della sezione _Report_.       
 Per escludere il fascicolo, oltre a impostare l'esito negativo nella sezione _Check_ di Gesfin2, avevamo la necessità di verificare che il fascicolo non venisse escluso per quest'altra condizione presente nella query:
