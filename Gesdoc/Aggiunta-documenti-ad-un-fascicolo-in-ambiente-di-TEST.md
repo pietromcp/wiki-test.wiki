@@ -1,0 +1,14 @@
+Il modo più semplice per caricare un documento in test è
+- mandare una mail a documentazione-test@grupponsa.it con allegato il documento da caricare
+- attendere qualche minuto
+- accedere alla sezione di gesdoc VERIFICA EMAIL
+- troverete la vostra email
+- cliccate sulla mail
+- a destra troverete il vostro allegato
+- cliccate
+- vedrete anteprima sulla sinistra
+- a destra inserite il nome dell'azienda e selezionate il fascicolo desiderato
+- selezionate tipologia documento
+- cliccate nell'anteprima la freccia di >> --> vi si abiliteranno i pulsanti di CONFORME/ NON CONFORME
+- cliccate su CONFORME e poi CONFERMA
+- se andate nel vostro fascicolo troverete il documento in stato SCANSIONE OK
