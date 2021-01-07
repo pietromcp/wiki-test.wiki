@@ -21,7 +21,9 @@ I documenti possono arrivare via email agli operatori, che li inoltrano a quell'
 
 ## Caricamento del documento tramite scansione
 
-I documenti arrivano cartacei, allora dalla sezione di carica documenti gli operatori generano un'etichetta, la attaccano sul documento, mettono documento nella stampante, fanno scansione, il nostro programmino _gesdoc.scanner_ sta in ascolto su una cartella, e reperisce i documenti e in base all'etichetta li lega correttamente ai fascicoli e poi gli operatori dalla verifica scansione fanno diventare questi draft dei documenti; l'iter elettronico è molto più veloce e meno macchinoso; ad ogni modo se servisse una volta fare anche quello "scanner" in locale o in test vi faccio vedere come si fa!       
+I documenti arrivano cartacei, allora dalla sezione di carica documenti gli operatori generano un'etichetta, la attaccano sul documento, mettono documento nella stampante, fanno scansione, il nostro programmino _gesdoc.scanner_ sta in ascolto su una cartella, e reperisce i documenti e in base all'etichetta li lega correttamente ai fascicoli e poi gli operatori dalla verifica scansione fanno diventare questi draft dei documenti; l'iter elettronico è molto più veloce e meno macchinoso; ad ogni modo se servisse una volta fare anche quello "scanner" in locale o in test vi faccio vedere come si fa!  
+
+(...Sezione da completare...)     
 
 ## Possibili scenari
 
