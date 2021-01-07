@@ -79,6 +79,7 @@ Indice:
  - [Importazione delle email](Gesdoc/Importazione delle email)
  - [Configurazione nuova tipologia documento](Gesdoc/Configurazione-nuova-tipologia-documento)
  - [Sezione verifica allegato 4 - flusso validazione/scarta](Gesdoc/flusso-validazione-scarta-allegato4)
+ - [Aggiunta documenti ad un fascicolo in ambiente di TEST](Gesdoc/Aggiunta-documenti-ad-un-fascicolo-in-ambiente-di-TEST)
 
 ## Applicativo consulenti
 
