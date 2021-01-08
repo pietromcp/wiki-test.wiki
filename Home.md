@@ -59,6 +59,7 @@ Indice:
  - [Flusso FEA 2.0](Gesdoc/Flusso-FEA-2.0)
  - [Aggiunta ChangeTracking ad una tabella di SQL Server](gesfin1/Aggiunta-ChangeTracking-ad-una-tabella-di-SQL-Server) 
  - [Configurazione check analisi](gesfin1/Configurazione-check-analisi) 
+ - [Abilitazione sezione analisi](gesfin1/Abilitazione-sezione-analisi)
 
 ## Marketing (Applicativo campagne)
  - [Eliminazione massiva aziende da campagna](Marketing/Eliminazione-massiva-aziende)
