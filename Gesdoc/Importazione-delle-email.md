@@ -1,6 +1,6 @@
 Il processo di importazione delle email in Gesdoc è gestito dal servizio `GesFin.Documentation.Integration.Mail` installato sui seguenti server:
 *  ambiente di test: `192.168.1.162`
-*  ambiente di produzione: `192.168.1.158`
+*  ambiente di produzione: ~~`192.168.1.158`~~ `192.168.1.175`
 
 L'avvio/arresto del servizio è gestito da un apposito servizio di Windows.
 
