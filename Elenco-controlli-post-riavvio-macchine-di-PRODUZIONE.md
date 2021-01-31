@@ -7,6 +7,7 @@ In particolare è necessario:
 
 - controllare che rispondano le istanze SQL Server sulle macchine
     - 192.168.1.145 (Robinhood)
+    - 192.168.1.131 (DB Report)
 
 - accedere in desktop remoto al server **192.168.1.103** e: 
     - lanciare **NELL'ORDINE** _come amministratore_ i seguenti "applicativi "servizi" con _avvio manuale_:  
