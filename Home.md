@@ -28,9 +28,10 @@
  - [Nuget sources VS](On-boarding-team-NSA/On-boarding-Nuget-origins)
  - [RobinHood](On-boarding-team-NSA/On-boarding-RobinHood)
  - [GesDoc](On-boarding-team-NSA/On-boarding-GesDoc)
+ - [Postman-OAuth2](Configurazione-postman-oaut2)
 
 ## Job manutenzione db
  - [Manutenzione db mongo](JobManutenzioneDb/Job-di-manutenzione-dei-db-mongo)
 
-## Configurazioni
- - [Postman-OAuth2](Configurazione-postman-oaut2)
+
+
