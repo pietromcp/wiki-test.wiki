@@ -87,8 +87,8 @@
 | GesFin.Consultants.Server | 192.168.1.162 | 192.168.1.158 | Servizio windows <br> repository: GesFin.Consultants **NOTA** a maggio 2020 abbiamo dovuto rimuovere un progetto da Octopus, poichè è stata "rivalutata" la nostra licenza e il numero massimo di progetti gestibili è 5, mentre noi ne avevamo sei. Abbiamo deciso di "sacrificare" il progetto "Gesfin.Consultants", in quanto è un progetto su cui interveniamo raramente. Quindi ricordarsi che per effettuare deploy di modifiche a questo repo è necessario intervenire manualmente!|
 | Chiron | 192.168.1.111 | 192.168.117 |
 | Eris | 192.168.1.111 | 192.168.117 |
-| Boa.Frontend | https://test.boa.nsa.local (192.168.1.111) | https://clienti.nsaservizi.com (192.168.1.117) |
-| Boa.Backend| 192.168.1.111 | 192.168.117 |
+| Boa.Frontend | https://test.boa.nsa.local (192.168.1.111) | https://clienti.nsaservizi.com https://lavalsabbina.gesfintech.com (192.168.1.117) | Lo stesso container docker di frontend viene utilizzato sia per il portale clienti sia per i portali banca. Il servizio `boa_frontend` è relativo al portale _clienti_, il servizio `boa-bvs_frontend` è relativo al portale _lavalsabbina_. In ambiente di produzione sono presenti due stack: `boa` per i _clienti_ e `boa-bvs` per _lavalsabbina_. In ambiente di test è presente solo lo stack `boa`.
+| Boa.Backend| 192.168.1.111 | 192.168.117 | Lo stesso container docker di backend viene utilizzato sia per il portale clienti sia per i portali banca. Il servizio `boa_backend` è relativo al portale _clienti_, il servizio `boa-bvs_backend` è relativo al portale _lavalsabbina_. In ambiente di produzione sono presenti due stack: `boa` per i _clienti_ e `boa-bvs` per _lavalsabbina_. In ambiente di test è presente solo lo stack `boa`.
 | Anaconda.Frontend | http://test.anaconda.nsa.local/ | Non ancora presente in ambiente di produzione |
 | Anaconda.Backend | 192.168.1.111 | Non ancora presente in ambiente di produzione |
 | Jupiter |  |  |
