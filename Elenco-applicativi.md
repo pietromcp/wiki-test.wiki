@@ -122,3 +122,16 @@
 | Bos.IO.Host.Service.ProcessRunner | 192.168.1.162 | 192.168.1.158 | |
 | Bos.Io.Host.IIS | http://192.168.1.162:8080 | 192.168.1.158 | |
 | Bos.Io.Host.Web | http://192.168.1.162:80 | 192.168.1.158 | |
+
+## Nuovo applicativo consulenti
+| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
+| ---  | ---- | ---------- | -------- | 
+| Caiman (frontend + backend) | https://test.caiman.nsa.local | https://consulenti.nsaservizi.com | |
+
+## Altri servizi
+| Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
+| ---  | ---- | ---------- | -------- | 
+| Moon | http://test.moon.nsa.local | http://moon.nsa.local | vedi swagger per documentazione |
+| Vega | http://test.vega.nsa.local | http://vega.nsa.local | vedi swagger per documentazione |
+| Mercury | http://test.mercury.nsa.local | http://mercury.nsa.local | vedi swagger per documentazione |
+| Pioneer | http://test.pioneer.nsa.local | http://pioneer.nsa.local | vedi swagger per documentazione |
