@@ -4,7 +4,8 @@ Per il cambio di stato del check analisi va impostato lo stato fascicolo a:
 
 
 
-Verificare che c'è un record per il check analisi tramite la query:
+Verificare che ci sia un record per il check analisi tramite la query:
+
 `SELECT * FROM CompanyFilesCheckAnalisi WHERE Id = 'XXX'`
 
 Nel caso non vi siano record, va attivato il check analisi seguendo la wiki https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/wikis/gesfin1/Configurazione-check-analisi
