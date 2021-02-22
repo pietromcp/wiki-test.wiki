@@ -1,0 +1,1 @@
+Per il cambio di stato del check analisi va 
