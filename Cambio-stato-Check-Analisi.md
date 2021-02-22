@@ -1,1 +1,50 @@
-Per il cambio di stato del check analisi va 
+Per il cambio di stato del check analisi va impostato lo stato fascicolo a:
+ - 1: in caso di esito positivo
+ - 12: in caso di esito negativo.
+
+
+
+Verificare che c'è un record per il check analisi tramite la query:
+`SELECT * FROM CompanyFilesCheckAnalisi WHERE Id = 'XXX'`
+
+Nel caso non vi siano record, va attivato il check analisi seguendo la wiki https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/wikis/gesfin1/Configurazione-check-analisi
+
+Altrimenti si eseguono le istruzioni di seguito:
+
+```
+DECLARE @IdFascicolo AS UNIQUEIDENTIFIER = 'XXX' 
+
+BEGIN TRANSACTION
+
+DELETE FROM CompanyFileStateHistory WHERE CompanyFileId = @IdFascicolo AND StateId = 17 -- 1 IN CASO DI CHECK ANALISI NEGATIVO
+
+UPDATE 
+  dbo.CompanyFilesCheckAnalisi
+SET
+  	CheckDate = GETDATE(),
+  	Result = 1
+WHERE 
+  Id = @IdFascicolo 
+
+INSERT INTO dbo.WorkflowMessages (
+  MessageType
+  , [Status]
+  , [CreationDate]
+  , [Parameters]
+) VALUES (
+  'CambioStatoFascicoloMessage'
+  , 1 
+  , GETDATE()
+  , (
+    SELECT
+      @IdFascicolo AS IdFascicolo
+      ,1 AS IdStato -- 12 IN CASO DI CHECK ANALISI NEGATIVO
+      , (SELECT Id FROM Users WHERE Id = 248) AS IdUser
+    FOR JSON PATH, INCLUDE_NULL_VALUES, WITHOUT_ARRAY_WRAPPER
+  )
+  )
+
+--ROLLBACK TRANSACTION
+--COMMIT TRANSACTION
+
+```
