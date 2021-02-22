@@ -58,7 +58,8 @@ Indice:
  - [Aziende bloccate](Gesfin/Aziende-bloccate)
  - [Flusso FEA 2.0](Gesdoc/Flusso-FEA-2.0)
  - [Aggiunta ChangeTracking ad una tabella di SQL Server](gesfin1/Aggiunta-ChangeTracking-ad-una-tabella-di-SQL-Server) 
- - [Configurazione check analisi](gesfin1/Configurazione-check-analisi) 
+ - [Configurazione check analisi](gesfin1/Configurazione-check-analisi)
+ - [Cambio stato check analisi](gesfin1/Cambio-stato-check-analisi) 
  - [Abilitazione sezione analisi](gesfin1/Abilitazione-sezione-analisi)
 
 ## Marketing (Applicativo campagne)
