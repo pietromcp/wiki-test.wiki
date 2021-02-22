@@ -2,8 +2,6 @@ Per il cambio di stato del check analisi va impostato lo stato fascicolo a:
  - 1: in caso di esito positivo
  - 12: in caso di esito negativo.
 
-
-
 Verificare che ci sia un record per il check analisi tramite la query:
 
 `SELECT * FROM CompanyFilesCheckAnalisi WHERE Id = 'XXX'`
@@ -14,8 +12,11 @@ Altrimenti si eseguono le istruzioni di seguito:
 
 ```
 DECLARE @IdFascicolo AS UNIQUEIDENTIFIER = 'XXX' 
+DECLARE @IdUser AS INT
 
 BEGIN TRANSACTION
+
+SELECT @IdUser = LastUpdateUserId  FROM CompanyFilesCheckAnalisi WHERE Id = @IdFascicolo
 
 DELETE FROM CompanyFileStateHistory WHERE CompanyFileId = @IdFascicolo AND StateId = 17 -- 1 IN CASO DI CHECK ANALISI NEGATIVO
 
@@ -40,7 +41,7 @@ INSERT INTO dbo.WorkflowMessages (
     SELECT
       @IdFascicolo AS IdFascicolo
       ,1 AS IdStato -- 12 IN CASO DI CHECK ANALISI NEGATIVO
-      , (SELECT Id FROM Users WHERE Id = 248) AS IdUser
+      , @IdUser AS IdUser
     FOR JSON PATH, INCLUDE_NULL_VALUES, WITHOUT_ARRAY_WRAPPER
   )
   )
