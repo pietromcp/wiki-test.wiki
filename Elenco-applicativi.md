@@ -104,7 +104,6 @@
 | RobinHood.Flows (in uso?) | 192.168.1.178
 | GesDoc (in uso?) | http://192.168.1.162:10016 | 192.168.1.158 | IIS
 | GesDoc.Service (in uso ?) | 192.168.1.162 | 192.168.1.158
-| Vega | 192.168.1.162 | 192.168.1.158 | configurazione temporanea - in attesa di risoluzione problemi font su linux
 
 ## Ammissibilità
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
@@ -133,6 +132,6 @@
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
 | ---  | ---- | ---------- | -------- | 
 | Moon | http://test.moon.nsa.local | http://moon.nsa.local | vedi swagger per documentazione |
-| Vega | http://test.vega.nsa.local | http://vega.nsa.local | vedi swagger per documentazione |
+| Vega | ~~http://test.vega.nsa.local~~ 192.168.1.162 | ~~http://vega.nsa.local~~ 192.168.1.158 | vedi swagger per documentazione **configurazione temporanea - in attesa di risoluzione problemi font su linux** |
 | Mercury | http://test.mercury.nsa.local | http://mercury.nsa.local | vedi swagger per documentazione |
 | Pioneer | http://test.pioneer.nsa.local | http://pioneer.nsa.local | vedi swagger per documentazione |
