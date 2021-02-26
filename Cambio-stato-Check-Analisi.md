@@ -19,13 +19,13 @@ BEGIN TRANSACTION
 
 SELECT @IdUser = LastUpdateUserId  FROM CompanyFilesCheckAnalisi WHERE Id = @IdFascicolo
 
-DELETE FROM CompanyFileStateHistory WHERE CompanyFileId = @IdFascicolo AND StateId = 12 -- 1 IN CASO DI CHECK ANALISI NEGATIVO
+DELETE FROM CompanyFileStateHistory WHERE CompanyFileId = @IdFascicolo AND StateId = 12 -- 1 IN CASO DI PASSAGGIO A CHECK ANALISI NEGATIVO
 
 UPDATE 
   dbo.CompanyFilesCheckAnalisi
 SET
   	CheckDate = GETDATE(),
-  	Result = 1 -- 12 IN CASO DI CHECK ANALISI NEGATIVO
+  	Result = 1 -- 0 IN CASO DI PASSAGGIO A CHECK ANALISI NEGATIVO
 WHERE 
   Id = @IdFascicolo 
 
