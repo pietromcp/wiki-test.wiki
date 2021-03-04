@@ -1,4 +1,8 @@
-Qualora si avesse la necessità di applicare un hot-fix direttamente in produzione:
+Configurazione docker necessaria per poter applicare un hot-fix in produzione
+- _in progress_
+
+
+Step da seguire per applicare un hot-fix in produzione:
 - recuperare dal docker compose di prod il tag dell'immagine correntemente in uso
 - in git portarsi sul commit legato al tag git omonimo
 - creare un nuovo branch il cui nome inizi con `hot-fix-`; è buona norma far seguire questo prefisso dal numero della issue interna cui l'hot fix è legato (ex. `hot-fix-issue-1234`).
