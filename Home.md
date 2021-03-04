@@ -14,6 +14,7 @@
 
  - [Certificati digitali](Docker/Configurazione-certificato-digitale-SonicWall)
  - [Cluster docker swarm](Docker/Docker-swarm-cluster)
+ - [Gestione hot fix](Docker/gestione-hot-fix)
 
 ### MongoDB
  - [Installazione e configurazione](MongoDB/Installazione-e-configurazione)
