@@ -11,4 +11,4 @@ Step da seguire per applicare un hot-fix in produzione:
 - aprire una MR dal branch di hot fix verso il branch di release
 - se possibile, mergiare direttamente da Gitlab, altrimenti eseguire il merge tramite command line. **Non rebasare il branch di hot-fix**
 - aprire una MR dal branch release verso il branch master
-- se possibile, mergiare direttamente da Gitlab, altrimenti eseguire il merge tramite command line (in questo caso sarà necessario abilitare il push sul branch master, modificando **temporaneamente** le impostazioni di gitlab: `Settings > Repository > Protected branches > branch master allow to push XXX`)
+- se possibile, mergiare direttamente da Gitlab, altrimenti eseguire il merge tramite command line (N.B. è necessario avere l'autorizzazione a pushare su master)
