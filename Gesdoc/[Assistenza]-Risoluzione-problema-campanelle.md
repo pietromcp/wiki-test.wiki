@@ -19,4 +19,4 @@ Per la risoluzione di questa tipologia di assistenza è necessario:
     {$ne:"NonNecessario"}})
     ```       
     restituisce documenti, per risolvere il problema **settare IsDuplicato = false** su ciascun risultato.         
-4. Aprire il fascicolo in Gesdoc e _salvare_ per sistemare il problema a livello visuale.
+4. Aprire il fascicolo in Gesdoc, selezionare _modifica_ e _salvare_ per sistemare il problema a livello visuale.
