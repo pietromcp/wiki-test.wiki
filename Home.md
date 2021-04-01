@@ -126,6 +126,9 @@ Indice:
 ## Taipan - Portale 25/30K
 - [Esportazione pratiche (mongo shell script)](Esportazione-pratiche-25K)
 
+## Mercury
+- [Link utili documentazione Namirial](Mercury/Link-utili-documentazione-namirial)
+
 ## PrestiPro
 - [Estrazione call](PrestiPro/EstrazioneCall)
 
