@@ -127,7 +127,7 @@ Indice:
 - [Esportazione pratiche (mongo shell script)](Esportazione-pratiche-25K)
 
 ## Mercury
-- [Link utili documentazione Namirial](Mercury/Link-utili-documentazione-namirial)
+- [Documentazione Namirial](Mercury/Risorse-documentazione-namirial)
 
 ## PrestiPro
 - [Estrazione call](PrestiPro/EstrazioneCall)
