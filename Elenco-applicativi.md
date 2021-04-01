@@ -104,6 +104,7 @@
 | RobinHood.Flows (in uso?) | 192.168.1.178
 | GesDoc (in uso?) | http://192.168.1.162:10016 | 192.168.1.158 | IIS
 | GesDoc.Service (in uso ?) | 192.168.1.162 | 192.168.1.158
+| Catalina | http://test.catalina.nsa.local | http://catalina.nsa.local
 
 ## Ammissibilità
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio)
