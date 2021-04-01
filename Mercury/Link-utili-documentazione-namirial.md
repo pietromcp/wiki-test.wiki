@@ -1,4 +1,4 @@
-Link utili:       
+Elenco links utili:       
 - [API Documentation](https://www.esignanywhere.net/esignature-api/api-documentation/)
 - [API Documentation - eSignAnyWhere Error Codes](https://www.esignanywhere.net/esignature-api/api-documentation/esaw-error-codes/)
 - [User Guide - Create and Send Envelopes](https://www.esignanywhere.net/support/user-guide-create-send-envelopes/)
