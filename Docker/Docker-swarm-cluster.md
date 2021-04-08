@@ -29,10 +29,17 @@ dove:
 *  `docker service ps SERVICE_NAME` : elenco dei task (container) appartenenti ad un servizio
 *  `docker service logs SERVICE_NAME` : log di tutti i task (container) appartenenti al servizio
 
+### Riavvio di uno stack terminato
+Quando uno stack raggiunge il numero massimo di riavvi specificato nel file docker-compose, non parte più automaticamente (ad es, dopo un riavvio della macchina).
+
+In questo caso è necessario rimuovere lo stack con
+```sh
+docker stack rm NOME_STACK
+```
+e riavviarlo con 
+
+```sh
+docker stack deploy ...
+```
+
 Tutti questi comandi devono essere eseguiti dal nodo master.
-
-
-
-
-
-
