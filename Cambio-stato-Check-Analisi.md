@@ -40,8 +40,8 @@ INSERT INTO dbo.WorkflowMessages (
   , GETDATE()
   , (
     SELECT
-      @IdFascicolo AS IdFascicolo
-      ,1 AS IdStato -- 12 IN CASO DI CHECK ANALISI NEGATIVO
+       @IdFascicolo AS IdFascicolo
+      , null AS IdStato -- 12 IN CASO DI CHECK ANALISI NEGATIVO
       , @IdUser AS IdUser
     FOR JSON PATH, INCLUDE_NULL_VALUES, WITHOUT_ARRAY_WRAPPER
   )
