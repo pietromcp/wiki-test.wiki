@@ -120,7 +120,7 @@ Indice:
 ## Gesfin.Cloud
 - [Modifica Mail](Gesfin.Cloud/ModificaMail)
 
-## GesfinTec
+## GesfinTECH
 - [Creazione e configurazione utente in ambiente di TEST](GesfinTec/Creazione-e-configurazione-nuovo-utente-in-ambiente-di-TEST)
 
 ## Taipan - Portale 25/30K
