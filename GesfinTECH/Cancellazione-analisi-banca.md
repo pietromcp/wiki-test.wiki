@@ -6,5 +6,4 @@ L'eliminazione di un'analisi da un portale GesfinTECH banca richiede:
 
 - Con l'id dell'analisi filtrare la collection `bankRequests` per individuare la risorsa "primaria"
 
-- Cancellare i documenti individuati nelle collection `analysis` e `bankRequests` (i due documenti con stessi id)
-
+- Cancellare i documenti di Mongo individuati nelle collection `analysis` e `bankRequests` (i due documenti con stessi id)
