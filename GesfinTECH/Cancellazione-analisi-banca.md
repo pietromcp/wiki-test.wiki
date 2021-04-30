@@ -7,3 +7,17 @@ L'eliminazione di un'analisi da un portale GesfinTECH banca richiede:
 - Con l'id dell'analisi filtrare la collection `bankRequests` per individuare la risorsa "primaria"
 
 - Cancellare i documenti di Mongo individuati nelle collection `analysis` e `bankRequests` (i due documenti con stessi id)
+
+**ATTENZIONE**
+Se l'analisi da eliminare contiene già dei file caricati, allora bisogna procedere con l'eliminazione anche dei documenti dal db Mongo `neptune`.  
+Per verificare se l'analisi contiene documenti è necessario valutare la proprietà `HasDocuments` di ogni elemento della `DocumentTemplates`:
+- se almeno una `HasDocuments` = `true`, allora l'analisi ha dei file collegati
+- se nessuna `HasDocuments` = true, allora non ci sono file collegati
+
+Per eliminare file collegati:
+- MongoDB produzione `neptune`
+- Estrarre id documenti legati alla richiesta da eliminare con questa query
+```
+db.getCollection('documents').find({"Value.LinkedResources": {$elemMatch: {Value : "_{IDANALISI}_"}}})
+```
+- Cancellare i documenti tramite invocazione dell'api delete di neptune o impostando la proprietà `IsActive` = false per ogni documento ottenuto con la query del punto precedente
