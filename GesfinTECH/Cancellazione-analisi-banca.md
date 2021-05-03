@@ -20,4 +20,4 @@ Per eliminare file collegati:
 ```
 db.getCollection('documents').find({"Value.LinkedResources": {$elemMatch: {Value : "_{IDANALISI}_"}}})
 ```
-- Cancellare i documenti tramite invocazione dell'api delete di neptune o impostando la proprietà `IsActive` = false per ogni documento ottenuto con la query del punto precedente
+- Cancellare i documenti tramite invocazione dell'api delete (http://test.neptune.nsa.local/swagger/index.html) di neptune o impostando la proprietà `IsActive` = false per ogni documento ottenuto con la query del punto precedente
