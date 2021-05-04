@@ -9,7 +9,7 @@ Passi per lanciare correttamente la Stored Procedure "ImportaClientiBanche" ~~(N
 6.	Filiale
 *  Il file CSV deve essere copiato sul server su cui viene eseguito SQL Server Management Studio, nella folder D:\AssegnazioneClientiBanca. Il nome del file CSV deve essere 'fileclientibanca.csv'.
 *  Recuperare l'identificativo della banca tramite la query `SELECT * FROM Banks ORDER BY Code`
-*  La stored procedure prende il parametro BankId (di tipo Int). Quindi si lancia tramite: exec dbo.ImportaClientiBanca <BankId>
+*  La stored procedure prende il parametro BankId (di tipo Int). Quindi si lancia tramite: `exec dbo.ImportaClientiBanca <BankId>`
 *  Al termine dell'esecuzione della SP, rinominare il file in questo modo: `fileclientibanca20210504_BVS.csv`
 *  La stored procedure modifica la tabella AssignedBanks. Prima di effettuare le modifiche, viene creata una copia di backup di questa tabella (la copia di backup si chiama Staging.AssignedBanks).
 *  I valori della colonna "Cliente Banca" vengono copiati nella colonna TipoCliente di AssignedBanks nel modo seguente: se Cliente banca e' SI, TipoCliente e' 1; se Cliente banca e' NO, TipoCliente e' 0; se Cliente banca e' EX, TipoCliente e' 2; altrimenti, TipoCliente e' NULL.
