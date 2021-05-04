@@ -10,7 +10,6 @@ Passi per lanciare correttamente la Stored Procedure "ImportaClientiBanche" ~~(N
 *  Il file CSV deve essere copiato sul server su cui viene eseguito SQL Server Management Studio, nella folder D:\AssegnazioneClientiBanca. Il nome del file CSV deve essere 'fileclientibanca.csv'.
 *  Recuperare l'identificativo della banca tramite la query `SELECT * FROM Banks ORDER BY Code`
 *  La stored procedure prende il parametro BankId (di tipo Int). Quindi si lancia tramite: `exec dbo.ImportaClientiBanca <BankId>`
-*  Al termine dell'esecuzione della SP, rinominare il file post-ponendo al nome data e banca (ad esempio,  `fileclientibanca20210504_BVS.csv`)
 *  La stored procedure modifica la tabella AssignedBanks. Prima di effettuare le modifiche, viene creata una copia di backup di questa tabella (la copia di backup si chiama Staging.AssignedBanks).
 *  I valori della colonna "Cliente Banca" vengono copiati nella colonna TipoCliente di AssignedBanks nel modo seguente: se Cliente banca e' SI, TipoCliente e' 1; se Cliente banca e' NO, TipoCliente e' 0; se Cliente banca e' EX, TipoCliente e' 2; altrimenti, TipoCliente e' NULL.
 *  I valori della colonna "Autorizzato per il contatto" vengono copiati nella colonna AutorizzazioneBanca di AssignedBanks nel modo seguente: se "Autorizzato per il contatto" e' SI, AutorizzazioneBanca e' 1; se "Autorizzato per il contatto" e' NO, AutorizzazioneBanca e' 2; altrimenti, AutorizzazioneBanca e' 0.
@@ -18,6 +17,8 @@ Passi per lanciare correttamente la Stored Procedure "ImportaClientiBanche" ~~(N
 
 SE INDICATO TIPO CLIENTE "SI" VERIFICARE DCHE IL CAMPO DELLA RELATIVA FILIALE SIA SEMPRE COMPILATO.
 VERIFICARE BENE IL FILE PRIMA DI PROCEDERE.
+
+*  Al termine dell'esecuzione della SP, rinominare il file post-ponendo al nome data e banca (ad esempio,  `fileclientibanca20210504_BVS.csv`)
 
 
 ## Query di controllo per verificare che, in AssignedBanks, le colonne BankSubsidiaryId e BankId siano coerenti ##
