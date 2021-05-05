@@ -1,4 +1,4 @@
-NB: i due branch sotto elencati sono stati pushati in data 4 dicembre. Se si effettuano nuove modifiche a Gesfin2 che impattano sull'attivazione, ricordarsi di rebasare questi due branch!
+NB: i due branch sotto elencati sono stati rebasati in data 5/5/2021. Se si effettuano nuove modifiche a Gesfin2 che impattano sull'attivazione, ricordarsi di rebasare questi due branch!
 
 ### Primo scenario: attivazione Gesfin2 va in errore per struttura società troppo grande
 
@@ -36,4 +36,3 @@ UPDATE dbo.FascicoliDraft SET AttivatoGesfin2 = 1 where Id = @CompanyFileId
 (vedi CodicePlastico.RobinHood.Workflow.Dispatcher.MessageObservers.AttivaGesfin2Observer o CodicePlastico.RobinHood.Workflow.Dispatcher.MessageObservers.AttivaFascicoloDraftGesfin2Observer per riferimento)
 
  * Verificare che il grafico si apra e che contenga la sola azienda richiedente (N.B. necessario utilizzare Firefox)
-
