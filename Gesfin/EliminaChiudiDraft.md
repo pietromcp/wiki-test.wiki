@@ -11,23 +11,24 @@ UPDATE FascicoliDraft SET Stato = 2 WHERE Id = @IdFascicoloDraft
 ```
 begin transaction
 
---NB: gli ids degli streams vanno recuperati e inseriti nella query "a mano" (oppure andrebbe valorizzata una variabile string con la concatenazione di essi) perchè per come è strutturato il db devo prima eliminare il padre e poi i figli
-
 DECLARE @IdFascicoloDraft VARCHAR(100)
 SET @IdFascicoloDraft= 'XXXXX'
 
+DECLARE @StreamIds TABLE ( StreamId UNIQUEIDENTIFIER NOT NULL);
+insert into @StreamIds(StreamId) select StreamId from dbo.AllegatiFascicoliDraft where IdFascicoloDraft = @IdFascicoloDraft
+
 select * from dbo.AllegatiFascicoliDraft where IdFascicoloDraft = @IdFascicoloDraft
-select * from dbo.AllegatiFascicoliDraftStream where Id in ('YYYY','ZZZZ')
+select * from dbo.AllegatiFascicoliDraftStream where Id in (select StreamId from @StreamIds)
 select * from dbo.Notes where CompanyFileId = @IdFascicoloDraft
 select * from dbo.FascicoliDraft where Id = @IdFascicoloDraft
 
 delete dbo.AllegatiFascicoliDraft where IdFascicoloDraft = @IdFascicoloDraft
-delete dbo.AllegatiFascicoliDraftStream where Id in ('YYYY','ZZZZ')
+delete dbo.AllegatiFascicoliDraftStream where Id in (select StreamId from @StreamIds)
 delete dbo.Notes where CompanyFileId = @IdFascicoloDraft
 delete dbo.FascicoliDraft where Id = @IdFascicoloDraft
 
 select * from dbo.AllegatiFascicoliDraft where IdFascicoloDraft = @IdFascicoloDraft
-select * from dbo.AllegatiFascicoliDraftStream where Id in ('YYYY','ZZZZ')
+select * from dbo.AllegatiFascicoliDraftStream where Id in (select StreamId from @StreamIds)
 select * from dbo.Notes where CompanyFileId = @IdFascicoloDraft
 select * from dbo.FascicoliDraft where Id = @IdFascicoloDraft
 
