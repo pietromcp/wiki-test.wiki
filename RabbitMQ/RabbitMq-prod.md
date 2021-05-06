@@ -22,8 +22,11 @@ In ambiente di **prod** RabbitMQ è configurato su due macchine
 
 ## VM 192.168.1.104
 
-* L'instanza è installata fisicamente sulla VM
+* L'instanza è installata fisicamente sulla VM (`C:\Program Files\RabbitMQ`)
 * La **versione** installata è: RabbitMQ 3.6.6, Erlang 19.1
-* **Plugins** installati: `rabbitmq_shovel` e `rabbitmq_management`
+* **Plugins** installati: 
+  * `rabbitmq_shovel`
+  * `rabbitmq_management`
+  * `rabbitmq_delayed_message_exchange`
 * **Shovels**: definiti dinamicamente da UI, tramite il pannello `Admin` -> `Shovel management`. Gli shovel dinamici non richiedono un riavvio di RabbitMq per essere "effettivi". Non è possibile modificare uno shovel esistente; è invece possibile eliminarlo e ricrearlo qualora dovesse essere modificato.
 * **Utenti**: è presente un utente `admin` (_a breve metterò la password sul LastPass aziendale_) più, per convenzione nostra, abbiamo deciso di creare, per ogni virtual host, un utente dedicato, con username coincidente con il nome del virtual host e password uguale allo username più il suffisso `_test` oppure `_prod`.
