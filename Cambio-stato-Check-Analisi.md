@@ -1,5 +1,5 @@
 Per il cambio di stato del check analisi va impostato lo stato fascicolo a:
- - 1: in caso di esito positivo
+ - null: in caso di esito positivo
  - 12: in caso di esito negativo.
 
 Verificare che ci sia un record per il check analisi tramite la query:
