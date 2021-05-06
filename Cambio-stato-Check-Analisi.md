@@ -63,7 +63,7 @@ BEGIN TRANSACTION
 
 SELECT @IdUser = LastUpdateUserId  FROM CompanyFilesCheckAnalisi WHERE Id = @IdFascicolo
 
-DELETE FROM CompanyFileStateHistory WHERE CompanyFileId = @IdFascicolo AND StateId = null
+DELETE FROM CompanyFileStateHistory WHERE CompanyFileId = @IdFascicolo AND StateId is null
 
 UPDATE 
   dbo.CompanyFilesCheckAnalisi
