@@ -136,3 +136,4 @@
 | Vega | ~~http://test.vega.nsa.local~~ 192.168.1.162:8004 | ~~http://vega.nsa.local~~ 192.168.1.158:8004 | vedi swagger per documentazione **configurazione temporanea - in attesa di risoluzione problemi font su linux** |
 | Mercury | http://test.mercury.nsa.local | http://mercury.nsa.local | vedi swagger per documentazione |
 | Pioneer | http://test.pioneer.nsa.local | http://pioneer.nsa.local | vedi swagger per documentazione |
+| Arcturus | http://test.arcturus.nsa.local | http://arcturus.nsa.local | vedi swagger per documentazione |
