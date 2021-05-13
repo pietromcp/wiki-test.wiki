@@ -12,7 +12,7 @@ db.getCollection('drafts').remove({"_id":  [[doc_id]]})
 ```
 
 ### Allegato 4
-Nel caso il documento sia di tipo **Allegato 4**, andrà cancellato anche dalle collection `draftExternalDocuments`(se l'origine è Cloud) e `documentiAllegato4`, con le istruzioni:
+Nel caso il documento sia di tipo **Allegato 4**, andrà cancellato **anche** dalle collection `draftExternalDocuments`(se l'origine è Cloud) e `documentiAllegato4`, con le istruzioni:
 
 ```
 db.getCollection('draftExternalDocuments').remove({"_id": [[doc_id]]})
