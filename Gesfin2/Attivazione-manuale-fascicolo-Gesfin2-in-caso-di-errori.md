@@ -39,7 +39,8 @@ A tale scopo è stato creato il branch `alleggerimentoGraficoEsistente` che, olt
  * nel file _Web.config_ del progetto **CodicePlastico.Gesfin2.Services** scommentare le stringhe di connessione che puntano ai db di produzione
  * avviare il progetto
  * effettuare una chiamata SOAP (es.con Postman) al servizio **FascicoloService.svc** specificando l'id del fascicolo da attivare (o del draft) e con opzione (ovviamente) mantieni grafico ("preserve graph") a falso (collection Postman per effettuare le chiamate: [Gesfin2.postman_collection.json](uploads/b8f9bc0d16b18b8f76acea181a861bd7/Gesfin2.postman_collection.json))
- * Nel caso del primo scenario: aggiornare lo stato di attivazione di Gesfin2 sul fascicolo (o draft) in modo che nelle pagine di dettaglio sia visibile il link verso Gesfin2:
+ * Verificare che il grafico si apra e che contenga la sola azienda richiedente (N.B. necessario utilizzare Firefox)
+ * NOTA: Nel caso del primo scenario: aggiornare lo stato di attivazione di Gesfin2 sul fascicolo (o draft) in modo che nelle pagine di dettaglio sia visibile il link verso Gesfin2:
 ```sql
 UPDATE CompanyFilesExtension SET AttivatoGesfin2 = 1 where Id = @CompanyFileId
 ```
@@ -49,4 +50,3 @@ UPDATE dbo.FascicoliDraft SET AttivatoGesfin2 = 1 where Id = @CompanyFileId
 ```
 (vedi CodicePlastico.RobinHood.Workflow.Dispatcher.MessageObservers.AttivaGesfin2Observer o CodicePlastico.RobinHood.Workflow.Dispatcher.MessageObservers.AttivaFascicoloDraftGesfin2Observer per riferimento)
 
- * Verificare che il grafico si apra e che contenga la sola azienda richiedente (N.B. necessario utilizzare Firefox)
