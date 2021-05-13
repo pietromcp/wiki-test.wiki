@@ -48,12 +48,20 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
  * File per regole introdotte a dicembre 2020 [20201223_MatriceCosti.xlsx](uploads/0cb8cbe49ec14b73073fd9c23cb2db5d/20201223_MatriceCosti.xlsx)
  con la issue #5002 (nuove regole per BVS attive dal 01/01/2021)
 
-* File per regole introdotte a gennaio 2020 [20210112_MatriceCosti.xlsx](uploads/4c735d626daa0bbb2a572550aa6cade3/20210112_MatriceCosti.xlsx)
+* File per regole introdotte a gennaio 2021 [20210112_MatriceCosti.xlsx](uploads/4c735d626daa0bbb2a572550aa6cade3/20210112_MatriceCosti.xlsx)
  con la issue #5011 (nuove regole per Banca Popolare di Sondrio attive dal 19/01/2021)
 
-* ULTIMA VERSIONE - File per regole introdotte a gennaio 2020 [20210115_MatriceCosti.xlsx](uploads/5e1fe8647dacdca14876402d4fa799dd/20210115_MatriceCosti.xlsx)
+* File per regole introdotte a gennaio 2021 [20210115_MatriceCosti.xlsx](uploads/5e1fe8647dacdca14876402d4fa799dd/20210115_MatriceCosti.xlsx)
  con la issue #5020 (nuove regole per BVS attive dal 15/01/2021)
 
+* File per regole introdotte a febbraio 2021 [20210204_MatriceCosti.xlsx](uploads/6d6a68808600b03835904232a7d839a7/20210204_MatriceCosti.xlsx)
+ con la issue #5072 (nuove regole per OCTOBER) 
+
+* File per regole introdotte a aprile 2021 [20210415_MatriceCosti.xlsx](uploads/0e934a1b070d93faf91ea8aedd676c37/20210415_MatriceCosti.xlsx)
+ con la issue #5275 (nuove regole per POP SONDRIO) 
+
+* ULTIMA VERSIONE - File per regole introdotte a maggio 2021 [20210426_MatriceCosti.xlsx](uploads/5d0ff9e457b4609f195d2e6b6775cfe1/20210426_MatriceCosti.xlsx)
+ con la issue #5307 (nuove regole per BVS attive dal 17/05/2021)
 
 ## Tipi di costo
 Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIONE" si trovano i costi. Nella tabella di seguito sono in relazione:
@@ -153,5 +161,3 @@ Nell'ApiService ci sono due diversi controller per i costi: il `BankCommissionAn
 Collection Postman con richieste ad API per ricalcolare costi banca e costi cliente: [Robinhood_ApiService.postman_collection.json](uploads/dcba545f3338098a254d53ed6bd23e7b/Robinhood_ApiService.postman_collection.json)
 
 I risultati dei costi calcolati vengono salvati nelle tabelle `BankCommissionAndMediationHistory` e `CustomerCostsHistory` e sono visibili nella sezione FATTURAZIONE della pagina di dettaglio del fascicolo (campi *Incarico a banca*, *Mediazione a banca*, *Costi di garanzia suggeriti per verifica costi contratto*, *Costi istruttoria banca* e *Costi fissi a cliente*).
-
-
