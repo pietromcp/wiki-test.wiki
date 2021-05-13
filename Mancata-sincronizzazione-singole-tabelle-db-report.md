@@ -18,6 +18,7 @@ Per popolare le tabelle rimaste vuote:
 Breve recap: sul server 132 è schedulato un job, denominato `GesFin - DataWarehouse ETL`, che tre volte al giorno, prima dell'aggiornamento del db dei report, predispone delle collection di appoggio per alcuni database mongo di interesse; esporta quindi i dati di tali collection di appoggio in file csv, che vengono poi copiati in corrispettive tabelle SQL durante la fase di sincronizzazione db report vera e propria.
 
 Se una tabella sql è vuota ma è presente il corrispondente file csv valorizzato:
+eseguire i passaggi dal punto 7. dell'elenco seguente
 
 Se una tabella sql è vuota ed il corrispondente file Excel è vuoto:
 1. sul 132 è stato predisposto un job "custom", denominato `Gesfin - DataWarehouse - TESTING` che esegue il file `F:\mongodb\jobs\testing\export-data-for-reporting-test.bat`
