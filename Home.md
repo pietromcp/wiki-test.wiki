@@ -61,10 +61,10 @@ Indice:
  - [Configurazione check analisi](gesfin1/Configurazione-check-analisi)
  - [Cambio stato check analisi](Cambio-stato-Check-Analisi) 
  - [Abilitazione sezione analisi](gesfin1/Abilitazione-sezione-analisi)
+ - [Mancato allineamento Gesfin-Gesdoc](gesfin1/Mancato-allineamento-gesfin-gesdoc)
 
 ## Marketing (Applicativo campagne)
  - [Eliminazione massiva aziende da campagna](Marketing/Eliminazione-massiva-aziende)
- - [Mancato allineamento Gesfin-Gesdoc](gesfin1/Mancato-allineamento-gesfin-gesdoc)
 
 ## Contact center
  - [Contact center](Contact-center)
