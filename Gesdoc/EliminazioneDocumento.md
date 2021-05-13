@@ -18,3 +18,12 @@ Nel caso il documento sia di tipo **Allegato 4**, andrà cancellato **anche** da
 db.getCollection('draftExternalDocuments').remove({"_id": [[doc_id]]})
 db.getCollection('documentiAllegato4').remove({"_id":  [[doc_id]]})
 ```
+
+### Aggiornamento altri applicativi
+Al termine delle cancellazioni è opportuno riscatenare il calcolo delle statistiche del fascicolo avendogli eliminato dei documenti.                 
+Per farlo, basta:       
+- aprire la popup di modifica fascicolo
+- aspettare che si carichino tutti i dati
+- premere salva         
+
+![image](uploads/517afa52614999acde9cc3b9748013e6/image.png)
