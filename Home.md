@@ -64,6 +64,7 @@ Indice:
 
 ## Marketing (Applicativo campagne)
  - [Eliminazione massiva aziende da campagna](Marketing/Eliminazione-massiva-aziende)
+ - [Mancato allineamento Gesfin-Gesdoc](gesfin1/Mancato-allineamento-gesfin-gesdoc)
 
 ## Contact center
  - [Contact center](Contact-center)
