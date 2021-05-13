@@ -10,8 +10,8 @@ La segnalazione potrebbe riguardare i seguenti malfunzionamenti:
 
 In questi casi è fondamentale verificare che il servizio **CodicePlastico.RobinHood.ACL**, in esecuzione sul server **192.168.1.146**, sia in esecuzione.           
 
-Aprendo la console del servizio             
+Aprendo la console del servizio       
+       
 ![image](uploads/590b40d8bf3632f4b3a56d0ef8a9d496/image.png)              
-verificare che non sia presente il messaggio `The CodicePlastico.RobinHood.ACL service is stopped` oppure che non sia presente lo stack trace di qualche eccezione.            
 
-In tal caso è sufficiente chiudere la finestra e riavviare il servizio (senza i privilegi di amministratore) lanciando l'eseguibile `D:\Services\CodicePlastico.RobinHood.ACL\CodicePlastico.RobinHood.ACL.exe`
+verificare che sia presente il messaggio `The CodicePlastico.RobinHood.ACL service is stopped` oppure che non sia presente lo stack trace di qualche eccezione. In tal caso è sufficiente chiudere la finestra e riavviare il servizio (senza i privilegi di amministratore) lanciando l'eseguibile `D:\Services\CodicePlastico.RobinHood.ACL\CodicePlastico.RobinHood.ACL.exe`
