@@ -21,3 +21,6 @@ Per eliminare file collegati:
 db.getCollection('documents').find({"Value.LinkedResources": {$elemMatch: {Value : "_{IDANALISI}_"}}})
 ```
 - Cancellare i documenti tramite invocazione dell'api delete di neptune ([Neptune Swagger](http://test.neptune.nsa.local/swagger/index.html)) o impostando la proprietà `IsActive` = false per ogni documento ottenuto con la query del punto precedente
+
+### Nota
+Potrebbe accadere che filtrando la `bankRequests` vengano visualizzati più documenti. Prima di cancellarli è necessario verificare a quale `bankSubsidiaryCode` è associato l'operatore che chiede la cancellazione, verificando nella tabella `userConfigurations`. Identificata la filiale, cancellare il documento associato al `bankSubsidiaryCode` corretto.
