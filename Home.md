@@ -27,6 +27,7 @@ Indice:
 ## Ufficio analisi
 
 - [Configurazione operatore](Configurazione-operatore-ufficio-analisi)
+- [Cambio consulente](Cambio-consulente-ufficio-analisi)
 
 ## Gesfin3
 
