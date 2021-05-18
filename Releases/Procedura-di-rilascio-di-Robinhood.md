@@ -12,7 +12,7 @@ Per poter procedere al rilascio in ambiente di PROD è necessario che
 ## TODO list
 
 ## Gesfin
-1.  Copiare il file zip presente sul desktop del server di TEST (192.168.1.178) sul desktop dei server di PROD (192.168.1.106 e 192.168.1.146)
+1.  Copiare il file zip presente dal desktop del server di TEST (192.168.1.178) al desktop dei server di PROD (192.168.1.106 e 192.168.1.146)
 2.  Accedere 192.168.1.106 
 3.  Stoppare il sito **RobinHood** in IIS     
 4.  Posizionarsi nella cartella **C:\inetpub\wwwroot**
@@ -25,4 +25,4 @@ Per poter procedere al rilascio in ambiente di PROD è necessario che
 11. Riavviare il sito **RobinHood** in IIS     
 12. Verificare che il sito risponda 
 13. Accedere 192.168.1.146
-14. Seguire i passi dal 3 al 12 
+14. Seguire i passi dal 3 al 12
