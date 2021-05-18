@@ -32,7 +32,7 @@
  - [Postman-OAuth2](Configurazione-postman-oaut2)
 
 ## Job manutenzione db
- - [Manutenzione db mongo](JobManutenzioneDb/Job-di-manutenzione-dei-db-mongo)
+ - [Manutenzione db mongo](JobManutenzioneDb/Job-di-manutenzione-dei-db-mongo)        
 
-
-
+## Procedure di rilascio
+ - [Robinhood](Releases/Procedura-di-rilascio-di-Robinhood)        
