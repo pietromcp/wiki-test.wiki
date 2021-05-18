@@ -10,9 +10,9 @@ Per poter procedere al rilascio in ambiente di PROD è necessario che
 - sia stato concordato con NSA quando effettuare il rilascio perchè comporta un blocco degli operatori. Solitamente lo si effettua durante la pausa pranzo, tra le 13 e le 14. Per concordare quando effettuare il rilascio mandare una mail a Marco Zanaglio proponendo il giorno più opportuno e chiedendo conferma.
 - Ricevuta conferma e la disponibilità a procedere nella data proposta, abbiamo il via libera
 
-## TODO list
+### TODO list
 
-## Gesfin
+#### Gesfin
 1.  Copiare il file zip presente dal desktop del server di TEST (192.168.1.178) al desktop dei server di PROD (192.168.1.106 e 192.168.1.146)
 2.  Accedere 192.168.1.106 
 3.  Stoppare il sito **RobinHood** in IIS     
@@ -28,7 +28,7 @@ Per poter procedere al rilascio in ambiente di PROD è necessario che
 13. Accedere 192.168.1.146
 14. Seguire i passi dal 3 al 12       
 
-## Migrator
+#### Migrator
 1. Aprire in locale il progetto **Robinhood.Database**
 2. Pullare l'ultima versione del branch **test** 
 3. All'interno del file **App.config** del progetto **CodicePlastico.Robinhood.DatabaseMigrator** decommentare la stringa di connessione al DB di PROD (`<!--<add name="RobinHood" connectionString="server=PRODSQLROBINHOOD.NSA.LOCAL;database=RobinHood;user id=migrator;password=<PASSWORD>" />-->`) 
@@ -37,10 +37,10 @@ Per poter procedere al rilascio in ambiente di PROD è necessario che
 5. Premere F5 per eseguire la migrazione
 6. Verificare che nei messaggi in console venga comunicato che è stata rilasciata la migrazione identificata dal numero di migrazione atteso
 
-## DB Dei report
+#### DB Dei report
 TODO
 
-## Attività di chiusura
+#### Attività di chiusura
 1. Spostare in **Completed**/**Closed** tutte le card degli specifici repository referenziate nelle card di backlog ed al termine anche le stesse card della board _backlog-nsa_ coinvolte nel rilascio
 2. Posizionarsi sul branch **test** del repository **robinhood** ed pullare
 3. Posizionarsi sul branch **master** del repository **robinhood** ed pullare
