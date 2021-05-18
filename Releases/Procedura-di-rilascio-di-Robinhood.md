@@ -25,4 +25,13 @@ Per poter procedere al rilascio in ambiente di PROD è necessario che
 11. Riavviare il sito **RobinHood** in IIS     
 12. Verificare che il sito risponda 
 13. Accedere 192.168.1.146
-14. Seguire i passi dal 3 al 12
+14. Seguire i passi dal 3 al 12       
+
+## Migrator
+1. Aprire in locale il progetto **Robinhood.Database**
+2. Pullare l'ultima versione del branch **test** 
+3. All'interno del file **App.config** del progetto **CodicePlastico.Robinhood.DatabaseMigrator** decommentare la stringa di connessione al DB di PROD (`<!--<add name="RobinHood" connectionString="server=PRODSQLROBINHOOD.NSA.LOCAL;database=RobinHood;user id=migrator;password=<PASSWORD>" />-->`) 
+4. Accertarsi di non avere lanciato in precedenza il Migrator per fare il revert ad una versione precedente. Per fare questo controllo, aprire le **Proprietà** del progetto **CodicePlastico.Robinhood.DatabaseMigrator** e verificare che nella sezione **Debug** il campo per i parametri da riga di comando sia vuoto          
+![image](uploads/cff59644f2818cce4f30eae05032509b/image.png)
+5. Premere F5 per eseguire la migrazione
+6. Verificare che nei messaggi in console venga comunicato che è stata rilasciata la migrazione identificata dal numero di migrazione atteso
