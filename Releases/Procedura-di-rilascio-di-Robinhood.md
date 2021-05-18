@@ -17,7 +17,7 @@ Per poter procedere al rilascio in ambiente di PROD è necessario che
 3.  Stoppare il sito **RobinHood** in IIS     
 4.  Posizionarsi nella cartella **C:\inetpub\wwwroot**
 5.  Cancellare la cartella **RobinHood.Web - Copy**
-6.  Copiare la cartella **RobinHood.Web** per avere un backup
+6.  Eseguire un Copia-Incolla della cartella **RobinHood.Web** per avere un backup
 7.  Estrarre l'archivio zip sul desktop
 8.  Verificare che la cartella unzippata non contenga il file Web.config: in caso affermativo, cancellarlo
 9.  Copiare il contenuto della cartella in **C:\inetpub\wwwroot\RobinHood.Web** sovrascrivendo i file presenti
