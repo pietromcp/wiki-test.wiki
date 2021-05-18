@@ -41,7 +41,7 @@ Per poter procedere al rilascio in ambiente di PROD è necessario che
 TODO
 
 ## Attività di chiusura
-1. Spostare in **Completed**/**Closed** tutte le card referenziate nella card i backlog ed al termine anche la card della board _backlog-nsa_ stessa
+1. Spostare in **Completed**/**Closed** tutte le card degli specifici repository referenziate nelle card di backlog ed al termine anche le stesse card della board _backlog-nsa_ coinvolte nel rilascio
 2. Posizionarsi sul branch **test** del repository **robinhood** ed pullare
 3. Posizionarsi sul branch **master** del repository **robinhood** ed pullare
 4. Mergiare il branch **test** in **master** col comando `git merge test`
