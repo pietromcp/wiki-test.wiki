@@ -76,6 +76,7 @@ Indice:
  - [Configurazione nuovo utente Gesdoc ](Gesdoc/ConfigurazioneNuovoUtente)
  - [Eliminazione fascicolo Gesdoc ](Gesdoc/EliminazioneFascicolo)
  - [Eliminazione documento Gesdoc ](Gesdoc/EliminazioneDocumento)
+ - [Valida / scarta Allegato 4](Gesdoc/ValidaScartaAllegato4)
  - [Reset presa in carico fascicolo ](Gesdoc/ResetPresaInCarico)
  - [Riportare fascicolo in trattativa/richiesta analisi ](Gesdoc/RiportareFascicoloInAltroStato)
  - [Assegnare una posizione in archivio / impostare posizione in archivio non necessaria ](Gesdoc/assegnareRimuoverePosizioneArchivio)
