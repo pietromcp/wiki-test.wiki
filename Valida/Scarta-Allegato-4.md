@@ -1,5 +1,3 @@
-# Valida / Scarta Allegato4
-
 Talvolta possono arrivare segnalazioni di documenti di tipo Allegato 4 scartati o validati per errore.
 Per risolvere il problema bisogna prima modificare il documento nella collection documentiAllegato4 e poi pubblicare un messaggio su Rabbit.
 
