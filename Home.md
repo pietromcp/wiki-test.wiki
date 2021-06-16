@@ -89,14 +89,10 @@ Indice:
 
 ## Applicativo consulenti
 
-### Nuovo Applicativo Consulenti - Codename: Caiman (**in progress**)
- - [Documentazione di progetto](GesfinTechConsulenti/GesfinTech-Consulenti-%7C-Documentazione-di-progetto)
-..._work in progress_...
-
-### Littlejohn (In dismissione al 15 Dicembre)
+ - [Documentazione di progetto Caiman](GesfinTechConsulenti/GesfinTech-Consulenti-%7C-Documentazione-di-progetto)
  - [Attivazione di nuovi consulenti per applicativo consulenti ](Attivazione di nuovi consulenti per applicativo consulenti)
  - [Generazione token per Google Calendar dei consulenti ](Gesfin/TokenGoogleCalendar)
- - [Alleggerimento db consulente](AlleggerimentoDbConsulente) (_procedura non più richiesta_) 
+ - [Alleggerimento db consulente](AlleggerimentoDbConsulente) (_procedura non più richiesta; serviva per vecchio applicativo consulenti "LittleJohn"_) 
 
 ## Portali Banca
 
