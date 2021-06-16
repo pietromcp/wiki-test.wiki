@@ -104,6 +104,10 @@ Indice:
 
 - [Configurazioni shovel ](Softeco/ConfigurazioneShovel)
 
+## GesFin.DocumentProcessing.Host
+
+- [Funzionamento e pulizia folder appoggio](GesFin.DocumentProcessing.Host)
+
 ## Elenco fascicoli con consulente variato
 
 - [StoreProcedure per aggiornamento consulente ](ProceduraCambioConsulente)
