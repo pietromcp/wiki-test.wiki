@@ -106,7 +106,7 @@ Indice:
 
 ## GesFin.DocumentProcessing.Host
 
-- [Funzionamento e pulizia folder appoggio](GesFin.DocumentProcessing.Host)
+- [Funzionamento e pulizia folder appoggio](GesFin.Documentation.DocumentProcessing.Host)
 
 ## Elenco fascicoli con consulente variato
 
