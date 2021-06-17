@@ -1,10 +1,10 @@
-### Repository
-gesfin.documentation 
+## Repository
+`Gesfin.Documentation`
 
-### Progetto
-GesFin.Documentation.DocumentProcessing.Host
+## Progetto
+`GesFin.Documentation.DocumentProcessing.Host`
 
-### Cosa fa
+## Cosa fa
 Converte un file pdf in un array di immagini, sfruttando la libreria Aspose
 
 ### Cosa mette a disposizione
@@ -23,9 +23,8 @@ Attualmente le subfolders contenenti il pdf e le singole immagini non vengono el
 ### Possibile soluzione
 Automatizzare l'auto eliminazione delle folder dopo un certo lasso temporale
 
-### Nel frattempo
-È stato creato sul server 175 (ove risiede sia il processo che la folder di appoggio) un job settimanale che va ad eseguire il seguenti script powershell, che va ad eliminare tutte le subfolders più vecchie di 100 giorni:
+Per questo è stato creato sul server 175 (ove attualmente è deployato il servizio) il job _Clean DocumentProcessing local storage_, eseguito dal Task Scheduler ogni lunedì mattina alle 6:00. Il job elimina tutte le subfolders più vecchie di 100 giorni:
 
-`Get-Childitem "E:\services\GeFin.Documentation.DocumentProcessing\LocalStorage" | Where {$_.CreationTime -lt (get-date).adddays(-100)} | Remove-Item -Recurse`
-
-La definizione di tale script (invocato dal job) è presente all'interno del file `E:\services\Gesfin.Documentation.DocumentProcessing.CleanLocalStorage\clean_local_storage.ps1`
+```powershell
+Get-Childitem "E:\services\GeFin.Documentation.DocumentProcessing\LocalStorage" | Where {$_.CreationTime -lt (get-date).adddays(-100)} | Remove-Item -Recurse
+```
