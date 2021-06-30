@@ -34,7 +34,7 @@ Inserire tante invocazioni alla store procedure `sp_addrolemember` quanti sono i
 
 # AMBIENTE DI PRODUZIONE   
  
-In ambiente di produzione bisogna creare il nuovo utente sul db primario (tendenzialmente il db sulla vm PRODSQL01 - 192.168.1.145).   
+In ambiente di produzione bisogna creare il nuovo utente sul db primario (tendenzialmente il db sulla vm PRODSQL03 - ip 192.168.1.115).   
 
 **DATABASE PRIMARIO**    
 Utilizzare lo stesso script utilizzato per l'ambiente di test, ricordandosi di utilizzare lo stesso nome utente e di generare una nuova password. 
@@ -66,10 +66,10 @@ Per fare in modo che l'utente creato sul db secondario corrisponda esattamente a
 
 ```powershell
 $cred = Get-Credential
-Copy-DbaLogin -Source 192.168.1.145 -SourceSqlCredential $cred -Destination PRODSQL02.nsa.local -DestinationSqlCredential $cred -ExcludeSystemLogins
+Copy-DbaLogin -Source PRODSQL03.nsa.local -SourceSqlCredential $cred -Destination PRODSQL04.nsa.local -DestinationSqlCredential $cred -ExcludeSystemLogins
 ```
 
-N.B. La replica (PRODSQL02.nsa.local) si trova sull'ip 192.168.201.138
+N.B. La replica (PRODSQL04.nsa.local) si trova sull'ip 192.168.201.97
 
 
 Se è **la prima volta** che si procede alla copia degli utenti è necessario:
