@@ -60,7 +60,7 @@ Indice:
  - [Flusso FEA 2.0](Gesdoc/Flusso-FEA-2.0)
  - [Aggiunta ChangeTracking ad una tabella di SQL Server](gesfin1/Aggiunta-ChangeTracking-ad-una-tabella-di-SQL-Server) 
  - [Configurazione check analisi](gesfin1/Configurazione-check-analisi)
- - [Cambio stato check analisi](Cambio-stato-Check-Analisi) 
+ - [Cambio stato check analisi](Cambio-stato-esito-Check-Analisi) 
  - [Abilitazione sezione analisi](gesfin1/Abilitazione-sezione-analisi)
  - [Mancato allineamento Gesfin-Gesdoc](gesfin1/Mancato-allineamento-gesfin-gesdoc)
 
