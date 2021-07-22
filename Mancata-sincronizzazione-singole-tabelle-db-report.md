@@ -31,3 +31,5 @@ eseguire i passaggi dal punto 7. dell'elenco seguente
 8. eseguire l'istruzione di `bcp` per ogni tabella che si desidera importare da csv -> sql (tabella TEMP_*); per il codice dell'istruzione `bcp` aprire (anche dal repo ReportingScripts) il file `import-mongodb-data.bat` ed eseguire solo le righe che servono
 9. eseguire le query SQL (per le sole tabelle di interesse) prese dal file `copy-from-temp.sql` per copiare da tabelle TEMP_* a *)
 10. verificare che al termine che le tabelle siano correttamente valorizzate con la SP `exec SelectEmptyRobinHoodTables`
+
+Nota: questo meccanismo di jon è presente sia sul server 132 (per alcuni database) sia sul server 91 (per altri database); il job custom è presente solo sul server 132 (vedi sopra); Se servisse, replicare la logica anche sul 91.
