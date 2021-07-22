@@ -20,7 +20,7 @@ Breve recap: sul server 132 è schedulato un job, denominato `GesFin - DataWareh
 **Se una tabella sql è vuota ma è presente il corrispondente file csv valorizzato:**
 eseguire i passaggi dal punto 7. dell'elenco seguente
 
-**Se una tabella sql è vuota ed il corrispondente file Excel è vuoto:**
+**Se una tabella sql è vuota ed il corrispondente file csv è vuoto:**
 1. sul 132 è stato predisposto un job "custom", denominato `Gesfin - DataWarehouse - TESTING` che esegue il file `F:\mongodb\jobs\testing\export-data-for-reporting-test.bat`
 2. all'interno del file copiare solo le righe relative alle collection che serve ri-esportare
 3. nella cartella copiare solo i files js che vengono invocati all'interno del bat
