@@ -86,6 +86,7 @@ Indice:
  - [Sezione verifica allegato 4 - flusso validazione/scarta](Gesdoc/flusso-validazione-scarta-allegato4)
  - [Aggiunta documenti ad un fascicolo in ambiente di TEST](Gesdoc/Aggiunta-documenti-ad-un-fascicolo-in-ambiente-di-TEST)
  - [[Assistenza] Risoluzione problema campanelle](Gesdoc/%5BAssistenza%5D-Risoluzione-problema-campanelle)
+ - [Estrazione Clienti Fornitori da Aggiornamento Pregresso Medatati](Gesdoc/Estrazione-Clienti-Fornitori)
 
 ## Applicativo consulenti
 
