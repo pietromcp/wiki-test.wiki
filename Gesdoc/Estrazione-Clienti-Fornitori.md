@@ -1,4 +1,4 @@
-Per estrarre l'elenco dei clienti e fornitori dalla sezione aggiornamento pregresso metadati bisogna eseguire la seguente query sul db mongo **gesfin**:
+Per estrarre l'elenco dei clienti e fornitori dalla sezione Aggiornamento Pregresso Metadati bisogna eseguire la seguente query sul db mongo **gesfin**:
 
 ```
 // La query viene effettuata ricercando tutti i documenti senza metadati e di tipologia 13 (Elenco clienti/fornitori)
