@@ -1,6 +1,7 @@
 Per estrarre l'elenco dei clienti e fornitori dalla sezione aggiornamento pregresso metadati bisogna eseguire la seguente query sul db mongo **gesfin**:
 
 ```
+// La query viene effettuata ricercando tutti i documenti senza metadati e di tipologia 13 (Elenco clienti/fornitori)
 var docsCursor = db.getCollection('documents').find({"Metadati" : { $size: 0 }, "Template._id": "13"}, { "LinkedResources": 1, "DataArrivo": 1, "Stato": 1});
 
 var docs = docsCursor.toArray();
