@@ -1,25 +1,17 @@
 ## Infrastruttura
 | Nome | Test | Produzione | Porta |
 |------|------|------------|-------|
-| MongoDB | 192.168.1.147 | 192.168.1.91 \
-192\.168.1.132 \
-192\.168.1.133 \
-Vedi [Configurazione istanze mongoDb](Infrastruttura/MongoDb) | 27100, 27200, 27300 |
-| SQL Server | 192.168.1.176 | 192.168.1.145 \
-192\.168.1.131 (DB report) |  |
+| MongoDB | 192.168.1.147 | 192.168.1.91, 192.168.1.132, 192.168.1.133 - Vedi [Configurazione istanze mongoDb](Infrastruttura/MongoDb) | 27100, 27200, 27300 |
+| SQL Server | TESTSQL01.nsa.local (192.168.1.176) | PRODSQL03.nsa.local (192.168.1.155), SRVGF1.nsa.local (192.168.1.131) (DB report) |  |
 | Team City |  | [http://192.168.1.134/overview.html](http://192.168.1.134/overview.html) |  |
 | Octopus Deploy Server |  | [http://192.168.1.134:8080/app#/](http://192.168.1.134:8080/app#/) |  |
 | Octopus Deploy Cloud |  | [https://gruppo-nsa.octopus.app/app](https://gruppo-nsa.octopus.app/app) |  |
-| RabbitMQ | [http://192.168.1.112:15672/](http://192.168.1.112:15672/) \
-[~~http://192.168.1.162:15672~~](http://192.168.1.162:15672) \
-[http://192.168.1.174:15672](http://192.168.1.174:15672) | [http://192.168.1.104:15672](http://192.168.1.104:15672) \
-[http://192.168.1.158:15672](http://192.168.1.158:15672) |  |
+| RabbitMQ | [http://192.168.1.112:15672/](http://192.168.1.112:15672/), [~~http://192.168.1.162:15672~~](http://192.168.1.162:15672), [http://192.168.1.174:15672](http://192.168.1.174:15672) | [http://192.168.1.104:15672](http://192.168.1.104:15672), [http://192.168.1.158:15672](http://192.168.1.158:15672) |  |
 
 ## Gesfin (repository: RobinHood)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio) |
 |------|------|------------|----------------------------------------------|
-| RobinHood.Web | [http://192.168.1.178/](http://192.168.1.178/) | [http://192.168.1.106](http://192.168.1.106) \
-[http://192.168.1.146](http://192.168.1.146) | IIS |
+| RobinHood.Web | [http://192.168.1.178/](http://192.168.1.178/) | [http://192.168.1.106](http://192.168.1.106), [http://192.168.1.146](http://192.168.1.146) | IIS |
 | CodicePlastico.RobinHood.ACL | 192.168.1.178 | 192.168.1.146 |  |
 | CodicePlastico.RobinHood.ApiService | [http://192.168.1.178:8001](http://192.168.1.178:8001) | [http://192.168.1.106:8001](http://192.168.1.106:8001) |  |
 | RobinHood.Evolution | 192.168.1.178 | 192.168.1.146 |  |
@@ -40,8 +32,7 @@ Vedi [Configurazione istanze mongoDb](Infrastruttura/MongoDb) | 27100, 27200, 27
 ## PrestiPro
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio) |
 |------|------|------------|----------------------------------------------|
-| GesFin.PrestiPro.Contact.Frontend | [http://192.168.1.162:4200](http://192.168.1.162:4200) | [http://192.168.1.106:4200](http://192.168.1.106:4200) | IIS \
-repository: GesFin.PrestiPro.Contact.Frontend |
+| GesFin.PrestiPro.Contact.Frontend | [http://192.168.1.162:4200](http://192.168.1.162:4200) | [http://192.168.1.106:4200](http://192.168.1.106:4200) | IIS - repository: GesFin.PrestiPro.Contact.Frontend |
 | GesFin.PrestiPro.Integration.Api | [http://192.168.1.162:1919](http://192.168.1.162:1919) | [http://192.168.1.103:1919](http://192.168.1.103:1919) | repository: GesFin.Integration.PrestiPro |
 | GesFin.Integration.PrestiPro.Client | 192.168.1.162 | 192.168.1.103 | repository: GesFin.Integration.PrestiPro |
 | GesFin.PrestiPro.Contact.Backend | [http://192.168.1.162:1920](http://192.168.1.162:1920) | [http://192.168.1.103:1920](http://192.168.1.103:1920) | repository: GesFin.PrestiPro.Contact.Backend |
@@ -69,8 +60,7 @@ repository: GesFin.PrestiPro.Contact.Frontend |
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio) |
 |------|------|------------|----------------------------------------------|
 | GesFin.SalesManagement.Backend.Api | [http://192.168.1.162:8003](http://192.168.1.162:8003) | [http://192.168.1.158:8003](http://192.168.1.158:8003) | repository: GesFin.SalesManagement.Backend |
-| GesFin.SalesManagement.Frontend | [http://192.168.1.162:3013](http://192.168.1.162:3013) | [http://192.168.1.158:3013](http://192.168.1.158:3013) | IIS \
-repository: GesFin.SalesManagement.Frontend |
+| GesFin.SalesManagement.Frontend | [http://192.168.1.162:3013](http://192.168.1.162:3013) | [http://192.168.1.158:3013](http://192.168.1.158:3013) | IIS, repository: GesFin.SalesManagement.Frontend |
 | GesFin.SalesManagement.Backend.Integration | 192.168.1.162 | 192.168.1.158 | repository: GesFin.SalesManagement.Backend |
 
 ## Portale BVS (repository: GesFin.Bank.Bvs)
@@ -81,8 +71,7 @@ repository: GesFin.SalesManagement.Frontend |
 ## Portale BPM (repository: GesFin.Bank.Bpm)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio) |
 |------|------|------------|----------------------------------------------|
-| Gesfin.Bank.Bpm | [http://192.168.1.178:8080](http://192.168.1.178:8080) | [https://sviluppo.bpmnsa.it](https://sviluppo.bpmnsa.it) \
-(192.168.1.146) | IIS |
+| Gesfin.Bank.Bpm | [http://192.168.1.178:8080](http://192.168.1.178:8080) | [https://sviluppo.bpmnsa.it](https://sviluppo.bpmnsa.it), (192.168.1.146) | IIS |
 | Gesfin.Banks.BPM.Integration | 192.168.1.178 | 192.168.1.146 |  |
 
 ## Altro
@@ -92,10 +81,8 @@ repository: GesFin.SalesManagement.Frontend |
 | GesFin.Settings.Api | [http://192.168.1.178:9000](http://192.168.1.178:9000) | [http://192.168.1.106:9001](http://192.168.1.106:9001) | repository: GesFin.Api |
 | GesFin.Business.Api | [http://192.168.1.178:9001](http://192.168.1.178:9001) | [http://192.168.1.106:9001](http://192.168.1.106:9001) | repository: GesFin.Api |
 | Gesfin-Email-Api | [http://192.168.1.182:9003](http://192.168.1.182:9003) | [http://192.168.1.103:9003](http://192.168.1.103:9003) | repository: GesFin.Email |
-| Gesfin-Backoffice-Frontend | [http://192.168.1.182:3000](http://192.168.1.182:3000) | [http://192.168.1.103:3000](http://192.168.1.103:3000) | Applicativo ufficio analisi \
-repository: GesFin.BackOffice.Frontend |
-| GesFin.Consultants.Server | 192.168.1.162 | 192.168.1.158 | Servizio windows \
-repository: GesFin.Consultants **NOTA** a maggio 2020 abbiamo dovuto rimuovere un progetto da Octopus, poichè è stata "rivalutata" la nostra licenza e il numero massimo di progetti gestibili è 5, mentre noi ne avevamo sei. Abbiamo deciso di "sacrificare" il progetto "Gesfin.Consultants", in quanto è un progetto su cui interveniamo raramente. Quindi ricordarsi che per effettuare deploy di modifiche a questo repo è necessario intervenire manualmente! |
+| Gesfin-Backoffice-Frontend | [http://192.168.1.182:3000](http://192.168.1.182:3000) | [http://192.168.1.103:3000](http://192.168.1.103:3000) | Applicativo ufficio analisi - repository: GesFin.BackOffice.Frontend |
+| GesFin.Consultants.Server | 192.168.1.162 | 192.168.1.158 | Servizio windows - repository: GesFin.Consultants **NOTA** a maggio 2020 abbiamo dovuto rimuovere un progetto da Octopus, poichè è stata "rivalutata" la nostra licenza e il numero massimo di progetti gestibili è 5, mentre noi ne avevamo sei. Abbiamo deciso di "sacrificare" il progetto "Gesfin.Consultants", in quanto è un progetto su cui interveniamo raramente. Quindi ricordarsi che per effettuare deploy di modifiche a questo repo è necessario intervenire manualmente! |
 | Chiron | 192.168.1.111 | 192.168.117 |  |
 | Eris | 192.168.1.111 | 192.168.117 |  |
 | Boa.Frontend | [https://test.boa.nsa.local](https://test.boa.nsa.local) (192.168.1.111) | [https://clienti.nsaservizi.com](https://clienti.nsaservizi.com) [https://lavalsabbina.gesfintech.com](https://lavalsabbina.gesfintech.com) [https://popso.nsaservizi.gesfintech.com](https://popso.nsaservizi.gesfintech.com) (192.168.1.117) | Lo stesso container docker di frontend viene utilizzato sia per il portale clienti sia per i portali banca. Il servizio `boa_frontend` è relativo al portale _clienti_, il servizio `boa-bvs_frontend` è relativo al portale _lavalsabbina_, il servizio `boa-popsondrio_frontend` è relativo al portale _pop sondrio_ ed il servizio `boa-desio_frontend` al portale di Banco Desio. In ambiente di produzione sono presenti quattro stack: `boa` per i _clienti_, `boa-bvs` per _lavalsabbina_, `boa-popsondrio` per _popsondrio_,  `boa-desio` per _banco desio_ e `boa-demo` per la versione demo di GesfinTECH banche. In ambiente di test è presente solo lo stack `boa`. |
@@ -103,8 +90,7 @@ repository: GesFin.Consultants **NOTA** a maggio 2020 abbiamo dovuto rimuovere u
 | Anaconda.Frontend | [http://test.anaconda.nsa.local/](http://test.anaconda.nsa.local/) | Non ancora presente in ambiente di produzione |  |
 | Anaconda.Backend | 192.168.1.111 | Non ancora presente in ambiente di produzione |  |
 | Jupiter |  |  |  |
-| Neptune | [http://test.neptune.nsa.local](http://test.neptune.nsa.local) | [http://neptune.nsa.local](http://neptune.nsa.local) (192.168.1.92) | repository: neptune \
-swagger: /swagger/index.html |
+| Neptune | [http://test.neptune.nsa.local](http://test.neptune.nsa.local) | [http://neptune.nsa.local](http://neptune.nsa.local) (192.168.1.92) | repository: neptune - swagger: /swagger/index.html |
 | KingCobra.Frontend | [http://test.kingcobra.nsa.local/](http://test.kingcobra.nsa.local/) |  |  |
 | KingCobra.Backend | 192.168.1.111 |  |  |
 | Taipan (Portale 25K) | [https://test.taipan.nsa.local/](https://test.taipan.nsa.local/) (192.168.1.111) | [https://bvs.nsaservizi.com/](https://bvs.nsaservizi.com/) (192.168.1.117) |  |
