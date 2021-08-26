@@ -49,7 +49,6 @@ Indice:
  - [Aggiornamento regole matrici banca ](Gesfin/Aggiornamento regole matrici banca)
  - [Aggiornamento bilanci liste contact ](Gesfin/Aggiornamento bilanci liste contact)
  - [Eliminazione data concessione/data presentazione ](Gesfin/eliminazione-data-concessione-data-presentazione) (_operazione non più richiesta per la data concessione in quanto abbiamo dato loro possibilità di farlo tramite UI_
- - [Eliminazione data check analisi](Gesfin/eliminazione-data-check-analisi)
  - [Importazione file di rating bancario](Gesfin/importazione-rating-bancario)
  - [Refresh clienti banca](Gesfin/AggiornamentoClienti) 
  - [Prevalutazione report](Gesfin/prevalutazione-report)
@@ -59,8 +58,7 @@ Indice:
  - [Aziende bloccate](Gesfin/Aziende-bloccate)
  - [Flusso FEA 2.0](Gesdoc/Flusso-FEA-2.0)
  - [Aggiunta ChangeTracking ad una tabella di SQL Server](gesfin1/Aggiunta-ChangeTracking-ad-una-tabella-di-SQL-Server) 
- - [Configurazione check analisi](gesfin1/Configurazione-check-analisi)
- - [Cambio stato check analisi](Cambio-stato-esito-Check-Analisi) 
+ - [Check analisi](gesfin1/Check-analisi)
  - [Abilitazione sezione analisi](gesfin1/Abilitazione-sezione-analisi)
  - [Mancato allineamento Gesfin-Gesdoc](gesfin1/Mancato-allineamento-gesfin-gesdoc)
 
