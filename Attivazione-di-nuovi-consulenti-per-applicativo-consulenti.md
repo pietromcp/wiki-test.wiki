@@ -15,60 +15,8 @@ Vedi wiki:
    * `Nominativo` (concatenare cognome e nome), 
    * `Email` (impostare la mail di nsa, non la mail del calendario google), 
    * `Societa` (impostare NSA)
-
-**3 - Abilitare il consulente per il nuovo applicativo consulenti**  
-Nel db mongo `caiman` del nuovo applicativo consulenti inserire un nuovo documento nella collection `users`.  
-Query utile per generare il json:
-```sql
-DECLARE 
-	@Email varchar(255)
-	, @ConsultantId int
-
-SET @Email = '{Email}'
-SET @ConsultantId = 123
-
-DECLARE @MyDate nvarchar(max)
-SET @MyDate =
-	(      
-		SELECT 
-			  datediff(second, '1970-01-01T00:00:00.000', sysdatetime()) AS [Value]
-			, CAST(sysdatetime() AS varchar(36)) AS [Description]
-		FOR JSON PATH, WITHOUT_ARRAY_WRAPPER
-    )
-
-declare @json varchar(max)
-set @json = (
-SELECT 
-      Id AS _id
-    , CAST(1 AS BIT) AS IsActive
-    , 1 AS [Version]
-    , (
-        SELECT JSON_QUERY(@MyDate)
-     ) AS CreatedAt
-    , (
-        SELECT JSON_QUERY(@MyDate)
-     )  AS UpdatedAt
-    , JSON_QUERY 
-      (
-        (
-            SELECT 
-				C.Email AS Email
-				,C.ConsultantId AS ConsultantId
-            FOR JSON PATH , WITHOUT_ARRAY_WRAPPER, INCLUDE_NULL_VALUES
-        )
-      ) AS [Value]
-FROM
-(
-  SELECT NEWID() as Id, @Email as Email, @ConsultantId as ConsultantId
-) C
-ORDER BY
-    Id
-FOR JSON AUTO, WITHOUT_ARRAY_WRAPPER
-)
-
-SELECT @json
-```
-
+**3 - Abilitazione utente in applicativo consulenti**
+Gli utenti abilitati per caiman si trovano nella collection `users` del db `caiman`. Vengono aggiornati automaticamente, pertanto non è richiesta alcuna azione.
 -------
 
 # Vecchie istruzioni 
