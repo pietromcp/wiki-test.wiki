@@ -15,6 +15,7 @@ Vedi wiki:
    * `Nominativo` (concatenare cognome e nome), 
    * `Email` (impostare la mail di nsa, non la mail del calendario google), 
    * `Societa` (impostare NSA)
+
 **3 - Abilitazione utente in applicativo consulenti**
 Gli utenti abilitati per caiman si trovano nella collection `users` del db `caiman`. Vengono aggiornati automaticamente, pertanto non è richiesta alcuna azione.
 -------
