@@ -15,7 +15,7 @@ Per popolare le tabelle rimaste vuote:
 
 ### Per le tabelle non sincronizzate che provengono da fonti dati mongodb
 
-Breve recap: sul server 132 è schedulato un job, denominato `GesFin - DataWarehouse ETL`, che tre volte al giorno, prima dell'aggiornamento del db dei report, predispone delle collection di appoggio per alcuni database mongo di interesse; esporta quindi i dati di tali collection di appoggio in file csv, che vengono poi copiati in corrispettive tabelle SQL durante la fase di sincronizzazione db report vera e propria.
+Breve recap: sul server 132 (e anche sul server 91 e PRODMONGO04) è schedulato un job, denominato `GesFin - DataWarehouse ETL`, che tre volte al giorno, prima dell'aggiornamento del db dei report, predispone delle collection di appoggio per alcuni database mongo di interesse; esporta quindi i dati di tali collection di appoggio in file csv, che vengono poi copiati in corrispettive tabelle SQL durante la fase di sincronizzazione db report vera e propria.
 
 **Se una tabella sql è vuota ma è presente il corrispondente file csv valorizzato:**
 eseguire i passaggi dal punto 7. dell'elenco seguente
