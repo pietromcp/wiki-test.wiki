@@ -3,7 +3,7 @@ Le ultime importazioni sono state eseguite tramite l'esecuzione di un job SQL pi
 
 # Fase di test/verifica dei files da importare
 1. Collegarsi al server 192.168.1.176
-2. Copiare dal server 192.168.1.145 la cartella contenente i file `.csv` da importare si trova sul desktop (viene predisposta da NSA) con un nome "parlante". 
+2. Copiare dal server 192.168.1.155 (PRODSQL03.nsa.local) la cartella contenente i file `.csv` da importare si trova sul desktop (viene predisposta da NSA) con un nome "parlante". 
 3. Cancellare da  `D:/Robinhood.Server/Data` i file già presenti nella cartella relativi a un'importazione precedente (vedi nomi file al punto 5) 
 4. Copiare i file seguenti (tralasciare file non in elenco) in `D:/Robinhood.Server/Data`:  
     * `anagrafica.csv`
@@ -25,7 +25,7 @@ NB: il file CCIAA_precedenti.csv non viene rinominato
 6. Accedendo in Remote Desktop alla 176, aprire Management Studio e lanciare il job *AIDA* sotto SQL Server Agent. Se il job, che normalmente impiega ore a completare l'esecuzione, termina con successo è possibile procedere con la schedulazione del job in produzione (vedi punto successivo).
 
 # Fase preparatoria
-1. Collegarsi al server 192.168.1.145 (PRODSQL01.nsa.local)  
+1. Collegarsi al server 192.168.1.155 (PRODSQL03.nsa.local)  
 2.  La cartella contenente i file `.csv` da importare si trova sul desktop (viene predisposta da NSA) con un nome "parlante".  
 3. Cancellare da  `D:/Robinhood.Server/Data` i file già presenti nella cartella relativi a un'importazione precedente (vedi nomi file al punto 5)  
 4. Copiare i file seguenti (tralasciare file non in elenco) in `D:/Robinhood.Server/Data`:  
