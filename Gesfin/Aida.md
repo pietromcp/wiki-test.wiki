@@ -27,7 +27,7 @@ NB: il file CCIAA_precedenti.csv non viene rinominato
 # Fase preparatoria
 1. Collegarsi al server 192.168.1.155 (PRODSQL03.nsa.local)  
 2.  La cartella contenente i file `.csv` da importare si trova sul desktop (viene predisposta da NSA) con un nome "parlante".  
-3. Cancellare da  `D:/Robinhood.Server/Data` i file già presenti nella cartella relativi a un'importazione precedente (vedi nomi file al punto 5)  
+3. Cancellare da  `D:/Robinhood.Server/Data` i file già presenti nella cartella relativi a un'importazione precedente (vedi nomi file al punto 5)  (**è possibile utilizzare il file `clean_folder.cmd` per eliminare i file**): 
 4. Copiare i file seguenti (tralasciare file non in elenco) in `D:/Robinhood.Server/Data`:  
     * `anagrafica.csv`
     * `bilancio.csv`
