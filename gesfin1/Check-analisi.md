@@ -177,4 +177,4 @@ ROLLBACK TRANSACTION
 
 * Impostare a NULL esito e data nella tabella `dbo.CompanyFilesCheckAnalisi`
 * Eliminare lo "snapshot" dei dati storicizzati in seguito alla chiusura del check dalla tabella `dbo.CompanyFilesCheckAnalisiDetailsSnapshot`
-* Eliminare il documento di tipo "controlli antifrode/antiricilaggio" allegato automaticamente al fascicolo in fase di chiusura del check
+* Eliminare il documento di tipo "controlli antifrode/antiricilaggio" allegato automaticamente al fascicolo in fase di chiusura del check (pagina di dettaglio del fascicolo, tab Elenco Allegati premere bottone cancella in corrispondenza dell'allegato Controlli Antifrode/Antiriciclaggio)
