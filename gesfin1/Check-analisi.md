@@ -175,7 +175,52 @@ ROLLBACK TRANSACTION
 
 # Annullamento impostazione esito check analisi
 
+
 * Impostare a NULL `Result` e `CheckData` nella tabella `dbo.CompanyFilesCheckAnalisi`
 * Eliminare lo "snapshot" dei dati storicizzati in seguito alla chiusura del check dalla tabella `dbo.CompanyFilesCheckAnalisiDetailsSnapshot`
 * Impostare a NULL `CompanyFileAttachmentId` nella tabella `dbo.CompanyFilesCheckAnalisiData`
 * Eliminare il documento di tipo "controlli antifrode/antiricilaggio" allegato automaticamente al fascicolo in fase di chiusura del check (pagina di dettaglio del fascicolo, tab Elenco Allegati premere bottone cancella in corrispondenza dell'allegato Controlli Antifrode/Antiriciclaggio)
+
+```
+DECLARE @IdFascicolo AS UNIQUEIDENTIFIER = 'xxx' 
+DECLARE @IdUser AS INT
+
+
+BEGIN TRANSACTION
+
+SELECT @IdUser = LastUpdateUserId  FROM CompanyFilesCheckAnalisi WHERE Id = @IdFascicolo
+
+DELETE FROM CompanyFileStateHistory WHERE CompanyFileId = @IdFascicolo
+
+UPDATE 
+  dbo.CompanyFilesCheckAnalisi
+SET
+  	CheckDate = NULL,
+  	Result = NULL
+WHERE 
+  Id = @IdFascicolo 
+
+DELETE FROM dbo.CompanyFilesCheckAnalisiDetailsSnapshot WHERE Id = @IdFascicolo
+
+UPDATE dbo.CompanyFilesCheckAnalisiData set CompanyFileAttachmentId = null WHERE Id = @IdFascicolo
+
+INSERT INTO dbo.WorkflowMessages (
+  MessageType
+  , [Status]
+  , [CreationDate]
+  , [Parameters]
+) VALUES (
+  'CambioStatoFascicoloMessage'
+  , 1 
+  , GETDATE()
+  , (
+    SELECT
+       @IdFascicolo AS IdFascicolo
+      , 17 AS IdStato 
+      , @IdUser AS IdUser
+    FOR JSON PATH, INCLUDE_NULL_VALUES, WITHOUT_ARRAY_WRAPPER
+  )
+  )
+
+--ROLLBACK TRANSACTION
+--COMMIT TRANSACTION
