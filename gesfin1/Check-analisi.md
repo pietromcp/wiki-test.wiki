@@ -204,6 +204,8 @@ DELETE FROM dbo.CompanyFilesCheckAnalisiDetailsSnapshot WHERE Id = @IdFascicolo
 
 UPDATE dbo.CompanyFilesCheckAnalisiData set CompanyFileAttachmentId = null WHERE Id = @IdFascicolo
 
+DELETE FROM CompanyFileAttachments WHERE CompanyFileId = @IdFascicolo AND FileType = 41 AND UserId = 1
+
 INSERT INTO dbo.WorkflowMessages (
   MessageType
   , [Status]
