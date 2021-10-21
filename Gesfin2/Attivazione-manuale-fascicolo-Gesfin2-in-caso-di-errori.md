@@ -36,7 +36,7 @@ A tale scopo è stato creato il branch `alleggerimentoGraficoEsistente` che, olt
 
 ### Passi per attivare manualmente un fascicolo (sia per primo scenario che per secondo scenario (secondo sottoscenario)):
  * fare checkout del branch `attivazioneConGraficoLight` o `alleggerimentoGraficoEsistente`, a seconda dello scenario
- * nel file _Web.config_ del progetto **CodicePlastico.Gesfin2.Services** scommentare le stringhe di connessione che puntano ai db di produzione
+ * nel file _Web.config_ del progetto **CodicePlastico.Gesfin2.Services** scommentare le stringhe di connessione che puntano ai db di produzione (sql e mongo)
  * avviare il progetto
  * effettuare una chiamata SOAP (es.con Postman) al servizio **FascicoloService.svc** specificando l'id del fascicolo da attivare (o del draft) e con opzione (ovviamente) mantieni grafico ("preserve graph") a falso (collection Postman per effettuare le chiamate: [Gesfin2.postman_collection.json](uploads/b8f9bc0d16b18b8f76acea181a861bd7/Gesfin2.postman_collection.json))
  * Verificare che il grafico si apra e che contenga la sola azienda richiedente (N.B. necessario utilizzare Firefox)
