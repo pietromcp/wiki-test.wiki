@@ -17,13 +17,25 @@ La configurazione di una nuova tipologia documento (sia che venga chiesta per Ge
 
 Il progetto mette a disposizione l'api POST `/api/v1/templates` per la creazione di nuove tipologie documento.      
 Il body è composto da descrizione e codice; con la modifica che introduce la issue 4876 (https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/issues/4876), è stato aggiunto un ulteriore parametro, `Contexts`, di tipo array, da valorizzare di default con la stringa "NSA". Attualmente solo per una tipologia documento (contratto ala, oggetto della issue 4876) è stato impostato il contesto "ALA".
+Nota: con le modifiche introdotte per integrazione motore liste documenti DPA, per le sole tipologie documento Neptune che vengono configurate anche in Gesdoc, bisogna aggiungere tra i contesti (oltre ad NSA) anche "Gesdoc". Quindi
 
 ```
 {
    "code": "All4",
    "description": "Allegato 4",
    "contexts" : [
-    "NSA"
+    "NSA", "Gesdoc" <---- se la tipologia Neptune va aggiunta anche in Gesdoc
+  ]
+}
+```
+
+
+```
+{
+   "code": "All4",
+   "description": "Allegato 4",
+   "contexts" : [
+    "NSA" <---- se la tipologia Neptune **non** va aggiunta anche in Gesdoc
   ]
 }
 ```
