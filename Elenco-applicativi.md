@@ -136,7 +136,7 @@
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio) |
 |------|------|------------|----------------------------------------------|
 | Moon | [http://test.moon.nsa.local](http://test.moon.nsa.local) | [http://moon.nsa.local](http://moon.nsa.local) | vedi swagger per documentazione |
-| Vega | [~~http://test.vega.nsa.local~~](http://test.vega.nsa.local) http://192.168.1.162:8004 (http://TEST-WIN-NODE02.nsa.local:8004) | [~~http://vega.nsa.local~~](http://vega.nsa.local) http://192.168.1.158:8004 (http://SRVGF3.nsa.local:8004) | vedi swagger per documentazione **configurazione temporanea - in attesa di risoluzione problemi font su linux** |
+| Vega | [~~http://test.vega.nsa.local~~](http://test.vega.nsa.local) http://192.168.1.162:8004 (http://TEST-WIN-NODE02.nsa.local:8004) | [~~http://vega.nsa.local~~](http://vega.nsa.local) http://192.168.1.158:8004 (http://SRVGF3.nsa.local:8004) | vedi swagger per documentazione **configurazione temporanea - in attesa di risoluzione problemi font su linux**; è stato installato sia in test che in prod il font Century Gothic, in occasione della HD2680 https://github.com/CodicePlastico/help-desk/issues/2680|
 | Mercury | [http://test.mercury.nsa.local](http://test.mercury.nsa.local) | [http://mercury.nsa.local](http://mercury.nsa.local) | vedi swagger per documentazione |
 | Pioneer | [http://test.pioneer.nsa.local](http://test.pioneer.nsa.local) | [http://pioneer.nsa.local](http://pioneer.nsa.local) | vedi swagger per documentazione |
 | Arcturus | [http://test.arcturus.nsa.local](http://test.arcturus.nsa.local) | [http://arcturus.nsa.local](http://arcturus.nsa.local) | vedi swagger per documentazione |
