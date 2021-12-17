@@ -65,7 +65,10 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
 * File per regole introdotte a giugno 2021 [20210607_MatriceCosti.xlsx](uploads/bdda4a738925ed6ddbdd0a5a90a1894e/20210607_MatriceCosti.xlsx) con la issue #5353 (nuove regole per BVS attive dal 08/06/2021)
 
-* ULTIMA VERSIONE - File per regole introdotte a ottobre 2021 [20211028_MatriceCosti.xlsx](uploads/69e57ab436c2e089c440f1cbb433f100/20211028_MatriceCosti.xlsx) con la issue #5603 (nuove regole per BVS attive dal 28/10/2021)
+* File per regole introdotte a ottobre 2021 [20211028_MatriceCosti.xlsx](uploads/69e57ab436c2e089c440f1cbb433f100/20211028_MatriceCosti.xlsx) con la issue #5603 (nuove regole per BVS attive dal 28/10/2021)
+
+
+* ULTIMA VERSIONE - File per regole introdotte a dicembre 2021 [20211210_MatriceCosti.xlsx](uploads/4ad9341a72a1108f2b96ac46cc915f17/20211210_MatriceCosti.xlsx) con la issue #5684 (nuove regole per BVS attive dal 10/12/2021)
 
 ## Tipi di costo
 Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIONE" si trovano i costi. Nella tabella di seguito sono in relazione:
