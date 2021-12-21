@@ -93,3 +93,9 @@ Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
 *  Passare quindi ai passi standard definiti sopra*
 
 Questa procedura si occupa di copiare le caratteristiche di tutti gli utenti che non sono già presenti sul nuovo db.
+
+
+**Nota**:
+se si sono modificati i permessi di un utente già allineato sul db replica, per allineare le modifiche eseguire questo comando
+`Copy-DbaLogin -Source PRODSQL03.nsa.local -SourceSqlCredential $cred -Destination PRODSQL04.nsa.local -DestinationSqlCredential $cred -ExcludeSystemLogins -Login XXX -force` sostituendo XXX con il nome dell'utente modificato. In questo modo l'utente verrà ri-creato sulla destinazione.
+
