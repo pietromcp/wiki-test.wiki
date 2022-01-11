@@ -3,7 +3,7 @@ Le ultime importazioni sono state eseguite tramite l'esecuzione di un job SQL pi
 
 # Fase di test/verifica dei files da importare
 1. Collegarsi al server 192.168.1.176
-2. Copiare dal server 192.168.1.155 (PRODSQL03.nsa.local) la cartella contenente i file `.csv` da importare si trova sul desktop (viene predisposta da NSA) con un nome "parlante". 
+2. Copiare dal server 192.168.1.155 (PRODSQL03.nsa.local) la cartella contenente i file `.csv` da importare si trova sul desktop (viene predisposta da NSA) con un nome "parlante". (se può servire, per copiare i files dal 155 al 176, da esplora risorsa accedere a `\\192.168.1.176\c$\Users\admincp\Desktop` e copiare la cartella) 
 3. Cancellare da  `D:/Robinhood.Server/Data` i file già presenti nella cartella relativi a un'importazione precedente (vedi nomi file al punto 5) 
 4. Copiare i file seguenti (tralasciare file non in elenco) in `D:/Robinhood.Server/Data`:  
     * `anagrafica.csv`
