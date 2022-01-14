@@ -52,6 +52,8 @@ NB: il file CCIAA_precedenti.csv non viene rinominato
 
 ## Importazione tramite job eseguito nel weekend (modalità correntemente utilizzata)
 Tramite Microsoft SQL Management Studio pianificare una esecuzione del job **AIDA** per il fine settimana.   
+Nota: per schedulare il job è necessario entrare nelle Properties del job, schedules e poi NEW. Ricordarsi di impostare uno scheduling "One Time" e dare un nome **univoco e parlante** allo scheduling, questo perchè il nome dello scheduling è cross-job, quindi se esistesse un altro scheduling con il medesimo nome, esso acquisirebbe lo scheduling che stiamo impostando. Quindi tipicamente è meglio dare un nome come "20220117 - importazione aida dicembre 2021"
+
 Solitamente viene eseguito il **sabato pomeriggio alle 15.30**.
 
 Non ci sarà bisogno di alcun intervento manuale, in quanto gli step del job corrispondono alle varie fasi della SP `dbo.BulkImportTask`
