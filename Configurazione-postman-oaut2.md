@@ -25,7 +25,7 @@ I parametri da valorizzare sono:
             Per le api di Taipan il valore è `https://nsaservizi.onmicrosoft.com/taipan-backend-test/user_impersonation`
  
 Riporto esempio di configurazione di Postman per api di Caiman    
-![image](uploads/68f3530f3c83082592ca2792c0e8133b/image.png)
+[[/uploads/68f3530f3c83082592ca2792c0e8133b/image.png|image]]
 
 # Procedura di impostazione del token
 
@@ -33,7 +33,7 @@ Cliccare sul pulsante _Get new access token_ e accedere alla pagina di login da 
 Se la procedura di login termina correttamente, compare un pop up con il token generato. 
 Selezionare il bottone _Use token_ in modo che Postman aggiunga il token nel header della richiesta. 
 
-![image](uploads/c7486e5f8e9dfb9794f4e47a4abb2625/image.png)
+[[/uploads/c7486e5f8e9dfb9794f4e47a4abb2625/image.png|image]]
 
 Il token in uso è visualizzato nel parametro _Access Token_.
 

@@ -7,7 +7,7 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
 **Note**
 *  Nei frammenti di codice che seguono, la direttiva `:CONNECT` non è un comando T-SQL ma un comando di tipo SQLCMD mode che in SQL Server Management Studio va attivata selezionando il menu **Query** e poi l'elemento **SQLCMD Mode**
    
-   ![image](uploads/be1999fec2b1c0c9258affbb507e14da/image.png)
+   [[/uploads/be1999fec2b1c0c9258affbb507e14da/image.png|image]]
 *  Nell'elenco delle attività che seguono, quando si indica l'esecuzione della *query di controllo*, eseguire la seguente query
    ```sql
    SELECT	
@@ -28,7 +28,7 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
 **Failover manuale pianificato (per manutenzione)**
 
 1.  Verificare che i database siano sincronizzati correttamente eseguendo query di controllo, le repliche primarie (`is_primary_replica=1`) devono essere in stato `SYNCHRONIZED` mentre quelle secondarie (`is_primary_replica=0`) devono essere in stato `SYNCHRONIZING`.
-    ![image](uploads/433c1f360e6ecb1aaeed3417fea5d09c/image.png)    
+    [[/uploads/433c1f360e6ecb1aaeed3417fea5d09c/image.png|image]]    
 2.  Impostare la replica del database in modalità sincrona eseguendo la seguente query:
     ```sql
     :CONNECT PRODSQL01
@@ -40,7 +40,7 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
     ALTER AVAILABILITY GROUP [AGPRODSQLSA] MODIFY REPLICA ON N'PRODSQL02' WITH (AVAILABILITY_MODE = SYNCHRONOUS_COMMIT)
     ```
 3.  Verificare che le repliche siano sincronizzate eseguendo la query di controllo, tutte le repliche devono essere in stato `SYNCHRONIZED`.
-    ![image](uploads/2297270811ef09eba26737156988bd58/image.png)
+    [[/uploads/2297270811ef09eba26737156988bd58/image.png|image]]
 4.  Effettuare il *failover* dalla replica secondaria con la seguente query:
     ```sql
     :CONNECT PRODSQL02
@@ -79,7 +79,7 @@ Tuttavia, impostando temporaneamente la replica di tipo **sincrona** è possibil
     ALTER AVAILABILITY GROUP [AGPRODSQLSA] FAILOVER;
     ```
 9.  Verificare che le repliche siano sincronizzate eseguendo la query di controllo, tutte le repliche devono essere in stato `SYNCHRONIZED`, nel caso ce ne siano una o più in stato `NOT SYNCHRONIZING` verificare che non sia `is_suspended=1` altrimenti la replica potrebbe essere stata sospesa a causa di qualche errore, segue un esempio di sospensione manuale:
-    ![image](uploads/8ad00530250b489c9768a061cd796f83/image.png)
+    [[/uploads/8ad00530250b489c9768a061cd796f83/image.png|image]]
     Può capitare che l'errore che ha portato alla sospensione sia stato di natura transitoria, nel qual caso è possibile provare a ripristinare la sincronizzazione eseguendo dalla replica secondaria la seguente query:
     ```sql
     :CONNECT PRODSQL02

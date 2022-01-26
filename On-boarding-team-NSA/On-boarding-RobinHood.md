@@ -17,20 +17,20 @@ Per poter eseguire l'applicativo è necessario creare il virtual host *evolution
 * Creare il virtualhost *evolution* connettendosi al container col comando `docker exec -it 24e9cbd34b4e bash` e lanciando il comando `rabbitmqctl add_vhost evolution` oppure accedere alla [console di gestione](http://localhost:15672/#/) con le credenziali di default (*guest*/*guest*), espandere la sezione *Add new virtual host* sotto la voce Admin -> Virtual Hosts
 * Accedere alla [console di gestione](http://localhost:15672/#/) con le credenziali di default (*guest*/*guest*). Verificare che il virtualhost sia stato creato
 
-    ![onboarding_rabbit_vh_evolution](uploads/91938a9216a4cf6c13e25d5469abe7c8/onboarding_rabbit_vh_evolution.jpg)
+    [[/uploads/91938a9216a4cf6c13e25d5469abe7c8/onboarding_rabbit_vh_evolution.jpg|onboarding_rabbit_vh_evolution]]
 * Per associare l'utente *guest* al virtualhost *evolution*, selezionare la voce *Admin* dal menù in alto, *Virtual Hosts* dal menù di destra e cliccare su *evolution* nella tabella
 
-    ![onboarding_rabbit_vh_evolution_user](uploads/f07592cd0a51b4a193476493496e69ba/onboarding_rabbit_vh_evolution_user.jpg)
+    [[/uploads/f07592cd0a51b4a193476493496e69ba/onboarding_rabbit_vh_evolution_user.jpg|onboarding_rabbit_vh_evolution_user]]
 Una volta entrati nella pagina del virtualhost, premere il pulsante *Set permission* l'associazione dell'utente
 
-    ![onboarding_rabbit_vh_evolution_adduser](uploads/4205b79f8dc200ecc1a8dbc220ce66a6/onboarding_rabbit_vh_evolution_adduser.jpg)
+    [[/uploads/4205b79f8dc200ecc1a8dbc220ce66a6/onboarding_rabbit_vh_evolution_adduser.jpg|onboarding_rabbit_vh_evolution_adduser]]
 
 ### SQL Server
 * Scaricare immagine `docker pull mcr.microsoft.com/mssql/server:2017-CU7-ubuntu`
 * Creare cartella per persistere i files del DB, ad esempio in `C:\DockerLinux\Volumes\SQLServer`
 * In relazione alla posizione della cartella creata al punto precedente, consentire a Docker Desktop l'accesso al drive. Se, ad esempio, ho creato la cartella `C:\DockerLinux\Volumes\SQLServer` dovrò consentire l'accesso al drive C e quindi, dalla Dashboard di Docker Desktop, dovrò selezionare il drive per la condivisione
     
-    ![onboarding_sql_docker_drive](uploads/e7ac2312e3165af673179064805a1c4b/onboarding_sql_docker_drive.jpg)
+    [[/uploads/e7ac2312e3165af673179064805a1c4b/onboarding_sql_docker_drive.jpg|onboarding_sql_docker_drive]]
 * Creare il container col comando `Creare container 
 docker run --name sqlserver-robinhood -d --restart always -p 1433:1433 -e "SA_PASSWORD=#C0dicePlastic0#" -e "ACCEPT_EULA=Y" -e 'MSSQL_PID=Developer' -v C:\DockerLinux\Volumes\SQLServer\data:/var/opt/mssql mcr.microsoft.com/mssql/server:2017-CU7-ubuntu
 `
