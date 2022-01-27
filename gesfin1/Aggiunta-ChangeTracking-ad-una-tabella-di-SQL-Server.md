@@ -70,14 +70,14 @@ Per aggiungere il change tracking ad una tabella SQL e rendere possibile la pubb
    ```
 6. Committare e pushare la modifica su `master` con il commento `Deploy: GesFin.ChangeTracking.Global.Messages 2.11 -> 2.12`
 7. Attendere il rilascio effettuato con [TeamCity](http://192.168.1.134/overview.html): se è **success**
-![image](uploads/cbf37c91d1ee71c2c556aa95e5e394f0/image.png)
+[[/uploads/cbf37c91d1ee71c2c556aa95e5e394f0/image.png|image]]
    verrà rilasciato il nuovo pacchetto Nuget.
    
 ## Step 3 - Aggiunta Job di pubblicazione del messaggio
 1. Aprire la solution `RobinHood.Server`
 2. Aprire il pannello `Console di Gestione pacchetti` ed eseguire il comando
 `Update-Package GesFin.ChangeTracking.Global.Messages -ProjectName CodicePlastico.RobinHood.ACL -Version 2.13` dove 2.13 è la versione della libreria `GesFin.ChangeTracking.Global.Messages` modificata al punto precedente.
-![image](uploads/8a4d945d90dff963be082dd06a79caca/image.png)
+[[/uploads/8a4d945d90dff963be082dd06a79caca/image.png|image]]
 3. Aprire il progetto `CodicePlastico.RobinHood.ACL` e creare un cartella `<nome_tabella>` in `Runtime\Jobs`
 4. All'interno di questa cartella creiamo una classe `<nome_tabella_singolare>RowModified.cs` contenente il seguento codice
    ```

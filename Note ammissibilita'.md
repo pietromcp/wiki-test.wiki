@@ -1,1 +1,1 @@
-![IMG_0869.JPG](/projects/nsa/notebook/raw/Attachments/IMG_0869.JPG) ![IMG_0868.JPG](/projects/nsa/notebook/raw/Attachments/IMG_0868.JPG) 
+[[//projects/nsa/notebook/raw/Attachments/IMG_0868.JPG|IMG_0869.JPG](/projects/nsa/notebook/raw/Attachments/IMG_0869.JPG) ![IMG_0868.JPG]] 

@@ -133,6 +133,6 @@ ________________________________________________________________________________
  - servizio "denormalizer"
 
 *TESTSQL01 (192.168.1.176)*
- - database RobinHood ([[Infrastruttura/Secrets]])
+ - database RobinHood ([Secrets](Infrastruttura/Secrets))
 
 ...

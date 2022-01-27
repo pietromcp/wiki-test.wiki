@@ -2,4 +2,4 @@ Questo appuntamento viene generato quando il contact center imposta come esito d
 
 L'unica operazione consentita su un appuntamento in questo stato è:
 
-* [[Appuntamenti/Azioni/Conferma]]
+* [Conferma](Appuntamenti/Azioni/Conferma)

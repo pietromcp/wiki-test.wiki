@@ -8,5 +8,5 @@ Quando il contact center fissa un appuntamento:
 
 Le operazioni consentite su un appuntamento in questo stato sono:
 
-* sposta appuntamento ([[Appuntamenti/Azioni/Sposta]])
-* annulla appuntamento ([[Appuntamenti/Azioni/Annulla]])
+* sposta appuntamento ([Sposta](Appuntamenti/Azioni/Sposta))
+* annulla appuntamento ([Annulla](Appuntamenti/Azioni/Annulla))

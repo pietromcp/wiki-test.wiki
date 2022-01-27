@@ -26,4 +26,4 @@ Per farlo, basta:
 - aspettare che si carichino tutti i dati
 - premere salva         
 
-![image](uploads/517afa52614999acde9cc3b9748013e6/image.png)
+[[/uploads/517afa52614999acde9cc3b9748013e6/image.png|image]]

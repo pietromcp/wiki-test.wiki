@@ -12,10 +12,10 @@ In questi casi è fondamentale verificare che il servizio **CodicePlastico.Robin
 
 Aprendo la console del servizio       
        
-![image](uploads/590b40d8bf3632f4b3a56d0ef8a9d496/image.png)              
+[[/uploads/590b40d8bf3632f4b3a56d0ef8a9d496/image.png|image]]              
 
 verificare che sia presente il messaggio `The CodicePlastico.RobinHood.ACL service is stopped` oppure che non sia presente lo stack trace di qualche eccezione.         
 
-![image](uploads/1adce7d50994105b542036818d8dec87/image.png)      
+[[/uploads/1adce7d50994105b542036818d8dec87/image.png|image]]      
 
 In tal caso è sufficiente chiudere la finestra e riavviare il servizio (senza i privilegi di amministratore) lanciando l'eseguibile `D:\Services\CodicePlastico.RobinHood.ACL\CodicePlastico.RobinHood.ACL.exe`

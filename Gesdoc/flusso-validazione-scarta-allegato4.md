@@ -1,4 +1,4 @@
-[[_TOC_]]
+[_TOC_](_TOC_)
 
 Nota: per poter abilitare i pulsanti di Scarta/Valida, è necessario raggiungere l'ultima pagina del documento.
 

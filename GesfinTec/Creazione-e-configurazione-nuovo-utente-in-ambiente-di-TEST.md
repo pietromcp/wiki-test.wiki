@@ -1,22 +1,22 @@
-[[_TOC_]]
+[_TOC_](_TOC_)
 
 ## Creazione nuovo utente
 1. Accedere all'indirizzo https://test.boa.nsa.local/ (ambiente di test della piattaforma). Potrebbe comparire un messaggio per cui il sito non è sicuro: è una segnalazione legata al solo ambiente di test che non ha impatto sull'utilizzo di produzione. Cliccare sul bottone "Avanzate" e scegliere di proseguire.
 
 2. Selezionare il link _ISCRIVERSI ADESSO_ per accedere alla pagina di registrazione       
-    ![image](uploads/fca6e91a3bd11542b9d5417be4f4c170/image.png)
+    [[/uploads/fca6e91a3bd11542b9d5417be4f4c170/image.png|image]]
 
 3. Inserire l'indirizzo email con cui ci si vuole registrare e che verrà utilizzato per gli accessi successivi. 
 
 4. Cliccare sul pulsante "Inviare il codice di verifica"
-    ![image](uploads/75119e324d4984d44b4d9c98efc0aaa5/image.png)
+    [[/uploads/75119e324d4984d44b4d9c98efc0aaa5/image.png|image]]
 
 5. Verificare nella casella di posta di aver ricevuto una mail con il codice necessario per proseguire la registrazione.
 
 6. Copiare il codice nel campo "Codice di verifica".
 
 7. Cliccare il pulsante "Verifica Codice".        
-    ![image](uploads/c244193552ffec31fc3a164e7cda2266/image.png)
+    [[/uploads/c244193552ffec31fc3a164e7cda2266/image.png|image]]
 
 8. Proseguire con l'inserimento dei dati richiesti e cliccare il pulsante "Crea" per accedere alla piattaforma.
 

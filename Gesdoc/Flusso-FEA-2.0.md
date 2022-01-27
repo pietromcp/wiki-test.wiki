@@ -4,7 +4,7 @@
 | *Persone coinvolte NSA* | *Salemi Francesco* (AD), *Calzoni Giordano* (Responsabile Ufficio Presentazione Pratiche), *Zanaglio Marco* (IT Manager) |
 | *Persone coinvolte CodicePlastico* | Maffi Alessandro, Bossini Gianni Bortolo, Fusar Alberto |
 
-[[_TOC_]]
+[_TOC_](_TOC_)
 
 ## Glossario
 - **FdG**: acronimo di **F**ondo **d**i **G**aranzia, il Fondo garantisce tutte le operazioni finanziarie direttamente finalizzate all'attività d'impresa concesse da un soggetto finanziatore (banca o altro intermediario finanziario).     
@@ -16,7 +16,7 @@
 ## Descrizione del progetto
 La presentazione delle domande di finanziamento ad MCC possono essere effettuate  da NSA, oppure dalle banche, in modalità:  
 - *manuale*, accedendo al portale di MCC e compilando i campi con le informazioni necessarie alla richiesta di finanziamento
-![image](uploads/07a0b1a7169402524811ddff24808e27/image.png)   
+[[/uploads/07a0b1a7169402524811ddff24808e27/image.png|image]]   
 - *automatico*: caricando sul portale un file XML contenente tutte le informazioni necessarie alla richiesta di finanziamento. Questa modalità precompilerà i campi del portale, che eventualmente potranno essere modificati prima di effettuare l'effettiva presentazione della pratica.   
 
 Lo scopo del progetto FEA è quello di consentire ad NSA di accedere alla modalità *automatica* di presentazione della richiesta di finanziamento, generando da Gesfin un file XML precompilato con i dati presenti nell'applicativo (o reperiti da altri servizi come Novigo) per velocizzare la presentazione della pratica.
@@ -48,12 +48,12 @@ In Gesfin è possibile generare domande secondo il flusso:
 
 In Gesfin ci sono 2 modi per creare e, una volta creata, visualizzare la domanda associata ad un fascicolo:   
 - dalla menu *Azioni* della pagina di *dettaglio fascicolo*     
-![image](uploads/f7fe549b11e63bbd51d8e3b2741d31bf/image.png)
+[[/uploads/f7fe549b11e63bbd51d8e3b2741d31bf/image.png|image]]
 - dalla menu *Azioni* di ciascuna item all'interno della pagina delle *pratiche da presentare*    
-![image](uploads/29274149b0b08ba3bcd7a74b5eaa3b02/image.png)    
+[[/uploads/29274149b0b08ba3bcd7a74b5eaa3b02/image.png|image]]    
 
 Dopo aver clickato su *Crea/Visualizza una domanda per il flusso Dossier25k/Semplificato*, tramite la seguente pagina è possibile inserire i dati necessari alla presentazione della domanda      
-![image](uploads/24fd62ace9ee06141cf46ff219b44868/image.png)     
+[[/uploads/24fd62ace9ee06141cf46ff219b44868/image.png|image]]     
 
 La pagina conterrà le seguenti informazioni:
 1. l'indicazione della tipologia di flusso della domanda: come spiegato in precedenza, differenti flussi richiedono un maggior o minor numero di dati per completare con successo la presentazione della domanda. Inoltre a seconda del flusso associato al fascicolo dal sistema la domanda verrà generata con una quantità di campi precompilati e modificabili più o meno ampio.    
@@ -62,36 +62,36 @@ La pagina conterrà le seguenti informazioni:
 4. cliccando sul bottone *SALVA* solo una volta superato il processo di validazione dei campi obbligatori e delle condizioni necessarie a garantire la validità dei dati presentati, viene attivato il bottone *GENERA DOMANDA* che consentirà la generazione delle domande.    
 
 Se la domanda non conterrà tutte le informazioni necessarie alla generazione della domanda verrà mostrato il seguente messaggio:    
-![image](uploads/dbde477952fcc46b0edc811bc0647180/image.png)     
+[[/uploads/dbde477952fcc46b0edc811bc0647180/image.png|image]]     
 
 Espandendo le sezioni verrà mostrato quale campo obbligatorio risulta mancante:   
-![image](uploads/1ea232ad48363cbb76ac35ee92958ffd/image.png)       
+[[/uploads/1ea232ad48363cbb76ac35ee92958ffd/image.png|image]]       
 
 Una volta completata la pagina con tutte le informazioni necessarie sarà possibile generare la domanda cliccando sul bottone *GENERA DOMANDA*    
-![image](uploads/aa67a60d7b6f52627d7ae97f3bda4a15/image.png)      
+[[/uploads/aa67a60d7b6f52627d7ae97f3bda4a15/image.png|image]]      
 
 Dopo aver premuto su *GENERA DOMANDA*, sarà possibile includere questa ed altre domande in una distinta accedendo alla sezione *Gestione distinte*     
-![image](uploads/28b5bb7210577f63d0ecc54cef911796/image.png)     
+[[/uploads/28b5bb7210577f63d0ecc54cef911796/image.png|image]]     
 
 Selezionando la voce di menu *Gestione distinte* verrà mostrato il pulsante per generare nuove *distinte*    
-![image](uploads/55daf936909bf5d9cf9c4649adb949da/image.png)     
+[[/uploads/55daf936909bf5d9cf9c4649adb949da/image.png|image]]     
 
 Cliccando su *Nuova distinta* si aprirà una modale per la selezione delle domande e la creazione (ed il download) del file zip che conterrà le domande da presentare
-![image](uploads/0fd7512ed9acf9b1019cb0db918206fb/image.png)
+[[/uploads/0fd7512ed9acf9b1019cb0db918206fb/image.png|image]]
 
 Una volta generata la *distinta* sarà possibile scaricare l'XML da caricare sul portale MCC ed impostare la data di presentazione delle distinta      
-![image](uploads/99b63bec81f1348d80b9a693bfb25656/image.png)       
+[[/uploads/99b63bec81f1348d80b9a693bfb25656/image.png|image]]       
 
 Quest'ultima operazione genererà un *numero progressivo* di pratica ed il *codice univoco* associato alla distinta.      
 
 Una volta che la domanda associata ad un fascicolo verrà inserita in una distinta, tornando a visualizzare la domanda associata al fascicolo nella pagina apparirà il seguente messaggio    
-![image](uploads/842fdef4414bea7b45736e3a056c2e60/image.png)     
+[[/uploads/842fdef4414bea7b45736e3a056c2e60/image.png|image]]     
 
 che ci consentirà di creare una nuova domanda per il fascicolo   
 - partendo da una domanda vuota, oppure     
 - generando la domanda copiando i dati presenti in quella precedentemente generata   
    
-![image](uploads/c26f7c83ed9ee02f6406cd7077e42746/image.png)
+[[/uploads/c26f7c83ed9ee02f6406cd7077e42746/image.png|image]]
 
 ## Sviluppo
 

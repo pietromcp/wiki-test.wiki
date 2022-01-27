@@ -90,7 +90,7 @@ L'esecuzione delle importazioni notificherà ciascun passo dell'importazione sul
 ## Gestione errori    
 ### Il campo *Fonte dato* contiene un valore errato     
 Se viene mostrato il seguente errore    
-![image](uploads/d985734c7f39a880f428e017a6b0b799/image.png)       
+[[/uploads/d985734c7f39a880f428e017a6b0b799/image.png|image]]       
 è necessario modificare il valore contenuto alla riga 3, campo *Fonte dato*. I valori ammessi sono i seguenti:   
 - Ultimo Bilancio Depositato
 - Ultima Dichiarazione Fiscale Presentata

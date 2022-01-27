@@ -1,9 +1,9 @@
 Quando il consulente conferma questo stato su una trattativa, in automatico viene alimentata la lista delle trattative aperte del consulente.
 Una trattativa aperta può evolvere nei seguenti stati
-- [[Trattative/Raccolta documenti]]
-- [[Trattativa/Persa]]
-- [[Trattative/Operazione rifiutata dalla banca]]
-- [[Trattative/Cliente risulta non ammissibile]]
+- [Raccolta documenti](Trattative/Raccolta documenti)
+- [Persa](Trattativa/Persa)
+- [Operazione rifiutata dalla banca](Trattative/Operazione rifiutata dalla banca)
+- [Cliente risulta non ammissibile](Trattative/Cliente risulta non ammissibile)
 
 Le operazioni consentite su una trattativa aperta sono:
 - aggiungere un nuovo appuntamento

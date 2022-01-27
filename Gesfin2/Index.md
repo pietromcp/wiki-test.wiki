@@ -1,2 +1,2 @@
- - Infrastruttura [[Gesfin2/Infrastruttura]]
- - Flusso fascicolo [[Gesfin2/Flusso fascicolo]]
+ - Infrastruttura [Infrastruttura](Gesfin2/Infrastruttura)
+ - Flusso fascicolo [Flusso fascicolo](Gesfin2/Flusso fascicolo)

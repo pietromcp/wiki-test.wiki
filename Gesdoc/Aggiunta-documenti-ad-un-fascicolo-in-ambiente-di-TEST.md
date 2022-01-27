@@ -1,4 +1,4 @@
-[[_TOC_]]
+[_TOC_](_TOC_)
 
 ## Caricamento mediante invio del documento via email
 

@@ -24,7 +24,7 @@ a number of useful features which we have explained below:
 
 ##Extensions added by Codebase
 
-* Use `[[Name of Page]]` or `[[My Folder/Name of Page]]` to insert links to other notebook pages.
+* Use `[Name of Page](Name of Page]]` or `[[My Folder/Name of Page)` to insert links to other notebook pages.
   If you link to a page which doesn't exist, when you click the link you will be prompted to create it.
 * Use `#123` to link to a ticket within this project
 * Use `{branch:repo/master}` to link to a branch within a repository in this project

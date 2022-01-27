@@ -1,7 +1,7 @@
-Questo stato è uno stato automatico: una trattativa evolve in questo stato quando il consulente invia i documenti contrattuali, associati ad una trattativa aperta ([[Trattative/Aperta]]), al cliente.
+Questo stato è uno stato automatico: una trattativa evolve in questo stato quando il consulente invia i documenti contrattuali, associati ad una trattativa aperta ([Aperta](Trattative/Aperta)), al cliente.
 Una trattativa in raccolta documenti può evolvere nei seguenti stati
-- [[Trattative/Chiusa]]
-- [[Trattative/Persa]] 
+- [Chiusa](Trattative/Chiusa)
+- [Persa](Trattative/Persa) 
 
 Note: L'evoluzione della trattativa in uno degli stati consentiti è automatica e/o gestita dal back-office.
 
