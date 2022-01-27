@@ -103,7 +103,7 @@ Lo scheduler è così configurato:
 Ogni modifica alla schedulazione degli allineamenti del db report deve essere assolutamente concordata con Marco, per evitare problemi nell'invio report automatici alle banche.
 
 ## MONGO
-[Configurazioni delle repliche di Mongo](Infrastruttura/MongoDb)
+[Configurazioni delle repliche di Mongo](Infrastruttura_MongoDb)
 _______________________________________________________________________________________________________________________________________
 
 **TEST**
@@ -133,6 +133,6 @@ ________________________________________________________________________________
  - servizio "denormalizer"
 
 *TESTSQL01 (192.168.1.176)*
- - database RobinHood ([Secrets](Infrastruttura/Secrets))
+ - database RobinHood ([Secrets](Infrastruttura_Secrets))
 
 ...

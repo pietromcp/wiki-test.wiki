@@ -1,1 +1,0 @@
-*  [Performance Counter](Monitoring/PerformanceCounter)

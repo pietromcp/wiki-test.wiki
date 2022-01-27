@@ -1,1 +1,0 @@
-[Installazione e configurazione locale](K8s/install)

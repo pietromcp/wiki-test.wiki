@@ -1,15 +1,15 @@
 Indice:
 
- - [Gesfin/Index](Gesfin/Index)
- - [Gesfin2](Gesfin2/Index)
- - [Portale BPM](BPM/Index)
- - [Gesdoc](Gesdoc/Index)
+ - [Gesfin/Index](Gesfin_Index)
+ - [Gesfin2](Gesfin2_Index)
+ - [Portale BPM](BPM_Index)
+ - [Gesdoc](Gesdoc_Index)
 
 ## Varie
 
- - [Lista server](Infrastruttura/Index)
+ - [Lista server](Infrastruttura_Index)
  - [Elenco applicativi](Elenco-applicativi)
- - [Configurazione istanze mongoDb](Infrastruttura/MongoDb)
+ - [Configurazione istanze mongoDb](Infrastruttura_MongoDb)
  - [Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test](RipristinoBackupProduzione)
  - [Configurazione nuovi utenti SQL](Configurazione Nuovi Utenti Sql)
  - [Errori Elmah DB](uploads/d9c1521d7f7716a28243286a793f453f/count_errori_elmah.sql)
@@ -20,7 +20,7 @@ Indice:
 ## Gesfin2
 
 - [Introduzione al progetto e modalità di attivazione](Gesfin2/Intro-ed-attivazione)
-- [Importazione MarketSegments ](Gesfin2/ImportazioneMarketSegments)
+- [Importazione MarketSegments ](Gesfin2_ImportazioneMarketSegments)
 - [Attivazione manuale fascicolo Gesfin2 in caso di errori](Gesfin2/Attivazione-manuale-fascicolo-Gesfin2-in-caso-di-errori)
 
 
@@ -31,30 +31,30 @@ Indice:
 
 ## Gesfin3
 
-- [Flusso territorio, assegnazioni e lista assegnazioni ](Gesfin3/flussoTerritorioAssegnazioniListaAssegnazioni)
+- [Flusso territorio, assegnazioni e lista assegnazioni ](Gesfin3_flussoTerritorioAssegnazioniListaAssegnazioni)
 
 ## Gesfin1
 
- - [Rimozione file temporanei in Gesfin1 ](Gesfin1/FileTemporanei)
- - [Traduttore italiano/inglese Gesfin1](Gesfin1/ItalianoInglese)
- - [Importazione flusso Aida ](Gesfin/Aida)
+ - [Rimozione file temporanei in Gesfin1 ](Gesfin1_FileTemporanei)
+ - [Traduttore italiano/inglese Gesfin1](Gesfin1_ItalianoInglese)
+ - [Importazione flusso Aida ](Gesfin_Aida)
    - [Geolocalizzazione RO - MI ](GeolocROMI)
-   - [Allineamento nuovi bilancio per Softeco (ACL Zero) ](Softeco/AllineamentoNuoviBilanci)
-   - [Ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco ](Softeco/RicalcoloAziende)
- - [Eliminazione bilancio](Gesfin/EliminazioneBilancio)  (_procedura non più richiesta_)
- - [Configurazione Elmah ](Gesfin/Configurazione Elmah)
- - [Eliminazione/Chiusura draft ](Gesfin/EliminaChiudiDraft)
- - [Importazione bilanci società persone AIDA ](Gesfin/Importazione bilanci società persone AIDA)
- - [Bloccare un'azienda alle call ](Gesfin/BloccareAziendaAlleCall)
- - [Aggiornamento regole matrici banca ](Gesfin/Aggiornamento regole matrici banca)
+   - [Allineamento nuovi bilancio per Softeco (ACL Zero) ](Softeco_AllineamentoNuoviBilanci)
+   - [Ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco ](Softeco_RicalcoloAziende)
+ - [Eliminazione bilancio](Gesfin_EliminazioneBilancio)  (_procedura non più richiesta_)
+ - [Configurazione Elmah ](Gesfin_Configurazione Elmah)
+ - [Eliminazione/Chiusura draft ](Gesfin_EliminaChiudiDraft)
+ - [Importazione bilanci società persone AIDA ](Gesfin_Importazione bilanci società persone AIDA)
+ - [Bloccare un'azienda alle call ](Gesfin_BloccareAziendaAlleCall)
+ - [Aggiornamento regole matrici banca ](Gesfin_Aggiornamento-regole-matrici-banca)
  - [Aggiornamento bilanci liste contact ](Gesfin/Aggiornamento bilanci liste contact)
  - [Eliminazione data concessione/data presentazione ](Gesfin/eliminazione-data-concessione-data-presentazione) (_operazione non più richiesta per la data concessione in quanto abbiamo dato loro possibilità di farlo tramite UI_
  - [Importazione file di rating bancario](Gesfin/importazione-rating-bancario)
- - [Refresh clienti banca](Gesfin/AggiornamentoClienti) 
+ - [Refresh clienti banca](Gesfin_AggiornamentoClienti) 
  - [Prevalutazione report](Gesfin/prevalutazione-report)
  - [Cancellare un'azienda](Gesfin/Cancellazione Azienda)
  - [Riportare pratica da stato 7.erogazione a stato precedente](Gesfin/Riportare-pratica-da-stato-7.erogazione-a-stato-precedente)
- - [Sezione Dati Contratto](Gesfin1/Dati Contratto)
+ - [Sezione Dati Contratto](Gesfin1_Dati-Contratto)
  - [Aziende bloccate](Gesfin/Aziende-bloccate)
  - [Flusso FEA 2.0](Gesdoc/Flusso-FEA-2.0)
  - [Aggiunta ChangeTracking ad una tabella di SQL Server](gesfin1/Aggiunta-ChangeTracking-ad-una-tabella-di-SQL-Server) 
@@ -70,16 +70,16 @@ Indice:
 
 ## Gesdoc
 
- - [Annullare chiusura raccolta documenti ](Gesdoc/Annullare Chiusura Raccolta Documenti)
- - [Configurazione nuovo utente Gesdoc ](Gesdoc/ConfigurazioneNuovoUtente)
- - [Eliminazione fascicolo Gesdoc ](Gesdoc/EliminazioneFascicolo)
- - [Eliminazione documento Gesdoc ](Gesdoc/EliminazioneDocumento)
+ - [Annullare chiusura raccolta documenti ](Gesdoc_Annullare-Chiusura-Raccolta-Documenti)
+ - [Configurazione nuovo utente Gesdoc ](Gesdoc_ConfigurazioneNuovoUtente)
+ - [Eliminazione fascicolo Gesdoc ](Gesdoc_EliminazioneFascicolo)
+ - [Eliminazione documento Gesdoc ](Gesdoc_EliminazioneDocumento)
  - [Valida / scarta Allegato 4](Gesdoc/Valida-o-Scarta-Allegato4)
- - [Reset presa in carico fascicolo ](Gesdoc/ResetPresaInCarico)
- - [Riportare fascicolo in trattativa/richiesta analisi ](Gesdoc/RiportareFascicoloInAltroStato)
- - [Assegnare una posizione in archivio / impostare posizione in archivio non necessaria ](Gesdoc/assegnareRimuoverePosizioneArchivio)
+ - [Reset presa in carico fascicolo ](Gesdoc_ResetPresaInCarico)
+ - [Riportare fascicolo in trattativa/richiesta analisi ](Gesdoc_RiportareFascicoloInAltroStato)
+ - [Assegnare una posizione in archivio / impostare posizione in archivio non necessaria ](Gesdoc_assegnareRimuoverePosizioneArchivio)
  - [Sbloccare documenti](Gesdoc/Sbloccare documenti)
- - [Importazione delle email](Gesdoc/Importazione delle email)
+ - [Importazione delle email](Gesdoc_Importazione-delle-email)
  - [Configurazione nuova tipologia documento](Gesdoc/Configurazione-nuova-tipologia-documento)
  - [Sezione verifica allegato 4 - flusso validazione/scarta](Gesdoc/flusso-validazione-scarta-allegato4)
  - [Aggiunta documenti ad un fascicolo in ambiente di TEST](Gesdoc/Aggiunta-documenti-ad-un-fascicolo-in-ambiente-di-TEST)
@@ -90,18 +90,18 @@ Indice:
 
  - [Documentazione di progetto Caiman](GesfinTechConsulenti/GesfinTech-Consulenti-%7C-Documentazione-di-progetto)
  - [Attivazione di nuovi consulenti per applicativo consulenti ](Attivazione di nuovi consulenti per applicativo consulenti)
- - [Generazione token per Google Calendar dei consulenti ](Gesfin/TokenGoogleCalendar)(_procedura non più richiesta dal 12/10 con passaggio da calendario google a calendario outlook_) 
+ - [Generazione token per Google Calendar dei consulenti ](Gesfin_TokenGoogleCalendar)(_procedura non più richiesta dal 12/10 con passaggio da calendario google a calendario outlook_) 
  - [Alleggerimento db consulente](AlleggerimentoDbConsulente) (_procedura non più richiesta; serviva per vecchio applicativo consulenti "LittleJohn"_) 
 
 ## Portali Banca
 
- - [Rimozione sviluppatore da fascicolo Gesfin e cancellazione pratica da portale BPM ](Gesfin1/EliminazioneSviluppatore)
- - [Aggiunta e rimozione sviluppatori ](PortaleBanca/ConfigurazioneSviluppatore)
+ - [Rimozione sviluppatore da fascicolo Gesfin e cancellazione pratica da portale BPM ](Gesfin1_EliminazioneSviluppatore)
+ - [Aggiunta e rimozione sviluppatori ](PortaleBanca_ConfigurazioneSviluppatore)
  - [Dismissione accesso portale BVS](Portale/Dismissione-Portale-Banca-BVS)
 
 ## Softeco
 
-- [Configurazioni shovel ](Softeco/ConfigurazioneShovel)
+- [Configurazioni shovel ](Softeco_ConfigurazioneShovel)
 
 ## GesFin.DocumentProcessing.Host
 
@@ -117,10 +117,10 @@ Indice:
 - [Deploy](GesFin.Email deploy)	
 
 ## Corralsnake
-- [Api Get per risultato nuova ammissibilità](Corralsnake/Api)
+- [Api Get per risultato nuova ammissibilità](Corralsnake_Api)
 
 ## Gesfin.Cloud
-- [Modifica Mail](Gesfin.Cloud/ModificaMail)
+- [Modifica Mail](Gesfin.Cloud_ModificaMail)
 
 ## GesfinTECH
 - [Creazione e configurazione utente in ambiente di TEST](GesfinTec/Creazione-e-configurazione-nuovo-utente-in-ambiente-di-TEST)
@@ -133,17 +133,17 @@ Indice:
 - [Documentazione Namirial](Mercury/Risorse-documentazione-namirial)
 
 ## PrestiPro
-- [Estrazione call](PrestiPro/EstrazioneCall)
+- [Estrazione call](PrestiPro_EstrazioneCall)
 
 ## Analisi funzionale
-- [Analisi](Analisi/Index)
+- [Analisi](Analisi_Index)
 
 ## Tools
 - [Tool di modifica importo/durata per fascicoli 25k (aka FEA Variazioni25k)](Tools/Tool-per-la-modifica-dell'importo-e-della-durata-per-fascicoli-25k)
 - [Tool per la aggiornamento stato delibera fascicoli per Pop Sondrio](https://gitlab.com/codiceplastico/NsaGroup/backlog-nsa/-/wikis/Tools/Tool-per-la-aggiornamento-stato-delibera-fascicoli-per-Pop-Sondrio)
 
-## [Kubernetes](K8s/Index)
+## [Kubernetes](K8s_Index)
 
-## [Sistema di monitoraggio](Monitoring/Index)
+## [Sistema di monitoraggio](Monitoring_Index)
 ## Verbali di collaudo
   - [Convenzioni](Verbali-di-collaudo)

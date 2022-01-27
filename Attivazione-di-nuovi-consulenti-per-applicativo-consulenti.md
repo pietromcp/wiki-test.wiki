@@ -7,7 +7,7 @@
 (Attività non più richiesta dal 12/10 in concomitanza del passaggio da calendario google a calendario outlook)
 ~~**1 - Generare il token per il GoogleCalendar**~~
 ~~Vedi wiki:~~
-~~[TokenGoogleCalendar](Gesfin/TokenGoogleCalendar)~~
+~~[TokenGoogleCalendar](Gesfin_TokenGoogleCalendar)~~
 
 **2 - Configurare il nuovo consulente su Gesdoc (per generazione offerta fuori sede)**  
  - collegarsi al database `gesfin` di produzione (che è il database del progetto Gesdoc - Raccolta documenti)

@@ -1,2 +1,0 @@
-- [Cerved](Analisi/Cerved)
-- [Allegato4](Analisi/Allegato4)

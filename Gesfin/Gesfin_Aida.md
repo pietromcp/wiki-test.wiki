@@ -64,7 +64,7 @@ Al termine dell'esecuzione è possibile verificare, nella cronologia del job, ch
 Dopo aver completato l'importazione Aida, è necessario eseguire due cose:
 
    - la geolocalizzazione Roma-Milano [link](GeolocROMI)
-   - ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco [link](Softeco/RicalcoloAziende)
+   - ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco [link](Softeco_RicalcoloAziende)
 
 
 ## Importazione _manuale_ flusso AIDA (deprecated)
