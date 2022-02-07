@@ -47,7 +47,7 @@ Indice:
  - [Importazione bilanci società persone AIDA ](Gesfin_Importazione bilanci società persone AIDA)
  - [Bloccare un'azienda alle call ](Gesfin_BloccareAziendaAlleCall)
  - [Aggiornamento regole matrici banca ](Gesfin_Aggiornamento-regole-matrici-banca)
- - [Aggiornamento bilanci liste contact ](Gesfin/Aggiornamento bilanci liste contact)
+ - [Aggiornamento bilanci liste contact ](Gesfin_Aggiornamento bilanci filtri liste contact)
  - [Eliminazione data concessione/data presentazione ](Gesfin_eliminazione-data-concessione-data-presentazione) (_operazione non più richiesta per la data concessione in quanto abbiamo dato loro possibilità di farlo tramite UI_
  - [Importazione file di rating bancario](GEsfin_importazione-rating-bancario)
  - [Refresh clienti banca](Gesfin_AggiornamentoClienti)
