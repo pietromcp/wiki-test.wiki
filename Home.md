@@ -49,15 +49,15 @@ Indice:
  - [Aggiornamento regole matrici banca ](Gesfin_Aggiornamento-regole-matrici-banca)
  - [Aggiornamento bilanci liste contact ](Gesfin/Aggiornamento bilanci liste contact)
  - [Eliminazione data concessione/data presentazione ](Gesfin/eliminazione-data-concessione-data-presentazione) (_operazione non più richiesta per la data concessione in quanto abbiamo dato loro possibilità di farlo tramite UI_
- - [Importazione file di rating bancario](Gesfin/importazione-rating-bancario)
- - [Refresh clienti banca](Gesfin_AggiornamentoClienti) 
+ - [Importazione file di rating bancario](GEsfin_importazione-rating-bancario)
+ - [Refresh clienti banca](Gesfin_AggiornamentoClienti)
  - [Prevalutazione report](Gesfin/prevalutazione-report)
  - [Cancellare un'azienda](Gesfin/Cancellazione Azienda)
  - [Riportare pratica da stato 7.erogazione a stato precedente](Gesfin/Riportare-pratica-da-stato-7.erogazione-a-stato-precedente)
  - [Sezione Dati Contratto](Gesfin1_Dati-Contratto)
  - [Aziende bloccate](Gesfin/Aziende-bloccate)
  - [Flusso FEA 2.0](Gesdoc/Flusso-FEA-2.0)
- - [Aggiunta ChangeTracking ad una tabella di SQL Server](gesfin1/Aggiunta-ChangeTracking-ad-una-tabella-di-SQL-Server) 
+ - [Aggiunta ChangeTracking ad una tabella di SQL Server](gesfin1/Aggiunta-ChangeTracking-ad-una-tabella-di-SQL-Server)
  - [Check analisi](gesfin1/Check-analisi)
  - [Abilitazione sezione analisi](gesfin1/Abilitazione-sezione-analisi)
  - [Mancato allineamento Gesfin-Gesdoc](gesfin1/Mancato-allineamento-gesfin-gesdoc)
@@ -90,8 +90,8 @@ Indice:
 
  - [Documentazione di progetto Caiman](GesfinTechConsulenti/GesfinTech-Consulenti-%7C-Documentazione-di-progetto)
  - [Attivazione di nuovi consulenti per applicativo consulenti ](Attivazione di nuovi consulenti per applicativo consulenti)
- - [Generazione token per Google Calendar dei consulenti ](Gesfin_TokenGoogleCalendar)(_procedura non più richiesta dal 12/10 con passaggio da calendario google a calendario outlook_) 
- - [Alleggerimento db consulente](AlleggerimentoDbConsulente) (_procedura non più richiesta; serviva per vecchio applicativo consulenti "LittleJohn"_) 
+ - [Generazione token per Google Calendar dei consulenti ](Gesfin_TokenGoogleCalendar)(_procedura non più richiesta dal 12/10 con passaggio da calendario google a calendario outlook_)
+ - [Alleggerimento db consulente](AlleggerimentoDbConsulente) (_procedura non più richiesta; serviva per vecchio applicativo consulenti "LittleJohn"_)
 
 ## Portali Banca
 
@@ -114,7 +114,7 @@ Indice:
 
 ## GesFin.Email
 - [Tutorial utilizzo modulo e-mail ](GesFin.Email tutorial)
-- [Deploy](GesFin.Email deploy)	
+- [Deploy](GesFin.Email deploy)
 
 ## Corralsnake
 - [Api Get per risultato nuova ammissibilità](Corralsnake_Api)
