@@ -17,8 +17,8 @@ Nota: al momento non si può compilare con VS2022 dato che ci sono alcuni proget
 * SQL Server Management Studio, scaricare l'ultima versione compatibile con il server 2017 [SSMS](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017)
 
 PS: il presente elenco di applicazioni è relativo al setup in ambiente Microsoft Windows.
-
-## Creazione container necessari ##
+## Configurazione locale ##
+### Creazione container necessari
 Adibire una cartella per i dati di docker e.g. C:\Users\nomeutente\dockerdata
 
 Configurare un container per rabbitMQ :
@@ -35,19 +35,44 @@ Creare un ulteriore container per mongo :
 ```
 docker run --name mongodb_latest -v C:\Users\nomeutente\dockerdata\mongodata_robinhood:/data/db -d -p 27017:27017 mongo
 ```
+Verificare che il container sia up&running accedendo alla pagina di gestione http://localhost:15672/#/
+
 Creare un container per SQL Server:
 ```
 docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=#C0dicePlastic0#" -p 1433:1433 -v C:\Users\nomeutente\dockerdata\sqlhost:/var/opt/mssql/data --name sql -d mcr.microsoft.com/mssql/server:2017-latest
 ```
 
-## Configurazione locale ##
+Nota: I container configurati in questo modo non vengono avviati al boot, è quindi necesasrio ricordarsi di avviarli prima di lanciare l'app.
+
+Se si vuole fare in modo che partano in automatico (ma solo quando se erano già stati avviati) includere nei parametri di configurazione 
+```
+“--restart unless-stopped”
+```
 ### Repository
-Clonare il [repo RobinHood](https://gitlab.com/codiceplastico/NsaGroup/robinhood). Non è necessaria una specifica gerarchia di cartelle per il funzionamento del progetto.
-### Rabbit
-* Scaricare immagine `docker pull rabbitmq:3.6.6`
-* Creare container `docker run -d -p 15672:15672 -p 5672:5672 --restart always --hostname rabbit_nsa --name rabbit-nsa rabbitmq:3.6.6-management`
-* Verificare che il container sia up&running accedendo alla pagina di gestione `http://localhost:15672/#/`
-#### Creazione virtual host
+Clonare il repo [RobinHood](https://github.com/CodicePlastico/RobinHood.git) in una cartella qualsiasi.
+
+Collegarsi alla VPN di NSA, per permettere il download dei pacchetti nuget presenti sul server accessibile solo tramite la VPN.
+
+Aprire il progetto RobinHood.Web, effettuare un rebuild completo del progetto, e fare lo stesso con le altre 3 solution presenti nella cartella.
+
+Dalla soluzione RobinHood.Web aprire il file "web.config" presente tra i file del progetto CodicePlastico.RobinHood.Web
+
+e configurarlo opportunamente per puntare ai server corretti di rabbitMQ e SQLServer.
+
+Rabbit dovrebbe già essere a posto :
+```
+<add key="rabbitmq.uri" value="rabbitmq://localhost/evolution" />
+<add key="rabbitmq.username" value="guest" />
+<add key="rabbitmq.password" value="guest" />
+<add key="rabbitmq.queue" value="frontend" />
+```
+Per SqlServer aggiungere 2 righe con il proprio nome PC, una per potersi collegare al DB di test, che richiederà il collegamento via VPN, e uno per collegarsi al DB locale da usare per lo sviluppo:
+```
+<add name="NOMEPC" connectionString="server=192.168.1.176;database=RobinHood;user id=sa;password=RECUPERARE DALLE ALTRE CONFIG" />
+<add name="NOMEPC" connectionString="server=localhost;database=RobinHood;user id=sa;password=#C0dicePlastic0#" />
+```
+
+### Rabbit Creazione virtual host
 Per poter eseguire l'applicativo è necessario creare il virtual host *evolution*. I passi necessari sono i seguenti:
 * Creare il virtualhost *evolution* connettendosi al container col comando `docker exec -it 24e9cbd34b4e bash` e lanciando il comando `rabbitmqctl add_vhost evolution` oppure accedere alla [console di gestione](http://localhost:15672/#/) con le credenziali di default (*guest*/*guest*), espandere la sezione *Add new virtual host* sotto la voce Admin -> Virtual Hosts
 * Accedere alla [console di gestione](http://localhost:15672/#/) con le credenziali di default (*guest*/*guest*). Verificare che il virtualhost sia stato creato
@@ -60,12 +85,33 @@ Una volta entrati nella pagina del virtualhost, premere il pulsante *Set permiss
 
     [[/uploads/4205b79f8dc200ecc1a8dbc220ce66a6/onboarding_rabbit_vh_evolution_adduser.jpg|onboarding_rabbit_vh_evolution_adduser]]
 
-### SQL Server
-* Scaricare immagine `docker pull mcr.microsoft.com/mssql/server:2017-CU7-ubuntu`
-* Creare cartella per persistere i files del DB, ad esempio in `C:\DockerLinux\Volumes\SQLServer`
-* In relazione alla posizione della cartella creata al punto precedente, consentire a Docker Desktop l'accesso al drive. Se, ad esempio, ho creato la cartella `C:\DockerLinux\Volumes\SQLServer` dovrò consentire l'accesso al drive C e quindi, dalla Dashboard di Docker Desktop, dovrò selezionare il drive per la condivisione
-    
-    [[/uploads/e7ac2312e3165af673179064805a1c4b/onboarding_sql_docker_drive.jpg|onboarding_sql_docker_drive]]
-* Creare il container col comando `Creare container 
-docker run --name sqlserver-robinhood -d --restart always -p 1433:1433 -e "SA_PASSWORD=#C0dicePlastic0#" -e "ACCEPT_EULA=Y" -e 'MSSQL_PID=Developer' -v C:\DockerLinux\Volumes\SQLServer\data:/var/opt/mssql mcr.microsoft.com/mssql/server:2017-CU7-ubuntu
-`
+### Restore DBSQL Server
+Per ripristinare i dati di RobinHood sul container, copiare il file di backup nella cartella mappata per il container SQL.
+
+ e.g. C:\Users\nomeutente\dockerdata\sqlhost
+
+poi eseguire
+```
+docker exec -it sql bash
+cd /var/opt/mssql/data
+touch RobinHood.mdf
+touch RobinHood.ldf
+touch RobinHood.ndf
+```
+Effettuare il restore del DB utilizzando l'interfaccia di SSMS o eseguendo lo script SQL :
+```
+USE [master]
+RESTORE DATABASE [RobinHood] FROM  DISK = N'/var/opt/mssql/data/RobinHood.bak' WITH  FILE = 1,  MOVE N'RobinHood_small_sys' TO N'/var/opt/mssql/data/RobinHood.mdf',  MOVE N'RobinHood_small_data' TO N'/var/opt/mssql/data/RobinHood.ndf',  MOVE N'RobinHood_small_log' TO N'/var/opt/mssql/data/RobinHood.ldf',  NOUNLOAD,  REPLACE,  STATS = 5
+GO
+```
+A questo punto il database sarà disponibile, non dovrebbe essere necessario creare manualmente i file sotto il folder del container docker,  è un errore del container docker che utilizziamo, in questo caso il restore non riesce a creare i file e va in errore, quindi è necessario agire manualmente
+
+### Dati da verificare nel DB
+Per rendere il servizio avviabile dal proprio PC è necessario verificare che sia presente un record nella tabella RobinHood.dbo.ExtraUsers contenente il proprio nomePC\NomeUtente utilizzare una query di questo tipo :
+```
+declare @RECORD AS VARCHAR(100)='NOMEPC\nomeutente'
+IF NOT EXISTS (SELECT AccountCodicePlastico FROM ExtraUsers WHERE AccountCodicePlastico=@RECORD)
+BEGIN
+   INSERT INTO ExtraUsers (AccountCodicePlastico) VALUES (@RECORD)
+END
+```
