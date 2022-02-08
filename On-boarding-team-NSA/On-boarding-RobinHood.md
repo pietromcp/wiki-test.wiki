@@ -4,6 +4,7 @@ Nota: al momento non si può compilare con VS2022 dato che ci sono alcuni proget
 > Durante l'installazione del VS Includere almeno  i seguenti componenti :
 > * “ASP.NET and web development”
 > * ".NET desktop development"
+>
 > e il supporto ai seguenti framework :
 > * 3.5
 > * 4.0
