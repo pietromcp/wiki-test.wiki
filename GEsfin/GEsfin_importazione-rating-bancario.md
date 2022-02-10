@@ -5,4 +5,4 @@ IMPORTAZIONE AMBIENTE DI TEST
 
 
 IMPORTAZIONE AMBIENTE DI PRODUZIONE  
-È necessario, per poter procedere con l'importazione in ambiente di produzione, che il file venga posizionato nella cartella D:\ImportazioneRatingSofteco\ del server PRODSQL01.nsa.local (attualmente 192.168.1.145) e che si chiami **companyBankRatings.csv**.
+È necessario, per poter procedere con l'importazione in ambiente di produzione, che il file venga posizionato nella cartella D:\ImportazioneRatingSofteco\ del server PRODSQL03.nsa.local (attualmente 192.168.1.155) e che si chiami **companyBankRatings.csv**.
