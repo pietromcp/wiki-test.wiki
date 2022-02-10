@@ -86,8 +86,10 @@ Per il cambio di stato del check analisi va impostato lo stato fascicolo a:
  - null: in caso di esito positivo
  - 12: in caso di esito negativo.
 
+**N.B. Prima di effettuare le modifiche, verificare sempre che NSA non abbia effettuato ulteriori operazioni sullo stato del fascicolo, altrimenti chiedere indicazioni**
+
 ## Da Negativo a Positivo:
-```
+```sql
 DECLARE @IdFascicolo AS UNIQUEIDENTIFIER = 'XXX' 
 DECLARE @IdUser AS INT
 
@@ -131,7 +133,7 @@ ROLLBACK TRANSACTION
 
 ## Da Positivo a Negativo:
 
-```
+```sql
 DECLARE @IdFascicolo AS UNIQUEIDENTIFIER = 'XXX' 
 DECLARE @IdUser AS INT
 
@@ -174,23 +176,25 @@ ROLLBACK TRANSACTION
 ```
 
 # Annullamento impostazione esito check analisi
-
-
 * Impostare a NULL `Result` e `CheckDate` nella tabella `dbo.CompanyFilesCheckAnalisi`
 * Eliminare lo "snapshot" dei dati storicizzati in seguito alla chiusura del check dalla tabella `dbo.CompanyFilesCheckAnalisiDetailsSnapshot`
 * Impostare a NULL `CompanyFileAttachmentId` nella tabella `dbo.CompanyFilesCheckAnalisiData`
 * Eliminare il documento di tipo "controlli antifrode/antiricilaggio" allegato automaticamente al fascicolo in fase di chiusura del check (pagina di dettaglio del fascicolo, tab Elenco Allegati premere bottone cancella in corrispondenza dell'allegato Controlli Antifrode/Antiriciclaggio)
+* Ripristinare lo stato pratica "in fase di check analisi" (come prima dell'impostazione dell'esito)
+* **N.B. Prima di effettuare le modifiche, verificare sempre che NSA non abbia effettuato ulteriori operazioni sullo stato del fascicolo, altrimenti chiedere indicazioni**
 
-```
+```sql
+BEGIN TRANSACTION
+
 DECLARE @IdFascicolo AS UNIQUEIDENTIFIER = 'xxx' 
 DECLARE @IdUser AS INT
-
-
-BEGIN TRANSACTION
+DECLARE @AttachmentId AS UNIQUEIDENTIFIER = (SELECT CompanyFileAttachmentId FROM CompanyFilesCheckAnalisiData WHERE Id = @IdFascicolo)
+DECLARE @AttachmentStreamId AS UNIQUEIDENTIFIER = (SELECT StreamId FROM CompanyFileAttachments WHERE Id = @AttachmentId)
 
 SELECT @IdUser = LastUpdateUserId  FROM CompanyFilesCheckAnalisi WHERE Id = @IdFascicolo
 
-DELETE FROM CompanyFileStateHistory WHERE CompanyFileId = @IdFascicolo
+DELETE FROM CompanyFileStateHistory WHERE CompanyFileId = @IdFascicolo 
+
 
 UPDATE 
   dbo.CompanyFilesCheckAnalisi
@@ -204,7 +208,9 @@ DELETE FROM dbo.CompanyFilesCheckAnalisiDetailsSnapshot WHERE Id = @IdFascicolo
 
 UPDATE dbo.CompanyFilesCheckAnalisiData set CompanyFileAttachmentId = null WHERE Id = @IdFascicolo
 
-DELETE FROM CompanyFileAttachments WHERE CompanyFileId = @IdFascicolo AND FileType = 41 AND UserId = 1
+DELETE FROM CompanyFileAttachments WHERE Id = @AttachmentId
+DELETE FROM CompanyFileAttachmentStream WHERE Id = @AttachmentStreamId
+
 
 INSERT INTO dbo.WorkflowMessages (
   MessageType
@@ -224,5 +230,15 @@ INSERT INTO dbo.WorkflowMessages (
   )
   )
 
---ROLLBACK TRANSACTION
+-- QUERY PER VERIFICA
+SELECT * FROM CompanyFilesCheckAnalisi WHERE Id = @IdFascicolo
+select * FROM CompanyFilesCheckAnalisiDetailsSnapshot WHERE Id = @IdFascicolo
+select * FROM CompanyFilesCheckAnalisiData WHERE Id = @IdFascicolo
+
+SELECT * FROM CompanyFileAttachments WHERE Id = @AttachmentId
+SELECT * FROM CompanyFileAttachmentStream WHERE Id = @AttachmentStreamId
+
+
+ROLLBACK TRANSACTION
 --COMMIT TRANSACTION
+```
