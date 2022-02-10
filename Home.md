@@ -11,7 +11,7 @@ Indice:
  - [Elenco applicativi](Elenco-applicativi)
  - [Configurazione istanze mongoDb](Infrastruttura_MongoDb)
  - [Aggiornamento dati contatto dopo ripristino backup produzione in ambiente di test](RipristinoBackupProduzione)
- - [Configurazione nuovi utenti SQL](Configurazione Nuovi Utenti Sql)
+ - [Configurazione nuovi utenti SQL](Configurazione-Nuovi-Utenti-Sql)
  - [Errori Elmah DB](uploads/d9c1521d7f7716a28243286a793f453f/count_errori_elmah.sql)
  - [Mancata sincronizzazione singole tabelle db report](Mancata-sincronizzazione-singole-tabelle-db-report)
  - [Estrazione dati contabilità](Estrazione-dati-contabilità)
@@ -42,9 +42,9 @@ Indice:
    - [Allineamento nuovi bilancio per Softeco (ACL Zero) ](Softeco_AllineamentoNuoviBilanci)
    - [Ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco ](Softeco_RicalcoloAziende)
  - [Eliminazione bilancio](Gesfin_EliminazioneBilancio)  (_procedura non più richiesta_)
- - [Configurazione Elmah ](Gesfin_Configurazione Elmah)
+ - [Configurazione Elmah ](Gesfin_Configurazione-Elmah)
  - [Eliminazione/Chiusura draft ](Gesfin_EliminaChiudiDraft)
- - [Importazione bilanci società persone AIDA ](Gesfin_Importazione bilanci società persone AIDA)
+ - [Importazione bilanci società persone AIDA ](Gesfin_Importazione-bilanci-società-persone-AIDA)
  - [Bloccare un'azienda alle call ](Gesfin_BloccareAziendaAlleCall)
  - [Aggiornamento regole matrici banca ](Gesfin_Aggiornamento-regole-matrici-banca)
  - [Aggiornamento bilanci liste contact ](Gesfin_Aggiornamento-bilanci-filtri-liste-contact)
@@ -52,13 +52,13 @@ Indice:
  - [Importazione file di rating bancario](GEsfin_importazione-rating-bancario)
  - [Refresh clienti banca](Gesfin_AggiornamentoClienti)
  - [Prevalutazione report](Gesfin_prevalutazione-report)
- - [Cancellare un'azienda](Gesfin_Cancellazione Azienda)
+ - [Cancellare un'azienda](Gesfin_Cancellazione-Azienda)
  - [Riportare pratica da stato 7.erogazione a stato precedente](Gesfin_Riportare-pratica-da-stato-7.erogazione-a-stato-precedente)
  - [Sezione Dati Contratto](Gesfin1_Dati-Contratto)
  - [Aziende bloccate](Gesfin_Aziende-bloccate)
  - [Flusso FEA 2.0](Gesdoc_Flusso-FEA-2.0)
  - [Aggiunta ChangeTracking ad una tabella di SQL Server](gesfin1/Aggiunta-ChangeTracking-ad-una-tabella-di-SQL-Server)
- - [Check analisi](gesfin1/Check-analisi)
+ - [Check analisi](gesfin1_Check-analisi)
  - [Abilitazione sezione analisi](gesfin1/Abilitazione-sezione-analisi)
  - [Mancato allineamento Gesfin-Gesdoc](gesfin1/Mancato-allineamento-gesfin-gesdoc)
 
@@ -78,7 +78,7 @@ Indice:
  - [Reset presa in carico fascicolo ](Gesdoc_ResetPresaInCarico)
  - [Riportare fascicolo in trattativa/richiesta analisi ](Gesdoc_RiportareFascicoloInAltroStato)
  - [Assegnare una posizione in archivio / impostare posizione in archivio non necessaria ](Gesdoc_assegnareRimuoverePosizioneArchivio)
- - [Sbloccare documenti](Gesdoc_Sbloccare documenti)
+ - [Sbloccare documenti](Gesdoc_Sbloccare-documenti-inviati-a-Kofax)
  - [Importazione delle email](Gesdoc_Importazione-delle-email)
  - [Configurazione nuova tipologia documento](Gesdoc_Configurazione-nuova-tipologia-documento)
  - [Sezione verifica allegato 4 - flusso validazione/scarta](Gesdoc_flusso-validazione-scarta-allegato4)
@@ -89,7 +89,7 @@ Indice:
 ## Applicativo consulenti
 
  - [Documentazione di progetto Caiman](GesfinTechConsulenti/GesfinTech-Consulenti-%7C-Documentazione-di-progetto)
- - [Attivazione di nuovi consulenti per applicativo consulenti ](Attivazione di nuovi consulenti per applicativo consulenti)
+ - [Attivazione di nuovi consulenti per applicativo consulenti ](Attivazione-di-nuovi-consulenti-per-applicativo-consulenti)
  - [Generazione token per Google Calendar dei consulenti ](Gesfin_TokenGoogleCalendar)(_procedura non più richiesta dal 12/10 con passaggio da calendario google a calendario outlook_)
  - [Alleggerimento db consulente](AlleggerimentoDbConsulente) (_procedura non più richiesta; serviva per vecchio applicativo consulenti "LittleJohn"_)
 
@@ -113,8 +113,8 @@ Indice:
 - [Elenco (aggiornamento in progress) fascicoli con consulente variato ](FascicoliConsulenteVariato)
 
 ## GesFin.Email
-- [Tutorial utilizzo modulo e-mail ](GesFin.Email tutorial)
-- [Deploy](GesFin.Email deploy)
+- [Tutorial utilizzo modulo e-mail ](GesFin.Email-tutorial)
+- [Deploy](GesFin.Email-deploy)
 
 ## Corralsnake
 - [Api Get per risultato nuova ammissibilità](Corralsnake_Api)
