@@ -25,13 +25,13 @@ Configurare un container per rabbitMQ :
 ```
 docker run -d --hostname rabbitMQhostname -p 5671:5671 -p 5672:5672 -p 15672:15672 --name rabbitMQ rabbitmq:3-management
 ```
-Abilitare i pluging usando eseguendo la bash nel container:
+Abilitare i plugin usando eseguendo la bash nel container:
 ```
 docker exec -it rabbitMQ bash 
 rabbitmq-plugins enable rabbitmq_shovel 
 rabbitmq-plugins enable rabbitmq_shovel_management
 ```
-Creare un ulteriore container per mongo :
+Eseguire un container per mongo:
 ```
 docker run --name mongodb_latest -v C:\Users\nomeutente\dockerdata\mongodata_robinhood:/data/db -d -p 27017:27017 mongo
 ```
