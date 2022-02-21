@@ -71,6 +71,15 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 * File per regole introdotte a dicembre 2021 [20211210_MatriceCosti.xlsx](uploads/4ad9341a72a1108f2b96ac46cc915f17/20211210_MatriceCosti.xlsx) con la issue #5684 (nuove regole per BVS attive dal 10/12/2021)
 
 
+* File per regole introdotte a gennaio 2022 
+[20220114_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8110585/20220114_MatriceCosti.xlsx)
+ con la issue #5725 (nuove regole per OPYN attive dal 17/01/2022)
+
+
+* File per regole introdotte a gennaio 2022 
+[20220120_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8110574/20220120_MatriceCosti.xlsx)
+ con la issue #5727 (nuove regole per BVS attive dal 20/01/2022)
+
 
 * File per regole introdotte a febbraio 2022 
 [20220201_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8110530/20220201_MatriceCosti.xlsx)
