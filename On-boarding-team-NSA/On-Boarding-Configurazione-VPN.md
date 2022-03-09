@@ -25,7 +25,7 @@
 
 ![Immagine 2022-03-09 155838](https://user-images.githubusercontent.com/100677672/157472835-b3684855-79b1-41d4-bcc7-a7fed97c6553.jpg)
 
-
+- Collegarsi alla VPN dando il permesso sull'app Authenticator scelta
 
 ##Aggiornamento password VPN
 
