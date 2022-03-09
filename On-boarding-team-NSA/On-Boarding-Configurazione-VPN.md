@@ -5,7 +5,7 @@
 - Effettuare l'accesso con le stesse credenziali della VPN (user: adminXXX@grupponsa.it)
 - Cliccare _Avanti_ nel pop-up _Sono necessarie altre informazioni_
 
-(https://user-images.githubusercontent.com/100677672/157469879-2050d4c1-c7c6-4070-aa0b-48fa60f4a571.png)
+![Accesso account adminXXX@grupponsa.it](https://user-images.githubusercontent.com/100677672/157469879-2050d4c1-c7c6-4070-aa0b-48fa60f4a571.png)
 
 
 
