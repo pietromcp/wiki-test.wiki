@@ -7,6 +7,7 @@
 
 ![Accesso account adminXXX@grupponsa.it](https://user-images.githubusercontent.com/100677672/157469879-2050d4c1-c7c6-4070-aa0b-48fa60f4a571.png)
 - Inserire il numero di telefono come verifica di sicurezza aggiuntiva (in seguito bisognerà aggiungere un'applicazione authenticator)
+- Inserire il codice di verifica inviato per sms
 ![Accesso account adminXXX@grupponsa.it 2](https://user-images.githubusercontent.com/100677672/157471111-aa110fde-049c-4c20-8cad-5bb73b32bc09.png)
 - Cliccare su Operazione completata
 ![Immagine 2022-03-09 154438](https://user-images.githubusercontent.com/100677672/157470771-baa508e1-f429-41c9-8233-6aea0492cd30.jpg)
@@ -16,11 +17,13 @@
 - Scaricare Authenticator se necessario
 - Seguire la procedura
 ![Aggiunta Authenticator](https://user-images.githubusercontent.com/100677672/157472228-bc25980a-f2af-4091-b7c4-2da429aa68bb.jpg)
-![](https://user-images.githubusercontent.com/100677672/157472352-596305f6-0578-4fef-a9e4-5aad64bd7648.jpg)
 
+![Aggiunta Authenticator 2](https://user-images.githubusercontent.com/100677672/157472352-596305f6-0578-4fef-a9e4-5aad64bd7648.jpg)
 
+- Scansionare il QR Code con l'app Authenticator installata
+- Cambiare il metodo di accesso predefinito in Authenticator - Notifica
 
-
+![Immagine 2022-03-09 155838](https://user-images.githubusercontent.com/100677672/157472835-b3684855-79b1-41d4-bcc7-a7fed97c6553.jpg)
 
 
 
