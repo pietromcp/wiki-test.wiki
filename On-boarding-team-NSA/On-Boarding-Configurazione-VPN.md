@@ -7,7 +7,7 @@
 
 ![Accesso account adminXXX@grupponsa.it](https://user-images.githubusercontent.com/100677672/157469879-2050d4c1-c7c6-4070-aa0b-48fa60f4a571.png)
 - Inserire il numero di telefono come verifica di sicurezza aggiuntiva (in seguito bisognerà aggiungere un'applicazione authenticator)
-![Accesso account adminXXX@grupponsa.it 2](https://user-images.githubusercontent.com/100677672/157470360-f7228fe8-50ff-4a04-afb8-07421ae3f90d.png)
+![Accesso account adminXXX@grupponsa.it 2](https://user-images.githubusercontent.com/100677672/157471111-aa110fde-049c-4c20-8cad-5bb73b32bc09.png)
 - Cliccare su Operazione completata
 ![Immagine 2022-03-09 154438](https://user-images.githubusercontent.com/100677672/157470771-baa508e1-f429-41c9-8233-6aea0492cd30.jpg)
 
