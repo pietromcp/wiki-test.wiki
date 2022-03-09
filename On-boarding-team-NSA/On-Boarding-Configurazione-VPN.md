@@ -3,8 +3,10 @@
 ##Collegamento account microsoft
 - Andare su https://portal.office.com/
 - Effettuare l'accesso con le stesse credenziali della VPN (user: adminXXX@grupponsa.it)
-- 
-[image (1)](https://user-images.githubusercontent.com/100677672/157469433-6c9274d6-1c9d-4912-9177-984d7a58eabd.png)
+- Cliccare _Avanti_ nel pop-up _Sono necessarie altre informazioni_
+
+(https://user-images.githubusercontent.com/100677672/157469879-2050d4c1-c7c6-4070-aa0b-48fa60f4a571.png)
+
 
 
 
