@@ -10,6 +10,13 @@
 ![Accesso account adminXXX@grupponsa.it 2](https://user-images.githubusercontent.com/100677672/157471111-aa110fde-049c-4c20-8cad-5bb73b32bc09.png)
 - Cliccare su Operazione completata
 ![Immagine 2022-03-09 154438](https://user-images.githubusercontent.com/100677672/157470771-baa508e1-f429-41c9-8233-6aea0492cd30.jpg)
+- Una volta entrati in portal.office andare in _Informazioni di sicurezza_ 
+- Aggiungere come Metodo un'App Authenticator (Microsoft Authenticator è consigliato)
+![Aggiungi metodo](https://user-images.githubusercontent.com/100677672/157471773-0a4e33e2-4acb-4332-812f-ae983d88b18c.jpg)
+- Scaricare Authenticator se necessario
+- Seguire la procedura
+![Aggiunta Authenticator](https://user-images.githubusercontent.com/100677672/157472228-bc25980a-f2af-4091-b7c4-2da429aa68bb.jpg)
+![](https://user-images.githubusercontent.com/100677672/157472352-596305f6-0578-4fef-a9e4-5aad64bd7648.jpg)
 
 
 
