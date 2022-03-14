@@ -89,7 +89,7 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 [20220210_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8110508/20220210_MatriceCosti.xlsx)
  con la issue #5744 (nuove regole per BVS attive dal 01/02/202 e disattivazione regole CREVAL dal 07/02/2022)
 
-* ULTIMA VERSIONE - File per regole introdotte a marzo 2022 [20220303_MatriceCosti.xlsx]https://github.com/CodicePlastico/backlog-nsa/files/8246171/20220303_MatriceCosti.xlsx)
+* ULTIMA VERSIONE - File per regole introdotte a marzo 2022 [20220303_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8246171/20220303_MatriceCosti.xlsx)
  con la issue #5791
 
 ## Tipi di costo
