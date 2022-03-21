@@ -85,7 +85,7 @@
 | GesFin.Consultants.Server | 192.168.1.162 | 192.168.1.158 | Servizio windows - repository: GesFin.Consultants **NOTA** a maggio 2020 abbiamo dovuto rimuovere un progetto da Octopus, poichè è stata "rivalutata" la nostra licenza e il numero massimo di progetti gestibili è 5, mentre noi ne avevamo sei. Abbiamo deciso di "sacrificare" il progetto "Gesfin.Consultants", in quanto è un progetto su cui interveniamo raramente. Quindi ricordarsi che per effettuare deploy di modifiche a questo repo è necessario intervenire manualmente! |
 | Chiron | 192.168.1.111 | 192.168.117 |  |
 | Eris | 192.168.1.111 | 192.168.117 |  |
-| Anaconda.Frontend | [http://test.anaconda.nsa.local/](http://test.anaconda.nsa.local/) - [demo PEF Ingenii](https://demo-pef-ingenii.nsaservizi.com/) | [https://report.nsaservizi.com/](https://report.nsaservizi.com/) |  |
+| Anaconda.Frontend | [Test PEF (192.168.1.111)](http://test.anaconda.nsa.local/) - [Demo PEF Ingenii (192.168.1.117)](https://demo-pef-ingenii.nsaservizi.com/) | [https://report.nsaservizi.com/](https://report.nsaservizi.com/) |  |
 | Anaconda.Backend | 192.168.1.111 | Non ancora presente in ambiente di produzione |  |
 | Jupiter |  |  |  |
 | Neptune | [http://test.neptune.nsa.local](http://test.neptune.nsa.local) | [http://neptune.nsa.local](http://neptune.nsa.local) (192.168.1.92) | repository: neptune - swagger: /swagger/index.html |
