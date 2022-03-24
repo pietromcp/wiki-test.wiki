@@ -85,6 +85,7 @@ Indice:
  - [Aggiunta documenti ad un fascicolo in ambiente di TEST](Gesdoc_Aggiunta-documenti-ad-un-fascicolo-in-ambiente-di-TEST)
  - [[Assistenza] Risoluzione problema campanelle](Gesdoc_%5BAssistenza%5D-Risoluzione-problema-campanelle)
  - [Estrazione Clienti Fornitori da Aggiornamento Pregresso Medatati](Gesdoc_Estrazione-Clienti-Fornitori)
+ - [Verifica documenti inviati ad OCR e bloccati perchè protetti](Gesdoc_Verifica_documenti_inviati_ocr_bloccati)
 
 ## Applicativo consulenti
 
