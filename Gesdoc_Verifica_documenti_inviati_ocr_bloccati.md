@@ -1,0 +1,20 @@
+Da luglio 2021 è stato introdotto un flusso di estrazione metadati da alcune tipologie di documenti caricati dal portale gesfinTech, a cura di un servizio di OCR (Abbyy) gestito da Fabio Pulina; l'estrazione automatica (o semi-automatica) dei metadati alleggerisce il lavoro prettamente manuale e soggetto ad errori degli operatori di Gesdoc.
+
+Il progetto che si occupa di gestire l'integrazione con il servizio di OCR Abbyy è GesFin.Integration.Softeco (che è nato come progetto proxy verso altri fornitori, tra cui principalmente Algowatt (ex Softeco)). 
+
+Capita ogni tanto che i documenti caricati dal cliente, che il nostro servizio deposita in una folder condivisa con Abbyy per una sua successiva elaborzione, risultino protetti e pertanto Abbyy non è in grado di procedere con l'elaborazione (i documenti pertanto vengono spostati automticamente da Abbyy in un cartella dedicata di "eccezioni"). Pulina sta valutando con NSA una strategia per essere notificato quando avvengono questi episodi, in modo da intervenire manualmente togliendo la protezione dai documenti e "ri-attivando" l'elaborazione.
+
+Un'ultima nota: per alcune tipologie (3 su 4) configurte per questo flusso OCR, l'estrazione dei metadati, a meno di scarsa leggibilità del documento, avviene tutta in modo automatico; per una tipologia (Documento di identità) e per i casi in cui le altre tipologie documento sono poco leggibili, Abbyy fa visualizzare ad alcuni operatori di Gesdoc, in una UI ad hoc, l'elenco dei documenti da verificare "manualmente". Gli operatori man mano scorrono questi documenti e popolano "mnualmente" i metadati (sfruttando alcune funzionalità di seleziona-incolla per accelerare questo processo).
+
+Nel frattempo, come possiamo sapere se avvengono questi episodi, per far intervenire Fabio?
+
+1) Nsa può aprire una richiesta di assistenza segnalando che un documento che si trova in stato di "da scansionare" (che indica, per i documenti provenienti da gesfin tech, che siamo in attesa di una validazione del documento), che appartiene ad una delle tipologie che vengono inviate a flusso OCR, non risulta nella console di verifica di Abbyy
+
+2) Possiamo effettuare noi alcune query "di diagnostica":
+
+- db `softeco`, tabella `dpa.documents`, filtro `{done: false}`: identifichiamo tutti i documenti che non sono stati elaborati da OCR
+- non considieriamo quelli della giornata odierna (perchè potrebbero essere ancora da verificare a cura degli operatori)
+- quelli precedenti verifichiamo se esiste un record nella seguente tabella: server sql `prodabbyysql.nsa.local` credenziali prod `DataReader_CP` e `CastelMella!21_5`, query `select * from AllBatchView where Name = 'XXXXXXXXX'`
+- se non esiste un record vuol dire che Abbyy non è riuscito a processare il documento (aprirlo) per poter continuare elaborzione; si tratta quindi di documenti da segnalare
+
+In entrambi i casi, una volta identificati gli id dei documenti, mandiamo una mail a Fabio Pulina chiedendo se può verificare i documenti XXX. Una volta che Fabio risponde, verificare che il documento sia presente nella tabella SQL e avvisare NSA (nel caso di assistenze).
