@@ -12,7 +12,7 @@ Nel frattempo, come possiamo sapere se avvengono questi episodi, per far interve
 
 2) Possiamo effettuare noi alcune query "di diagnostica":
 
-- db `softeco`, tabella `dpa.documents`, filtro `{done: false}`: identifichiamo tutti i documenti che non sono stati elaborati da OCR
+- db `softeco`, tabella `dpa.documents`, filtro `{Done: false}`: identifichiamo tutti i documenti che non sono stati elaborati da OCR
 - non considieriamo quelli della giornata odierna (perchè potrebbero essere ancora da verificare a cura degli operatori)
 - quelli precedenti verifichiamo se esiste un record nella seguente tabella: server sql `prodabbyysql.nsa.local` credenziali prod `DataReader_CP` e `CastelMella!21_5`, query `select * from AllBatchView where Name = 'XXXXXXXXX'`
 - se non esiste un record vuol dire che Abbyy non è riuscito a processare il documento (aprirlo) per poter continuare elaborzione; si tratta quindi di documenti da segnalare
