@@ -112,6 +112,16 @@ Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIO
 | Cliente  | **Costi garanzia**         | COSTO GARANZIA                 | WarrantyCostCalculationRules**                |
 | Cliente  | **Costi istruttoria banca**| COSTI ISTRUTTORIA BANCA        | BankPreliminaryCostCalculationRules           |
 | Cliente  | **Costi fissi a cliente**  | COSTI FISSI NSA                | CustomerCommissionCostCalculationRules        |
+ 
+- le tabelle Caiman sono legate tutte ad un unico foglio chiamato 'Applicativo Consulenti'. Ogni tabella è legata ad una colonna del foglio.
+
+|Tipo Costo| Voce Caiman             | Colonna excel                  | Tabella                                               |
+|----------|-------------------------|--------------------------------|-------------------------------------------------------|
+|          | ****                    | COSTO PRESENTAZIONE DOMANDA 662| Caiman.Eligibility662VerificationCostCalculationRules |
+|          | ****                    | COSTI GARANZIA                 | Caiman.WarrantyCostCalculationRules                   |
+|          | ****                    | COSTI ISTRUTTORIA BANCA        | Caiman.BankPreliminaryCostCalculationRules            |
+|          | ****                    | COSTI FISSI NSA                | Caiman.BankPreliminaryCostCalculationRules            |
+|          | ****                    | COSTI PROCESSO DI GARANZIA     | Caiman.CostiProcessoGaranziaRules                     |
 
 \* I fogli excel che finiscono con "SERVICE" sono relativi ai fascicoli creati dall'utente _system_ che ha id _1_ e le regole ad essi relativi si trovano in tabelle specifiche.
 
@@ -156,6 +166,8 @@ Database.ExecuteNonQuery(@"INSERT INTO BankPreliminaryCostCalculationRules (Id, 
                     (140,'BANCA DEL PIEMONTE','206', 'LawIdNotIn(1418, 1461, 1488) && ModPresentazioneMccId == 8', 'Descriptive', 'Non è previsto un compenso per questa combinazione di prodotto', '2018-07-12', '2999-01-01', '')");
 ```
 **N.B.** Da 4 righe del foglio excel sono state estratte, in questo _specifico_ caso, 8 regole, perché l'ultima colonna rappresenta il `Value` da utilizzare sotto le stesse condizioni ma con legge di riferimento diversa da 662. __Sebbene più regole abbiano lo stesso `Value` (potrebbero essere potenzialmente "accorpate" in un'unica regola) lasciamo che ad ogni riga del foglio excel corrisponda una regola, per questioni di leggibilità e manutenibilità__.
+
+**N.B.2**: Per le tabelle Caiman le righe del foglio csv si riferiscono alle tabelle nel foglio 'Applicativo Consulenti'. Le tabelle sono attualmente 5 e legate ai prodotti (per esempio: 'Finanziamento' e 'Linee a Breve'). Per ogni tabella in cui compare una banca ci può essere una riga del csv di excel con specificato il prodotto corrispondente alla tabella. Per avere un esempio si possono guardare le regole aggiunte in data 01/04/2022
 
 ll `TypeValue` può essere _Fixed_, _Descriptive_ o _Calculate_.
 
