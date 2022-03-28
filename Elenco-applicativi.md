@@ -102,6 +102,7 @@
 | GesDoc.Service (in uso ?) | 192.168.1.162 | 192.168.1.158 |  |
 | Catalina | [http://test.catalina.nsa.local](http://test.catalina.nsa.local) | [http://catalina.nsa.local](http://catalina.nsa.local) |  |
 | Orion | https://test.orion.nsa.local (192.168.1.111) | [https://orion.nsa.local](https://orion.nsa.local) (192.168.1.117) |  |
+| Turtle | https://test.turtle.nsa.local (192.168.1.111) | |  |
 
 ## GesfinTECH
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio) |
