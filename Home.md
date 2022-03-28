@@ -124,8 +124,9 @@ Indice:
 - [Modifica Mail](Gesfin.Cloud_ModificaMail)
 
 ## GesfinTECH
-- [Creazione e configurazione utente in ambiente di TEST](GesfinTec/Creazione-e-configurazione-nuovo-utente-in-ambiente-di-TEST)
-- [Cancellazione analisi banca](GesfinTECH/Cancellazione-analisi-banca)
+- [Creazione e configurazione utente in ambiente di TEST](GesfinTec_Creazione-e-configurazione-nuovo-utente-in-ambiente-di-TEST)
+- [Cancellazione analisi banca](GesfinTECH_Cancellazione-analisi-banca)
+- [Protocolli di autenticazione](GesfinTECH_Protocolli-di-autenticazione)
 
 ## Taipan - Portale 25/30K
 - [Esportazione pratiche (mongo shell script)](Esportazione-pratiche-25K)
