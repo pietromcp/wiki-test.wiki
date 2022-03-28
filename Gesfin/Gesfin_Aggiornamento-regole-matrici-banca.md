@@ -114,7 +114,8 @@ Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIO
 | Cliente  | **Costi fissi a cliente**  | COSTI FISSI NSA                | CustomerCommissionCostCalculationRules        |
 
 \* I fogli excel che finiscono con "SERVICE" sono relativi ai fascicoli creati dall'utente _system_ che ha id _1_ e le regole ad essi relativi si trovano in tabelle specifiche.
-\** La tabella WarrantyCostCalculationRules esiste ancora ma il foglio corrispondente 'Costo Garanzia' è stato rimosso dal file di excel. Tutte le regole della tabella WarrantyCostCalculationRules sono state disattivate in data 01/04/2022
+
+** La tabella WarrantyCostCalculationRules esiste ancora ma il foglio corrispondente 'Costo Garanzia' è stato rimosso dal file di excel. Tutte le regole della tabella WarrantyCostCalculationRules sono state disattivate in data 01/04/2022
 
 Un'altra voce di Gesfin che ci interessa (soprattutto per testare le regole) è **Costi verifica ammissibilità L662/96** (che nelle regole prende il nome di `Eligibility662VerificationCost`): questa voce viene inserita "a mano" dall'utente in base al contratto stipulato con l'azienda e viene utilizzato per calcolare gli altri costi. Rappresenta il costo che NSA chiede al cliente per "verificare" se esso risulta ammissibile per poter chiedere un finanziamento (o altro prodotto) che afferisce al fondo di garanzia 662.
 
