@@ -89,8 +89,11 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 [20220210_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8110508/20220210_MatriceCosti.xlsx)
  con la issue #5744 (nuove regole per BVS attive dal 01/02/202 e disattivazione regole CREVAL dal 07/02/2022)
 
-* ULTIMA VERSIONE - File per regole introdotte a marzo 2022 [20220303_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8246171/20220303_MatriceCosti.xlsx)
+* File per regole introdotte a marzo 2022 [20220303_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8246171/20220303_MatriceCosti.xlsx)
  con la issue #5791 ( CEFIN nei fogli INCARICO A BANCA CONSULENTE, INCARICO A BANCA SERVICE, COSTI FISSI NSA)
+* ULTIMA VERSIONE - File per regole introdotte a marzo 2022 [20220321_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8361587/20220321_MatriceCosti.xlsx) con la issue #5814 (rimozione del costo garanzia dalle regole dal 01/04/2022)
+
+
 
 ## Tipi di costo
 Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIONE" si trovano i costi. Nella tabella di seguito sono in relazione:
@@ -106,11 +109,12 @@ Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIO
 | Banca    | **Mediazione a banca**     | MEDIAZIONE A BANCA 662 CONS    | MediationAtBankCostCalculationRules           |
 | Banca    | **Mediazione a banca**     | MEDIAZIONE A BANCA 662 NO CONS | MediationAtBankCostCalculationRules           |
 | Banca    | **Mediazione a banca**     | MEDIAZIONE A BANCA SERVICE\*   | MediationAtBankUserSystemCostCalculationRules |
-| Cliente  | **Costi garanzia**         | COSTO GARANZIA                 | WarrantyCostCalculationRules                  |
+| Cliente  | **Costi garanzia**         | COSTO GARANZIA                 | WarrantyCostCalculationRules**                |
 | Cliente  | **Costi istruttoria banca**| COSTI ISTRUTTORIA BANCA        | BankPreliminaryCostCalculationRules           |
 | Cliente  | **Costi fissi a cliente**  | COSTI FISSI NSA                | CustomerCommissionCostCalculationRules        |
 
 \* I fogli excel che finiscono con "SERVICE" sono relativi ai fascicoli creati dall'utente _system_ che ha id _1_ e le regole ad essi relativi si trovano in tabelle specifiche.
+\** La tabella WarrantyCostCalculationRules esiste ancora ma il foglio corrispondente 'Costo Garanzia' è stato rimosso dal file di excel. Tutte le regole della tabella WarrantyCostCalculationRules sono state disattivate in data 01/04/2022
 
 Un'altra voce di Gesfin che ci interessa (soprattutto per testare le regole) è **Costi verifica ammissibilità L662/96** (che nelle regole prende il nome di `Eligibility662VerificationCost`): questa voce viene inserita "a mano" dall'utente in base al contratto stipulato con l'azienda e viene utilizzato per calcolare gli altri costi. Rappresenta il costo che NSA chiede al cliente per "verificare" se esso risulta ammissibile per poter chiedere un finanziamento (o altro prodotto) che afferisce al fondo di garanzia 662.
 
