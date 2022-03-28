@@ -167,7 +167,7 @@ Database.ExecuteNonQuery(@"INSERT INTO BankPreliminaryCostCalculationRules (Id, 
 ```
 **N.B.** Da 4 righe del foglio excel sono state estratte, in questo _specifico_ caso, 8 regole, perché l'ultima colonna rappresenta il `Value` da utilizzare sotto le stesse condizioni ma con legge di riferimento diversa da 662. __Sebbene più regole abbiano lo stesso `Value` (potrebbero essere potenzialmente "accorpate" in un'unica regola) lasciamo che ad ogni riga del foglio excel corrisponda una regola, per questioni di leggibilità e manutenibilità__.
 
-**N.B.2**: Per le tabelle Caiman le righe del foglio csv si riferiscono alle tabelle nel foglio 'Applicativo Consulenti'. Le tabelle sono attualmente 5 e legate ai prodotti (per esempio: 'Finanziamento' e 'Linee a Breve'). Per ogni tabella in cui compare una banca ci può essere una riga del csv di excel con specificato il prodotto corrispondente alla tabella. Per avere un esempio si possono guardare le regole aggiunte in data 01/04/2022
+**N.B.2**: Per le tabelle Caiman le righe del foglio csv si riferiscono alle tabelle nel foglio 'Applicativo Consulenti'. Nel momento in cui si scrive, le tabelle sono 5 e legate ai prodotti (per esempio: 'Finanziamento' e 'Linee a Breve'). Per ogni tabella in cui compare una banca ci può essere una riga del csv di excel con specificato il prodotto corrispondente alla tabella. Per avere un esempio si possono guardare le regole aggiunte in data 01/04/2022
 
 ll `TypeValue` può essere _Fixed_, _Descriptive_ o _Calculate_.
 
