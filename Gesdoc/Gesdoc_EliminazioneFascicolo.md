@@ -26,6 +26,10 @@ Effettuare nel db **`gesfin`** le seguenti query ed eseguire ciò che viene indi
 
  - `db.getCollection('eccezioniDocumentazioneArchivio').find({"LinkedResource.Value": "XXX"})` --> eliminare eventuale record ritornato. In questo modo stiamo rimuovendo un'eventuale "eccezione archiviazione" impostata per tale fascicolo.
 
+ - `db.getCollection('draftExternalDocuments').find({"LinkedResources.Value":"XXX"})` --> se nei linkedResources è presente solo il nostro companyFile, allora rimuovere il record intero, altrimenti andare in modifica del record e rimuovere solamente il riferimento al nostro fascicolo.
+
+ - `db.getCollection('externalDocuments').find({"LinkedResources.Value":"XXX"})` --> se nei linkedResources è presente solo il nostro companyFile, allora rimuovere il record intero, altrimenti andare in modifica del record e rimuovere solamente il riferimento al nostro fascicolo.
+  
 
 Effettuare nel db **`gesfin_cache`** la seguente query ed **eliminare** il record che si ottiene dalla query seguente:
 
