@@ -2,9 +2,8 @@
 * Visual Studio 2017 o superiori. Visual Studio può essere scaricato da [MSDN](https://login.microsoftonline.com/): per accedere utilizzare le credenziali presenti in [LastPass](https://www.lastpass.com/) utilizzando come chiave di ricerca *visual studio*.
 * Docker Desktop for Windows
 * Terminale con Git
-* MongoDB 2.4
+* MongoDB 2.4 (La versione 2.4 non è più supportata in Windows. Utilizzare versione 3.4.4)
 * Client per MongoDb (se si utilizza Robo3T, per motivi di compatibilità con la versione 2.4, si consiglia di utilizzare la versione Robo3T 1.2.1 disponibile [qui](https://www.filehorse.com/download-robo-3t-robomongo/41167/): la versione, ahimè, è datata, ma tenuto conto che in PROD è in esecuzione la 2.4.6 è necessario utilizzare un client compatibile, altrimenti potrebbero verificarsi malfunzionamenti sul caricamento delle collections)
-NB: La versione 2.4 non funziona più su Windows. Per non creare complicazioni usare la versione 3.4.4
 
 PS: il presente elenco di applicazioni è relativo al setup in ambiente Microsoft Windows.
 
