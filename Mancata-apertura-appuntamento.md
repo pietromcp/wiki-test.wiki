@@ -16,7 +16,7 @@ Per verificare che il messaggio sia stato elaborato correttamente è possibile c
 
 ```sql
 select * from WorkflowMessages 
-where Parameters like '%8e9ccf01-9aac-4113-bf5e-ae6e012129e7%'
+where Parameters like '%appointmentId%'
 and MessageType = 'CreateCalendarAppointmentMessage'
 order by CreationDate desc
 
