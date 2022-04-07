@@ -6,6 +6,17 @@ Questo succede quando l'appuntamento:
 * è presente nel db di **Caiman** ma a causa di un errore questo non è presente nel dabase di **Orion**
 * la proprietà `AppointmentModeId`, presente nella tabella `AppointmentExtensions`, è importato su **3** (`AppointmentMode.Meeting`)
 
+**TIPS**
+```
+public enum AppointmentMode
+{
+   InPerson = 1,
+   Call = 2,
+   Meeting = 3,
+   Other = 4
+}
+```
+
 ```javascript
 // Caiman
 db.getCollection('activities').find({_id: 'activityId'});
