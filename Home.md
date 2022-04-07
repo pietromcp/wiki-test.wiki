@@ -93,6 +93,7 @@ Indice:
  - [Attivazione di nuovi consulenti per applicativo consulenti ](Attivazione-di-nuovi-consulenti-per-applicativo-consulenti)
  - [Generazione token per Google Calendar dei consulenti ](Gesfin_TokenGoogleCalendar)(_procedura non più richiesta dal 12/10 con passaggio da calendario google a calendario outlook_)
  - [Alleggerimento db consulente](AlleggerimentoDbConsulente) (_procedura non più richiesta; serviva per vecchio applicativo consulenti "LittleJohn"_)
+ - [Mancata apertura appuntamento](Mancata-apertura-appuntamento)
 
 ## Portali Banca
 
