@@ -2,7 +2,9 @@ Potrebbe verificarsi che all'apertura del dettaglio di un appuntamento venga mos
 
 ![Schermata 2022-04-07 alle 10 12 06](https://user-images.githubusercontent.com/632144/162152380-edf04229-d88f-4989-a307-1a0df48edf8e.png)
 
-Questo succede quando l'appuntamento è presente nel db di **Caiman** ma a causa di un errore questo non è presente nel dabase di **Orion**.
+Questo succede quando l'appuntamento:
+* è presente nel db di **Caiman** ma a causa di un errore questo non è presente nel dabase di **Orion**
+* la proprietà `AppointmentModeId`, presente nella tabella `AppointmentExtensions`, è importato su **3** (`AppointmentMode.Meeting`)
 
 ```javascript
 // Caiman
