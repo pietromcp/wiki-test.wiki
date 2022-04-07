@@ -33,3 +33,5 @@ begin transaction
 update WorkflowMessages set Status = 1 where Id = 0000
 --commit transaction
 ```
+
+Se tutto va a buon fine il messaggio dovrebbe passare a `Status = 3`.
