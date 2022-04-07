@@ -17,6 +17,8 @@ public enum AppointmentMode
 }
 ```
 
+### Recupero informazioni appuntamento
+
 ```javascript
 // Caiman
 db.getCollection('activities').find({_id: 'activityId'});
@@ -30,6 +32,8 @@ select top 100 AE.AppointmentModeId, A.* from Appointments A
 LEFT JOIN AppointmentExtensions AE WITH (NOLOCK) ON AE.IdAppuntamento = A.Id
 where A.Id = 'xxx'
 ```
+
+### Appuntamento nel workflow
 
 Per verificare che il messaggio sia stato elaborato correttamente è possibile consultare la tabella workflow e verificare se l'id dell'appuntamento sia andato in errore (`Status: 4`).
 
