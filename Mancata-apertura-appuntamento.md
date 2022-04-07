@@ -14,6 +14,12 @@ db.getCollection('activities').find({_id: 'activityId'});
 db.getCollection('appointments').find({_id: 'appointmentId'});
 ```
 
+```sql
+select top 100 AE.AppointmentModeId, A.* from Appointments A 
+LEFT JOIN AppointmentExtensions AE WITH (NOLOCK) ON AE.IdAppuntamento = A.Id
+where A.Id = 'xxx'
+```
+
 Per verificare che il messaggio sia stato elaborato correttamente è possibile consultare la tabella workflow e verificare se l'id dell'appuntamento sia andato in errore (`Status: 4`).
 
 ```sql
