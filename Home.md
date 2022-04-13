@@ -45,7 +45,9 @@ Indice:
  - [Configurazione Elmah ](Gesfin_Configurazione-Elmah)
  - [Eliminazione/Chiusura draft ](Gesfin_EliminaChiudiDraft)
  - [Importazione bilanci società persone AIDA ](Gesfin_Importazione-bilanci-società-persone-AIDA)
- - [Bloccare un'azienda alle call ](Gesfin_BloccareAziendaAlleCall)
+ - Blocchi azienda:
+   - [Bloccare un'azienda alle call ](Gesfin_BloccareAziendaAlleCall)
+   - [Aziende bloccate](Gesfin_Aziende-bloccate)
  - [Aggiornamento regole matrici banca ](Gesfin_Aggiornamento-regole-matrici-banca)
  - [Aggiornamento bilanci liste contact ](Gesfin_Aggiornamento-bilanci-filtri-liste-contact)
  - ~~[Eliminazione data concessione/data presentazione ](Gesfin_eliminazione-data-concessione-data-presentazione)~~ (_operazione non più richiesta per la data concessione in quanto abbiamo dato loro possibilità di farlo tramite UI_
@@ -55,7 +57,6 @@ Indice:
  - [Cancellare un'azienda](Gesfin_Cancellazione-Azienda)
  - [Riportare pratica da stato 7.erogazione a stato precedente](Gesfin_Riportare-pratica-da-stato-7.erogazione-a-stato-precedente)
  - [Sezione Dati Contratto](Gesfin1_Dati-Contratto)
- - [Aziende bloccate](Gesfin_Aziende-bloccate)
  - [Flusso FEA 2.0](Gesdoc_Flusso-FEA-2.0)
  - [Aggiunta ChangeTracking ad una tabella di SQL Server](gesfin1/Aggiunta-ChangeTracking-ad-una-tabella-di-SQL-Server)
  - [Check analisi](gesfin1_Check-analisi)
