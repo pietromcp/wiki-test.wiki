@@ -57,11 +57,13 @@ Indice:
  - [Cancellare un'azienda](Gesfin_Cancellazione-Azienda)
  - [Riportare pratica da stato 7.erogazione a stato precedente](Gesfin_Riportare-pratica-da-stato-7.erogazione-a-stato-precedente)
  - [Sezione Dati Contratto](Gesfin1_Dati-Contratto)
- - [Flusso FEA 2.0](Gesdoc_Flusso-FEA-2.0)
  - [Aggiunta ChangeTracking ad una tabella di SQL Server](gesfin1/Aggiunta-ChangeTracking-ad-una-tabella-di-SQL-Server)
  - [Check analisi](gesfin1_Check-analisi)
  - [Abilitazione sezione analisi](gesfin1/Abilitazione-sezione-analisi)
  - [Mancato allineamento Gesfin-Gesdoc](gesfin1/Mancato-allineamento-gesfin-gesdoc)
+
+## Gesfin1 / Arcturus (Flusso FEA 2.0)
+ - [Flusso FEA 2.0](Gesdoc_Flusso-FEA-2.0)
 
 ## Marketing (Applicativo campagne)
  - [Eliminazione massiva aziende da campagna](Marketing/Eliminazione-massiva-aziende)
