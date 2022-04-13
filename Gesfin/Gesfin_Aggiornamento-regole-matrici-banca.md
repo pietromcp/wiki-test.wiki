@@ -117,11 +117,11 @@ Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIO
 
 |Tipo Costo| Voce Caiman             | Colonna excel                  | Tabella                                               |
 |----------|-------------------------|--------------------------------|-------------------------------------------------------|
-|          | ****                    | COSTO PRESENTAZIONE DOMANDA 662| Caiman.Eligibility662VerificationCostCalculationRules |
-|          | ****                    | COSTI GARANZIA                 | Caiman.WarrantyCostCalculationRules                   |
-|          | ****                    | COSTI ISTRUTTORIA BANCA        | Caiman.BankPreliminaryCostCalculationRules            |
-|          | ****                    | COSTI FISSI NSA                | Caiman.BankPreliminaryCostCalculationRules            |
-|          | ****                    | COSTI PROCESSO DI GARANZIA     | Caiman.CostiProcessoGaranziaRules                     |
+|          | CostiPresentazioneDomanda662                    | COSTO PRESENTAZIONE DOMANDA 662| Caiman.Eligibility662VerificationCostCalculationRules |
+|          | CostiGaranzia                    | COSTI GARANZIA                 | Caiman.WarrantyCostCalculationRules                   |
+|          | CostiIstruttoriaBanca                    | COSTI ISTRUTTORIA BANCA        | Caiman.BankPreliminaryCostCalculationRules            |
+|          | CostiFissiNsa                    | COSTI FISSI NSA                | Caiman.BankPreliminaryCostCalculationRules            |
+|          | CostiGestionePratica(ex CostiProcessoGaranzia)                    | COSTI PROCESSO DI GARANZIA     | Caiman.CostiProcessoGaranziaRules                     |
 
 \* I fogli excel che finiscono con "SERVICE" sono relativi ai fascicoli creati dall'utente _system_ che ha id _1_ e le regole ad essi relativi si trovano in tabelle specifiche.
 
