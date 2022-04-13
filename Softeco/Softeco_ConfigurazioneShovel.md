@@ -1,4 +1,4 @@
-Shovel (dinamici) dalle nostre code di produzione ai loro server di pre/produzione
+Shovel (dinamici) dalle nostre code di produzione ai loro server di pre/produzione (ultimo aggiornamento avvenuto contestualmente alla issue https://github.com/CodicePlastico/backlog-nsa/issues/5815); 
 
 
 | VH         | Nome shovel               | Sorgente (VH)             | Sorgente (coda)           | Destinazione (VH)                                                 | Destinazione (exchange)|
