@@ -71,7 +71,7 @@ Indice:
 
 ## Gesdoc
 
- - [Annullare chiusura raccolta documenti ](Gesdoc_Annullare-Chiusura-Raccolta-Documenti)
+ - ~~[Annullare chiusura raccolta documenti ](Gesdoc_Annullare-Chiusura-Raccolta-Documenti)~~ (_operazione non più richiesta perchè automtizzata nel flusso gesdoc_)
  - [Configurazione nuovo utente Gesdoc ](Gesdoc_ConfigurazioneNuovoUtente)
  - [Eliminazione fascicolo Gesdoc ](Gesdoc_EliminazioneFascicolo)
  - [Eliminazione documento Gesdoc ](Gesdoc_EliminazioneDocumento)
