@@ -91,7 +91,10 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
 * File per regole introdotte a marzo 2022 [20220303_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8246171/20220303_MatriceCosti.xlsx)
  con la issue #5791 ( CEFIN nei fogli INCARICO A BANCA CONSULENTE, INCARICO A BANCA SERVICE, COSTI FISSI NSA)
-* ULTIMA VERSIONE - File per regole introdotte a marzo 2022 [20220321_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8361587/20220321_MatriceCosti.xlsx) con la issue #5814 (rimozione del costo garanzia dalle regole dal 01/04/2022)
+
+* File per regole introdotte a marzo 2022 [20220321_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8361587/20220321_MatriceCosti.xlsx) con la issue #5814 (rimozione del costo garanzia dalle regole dal 01/04/2022)
+
+* ULTIMA VERSIONE - File per le regole introdotte ad aprile 2022 [20220404_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8483908/20220404_MatriceCosti.xlsx) con la issue #5844 (Gesfin - aggiornamento matrice costi banca del 05/04/2022)
 
 
 
