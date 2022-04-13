@@ -39,7 +39,7 @@ Indice:
  - [Traduttore italiano/inglese Gesfin1](Gesfin1_ItalianoInglese)
  - [Importazione flusso Aida ](Gesfin_Aida)
    - [Geolocalizzazione RO - MI ](GeolocROMI)
-   - ~~[Allineamento nuovi bilancio per Softeco (ACL Zero) ](Softeco_AllineamentoNuoviBilanci)~~ (procedura non più richiesta)
+   - ~~[Allineamento nuovi bilancio per Softeco (ACL Zero) ](Softeco_AllineamentoNuoviBilanci)~~ (_procedura non più richiesta_)
    - [Ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco ](Softeco_RicalcoloAziende)
  - ~~[Eliminazione bilancio](Gesfin_EliminazioneBilancio)~~  (_procedura non più richiesta_)
  - [Configurazione Elmah ](Gesfin_Configurazione-Elmah)
@@ -48,7 +48,7 @@ Indice:
  - [Bloccare un'azienda alle call ](Gesfin_BloccareAziendaAlleCall)
  - [Aggiornamento regole matrici banca ](Gesfin_Aggiornamento-regole-matrici-banca)
  - [Aggiornamento bilanci liste contact ](Gesfin_Aggiornamento-bilanci-filtri-liste-contact)
- - [Eliminazione data concessione/data presentazione ](Gesfin_eliminazione-data-concessione-data-presentazione) (_operazione non più richiesta per la data concessione in quanto abbiamo dato loro possibilità di farlo tramite UI_
+ - ~~[Eliminazione data concessione/data presentazione ](Gesfin_eliminazione-data-concessione-data-presentazione)~~ (_operazione non più richiesta per la data concessione in quanto abbiamo dato loro possibilità di farlo tramite UI_
  - [Importazione file di rating bancario](GEsfin_importazione-rating-bancario)
  - [Refresh clienti banca](Gesfin_AggiornamentoClienti)
  - [Prevalutazione report](Gesfin_prevalutazione-report)
