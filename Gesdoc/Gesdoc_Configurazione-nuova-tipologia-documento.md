@@ -13,6 +13,13 @@ Lo step 0 si è concretizzato con i seguenti passaggi:
 La configurazione di una nuova tipologia documento (sia che venga chiesta per Gesfin sia che venga richiesta per Gesdoc) dovrà quindi tenere in considerazione anche la presenza del progetto Neptune.      
 **La creazione della tipologia in Neptune è il primo step da eseguire per configurare una nuova tipologia documento!**
 
+## Passo preliminare
+- Se non esistente, creare la nuova tipologi documento in Neptune (vedi sotto)
+- Se viene richiesto che la tipologia documento sia disponibile in Gesfin, censirla in Gesfin (vedi sotto)
+- Se viene richiesto che la tipologia documento sia disponibile in Gesdoc, censirla in Gesdoc (vedi sotto)
+- Se viene richiesto che la tipologia documento sia disponibile in entrambi i sistemi, eseguire entrambi i passi
+- Se viene richiesto che la tipologia documento, già censita e disponibile in un sistema, sia disponibile anche nell'altro sistema, procedere con l'**aggiornamento dei contesti della tipologia neptune** e con il **censimento della tipologia nel sistema mancante**
+
 ## Procedura per creazione nuova tipologia documento in Neptune
 
 Il progetto mette a disposizione l'api POST `/api/v1/templates` per la creazione di nuove tipologie documento.      
@@ -42,6 +49,7 @@ Il body è composto da descrizione e codice; con la modifica che introduce la is
 ```
 
 La descrizione è fornita da Nsa; il codice deve essere composto in modo che sia univoco e richiami la descrizione della tipologia.
+Nota bene: in ambiente di test eseguire la POST (o la PATCH qualora fosse necessario aggiornamento dei contesti), poi riportare nel tag deploy il json della tipologia creata; per il rilascio in produzione **COPIARE** il json manualmente nella collection di produzione; in questo modo manterremo uniformità tra gli id di test di produzione.
 
 ## Procedura per creazione nuova tipologia documento in Gesdoc
 
