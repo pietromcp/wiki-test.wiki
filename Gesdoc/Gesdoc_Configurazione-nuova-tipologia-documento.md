@@ -52,7 +52,7 @@ La descrizione è fornita da Nsa; il codice deve essere composto in modo che sia
 
 **Nota bene:** in ambiente di test eseguire la POST (o la PATCH qualora fosse necessario aggiornamento dei contesti), poi riportare nel tag deploy il json della tipologia creata; per il rilascio in produzione **COPIARE** il json manualmente nella collection di produzione; in questo modo manterremo uniformità tra gli id di test di produzione.
 
-## Procedura per creazione nuova tipologia documento in Gesdoc
+## Procedura per configurazione nuova tipologia documento in Gesdoc
 
 Per poter creare una nuova tipologia documento bisogna essere in possesso delle seguenti informazioni:
 - Descrizione della nuova tipologia (stringa)
@@ -101,3 +101,23 @@ INSERT INTO [Gesdoc].[DocumentsTypologies] (Id, Description) VALUES (112,'Dettag
 ```
 
 A livello di **documento di collaudo**, basta far verificare agli utenti che se accedono a Gesdoc -> Carica documenti -> identificano un fascicolo -> se nel "typeahead" in fondo alla pagina (chiamato `Documenti da caricare`) digitano la descrizione della nuova tipologia documento, essa compare nell'elenco
+
+## Procedura per configurazione nuova tipologia documento in Gesfin
+
+- Migrator RobinHood: inserire nuova tipologia documento (recuperare il primo id intero disponibile), specificando id intero identificato e la descrizione della tipologia impostata in Neptune
+
+`INSERT INTO [dbo].[AttachmentFileTypes] VALUES (52, 'Visius Cerved');`
+
+- RobinHood.Web: censire questa nuova tipologia anche nell'enumeration `AttachmentFileTypes`, specificando anche in questo caso l'id impostato al punto precedente e la descrizione impostata in Neptune
+
+- Migrator RobinHood: impostare una nuova riga di mapping tra la tipologia RobinHood e la corrispondente tipologia Neptune, specificando l'id "sql" impostato al primo punto e il **CODICE** della tipologia impostata in Neptune
+
+`INSERT INTO [Neptune].[DocumentsTypologiesMap] VALUES (52, 'VisiusCerved');`
+
+- Infine, la possibilità per gli utenti di poter allegare al fascicolo un documento di una determinata tipologia documento è specificato nel `CompanyDossierController` (RobinHood.Web), nel metodo di `AddFile`, in cui (brutto!!) vengono elencati gli id delle tipologie che è possibile aggiungere; quindi:
+  - se (come è di default) viene richiesto che la nuova tipologia sia disponibile per poter aggiungere nuovi file, va aggiunto l'id a questa lista
+  - se la richiesta fosse invece di far si che una determinata tipologia non sia più disponibile per l'aggiunta, va SOLO eliminato id da questa lista
+
+A livello di **documento di collaudo**, basta far verificare l'ultimo punto:
+- se è stato chiesto che la nuova tipologia sia disponibile: far verificre che essa compaia nel menu a tendina di aggiunta nuovo allegato nella pagina di dettaglio fascicolo, più far provare a caricare un nuovo file di questa tipologia e verificre che il caricmento e la visualizzione nella tabella allegati vada a buon fine
+- se è stato richiesto che la tipologia non sia più disponibile per l'aggiunta, far verificare che essa non compaia più nel menu a tendina di aggiunta nuovo allegato nella pagina di dettaglio fascicolo
