@@ -71,6 +71,9 @@ Indice:
 ## Contact center
  - [Contact center](Contact-center)
 
+## Gesfin / Gesdoc / Neptune
+ - [Configurazione nuova tipologia documento](Gesdoc_Configurazione-nuova-tipologia-documento)
+
 ## Gesdoc
 
  - ~~[Annullare chiusura raccolta documenti ](Gesdoc_Annullare-Chiusura-Raccolta-Documenti)~~ (_operazione non più richiesta perchè automtizzata nel flusso gesdoc_)
@@ -83,7 +86,6 @@ Indice:
  - [Assegnare una posizione in archivio / impostare posizione in archivio non necessaria ](Gesdoc_assegnareRimuoverePosizioneArchivio)
  - [Sbloccare documenti](Gesdoc_Sbloccare-documenti-inviati-a-Kofax)
  - [Importazione delle email](Gesdoc_Importazione-delle-email)
- - [Configurazione nuova tipologia documento](Gesdoc_Configurazione-nuova-tipologia-documento)
  - [Sezione verifica allegato 4 - flusso validazione/scarta](Gesdoc_flusso-validazione-scarta-allegato4)
  - [Aggiunta documenti ad un fascicolo in ambiente di TEST](Gesdoc_Aggiunta-documenti-ad-un-fascicolo-in-ambiente-di-TEST)
  - [[Assistenza] Risoluzione problema campanelle](Gesdoc_%5BAssistenza%5D-Risoluzione-problema-campanelle)
