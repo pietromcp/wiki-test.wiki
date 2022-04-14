@@ -49,7 +49,8 @@ Il body è composto da descrizione e codice; con la modifica che introduce la is
 ```
 
 La descrizione è fornita da Nsa; il codice deve essere composto in modo che sia univoco e richiami la descrizione della tipologia.
-Nota bene: in ambiente di test eseguire la POST (o la PATCH qualora fosse necessario aggiornamento dei contesti), poi riportare nel tag deploy il json della tipologia creata; per il rilascio in produzione **COPIARE** il json manualmente nella collection di produzione; in questo modo manterremo uniformità tra gli id di test di produzione.
+
+**Nota bene:** in ambiente di test eseguire la POST (o la PATCH qualora fosse necessario aggiornamento dei contesti), poi riportare nel tag deploy il json della tipologia creata; per il rilascio in produzione **COPIARE** il json manualmente nella collection di produzione; in questo modo manterremo uniformità tra gli id di test di produzione.
 
 ## Procedura per creazione nuova tipologia documento in Gesdoc
 
