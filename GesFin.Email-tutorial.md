@@ -110,7 +110,7 @@ N.B. _Quando viene richiesto un template viene solo generata una "bozza" che non
 ## 4) Ricercare e-mail archiviate
 
 Per ricercare le email-inviate basta effettuare una richiesta `GET` alla risorsa `emails` specificando nell'url tutti i parametri utili alla ricerca.
-Ad esempio in Gesfin i `ContextParameter` possibili ad oggi sono:  `Context`, `Template`, `IdFascicolo`, `AppointmentMailId`.
+Ad esempio in Gesfin i `ContextParameter` possibili ad oggi sono:  `Context`, `Template`, `IdFascicolo`, `IdDocumento`.
 
 Esempio:
 Il link `{{emails_url}}/emails?Context=ControlloRespinte&Template=ControlloRespintePositivo&IdFascicolo=64cb2134-56e6-4975-ac8f-a87000c0d20b` restituirà tutte le email del contesto _ControlloRespinte_ che sono state utilizzate creando il template _ControlloRespintePositivo_ e che sono relative al fascicolo con l'id specificato.
