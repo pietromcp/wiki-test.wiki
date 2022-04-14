@@ -1,5 +1,5 @@
 ## Contesto
-La gestione di tipologie documenti e documenti dovrà essere in carico al contesto [Neptune](https://gitlab.com/codiceplastico/NsaGroup/neptune).    
+La gestione di tipologie documenti e documenti dovrà essere in carico al contesto [Neptune](https://github.com/CodicePlastico/neptune).    
 L'obiettivo è (a tendere) di avere un unico owner dei documenti, andando ad eliminare le diverse gestioni di Gesdoc, Gesfin, applicativo ufficio analisi, etc..
 La transizione non sarà immediata e verrà completata per step successivi.
 
