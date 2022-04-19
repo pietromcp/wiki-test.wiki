@@ -21,5 +21,8 @@ In entrambi i casi, una volta identificati gli id dei documenti, mandiamo una ma
 
 
 Su alcuni documenti Fabio non è stato in grado di intervenire (riporto tra parentesi la motivazione riportata da Fabio):
+- 60f99579d52ff81d94fcdb37 (corrotto)
+- 61d5beddd52ff71c401d7a39 (corrotto)
+- 61ea8ba7d52ff718f4809e95 (corrotto)
 - 6231f131d52ff714bc7d2175 (Corrotto)
 - 6239eefbd52ff7165c2d213c (troppe protezioni)
