@@ -13,7 +13,7 @@ PS: il presente elenco di applicazioni è relativo al setup in ambiente Microsof
 Clonare il [repo GesFin.Documentation](https://gitlab.com/codiceplastico/NsaGroup/gesfin.documentation). Non è necessaria una specifica gerarchia di cartelle per il funzionamento del progetto.
 
 ### Nuget Origin in Visual Studio
-Seguire quanto indicato in https://gitlab.com/codiceplastico/NsaGroup/tech/-/wikis/On-boarding-team-NSA/On-boarding-Nuget-origins
+Seguire quanto indicato in https://github.com/CodicePlastico/tech/wiki/On-boarding-Nuget-origins
 
 ### RabbitMQ
 * Scaricare immagine `docker pull rabbitmq:3.6.6`
