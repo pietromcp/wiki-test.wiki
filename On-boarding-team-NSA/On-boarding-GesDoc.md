@@ -3,7 +3,7 @@
 * Docker Desktop for Windows
 * Terminale con Git
 * MongoDB 2.4 (La versione 2.4 è problematica in Windows. Utilizzare versione 3.4.4 o un container con Hyper-V)
-* Client per MongoDb (se si utilizza Robo3T, per motivi di compatibilità con la versione 2.4, si consiglia di utilizzare la versione Robo3T 1.2.1 disponibile [qui](https://www.filehorse.com/download-robo-3t-robomongo/41167/): la versione, ahimè, è datata, ma tenuto conto che in PROD è in esecuzione la 2.4.6 è necessario utilizzare un client compatibile, altrimenti potrebbero verificarsi malfunzionamenti sul caricamento delle collections)
+* Client per MongoDb (se si utilizza Robo3T, per motivi di compatibilità con la versione 2.4, si consiglia di utilizzare la versione Robo3T 1.2.1 disponibile [qui](https://github.com/Studio3T/robomongo/releases/download/v1.2.1/robo3t-1.2.1-windows-x86_64-2e371d2.exe): la versione, ahimè, è datata, ma tenuto conto che in PROD è in esecuzione la 2.4.6 è necessario utilizzare un client compatibile, altrimenti potrebbero verificarsi malfunzionamenti sul caricamento delle collections)
 
 PS: il presente elenco di applicazioni è relativo al setup in ambiente Microsoft Windows.
 
