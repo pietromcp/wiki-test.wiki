@@ -10,7 +10,7 @@ PS: il presente elenco di applicazioni è relativo al setup in ambiente Microsof
 ## Configurazione locale ##
 
 ### Repository
-Clonare il [repo GesFin.Documentation](https://gitlab.com/codiceplastico/NsaGroup/gesfin.documentation). Non è necessaria una specifica gerarchia di cartelle per il funzionamento del progetto.
+Clonare il [repo GesFin.Documentation](https://github.com/CodicePlastico/GesFin.Documentation). Non è necessaria una specifica gerarchia di cartelle per il funzionamento del progetto.
 
 ### Nuget Origin in Visual Studio
 Seguire quanto indicato in https://github.com/CodicePlastico/tech/wiki/On-boarding-Nuget-origins
