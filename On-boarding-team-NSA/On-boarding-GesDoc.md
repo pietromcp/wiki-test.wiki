@@ -21,7 +21,7 @@ Seguire quanto indicato in https://github.com/CodicePlastico/tech/wiki/On-boardi
 * Verificare che il container sia up&running accedendo alla pagina di gestione `http://localhost:15672/#/` (credenziali: guest/guest)
 
 #### Creazione virtual host
-Per la corretta esecuzione dell'applicativo è necessario creare il virtual host *gesfin.full*. I passi dettagliati per creare un virtual host sono documentati [qui](https://gitlab.com/codiceplastico/NsaGroup/tech/-/wikis/On-boarding-team-NSA/On-boarding-RobinHood#creazione-virtual-host): seguire la procedura sostituendo il termine *evolution* con *gesfin.full*.
+Per la corretta esecuzione dell'applicativo è necessario creare il virtual host *gesfin.full*. I passi dettagliati per creare un virtual host sono documentati [qui](https://github.com/CodicePlastico/tech/wiki/On-boarding-RobinHood): seguire la procedura sostituendo il termine *evolution* con *gesfin.full*.
 
 ### MongoDB
 * Scaricare immagine e creare container con il comando `docker run --name mongo-gesdoc -p 27300:27017 --restart always -d mongo:2.4.10`. La versione, ahimè, è datata, ma tenuto conto che in PROD è in esecuzione la 2.4.6 è necessario utilizzare anche in locale una versione compatibile, altrimenti potrebbero verificarsi malfunzionamenti sull'importazione delle collections. (in Windows, con docker, la versione 2.4.10 non è più supportata: utilizzare la versione 3.4.4)
