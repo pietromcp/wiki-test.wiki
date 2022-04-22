@@ -19,10 +19,11 @@ Nel frattempo, come possiamo sapere se avvengono questi episodi, per far interve
 
 In entrambi i casi, una volta identificati gli id dei documenti, mandiamo una mail a Fabio Pulina chiedendo se può verificare i documenti XXX. Una volta che Fabio risponde, verificare che il documento sia presente nella tabella SQL e avvisare NSA (nel caso di assistenze).
 
-
 Su alcuni documenti Fabio non è stato in grado di intervenire (riporto tra parentesi la motivazione riportata da Fabio):
 - 60f99579d52ff81d94fcdb37 (corrotto)
 - 61d5beddd52ff71c401d7a39 (corrotto)
 - 61ea8ba7d52ff718f4809e95 (corrotto)
 - 6231f131d52ff714bc7d2175 (Corrotto)
 - 6239eefbd52ff7165c2d213c (troppe protezioni)
+
+__TODO: dal 20/04 il flusso OCR è stato esteso anche ai documenti inviati tramite flusso email e flusso scansioni, il flusso è leggermente differente a livello di interazione in gesdoc, lato progetto IntegrationSofteco è stata aggiunta la Source nel documento, per discernere il canale di arrivo; aggiornare la wiki spiegando le differenze__
