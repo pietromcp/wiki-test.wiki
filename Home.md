@@ -61,6 +61,7 @@ Indice:
  - [Check analisi](gesfin1_Check-analisi)
  - [Abilitazione sezione analisi](gesfin1/Abilitazione-sezione-analisi)
  - [Mancato allineamento Gesfin-Gesdoc](gesfin1/Mancato-allineamento-gesfin-gesdoc)
+ - [Richiesta chiusura forzata fascicoli](https://github.com/CodicePlastico/backlog-nsa/wiki/Richiesta-chiusura-forzata-fascicoli)
 
 ## Gesfin1 / Arcturus (Flusso FEA 2.0)
  - [Flusso FEA 2.0](Gesdoc_Flusso-FEA-2.0)
