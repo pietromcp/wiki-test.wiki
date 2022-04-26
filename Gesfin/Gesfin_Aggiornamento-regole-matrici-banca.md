@@ -96,6 +96,9 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
 * ULTIMA VERSIONE - File per le regole introdotte ad aprile 2022 [20220404_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8483908/20220404_MatriceCosti.xlsx) con le issue #5844 (Gesfin - aggiornamento matrice costi banca del 05/04/2022) e #5843 (Caiman + Vega + Gesdoc - configurazione nuova banca AideXa) 
 
+* ULTIMA VERSIONE - File per le regole introdotte ad aprile 2022 [20220422_MatriceCosti_bis.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8562948/20220422_MatriceCosti_bis.xlsx) con le issue #5844 (Gesfin - aggiornamento matrice costi banca del 05/04/2022) e #5843 (Caiman + Vega + Gesdoc - configurazione nuova banca AideXa) (è un ulteriore aggiornamento rispetto alla matrice allegata originariamente)
+
+
 
 
 ## Tipi di costo
