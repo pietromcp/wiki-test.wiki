@@ -19,7 +19,7 @@ Trattavia Persa (6) => non ha esigenza di liquidità (7)
 
 Nella query per aggiornare i dati sostituire a XXX e YYY i valori corretti per `AppointmentState`, `AppointmentDetail`:
 
-`
+```
 begin TRANSACTION 
 
 DECLARE @NewAppointmentStateId AS INT = XXX
@@ -42,7 +42,7 @@ where Id in (
 
 --rollback TRANSACTION 
 
-`
+```
 Nota : il totale delle righe che dovrebbero risultare modificate dall'esecuzione dalle 2 query deve essere pari a 3 * numero di ID da modificare.
 infatti l'update del record in `CompanyFiles` genera oltre all'aggiornamento della riga stessa l'inserimento di una riga ulteriore a generata da un trigger.
 
