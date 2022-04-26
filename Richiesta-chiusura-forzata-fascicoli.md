@@ -11,7 +11,7 @@ e inserire un record in ```CompanyFileAppointmentStateHistory```
 
 Andare a recuperare il valore numerico per la motivazione di chiusura (per il campo AppointmentState) partendo da [StatoTrattativa.cs](https://github.com/CodicePlastico/RobinHood/blob/dev/src/CodicePlastico.RobinHood.Communication/Entities/StatoTrattativa.cs)
 
-e andando a trovare i valori corrispodenti alle classi inizializzate nella classe ```StatoTrattativa```
+trovare i valori corrispondenti alle classi inizializzate dalla classe ```StatoTrattativa```
 Per TrattativaPersa => 6 => vedere tabella ```DettaglioTrattativaPersa``` per il valore da usare in  ```AppointmentDetail```
 
 Casi già noti :
