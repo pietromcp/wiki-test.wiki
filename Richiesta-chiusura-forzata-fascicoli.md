@@ -1,5 +1,5 @@
 A fronte di una richiesta del tipo:
-chiedo di chiudere i seguenti fascicoli come "XXX" - motivazione di chiusura forzata "YYY"
+`chiedo di chiudere i seguenti fascicoli come "XXX" - motivazione di chiusura forzata "YYY"`
 
 Andare a verificare lo stato dei fascicoli nel db di RobinHood:
 
