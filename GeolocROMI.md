@@ -19,7 +19,7 @@ Le funzioni da chiamare sono in Program.cs.
 3. `CalcolaCoordinateAziende()`: Eseguire il metodo più volte (basta anche posizionarsi in debug alla fine del foreach e poi riportare il cursore alla riga in cui viene valorizzata la variabile “aziende”). Una query utile per capire quante ne mancano da geolocalizzare: `db.getCollection('aziende').count({CoordinateRicercate: {$eq: false}})`.
 Alcune aziende (poche) non potranno essere geolocalizzate perché prive di comune o di latitudine e longitudine.
 4. `AllineaFiliali()`: aggiorna le filiali confrontandole con quelle di gesfin3. Imposta il `coordinateValide `a false per tutte le filiali per cui è necessario ricalcolare le coordinate (perché nuove o perché hanno cambiato comune/indirizzo).
-5. `CalcolaCoordinateFiliali()`: Eseguire il metodo più volte (basta anche posizionarsi in debug alla fine del foreach e poi riportare il cursore alla riga in cui viene valorizzata la variabile “filiali”). 
+5. `CalcolaCoordinateFiliali()`: Eseguire il metodo più volte (basta anche posizionarsi in debug alla fine del foreach e poi riportare il cursore alla riga in cui viene valorizzata la variabile `filiali`). Continuare ad eseguirlo finché il `Count` della variabile `filiali` continua a descrescere a ogni esecuzione.
 7. Droppare la collection di mongo chiamata “assegnazioni”. 
 6. `CalcolaAssegnazioni()`: È un metodo che ci mette diversi minuti. 
 
