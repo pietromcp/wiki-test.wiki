@@ -63,12 +63,12 @@
 | GesFin.SalesManagement.Frontend | [http://192.168.1.162:3013](http://192.168.1.162:3013) | [http://192.168.1.158:3013](http://192.168.1.158:3013) | IIS, repository: GesFin.SalesManagement.Frontend |
 | GesFin.SalesManagement.Backend.Integration | 192.168.1.162 | 192.168.1.158 | repository: GesFin.SalesManagement.Backend |
 
-## Portale BVS (repository: GesFin.Bank.Bvs)
+## Portale BVS (repository: GesFin.Bank.Bvs) --- **portale DISMESSO ad aprile 2022**
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio) |
 |------|------|------------|----------------------------------------------|
 | Gesfin.Bank.Bvs | [http://192.168.1.178:3000](http://192.168.1.178:3000) | [http://192.168.1.146:3000](http://192.168.1.146:3000) | IIS |
 
-## Portale BPM (repository: GesFin.Bank.Bpm)
+## Portale BPM (repository: GesFin.Bank.Bpm) --- **portale DISMESSO ad aprile 2022 (compresa rimozione lato rabbitmq)**
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio) |
 |------|------|------------|----------------------------------------------|
 | Gesfin.Bank.Bpm | [http://192.168.1.178:8080](http://192.168.1.178:8080) | [https://sviluppo.bpmnsa.it](https://sviluppo.bpmnsa.it), (192.168.1.146) | IIS |
