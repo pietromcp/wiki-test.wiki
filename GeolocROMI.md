@@ -1,3 +1,4 @@
+# 1 - Recuperare ultima versione del database
 Questa wiki illustra la procedura per il ricalcolo delle assegnazioni tramite l'esecuzione dell'applicazione `Geolocalization` (situata nel repository codebase chiamato "earth"). 
 L'ultima versione del database è disponibile sul server 131 nella cartella D:\SCAMBIO\backup earth (geolocalizzazione). Il nome del file è earth_mongoexport_annomesegiorno.zip (per esempio earth_mongoexport_20220317).
 
@@ -11,7 +12,7 @@ for filename in *.bson; do mongorestore --db earth $filename; done
 docker cp nomedirectory nomecontainer:/tmp
 ```
 
-# Ricalcolo assegnazione
+# 2 - Ricalcolo assegnazione
 Una volta clonato il repository seguire **in ordine** questi step.
 Le funzioni da chiamare sono in Program.cs.
 1. `AllineaAziende(Milano)` e `AllineaAziende(Roma)`
@@ -23,7 +24,7 @@ Alcune aziende (poche) non potranno essere geolocalizzate perché prive di comun
 7. Droppare la collection di mongo chiamata “assegnazioni”. 
 6. `CalcolaAssegnazioni()`: È un metodo che ci mette diversi minuti. 
 
-# Esportazione risultati della collection "assegnazioni"
+# 3 - Esportazione risultati della collection "assegnazioni"
 
 1. Eseguire la mongoexport con i seguenti valori:
 `C:\MongoDb\bin>mongoexport -h localhost:27017 -d earth -c assegnazioni -f IdAzienda,CodiceFiscaleAzienda,CodiceBanca,CodiceFiliale  --csv -o assegnazioni.csv`
@@ -35,9 +36,14 @@ Dopo `-f` sono indicate tutte le proprietà del documento da esportare.
     3. Non deve essere presente l’ultima riga vuota. L’ultima riga deve coincidere con l’ultima riga dei dati.
 
 3. **Postporre** al nome della tabella esportata la data corrente in formato "_yyyymmdd".
-4. **Fare** una copia del database di MongoDb da mettere sul server .131 (per avere sempre un backup dell'ultimo database).
+
+# 4 - Copia del database
+**Fare** una copia del database di MongoDb da mettere sul server .131 (per avere sempre un backup dell'ultimo database).
 `mongodump -d earth --port 27017 -o D:\pathDoveVuoiEsportare`
-5. **Importare** il contenuto del file csv in tabella di staging in produzione utilizzando la seguente query. Per la query:
+
+# 5 - Importare il contenuto del file csv in tabella di staging in produzione 
+L'importazione viene eseguita utilizzando la seguente query. 
+Per la query:
     * Spostare il file csv sul disco D del server di produzione ove è presente SQL SERVER.
     * Modificare la data nella data corrente in formato "_yyyymmdd".
     * Nella query di bulk insert che segue, se dovesse andare in errore la bulk, impostare il row terminator a '0x0a'
@@ -98,7 +104,8 @@ SELECT * FROM Staging.AssegnazioniRomaMilano_yyyymmdd WHERE IdBanca IS NULL
 SELECT * FROM Staging.AssegnazioniRomaMilano_yyyymmdd WHERE IdFiliale IS NULL
 ```
 
-6. Infine, per l'aggiornamento delle assegnazioni salvate su database usare la seguente query.
+# 6 - Aggiornamento delle assegnazioni salvate sul database
+Infine, per l'aggiornamento delle assegnazioni salvate su database usare la seguente query.
 Per la query:
     * Sostituire la data con la data corrente in formato _yyyymmdd
 
