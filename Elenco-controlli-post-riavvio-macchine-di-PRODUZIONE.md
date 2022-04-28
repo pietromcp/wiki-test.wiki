@@ -67,7 +67,6 @@ Accedere in desktop remoto al server e:
   - E:\services\Gesdoc.Scanner.ScanGesdoc3\GesFin.Documentation.Scanner.exe
   - E:\services\GesFin.DocumentBuilder.Api\GesFin.DocumentBuilder.Api.exe (eseguire come amministratore)
   - E:\services\GesFin.SalesManagement.Backend.Integration\GesFin.SalesManagement.Backend.Integration.exe
-  - E:\services\Vega\Vega.Core.exe **N.B. - questo servizio dovrebbe stare nel cluster docker ma è stato temporaneamente spostato su una macchina windows per motivi di compatibilità - deve essere avviato solo qui e non nel cluster**
 - verificare che siano attivi i seguenti servizi con _avvio automatico_:
   - Bos.IO.Host.Service.Caronte
   - Bos.IO.Host.Service.Denormalizers
@@ -126,10 +125,8 @@ Gli stack attualmente attivi in ambiente di produzione sono:
 | pioneer          | 2 | Swarm |
 | proxy            | 1 | Swarm |
 | taipan-bvs       | 3 | Swarm |
-| ~~vega~~\* | 1 | Swarm |
+| vega             | 1 | Swarm |
 | voyager          | 2 | Swarm |
-
-\* SOSPESO, servizio spostato su server windows SRVGF3 192.168.1.158 
 
 
 ## Al termine del riavvio
