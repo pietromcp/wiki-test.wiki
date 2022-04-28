@@ -55,7 +55,6 @@ Accedere in desktop remoto al server e:
 Accedere in desktop remoto al server e: 
 - lanciare i seguenti "servizi" con _avvio manuale_:  
   - D:\Services\CodicePlastico.RobinHood.ACL\CodicePlastico.RobinHood.ACL.exe
-  - D:\Services\Gesfin.Banks.BPM.Integration\GesfinBank.Integration.Runner.exe
   - D:\Services\RobinHood.Evolution\CodicePlastico.RobinHood.EvolutionRunner
   - D:\Services\RobinHood.Integration\CodicePlastico.RobinHood.Integration.exe
 
