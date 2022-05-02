@@ -43,7 +43,7 @@ L'ambiente di test, in questo caso, è costituito dal database `RobinHood` che s
     <img width="500" alt="image" src="https://user-images.githubusercontent.com/97305465/166222255-368804f4-8a72-441b-a484-5eaf27d084b9.png">
 
 5. Cliccare la sezione `Schedules` nelle proprietà del Job, che mostra le sue pianificazioni. Cliccare `New` per crearne una nuova e indicare quanto segue:
-    * `Name`: scegliere un nome parlante, come `AIDA_test_2022_aprile`. Attenzione: è importante che il nome sia univoco cross-job;
+    * `Name`: scegliere un nome parlante, come `20220502 - importazione AIDA aprile 2022`. Attenzione: è importante che il nome sia univoco cross-job;
     * `Schedule type`: `One time`;
     * `Enabled`: spuntato;
     * `Date`/`Time`: aggiungere giusto un minuto alla data ora corrente.
@@ -80,11 +80,11 @@ Contestualmente, chiedere conferma per l'importazione in produzione (fuori orari
 
 # 3. Importare i file CSV in ambiente di produzione, fuori orario lavorativo
 Dopo aver ottenuto conferma da Marco o Devis, eseguire gli stessi passi indicati al punto 1. in produzione, con i seguenti accorgimenti:
-  * Collegarsi via Desktop Remoto alla macchina di produzione `PRODSQL01.nsa.local` (192.168.1.145);
-  * Nello scheduling del job `AIDA` impostare una data/ora fuori dall'orario lavorativo, ad esempio la sera alle 20.
+  * La macchina a cui collegarsi via Desktop Remoto è quella di produzione: `PRODSQLROBINHOOD.nsa.local` (192.168.1.113);
+  * Nello scheduling del job `AIDA` impostare una data/ora fuori dall'orario lavorativo, ad esempio la sera alle 21.30.
 
 # 4. Informare NSA sull'esito dell'importazione in produzione
-Al termine del job, il giorno lavorativo seguente, eseguire gli stessi passi del punto 2. ma rivolgendo le query di conteggio al db `RobinHood` di produzione ospitato su `PRODSQL01.nsa.local` (192.168.1.145). Inviare l'email a Marco e Devis per confermare l'avvenuta importazione in produzione e comunicare i conteggi.
+Al termine del job, il giorno lavorativo seguente, eseguire gli stessi passi del punto 2. ma rivolgendo le query di conteggio al db `RobinHood` di produzione ospitato su `PRODSQLROBINHOOD.nsa.local` (192.168.1.113). Inviare l'email a Marco e Devis per confermare l'avvenuta importazione in produzione e comunicare i conteggi.
 
 # 5. Passaggi successivi
 Dopo aver completato l'importazione Aida, è necessario eseguire due cose:
