@@ -71,10 +71,10 @@ SELECT COUNT(*) FROM Staging.Companies WHERE IsNew = 1;
 2. Inviare un'email a Marco Zanaglio e Devis Sertori, includendo anche `gesfin@codiceplastico.com` in CC, per informarli dei conteggi ottenuti.
 Contestualmente, chiedere conferma per l'importazione in produzione (fuori orario lavorativo).
 
-> Ciao Marco, ciao Devis,
+> Ogg: Importazione in test del flusso Aida di marzo<br><br>
+  Ciao Marco, ciao Devis,<br>
   abbiamo importato il flusso AIDA di marzo in ambiente di test.
-  L'importazione si è conclusa correttamente.
-  Sono stati importati 9664 nuovi bilanci e 165 nuove aziende.
+  L'importazione si è conclusa correttamente e sono stati importati 9664 nuovi bilanci e 165 nuove aziende.<br>
   Possiamo schedulare, se ci date conferma, l'esecuzione dell'importazione in ambiente di produzione per la serata odierna.
 
 # Fase preparatoria
