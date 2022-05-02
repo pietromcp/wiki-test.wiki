@@ -78,15 +78,15 @@ Contestualmente, chiedere conferma per l'importazione in produzione (fuori orari
   L'importazione si è conclusa correttamente e sono stati importati 9664 nuovi bilanci e 165 nuove aziende.<br>
   Possiamo schedulare, se ci date conferma, l'esecuzione dell'importazione in ambiente di produzione per la serata odierna.
 
-3. Importare i file CSV in ambiente di produzione, fuori orario lavorativo
-Eseguire gli stessi passi indicati al punto 1., con le seguenti modifiche:
+# 3. Importare i file CSV in ambiente di produzione, fuori orario lavorativo
+Dopo aver ottenuto conferma da Marco o Devis, eseguire gli stessi passi indicati al punto 1. in produzione, con i seguenti accorgimenti:
   * Collegarsi via Desktop Remoto alla macchina di produzione `PRODSQL01.nsa.local` (192.168.1.145);
-  * Nello scheduling del job `AIDA` impostare una data/ora fuori dall'orario lavorativo, ad esempio la sera alle 20, .
+  * Nello scheduling del job `AIDA` impostare una data/ora fuori dall'orario lavorativo, ad esempio la sera alle 20.
 
-4. Informare NSA sull'esito dell'importazione in produzione
+# 4. Informare NSA sull'esito dell'importazione in produzione
 Al termine del job, il giorno lavorativo seguente, eseguire gli stessi passi del punto 2. ma rivolgendo le query di conteggio al db `RobinHood` di produzione ospitato su `PRODSQL01.nsa.local` (192.168.1.145). Inviare l'email a Marco e Devis per confermare l'avvenuta importazione in produzione e comunicare i conteggi.
 
-5. Passaggi successivi
+# 5. Passaggi successivi
 Dopo aver completato l'importazione Aida, è necessario eseguire due cose:
    - la geolocalizzazione Roma-Milano [link](GeolocROMI)
    - ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco [link](Softeco_RicalcoloAziende)
