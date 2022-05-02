@@ -100,7 +100,7 @@
 | RobinHood.Flows (in uso?) | 192.168.1.178 |  |  |
 | GesDoc (in uso?) | [http://192.168.1.162:10016](http://192.168.1.162:10016) | 192.168.1.158 | IIS |
 | GesDoc.Service (in uso ?) | 192.168.1.162 | 192.168.1.158 |  |
-| Catalina | [http://test.catalina.nsa.local](http://test.catalina.nsa.local) | [http://catalina.nsa.local](http://catalina.nsa.local) |  |
+| Catalina | [http://test.catalina.nsa.local](http://test.catalina.nsa.local) | [http://catalina.nsa.local](http://catalina.nsa.local) | Il progetto gestisce l'anagrafica delle finalità e la configurazione delle finalità pre-delibera, post-delibera e contratto associate ad un fascicolo. |
 | Orion | https://test.orion.nsa.local (192.168.1.111) | [https://orion.nsa.local](https://orion.nsa.local) (192.168.1.117) |  |
 | Turtle | https://test.turtle.nsa.local (192.168.1.111) | |  |
 
