@@ -6,11 +6,11 @@ L'esportazione è formata da 8 file CSV che hanno un peso complessivo di circa 2
 # Checklist
 I file CSV devono essere importati in Gesfin, seguendo questi passi:
 
-1. Importare i file CSV in ambiente di test;
-2. Informare NSA sul numero di nuove aziende e nuovi bilanci importati in test e chiedere conferma a procedere con l'importazione in produzione;
-3. Importare i file CSV in ambiente di produzione, fuori orario lavorativo;
-4. Informare NSA sull'effettivo numero di nuove aziende e nuovi bilanci importati in produzione e chiudere la issue;
-5. Eseguire le azioni successive.
+1. [Importare i file CSV in ambiente di test](#1-importare-i-file-csv-in-ambiente-di-test);
+2. [Informare NSA sul numero di nuove aziende e nuovi bilanci importati in test e chiedere conferma a procedere con l'importazione in produzione](#2-informare-nsa-sullesito-dellimportazione-in-test);
+3. [Importare i file CSV in ambiente di produzione, fuori orario lavorativo](#3-importare-i-file-csv-in-ambiente-di-produzione-fuori-orario-lavorativo);
+4. [Informare NSA sull'effettivo numero di nuove aziende e nuovi bilanci importati in produzione e chiudere la issue](#4-informare-nsa-sullesito-dellimportazione-in-produzione);
+5. [Eseguire le azioni successive](#5-passaggi-successivi).
 
 Segue il dettaglio dei 5 passi elencati.
 
