@@ -3,17 +3,17 @@ Mensilmente, NSA ci fornisce un'esportazione da AIDA, un servizio sviluppato da 
 
 L'esportazione è formata da 8 file CSV che hanno un peso complessivo di circa 2GB e sono situati in una sottodirectory della share di rete `\\192.168.1.131\scambio`. NSA ci comunica, aprendo una issue, in quale specifica directory si trovano, ad esempio `\\192.168.1.131\scambio\Aida Aprile 2022`.
 
-## Checklist delle attività
-I file CSV devono essere importati nel database Gesfin.
+# Checklist
+I file CSV devono essere importati in Gesfin, seguendo questi passi:
 
 1. Importare i file CSV in ambiente di test;
 2. Informare NSA sul numero di nuove aziende e nuovi bilanci importati in test e chiedere conferma a procedere con l'importazione in produzione;
 3. Importare i file CSV in ambiente di produzione, fuori orario lavorativo;
 4. Informare NSA sull'effettivo numero di nuove aziende e nuovi bilanci importati in produzione e chiudere la issue.
 
-Segue il dettaglio delle 3 attività elencate.
+Segue il dettaglio dei 4 passi elencati.
 
-## 1. Importare i file CSV in ambiente di test
+# 1. Importare i file CSV in ambiente di test
 L'ambiente di test, in questo caso, è costituito dal database `RobinHood` che si trova su un'istanza Sql Server ospitata sulla macchina `TESTSQL01.nsa.local` (192.168.1.176). Collegarsi via Desktop Remoto a questa macchina e svolgere i seguenti punti:
 
 1. Aprire la directory `D:/Robinhood.Server/Data` ed eliminare gli eventuali file CSV già presenti perché usati per un'importazione precedente. È possibile eliminarli eseguendo il file `clean_folder.cmd`;
@@ -60,7 +60,22 @@ L'esecuzione potrebbe richiedere da 40 minuti a svariate ore, in base alla mole 
 
    <img width="362" alt="image" src="https://user-images.githubusercontent.com/97305465/166224139-ff846f69-5157-4d02-a644-45a7a08d3d15.png">
 
+# 2. Informare NSA sull'esito dell'importazione in test
+1. A job terminato, aprire Sql Server Management Studio sulla macchina di test `TESTSQL01.nsa.local` (192.168.1.176) ed eseguire le seguenti due query nel db `RobinHood` per ottenere, rispettivamente, il conteggio dei nuovi bilanci e delle nuove aziende importate.
 
+```
+SELECT COUNT(*) FROM Staging.Balances WHERE IsNew = 1;
+SELECT COUNT(*) FROM Staging.Companies WHERE IsNew = 1;
+```
+
+2. Inviare un'email a Marco Zanaglio e Devis Sertori, includendo anche `gesfin@codiceplastico.com` in CC, per informarli dei conteggi ottenuti.
+Contestualmente, chiedere conferma per l'importazione in produzione (fuori orario lavorativo).
+
+> Ciao Marco, ciao Devis,
+  abbiamo importato il flusso AIDA di marzo in ambiente di test.
+  L'importazione si è conclusa correttamente.
+  Sono stati importati 9664 nuovi bilanci e 165 nuove aziende.
+  Possiamo schedulare, se ci date conferma, l'esecuzione dell'importazione in ambiente di produzione per la serata odierna.
 
 # Fase preparatoria
 1. Collegarsi al server 192.168.1.155 (PRODSQL03.nsa.local)  
