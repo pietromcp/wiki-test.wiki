@@ -87,8 +87,8 @@
 | Eris | 192.168.1.111 | 192.168.117 |  |
 | Anaconda.Frontend | [Test PEF (192.168.1.111)](http://test.anaconda.nsa.local/) - [Demo PEF Ingenii (192.168.1.117)](https://demo-pef-ingenii.nsaservizi.com/) | [https://report.nsaservizi.com/](https://report.nsaservizi.com/) |  |
 | Anaconda.Backend | 192.168.1.111 | Non ancora presente in ambiente di produzione |  |
-| Jupiter |  |  | Gestisce l'integrazione con il servizio Ermes di Sefin per il recupero dei dati di **Centrale Rischi** |
-| Hayabusa |  |  |  |
+| Jupiter |  |  |  |
+| Hayabusa |  |  | Gestisce l'integrazione con il servizio Ermes di Sefin per il recupero dei dati di **Centrale Rischi** |
 | Neptune | [http://test.neptune.nsa.local](http://test.neptune.nsa.local) | [http://neptune.nsa.local](http://neptune.nsa.local) (192.168.1.92) | repository: neptune - swagger: /swagger/index.html |
 | KingCobra.Frontend | [http://test.kingcobra.nsa.local/](http://test.kingcobra.nsa.local/) |  |  |
 | KingCobra.Backend | 192.168.1.111 |  |  |
