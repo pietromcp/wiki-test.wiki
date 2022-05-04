@@ -19,10 +19,11 @@ Le funzioni da chiamare sono in Program.cs.
 2. `EliminaAziendeNonPiuARomaNeMilano()`: (Il metodo è stato aggiunto l'8 maggio 2017). Ci siamo accorti che nell'allinea aziende si recuperano le aziende (di Milano/Roma) da g1, le nuove si aggiungono, le modificate si aggiornano, ma si ignorano le aziende che sono presenti nel db locali (quindi che in passato avevano o sede legale o sede operativa a Milano/Roma, e che quindi la LoadCompaniesByCityId aveva restituito), ma che ora la Load non ci restituisce più (perché non hanno né sede legale né sede operativa né a Milano né a Roma). Quindi abbiamo delle aziende in locale con dei dati sporchi, perché continuano a rimanere con sede legale/operativa a Roma/Milano(e quindi ad essere potenzialmente coinvolti nelle assegnazioni) ma in g1 queste aziende non sono più né a Milano né a Roma. Questo metodo ha lo scopo di eliminare dal database locale tali aziende.
 3. `CalcolaCoordinateAziende()`: Eseguire il metodo più volte (basta anche posizionarsi in debug alla fine del foreach e poi riportare il cursore alla riga in cui viene valorizzata la variabile “aziende”). Una query utile per capire quante ne mancano da geolocalizzare: `db.getCollection('aziende').count({CoordinateRicercate: {$eq: false}})`.
 Alcune aziende (poche) non potranno essere geolocalizzate perché prive di comune o di latitudine e longitudine.
-4. `AllineaFiliali()`: aggiorna le filiali confrontandole con quelle di gesfin3. Imposta il `coordinateValide `a false per tutte le filiali per cui è necessario ricalcolare le coordinate (perché nuove o perché hanno cambiato comune/indirizzo).
-5. `CalcolaCoordinateFiliali()`: Eseguire il metodo più volte (basta anche posizionarsi in debug alla fine del foreach e poi riportare il cursore alla riga in cui viene valorizzata la variabile `filiali`). Continuare ad eseguirlo finché il `Count` della variabile `filiali` continua a descrescere a ogni esecuzione.
-7. Droppare la collection di mongo chiamata “assegnazioni”. 
-6. `CalcolaAssegnazioni()`: È un metodo che ci mette diversi minuti. 
+4. `AllineaBanche()`: aggiorna le banche confrontandole con quelle di gesfin3.
+5. `AllineaFiliali()`: aggiorna le filiali confrontandole con quelle di gesfin3. Imposta il `coordinateValide `a false per tutte le filiali per cui è necessario ricalcolare le coordinate (perché nuove o perché hanno cambiato comune/indirizzo).
+6. `CalcolaCoordinateFiliali()`: Eseguire il metodo più volte (basta anche posizionarsi in debug alla fine del foreach e poi riportare il cursore alla riga in cui viene valorizzata la variabile `filiali`). Continuare ad eseguirlo finché il `Count` della variabile `filiali` continua a descrescere a ogni esecuzione.
+7. Droppare la collection di mongo chiamata “assegnazioni”, se presente. 
+8. `CalcolaAssegnazioni()`: È un metodo che ci mette diversi minuti. 
 
 # 3 - Esportazione risultati della collection "assegnazioni"
 
@@ -64,7 +65,7 @@ FROM 'D:\assegnazioni_yyyymmdd.csv'
 WITH
 (
 	FIELDTERMINATOR=',',
-	ROWTERMINATOR = '\n',
+	ROWTERMINATOR = '0x0a',
 	FIRSTROW= 2
 )
 
@@ -148,17 +149,17 @@ WHERE
 
 
 -- Query di verifica : dopo aver eseguito l’update, non si dovrebbero ottenere più record da questa select
--- SELECT
---	AB.*,
---	T.Idfiliale,
---	T.IdBanca
--- FROM
---	AssignedBanks AB
---	INNER JOIN Staging.AssegnazioniRomaMilano_yyyymmdd T ON 
--- 	AB.CompanyId = T.IdAzienda AND AB.BankId = T.IdBanca
---WHERE
---	AB.BankSubsidiaryId <> T.IdFiliale
---	AND (TipoCliente IS NULL OR TipoCliente <> 1)
+SELECT
+	AB.*,
+	T.Idfiliale,
+	T.IdBanca
+FROM
+	AssignedBanks AB
+	INNER JOIN Staging.AssegnazioniRomaMilano_yyyymmdd T ON 
+ 	AB.CompanyId = T.IdAzienda AND AB.BankId = T.IdBanca
+WHERE
+	AB.BankSubsidiaryId <> T.IdFiliale
+	AND (TipoCliente IS NULL OR TipoCliente <> 1)
 
 -- Safety rollback per la prima esecuzione. Per rendere l’update definitivo sostituire con COMMIT TRANSACTION
 ROLLBACK TRANSACTION
