@@ -50,7 +50,7 @@ Per la query:
     * Nella query di bulk insert che segue, se dovesse andare in errore la bulk, impostare il row terminator a '0x0a'
     * La query aggiunge ai dati importati da MongoDb anche gli Id banca/filiale per poter poi fare le join per confrontare i dati sulle assegnazioni salvate.
 
-```
+```sql
 CREATE TABLE Staging.AssegnazioniRomaMilano_yyyymmdd
 (
 IdAzienda VARCHAR(100),
@@ -110,7 +110,7 @@ Infine, per l'aggiornamento delle assegnazioni salvate su database usare la segu
 Per la query:
     * Sostituire la data con la data corrente in formato _yyyymmdd
 
-```
+```sql
 use RobinHood
 
 -- COPIA A FINI BACKUP DELLA TABELLA ASSIGNEDBANK (punto di ripristino in caso di errori di aggiornamento)
