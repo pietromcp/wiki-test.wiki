@@ -1,0 +1,3 @@
+È disponibile sul server 115 (PRODSQL03) il client FileZilla, in cui è stato configurato l'accesso (denominato "MOL", in uniformità a come era stato definito sul server 131) che viene utilizzato per effettuare velocemente le verifiche sugli sftp con cui ci interfacciamo, ovvero Cefin e Sefin.
+
+Il certificato utilizzato per la connessione si trova sul medesimo server, nella folder `D:\Services\CertificatoFtp`
