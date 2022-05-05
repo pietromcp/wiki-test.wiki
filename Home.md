@@ -145,7 +145,7 @@ Indice:
 - [Estrazione call](PrestiPro_EstrazioneCall)
 
 ## Cefin
-- [Accesso all'SFTP] (Cefin_Sftp)
+- [Accesso all'SFTP](Cefin_Sftp)
 
 ## Analisi funzionale
 - [Analisi](Analisi_Index)
