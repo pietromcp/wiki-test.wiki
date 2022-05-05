@@ -1,6 +1,6 @@
 # 1 - Recuperare ultima versione del database
 Questa wiki illustra la procedura per il ricalcolo delle assegnazioni tramite l'esecuzione dell'applicazione `Geolocalization` (situata nel repository codebase chiamato "earth"). 
-L'ultima versione del database è disponibile sul server 131 nella cartella D:\SCAMBIO\backup earth (geolocalizzazione). Il nome del file è earth_mongoexport_annomesegiorno.zip (per esempio earth_mongoexport_20220317).
+L'ultima versione del database è disponibile sul server PRODSQL03.nsa.local (192.168.1.115) nella cartella `D:\CodicePlasticoData\backup earth (geolocalizzazione)`. Il nome del file è `earth_mongoexport_annomesegiorno.zip` (per esempio `earth_mongoexport_20220317.zip`).
 
 Dopo aver estratto i file dall'archivio zip, posizionarsi nella directory in cui si trovano i file `.bson` ed eseguire il seguente comando Linux per ripristinare le collection nel proprio db Mongo `earth` su localhost.
 ```
