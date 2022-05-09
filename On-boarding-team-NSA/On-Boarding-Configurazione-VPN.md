@@ -27,7 +27,7 @@
 
 - Collegarsi alla VPN dando il permesso sull'app Authenticator scelta
 
-##Aggiornamento password VPN
+## Aggiornamento password VPN
 
 Una volta collegati in VPN sarà possibile resettare la propria password con un portale realizzato allo scopo:
 [https://user.grupponsa.com/rdweb/pages/en-us/password.aspx](https://user.grupponsa.com/rdweb/pages/en-us/password.aspx)
