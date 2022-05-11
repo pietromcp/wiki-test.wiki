@@ -118,4 +118,4 @@ END
 ### Aggiornamento Database
 Nel caso servisse aggiornare il database alla struttura attuale bisogna recarsi nel progetto `Robinhood.DatabaseMigrator` nella solution `Robinhood.Database`. Prima di avviare il progetto verificare che `App.config` punti al database locale. 
 `App.config` non dovrebbe mai essere versionato: nel caso puntasse ad un altro database avvisare. 
-Una volta controllato il puntamento si può avviare il progetto che eseguirà la migration all'attuale versione del database.
+Una volta controllato il puntamento si può avviare il progetto che eseguirà tutte le migrations necessarie per raggiungere l'attuale versione del database.
