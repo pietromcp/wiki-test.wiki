@@ -115,3 +115,5 @@ BEGIN
    INSERT INTO ExtraUsers (AccountCodicePlastico) VALUES (@RECORD)
 END
 ```
+### Aggiornamento Database
+Per aggiornare il database alla struttura attuale bisogna avviare il progetto `Robinhood.DatabaseMigrator` nella solution `Robinhood.Database`. Prima dell'avvio controllare che `App.config` punti al database locale. `App.config` non dovrebbe mai essere versionato: nel caso puntasse ad un altro database avvisare. 
