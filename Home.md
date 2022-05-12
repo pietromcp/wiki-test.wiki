@@ -136,7 +136,7 @@ Indice:
 - [Protocolli di autenticazione](GesfinTECH_Protocolli-di-autenticazione)
 
 ## Taipan - Portale 25/30K
-- [Esportazione pratiche (mongo shell script)](Esportazione-pratiche-25K)
+- [Esportazione pratiche](Esportazione-pratiche-25K)
 
 ## Mercury
 - [Documentazione Namirial](Mercury_Risorse-documentazione-namirial)
