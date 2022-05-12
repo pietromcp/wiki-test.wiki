@@ -1,3 +1,10 @@
+È disponibile sul server 155 (cartella `D:\Services`), l'applicativo `Taipan.Export30K`, il quale, già configurato con i puntamenti alla produzione nel file `appsettings.json`, procede con l'estrazione di un file xls delle pratiche 30k e l'estrazione dei files corrispondenti.
+Tale excel e tali files vengono posizionati nella folder indicata nel file di configurazione. Tale cartella viene acceduta da NSA dopo la nostra esecuzione dell'applicativo.
+Quando il servizio era ubicato sul server 131, la cartella destinazione era: `D:\\SCAMBIO\\Estrazioni25K`. 
+Ad oggi 12/5, in fase dismissione del server 131, abbiamo spostato la cartella Estrazioni25 sul server 125 (nella stessa folder ove sono presenti gli altri applicativi da noi sviluppati in uso agli operatori di NSA); ma attualmente, per la configurazione attuale, non è possibile puntare dal server 155 alla folder del server 125. Pertanto ad oggi lascio invariato il puntamento vecchio, e mi confronto internamente per come procedere.
+
+---------------------------------------
+
 Script da eseguire sul db Mongo taipan_bvs per estrarre i dati delle richieste in formato csv.
 
 ```javascript
