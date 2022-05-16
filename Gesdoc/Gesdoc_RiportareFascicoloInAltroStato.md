@@ -13,15 +13,17 @@ Dalla pagina di dettaglio fascicolo, sezione Caratteristiche Operazione, in Gesf
 
 ```
 begin transaction
+DECLARE @CompanyFileId uniqueidentifier;
+SET @CompanyFileId = 'XXX'; 
 
-select StateId, * from CompanyFiles where Id = 'XXX'
-select DataModificaStato, * from CompanyFilesExtension where Id = 'XXX'
+select StateId, * from CompanyFiles where Id = @CompanyFileId
+select DataModificaStato, * from CompanyFilesExtension where Id = @CompanyFileId 
 
-update CompanyFiles set StateId = null where Id = 'XXX'
-update CompanyFilesExtension set DataModificaStato = null where Id = 'XXX'
+update CompanyFiles set StateId = null where Id = @CompanyFileId
+update CompanyFilesExtension set DataModificaStato = null where Id = @CompanyFileId
 
-select StateId, * from CompanyFiles where Id = 'XXX'
-select DataModificaStato, * from CompanyFilesExtension where Id = 'XXX'
+select StateId, * from CompanyFiles where Id = @CompanyFileId
+select DataModificaStato, * from CompanyFilesExtension where Id = @CompanyFileId
 
 rollback transaction
 ```
