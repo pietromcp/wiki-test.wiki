@@ -7,3 +7,6 @@ Non vengono inviate le mail da Gesfin.
 3. Aprire il task manager e riavviare il servizio `GesFin.Documentation.Integration.Mail` anche nel caso fosse in stato "Running"
 4. Rientrando nella webmail, verificare che le email precedentemente trovate nella posta in arrivo stiano diminuendo. Potrebbero volerci anche alcuni minuti per preparare e spedire una email
 5. Come ulteriore controllo, accedere alla sezione "Verifica email" di [Gesdoc di produzione](http://192.168.1.158:3000/) per verificare che la lista di email venga popolata con nuove email (quelle precedentemente bloccate)
+
+Nota: 
+Potrebbero rimanere nella webmail alcune email molto più vecchie rispetto al momento in cui il servizio ha smesso di funzionare ma non è detto che sia un problema.
