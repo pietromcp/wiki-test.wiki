@@ -1,12 +1,13 @@
 Dalla pagina di dettaglio fascicolo, sezione Caratteristiche Operazione, in Gesfin1, resetto da UI le seguenti proprietà:
 
+ - Legge di riferimento
  - Prodotto
- - Modalità presentazione
+ - Modalità presentazione MCC
  - Tipologia operazione
  - Data contratto
- - Legge di riferimento
- - Pratica presentata su bilanci
  - Data approvazione prossimo bilancio
+ - Pratica presentata su bilanci
+
 
 **Se lo StateId è diverso da null**, devo ripristinare lo StateId a null e impostare a null anche DataModificaStato
 
