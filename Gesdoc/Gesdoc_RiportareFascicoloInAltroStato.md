@@ -31,7 +31,7 @@ rollback transaction
 ```
 select * from List.ReportBanche where CompanyFileId = 'XXX'
 ```
-4. Rimuovere il fascicolo dalle liste di ReportBanche e PraticheDaPresentare (sostituendo a `0000 ` l'id trovato nel punto 3)
+4. Rimuovere il fascicolo dalle liste di ReportBanche e PraticheDaPresentare (sostituendo a `0000` l'id trovato nel punto 3)
 ```
 begin transaction
 
