@@ -67,7 +67,7 @@ select * from Documents where CompanyFileId = 'XXX'
 rollback transaction
 ```
 
-Resettare responsibleOfFileId
+6. Resettare responsibleOfFileId
 
 ```
 begin transaction
@@ -81,7 +81,7 @@ select ResponsibleOfFileId, * from CompanyFiles where Id = 'XXX'
 rollback transaction
 ```
 
-In base alla richiesta di Fabrizio, impostare lo stato richiesto (ex. RichiestaAnalisi/TrattativaAperta)
+7. In base alla richiesta di Fabrizio, impostare lo stato richiesto (ex. RichiestaAnalisi/TrattativaAperta)
 **NB: Se RichiestaAnalisi -> AppointmentState = 8**
 **NB: Se TrattativaAperta -> AppointmentState = 1**
 
