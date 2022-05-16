@@ -1,4 +1,4 @@
-Dalla pagina di dettaglio fascicolo, sezione Caratteristiche Operazione, in Gesfin1, resetto da UI le seguenti proprietà:
+1. Dalla pagina di dettaglio fascicolo, sezione Caratteristiche Operazione, in Gesfin1, resetto da UI le seguenti proprietà:
 
  - Legge di riferimento
  - Prodotto
@@ -9,7 +9,7 @@ Dalla pagina di dettaglio fascicolo, sezione Caratteristiche Operazione, in Gesf
  - Pratica presentata su bilanci
 
 
-**Se lo StateId è diverso da null**, devo ripristinare lo StateId a null e impostare a null anche DataModificaStato
+2. **Se lo StateId è diverso da null**, devo ripristinare lo StateId a null e impostare a null anche DataModificaStato
 
 ```
 begin transaction
@@ -27,10 +27,11 @@ select DataModificaStato, * from CompanyFilesExtension where Id = @CompanyFileId
 
 rollback transaction
 ```
-
-Togliere fascicolo dalle liste di ReportBanche e PraticheDaPresentare
-**NB: prima recuperare id in List.ReportBanche**
-
+3. Recuperare l'id del fascicolo in List.ReportBanche
+```
+select * from List.ReportBanche where CompanyFileId = 'XXX'
+```
+4. Rimuovere il fascicolo dalle liste di ReportBanche e PraticheDaPresentare (sostituendo a `0000 ` l'id trovato nel punto 3)
 ```
 begin transaction
 
@@ -52,7 +53,7 @@ select * from dbo.PraticheDaPresentare where CompanyFileId = 'XXX'
 rollback transaction
 ```
 
-Resettare la data arrivo busta
+5. Resettare la data arrivo busta
 
 ```
 begin transaction
