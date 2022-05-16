@@ -33,7 +33,7 @@ Indice:
 
 - [Flusso territorio, assegnazioni e lista assegnazioni ](Gesfin3_flussoTerritorioAssegnazioniListaAssegnazioni)
 
-## Gesfin1
+## [Gesfin1](Gesfin_Index)
 
  - [Rimozione file temporanei in Gesfin1 ](Gesfin1_FileTemporanei)
  - [Traduttore italiano/inglese Gesfin1](Gesfin1_ItalianoInglese)
