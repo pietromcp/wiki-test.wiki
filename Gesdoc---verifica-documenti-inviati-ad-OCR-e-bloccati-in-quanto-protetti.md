@@ -14,7 +14,7 @@ Nel frattempo, come possiamo sapere se avvengono questi episodi, per far interve
 
 - db `softeco`, tabella `dpa.documents`, filtro `{Done: false}`: identifichiamo tutti i documenti che non sono stati elaborati da OCR
 - non considieriamo quelli della giornata odierna (perchè potrebbero essere ancora da verificare a cura degli operatori)
-- quelli precedenti verifichiamo se esiste un record nella seguente tabella: server sql `prodabbyysql.nsa.local` credenziali prod `DataReader_CP` e `CastelMella!21_6`, query `select * from AllBatchView where Name = 'XXXXXXXXX'`
+- quelli precedenti verifichiamo se esiste un record nella seguente tabella: server sql `prodabbyysql.nsa.local` credenziali prod `DataReader_CP` e `CastelMella!21_7`, query `select * from AllBatchView where Name = 'XXXXXXXXX'`
 - se non esiste un record vuol dire che Abbyy non è riuscito a processare il documento (aprirlo) per poter continuare elaborzione; si tratta quindi di documenti da segnalare
 
 In entrambi i casi, una volta identificati gli id dei documenti, mandiamo una mail a Fabio Pulina chiedendo se può verificare i documenti XXX. Una volta che Fabio risponde, verificare che il documento sia presente nella tabella SQL e avvisare NSA (nel caso di assistenze).
