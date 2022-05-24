@@ -205,6 +205,9 @@ In realtà la prima parentesi contiene la formula specificata per i _costi istru
 `Eligibility662VerificationCost - BankPreliminaryCost - WarrantyCost` (cioè "_Costi esposti sul contratto_ - _costi istruttoria banca_ - _costo garanzia_").  
 `BankPreliminaryCost` e `WarrantyCost` sono due variabili che contengono rispettivamente i costi istruttoria banca e i costi garanzia calcolati automaticamente, oppure, se presenti, quelli inseriti dall'utente.
 
+In seguito alla issue https://github.com/CodicePlastico/backlog-nsa/issues/5813, `Costi verifica ammissibilità L662/96` viene rinominato in 
+`Costi di gestione pratica` quindi da ora in poi ci si riferisce al campo `Costi verifica ammissibilità L662/96` viene indicata con il nuovo nome `Costi gestione pratica` ma si può continuare ad utilizzare `Eligibility662VerificationCost`.
+
 ### Stile nuove migration
 Recentemente è stato introdotto nel migrator l'utilizzo di file CSV. I file utilizzati finora per salvare le regole si trovano nelle cartelle del tipo `CsvResources\RulesYYYYMMDD` dove la data non è la data di "sviluppo" ma la data di attivazione delle regole contenute nel file csv. 
 
