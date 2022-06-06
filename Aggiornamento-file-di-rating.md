@@ -1,4 +1,4 @@
-Il file contiene dei valori che servono ad eseguire dei calcoli all'interno di RobinHood.
+Il file contiene dei valori che servono ad eseguire dei calcoli per il preventivatore di Caiman.
 
 Il task consiste nell'aggiornare il file di rating già contenuto in Caiman.Backend con la nuova versione del file. Il file da sostituire si trova nella ella directory:
 ```
