@@ -15,4 +15,4 @@ dotent test
 ```
 Se tutti i test sono Passed il task è terminato.
 
-Se ci sono dei test che falliscono bisogno aggiornare i test in accordo con quanto scritto nel file di rating.
+Se ci sono dei test che falliscono bisogno aggiornare i test in accordo con i risultati ottenuti dal file di rating.
