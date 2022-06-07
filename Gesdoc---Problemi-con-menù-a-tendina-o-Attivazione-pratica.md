@@ -8,4 +8,4 @@ Per vedere un esempio di messaggi che possiamo ricevere in caso di errore guarda
 ## Soluzione
 Collegarsi al server .106 e controllare se `CodicePlastico.RobinHood.ApiService` è effettivamente crashato. 
 Nel caso, chiuderlo e riavviarlo dalla cartella services.
-Va avviato come **amministratore **
+Va avviato come **amministratore**
