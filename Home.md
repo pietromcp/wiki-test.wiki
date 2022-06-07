@@ -77,7 +77,7 @@ Indice:
  - [Configurazione nuova tipologia documento](Gesdoc_Configurazione-nuova-tipologia-documento)
 
 ## Gesdoc
-
+ - [Gesdoc Problemi con menù a tendina o Attivazione pratica](https://github.com/CodicePlastico/backlog-nsa/wiki/Gesdoc---Problemi-con-men%C3%B9-a-tendina-o-Attivazione-pratica)
  - ~~[Annullare chiusura raccolta documenti ](Gesdoc_Annullare-Chiusura-Raccolta-Documenti)~~ (_operazione non più richiesta perchè automtizzata nel flusso gesdoc_)
  - [Configurazione nuovo utente Gesdoc ](Gesdoc_ConfigurazioneNuovoUtente)
  - [Eliminazione fascicolo Gesdoc ](Gesdoc_EliminazioneFascicolo)
