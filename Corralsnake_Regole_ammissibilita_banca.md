@@ -42,6 +42,14 @@ Grazie
     - modalità `Matches`
     - modalità `Starts`
 
+## Espressioni numeriche supportate
+- ConstantExpression: valore numerico costante, specificato in sede di definizione del predicato
+- VariableExpression: valore numerico corrispondente ad uno dei *parametri* disponibili per l'azienda su cui si sta conducendo la validazione (es: PdCerved, voci di bilancio B????, ...)
+
+## Espressioni numeriche supportate
+- ConstantStringExpression: valore testuale costante, specificato in sede di definizione del predicato
+- VariableStringExpression: valore testuale corrispondente ad uno dei *parametri* disponibili per l'azienda su cui si sta conducendo la validazione (es: StatoPlafond, Regione, , ...)
+
 # WIP - bozze appunti
 
 💡 Definizione ammissibilità
