@@ -13,3 +13,56 @@ Grazie
 - [V.2022.05.16 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8860020/V.2022.05.16.-.Parametri.Ammissibilita.banche.xlsx)
 - [V.2022.05.16 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/8860021/V.2022.05.16.-.Descrizione.modifiche.docx)
 
+
+
+WIP - bozze appunti
+
+💡 Definizione ammissibilità
+Ammissibilità è un termine ampio in NSA. Di solito è legato al fondo di garanzia MCC. Ma in questo caso indica l’ammissibilità di un cliente in relazione alla banca con cui NSA non lavora (ammissibilità banca o bancabilità). 
+
+
+livelli di controllo ammissibilità
+
+- livello normativo (a forndo di garanzia)
+- livello NSA
+- livello singolo banca
+
+In questo modo cercano di capire i potenziali clienti con parametri che rispettano le policy corrette.
+
+Nella prima fase avrà effetto sul fatto che l’azienda venga contatta o no o che venga contattata da una specifica banca (per cui rispetta le policy).
+
+Il ricalcolo delle regole potrebbe modificare l’ammissibilità di un’azienda. Il ricalcolo avviene in base a una serie di variazioni dei parametri dell’azienda. Esistono già dei messaggi che scatenano queste modifiche in corralSnake ritriggerando applicazione regola.
+
+Cambiano le logiche vengono ricalcolate tutte le regole.
+
+Se cambia una regola per ora cambia pietro e ricalcola per tutti, in futuro UI per lasciare calcolare a loro. 
+
+3 possibili valori di ammissibilità:
+
+- positivo
+- negativo
+- errore (se almeno un predicato va in errore)
+
+Per NSA è importante solo il positivo
+
+Regola: insieme di predicati con nome, fonte e operazioni sui parametri.
+
+Dove ci sono numeri strani sono riferimenti a voci di bilancio.
+Predicato particolare: OR generalizzato (se almeno n di m condizioni sono verificate)
+
+Sono state introdotte classi per ogni tipo di predicato.
+
+Sul singolo predicato si può indicare (non obbligatorio) quale valore deve avere se genera un errore (è possibile che se non c’è un valore di un dato, la regola che lo usa sia true).
+
+Il motore di calcolo butta fuori azienda, regola, risultato e altre info (banca, prodotto e legge di riferimento)
+
+Ogni volta che una regola viene ricalcolata viene lanciato un messaggio che verrà letto da chi si mette in ascolto.
+
+Attività svolte:
+
+- corralSnake non aveva tutti i dati necessari per alcune regole → sono state introdotte (per esempio legate alle regioni e al numero di dipendenti)
+    - l’info viene cercata o in messaggi già esistenti o consumandone di nuo
+    - oppure query su robinhood
+- Codificare queste regole → c’era già un’implemetazione su [[Flee](https://github.com/mparlak/Flee)](https://github.com/mparlak/Flee), ma non supportava alcuni predicati strani (or con almeno n di…). In più non permetteva di ottimizzare alcune cose → implementazione di classi che implementano i vari tipi di predicato (classi che implementano or, and, maggiore, espressioni, costanti ecc…)
+- Sistemazione vari problemi e dubbi nsa
+    - aggiunta variante per poter indicare per ogni singolo predicato quale sarebbe il valore da avere in caso di errore
