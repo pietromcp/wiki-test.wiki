@@ -1,5 +1,7 @@
 # Introduzione
+## Video introduttivi
 - [Introduzione funzionale](https://drive.google.com/file/d/1vUGw2NYD7wqc_HO9rGTSAsO6mIlA44ld/view?usp=sharing)
+- [Introduzione tecnica](https://drive.google.com/file/d/1UTobSkeZCKIlWq2JRkCbxY2kwWJXNdzd/view?usp=sharing)
 
 # File originale di definizione delle regole
 ## 24/05/2022
