@@ -117,3 +117,66 @@ POST /api/simulations
 In assenza di `taxCodes` e `TaxCodeCsv`, la simulazione viene eseguita su tutte le aziende disponibili (cioè per le quali è presente un documento nella collection *parameters*).
 
 Es: Chiamata PostMan *Start simulations/Start simulations (benchmark)/Start SIM Rule 000 "Ammissibilità 662"*
+### Estrazione dei risultati di una simulazione (aggregati per regola), con dettaglio dei risultati dei singoli predicati
+
+### Estrazione dei risultati di una simulazione (aggregati per azienda)
+L'estrazione dei dati aggregati per azienda delle simulazioni di una serie di regole su una serie di aziende può essere effettuata tramite la chiamata API
+```
+POST /api/rules/result/by-company
+{
+    "ruleIds": [
+        "0628a7cb-3866-45c4-b2ca-f99ce554f000",
+        "0628a7cb-3866-45c4-b2ca-f99ce554f001",
+        "0628a7cb-3866-45c4-b2ca-f99ce554f002"
+    ],
+    "taxCodes": [
+        "01565270491",        "00933920290",        "01397590355",
+       "03324700362",        "05590900485",        "02208440442",
+       "02160070229",        "00411590474",        "02385320367",
+       "02493570069",        "11817700963",        "03209730724",
+       "03323450167",        "02848510968",        "03613401201",
+       "02312770064",        "03388541207",        "03755190612"
+    ]
+}
+```
+Es: Chiamata PostMan *Get Rules Result (by company)*
+
+che restituisce i dettagli delle ultime simulazioni disponibili delle regole indicate sui dati delle aziende indicate.
+L'aggregazione di tali dati è per azienda: per ciascuna di esse cioè è indicato il valore assunto da ciascuna regola.
+
+Per motivi pratici NSA preferisce ricevere il risultato in formato CSV. Uno script (NodeJs) di "trasformazione" dell'output della chiamata suddetta nel formato richiesto è disponibile nella directory `scripts` e può essere lanciato come segue:
+```
+node extract-per-company-report.js response.json > response.txt
+```
+dove `response.json` è il file nel quale è stato salvato il payload di risposta della chiamata API di cui sopra.
+
+### Estrazione dei risultati di una simulazione (aggregati per regola)
+L'estrazione dei dati delle simulazioni di una serie di regole su una serie di aziende può essere effettuata tramite la chiamata API
+```
+POST /api/rules/result/by-rule
+{
+    "ruleIds": [
+        "0628a7cb-3866-45c4-b2ca-f99ce554f000",
+        "0628a7cb-3866-45c4-b2ca-f99ce554f001",
+        "0628a7cb-3866-45c4-b2ca-f99ce554f002"
+    ],
+    "taxCodes": [
+        "01565270491",        "00933920290",        "01397590355",
+       "03324700362",        "05590900485",        "02208440442",
+       "02160070229",        "00411590474",        "02385320367",
+       "02493570069",        "11817700963",        "03209730724",
+       "03323450167",        "02848510968",        "03613401201",
+       "02312770064",        "03388541207",        "03755190612"
+    ]
+}
+```
+Es: Chiamata PostMan *Get Rules Result (by rule)*
+
+che restituisce i dettagli delle ultime simulazioni disponibili delle regole indicate sui dati delle aziende indicate.
+**Tali dettagli comprendono il valore di ciascun predicato presente nella regola, a qualunque livello di profondità (il che è ed è stato utile in fase di *tuning* delle regole stesse da parte del cliente).**
+
+Per motivi pratici NSA preferisce ricevere file in formato non JSON. Uno script (NodeJs) di "trasformazione" dell'output della chiamata suddetta in formato *plain text* è disponibile nella directory `scripts` e può essere lanciato come segue:
+```
+node extract-per-rule-report.js response.json > response.txt
+```
+dove `response.json` è il file nel quale è stato salvato il payload di risposta della chiamata API di cui sopra.
