@@ -46,7 +46,7 @@ Grazie
 - ConstantExpression: valore numerico costante, specificato in sede di definizione del predicato
 - VariableExpression: valore numerico corrispondente ad uno dei *parametri* disponibili per l'azienda su cui si sta conducendo la validazione (es: PdCerved, voci di bilancio B????, ...)
 
-## Espressioni numeriche supportate
+## Espressioni testuali supportate
 - ConstantStringExpression: valore testuale costante, specificato in sede di definizione del predicato
 - VariableStringExpression: valore testuale corrispondente ad uno dei *parametri* disponibili per l'azienda su cui si sta conducendo la validazione (es: StatoPlafond, Regione, , ...)
 
