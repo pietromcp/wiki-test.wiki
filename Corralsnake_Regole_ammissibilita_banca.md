@@ -115,3 +115,5 @@ POST /api/simulations
 }
 ```
 In assenza di `taxCodes` e `TaxCodeCsv`, la simulazione viene eseguita su tutte le aziende disponibili (cioè per le quali è presente un documento nella collection *parameters*).
+
+Es: Chiamata PostMan *Start simulations/Start simulations (benchmark)/Start SIM Rule 000 "Ammissibilità 662"*
