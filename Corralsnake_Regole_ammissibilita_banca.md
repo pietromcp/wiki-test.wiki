@@ -15,11 +15,10 @@ Grazie
 
 
 
-WIP - bozze appunti
+## WIP - bozze appunti
 
 💡 Definizione ammissibilità
 Ammissibilità è un termine ampio in NSA. Di solito è legato al fondo di garanzia MCC. Ma in questo caso indica l’ammissibilità di un cliente in relazione alla banca con cui NSA non lavora (ammissibilità banca o bancabilità). 
-
 
 livelli di controllo ammissibilità
 
