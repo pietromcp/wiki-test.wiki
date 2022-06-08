@@ -128,6 +128,7 @@ Indice:
 
 ## Corralsnake
 - [Api Get per risultato nuova ammissibilità](Corralsnake_Api)
+- [Regole ammissibilità banca](Corralsnake_Regole_ammissibilita_banca)
 
 ## Gesfin.Cloud
 - [Modifica Mail](Gesfin.Cloud_ModificaMail)
