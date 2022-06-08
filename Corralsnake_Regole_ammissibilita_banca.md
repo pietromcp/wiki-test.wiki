@@ -18,9 +18,31 @@ Grazie
 - [V.2022.05.16 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8860020/V.2022.05.16.-.Parametri.Ammissibilita.banche.xlsx)
 - [V.2022.05.16 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/8860021/V.2022.05.16.-.Descrizione.modifiche.docx)
 
+# Approfondimento tecnico
+## Predicati disponibili
+- `AndPredicate`: and logico tra n predicati figli
+- `OrPredicate`: or logico tra n predicati figli
+- `NotPredicate`: not logico di un predicato
+- `AtLeastNPredicate`: "almeno n" di un insieme di predicati figli
+- `RuleReferencePredicate`: riferimento al *root predicate* di un'altra regola, referenziata per id
+- `GtPredicate`: operatore >, tra espressioni numeriche
+- `GtePredicate: operatore >=, tra espressioni numeriche`
+- `LtPredicate`: operatore <, tra espressioni numeriche
+- `LtePredicate`: operatore <=, tra espressioni numeriche
+- `EqPredicate`: operatore ==, tra espressioni numeriche
+- `NeqPredicate`: operatore !=, tra espressioni numeriche
+- `ContainedInPredicate`
+- `StringEqPredicate`: operatore ==, tra espressioni stringa
+- `StringContainedInPredicate`
+- `ClasseFinanziariaMccLtePredicate`
+- `FasciaMccLtePredicate`
+- `IsStartupPredicate`: vero se la data costituzione azienda risale a meno di tre anni nel passato
+- `ConstitutedSinceLessThanPredicate`: vero se la data costituzione azienda risale a meno di n anni nel passato
+- `Ateco2007Predicate`: predicato che confronta il codice ateco dell'azienda con un insieme di valori, con due modalità di valutazione (e la possibilità di lavorare in logica negata):
+    - modalità `Matches`
+    - modalità `Starts`
 
-
-## WIP - bozze appunti
+# WIP - bozze appunti
 
 💡 Definizione ammissibilità
 Ammissibilità è un termine ampio in NSA. Di solito è legato al fondo di garanzia MCC. Ma in questo caso indica l’ammissibilità di un cliente in relazione alla banca con cui NSA non lavora (ammissibilità banca o bancabilità). 
