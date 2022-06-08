@@ -1,3 +1,6 @@
+# Introduzione
+- [Introduzione funzionale](https://drive.google.com/file/d/1vUGw2NYD7wqc_HO9rGTSAsO6mIlA44ld/view?usp=sharing)
+
 # File originale di definizione delle regole
 ## 24/05/2022
 - [V.2022.05.24 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8860017/V.2022.05.24.-.Parametri.Ammissibilita.banche.xlsx)
