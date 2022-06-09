@@ -223,3 +223,11 @@ In caso di supporto incompleto si otterrà un errore, diversamente si otterrà r
 Qualora si renda necessario implementare un nuovo tipo di espressione si dovrà procedere analogamente al caso di aggiunta di nuovo predicato: definizione di un tipo di dominio, definizione di un tipo serializzabile, definizione di nuovo tipo DTO, implementazione dei mapping tra di essi, ...
 Anche in questo caso la verifica può essere effettuata definendo una regola che coinvolga il nuovo tipo di espressione ed assicurandosi che sia possibile farne `GET` tramite l'API sopra indicata.
 Come *traccia* si può predere spunto da quanto fatto per la gestione di `VariableNumberExpression` (e dei *mapping* da e verso `VariableNumberExpressionDocument` e `VariableNumberExpressionDto`)
+
+## Supporto per nuovi parametri
+Qualora si renda necessario rendere diponibili nuovi parametri per la valutazione delle regole è necessario:
+- modificare il tipo `CorralSnake.Core.Parameters.Parameter` in modo da tracciare, nella collection *parameters*, il nuovo dato associato all'azienda
+- modificare il metodo `EvaluatorInitializer.BuildEvaluationData(Parameter parameters)` in modo che il dato in questione venga opportunamente reso disponibile nel contesto di valutazione delle regole (`RuleEvaluationData`), generalmente in una delle strutture dati già disponibili ma in generale, se necessario, anche in nuove *property* (per l'utilizzo delle quali poi è ragionevole pensare all'[implementazione di nuove espressioni](Implementazione nuova espressione))
+- implementare le logiche opportune per la valorizzazione delle nuove informazioni aggiunte alla classe `Parameters`: generalmente le informazioni legate all'azienda vengono aggiornate a seguito della ricezione di un messaggio; si vedano
+    - il metodo `ComputeFullParameter.Consume(ConsumeContext<ICompanyRowModified_v1>)` per un esempio di gestione di un messaggio con recupero delle informazioni mediante *query* diretta sul DB di un altro applicativo (GesFin)
+    - il metodo `UpdatePlafondParameters.Consume(ConsumeContext<IResultModified>)` per un esempio di gestione di un messaggio con recupero delle informazioni mediante chiamata ad API esterna
