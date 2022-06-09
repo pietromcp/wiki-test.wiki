@@ -108,12 +108,24 @@ Codificando a mano le regole, nello script JS contenente i comandi di insert sul
 Esempi di codifica di regole sono disponibili in `scripts/insert-all-rules.js`, script contenente la definizione di tutte le regole attualmente censite nel sistema.
 
 # Operatività
+## PostMan
+Nella codebase è presente un file `docs/CorralSnake.postman_collection.json` contenente la collection [PostMan](https://www.postman.com) di tutte le chiamate utilizzate per interagire con il sistema; ad alcune di tali chiamate si fa riferimento, a titolo di esempio, nelle sezioni che seguono.
+Per utilizzare le richieste presenti in tali collection è necessario definire, a livello di [environment PostMan](https://learning.postman.com/docs/sending-requests/managing-environments), la variabile `CORRALSNAKE_API`; di seguito i valori da utilizzare per puntare, in diverse modalità, ai diversi ambienti:
+| Ambiente   | Modalità                                            | Valore CORRALSNAKE_API                          |
+| ---------- | --------------------------------------------------- | ----------------------------------------------- |
+| Locale     |                                                     | http://localhost:8005/api                       |
+| Test       | Da macchina fisica in VPN                           | http://192.168.1.182:8005/api                   |
+| Produzione | Da macchina fisica in VPN                           | http://103:8005/api                             |
+| Test       | Da macchina fisica tramite macchina virtuale in VPN | http://VM_NAME_OR_IP:VM_FORWARDED_TEST_PORT/api |
+| Produzione | Da macchina fisica tramite macchina virtuale in VPN | http://VM_NAME_OR_IP:VM_FORWARDED_PROD_PORT/api |
+
+
 ## Aggiornamento regole
 Al momento non è disponibile alcune interfaccia utente per l'inserimento e la modifica delle regole note al sistema. Intervenire sulle regole richiede pertanto di
 - modificare il file `scripts/insert-all-rules.js` come da variazioni delle regole richieste dal cliente
 - eseguire tale script tramite il cliente `mongo`, puntando al database dell'ambiente d'interesse. La cosa può essere effettuata utilizzando lo script BASH `scripts/insert-rules.sh` (nel quale è possibile impostare la variabile `mongo_url` in modo da puntare al DB desiderato) oppure invocando direttamente il comando `mongo --disableImplicitSessions ${mongo_url} insert-all-rules.js` dove `mongo_url` è qualcosa come `mongodb://localhost/corralsnake`.
 
-## Avviare una simulazione ed estrarne i risultati
+## Avvio una simulazione ed estrazione dei risultati
 ### Avvio di una simulazione
 È possibile avviare una simulazione effettuando la chiamata API
 ```
