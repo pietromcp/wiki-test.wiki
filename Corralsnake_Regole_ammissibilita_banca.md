@@ -102,6 +102,11 @@ Grazie
 - ConstantStringExpression: valore testuale costante, specificato in sede di definizione del predicato
 - VariableStringExpression: valore testuale corrispondente ad uno dei *parametri* disponibili per l'azienda su cui si sta conducendo la validazione (es: StatoPlafond, Regione, , ...)
 
+## Codifica manuale predicati ed espressioni
+Ciascun tipo corrispondente ad un predicato e ad una espressione prevede un tipo associato "serializzabile", il cui nome si ottiene (per convenzione) aggiungendo il suffisso `Document` al nome del tipo.
+Codificando a mano le regole, nello script JS contenente i comandi di insert sul DB sarà dunque necessario indicare i tipi dei documenti utilizzando i nomi dei tipi serializzabili: ad esempio, per definire un predicato di tipo `Or` si utilizzerà `"_t": "OrPredicateDocument"`.
+Esempi di codifica di regole sono disponibili in `scripts/insert-all-rules.js`, script contenente la definizione di tutte le regole attualmente censite nel sistema.
+
 # Operatività
 ## Avviare una simulazione ed estrarne i risultati
 ### Avvio di una simulazione
