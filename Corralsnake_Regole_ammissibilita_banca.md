@@ -111,13 +111,13 @@ Esempi di codifica di regole sono disponibili in `scripts/insert-all-rules.js`, 
 ## PostMan
 Nella codebase è presente un file `docs/CorralSnake.postman_collection.json` contenente la collection [PostMan](https://www.postman.com) di tutte le chiamate utilizzate per interagire con il sistema; ad alcune di tali chiamate si fa riferimento, a titolo di esempio, nelle sezioni che seguono.
 Per utilizzare le richieste presenti in tali collection è necessario definire, a livello di [environment PostMan](https://learning.postman.com/docs/sending-requests/managing-environments), la variabile `CORRALSNAKE_API`; di seguito i valori da utilizzare per puntare, in diverse modalità, ai diversi ambienti:
-| Ambiente   | Modalità                                            | Valore CORRALSNAKE_API                          |
-| ---------- | --------------------------------------------------- | ----------------------------------------------- |
-| Locale     |                                                     | http://localhost:8005/api                       |
-| Test       | Da macchina fisica in VPN                           | http://192.168.1.182:8005/api                   |
-| Produzione | Da macchina fisica in VPN                           | http://103:8005/api                             |
-| Test       | Da macchina fisica tramite macchina virtuale in VPN | http://VM_NAME_OR_IP:VM_FORWARDED_TEST_PORT/api |
-| Produzione | Da macchina fisica tramite macchina virtuale in VPN | http://VM_NAME_OR_IP:VM_FORWARDED_PROD_PORT/api |
+| Ambiente   | Modalità                                            | Valore CORRALSNAKE_API                                                           |
+| ---------- | --------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Locale     |                                                     | http://localhost:8005/api                                                        |
+| Test       | Da macchina fisica in VPN                           | http://192.168.1.182:8005/api                                                    |
+| Produzione | Da macchina fisica in VPN                           | http://103:8005/api                                                              |
+| Test       | Da macchina fisica tramite macchina virtuale in VPN | http://VM_NAME_OR_IP:VM_FORWARDED_TEST_PORT/api<br />Es: http://venere:22014/api |
+| Produzione | Da macchina fisica tramite macchina virtuale in VPN | http://VM_NAME_OR_IP:VM_FORWARDED_PROD_PORT/api<br />Es: http://venere:23014/api |
 
 
 ## Aggiornamento regole
