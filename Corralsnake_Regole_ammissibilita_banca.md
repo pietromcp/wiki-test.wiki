@@ -202,3 +202,24 @@ Per motivi pratici NSA preferisce ricevere file in formato non JSON. Uno script 
 node extract-per-rule-report.js response.json > response.txt
 ```
 dove `response.json` è il file nel quale è stato salvato il payload di risposta della chiamata API di cui sopra.
+
+## Implementazione nuovo predicato
+Quando si presenta la necessità di implementare un nuovo tipo di predicato, generalmente a seguito della richiesta, da parte del cliente, di definire condizioni non esprimibili tramite i predicati già disponibili, è necessario
+- implementare una classe, ad esempio `TheNewPredicate`, che estenda, direttamente o indirettamente, la classe `CorralSnake.Core.Rules.Predicates.Predicate`
+- implementare una classe, ad esempio `TheNewPredicateDocument`, che rappresenti la forma serializzabile della classe di cui al punto precedente; differenza principale tra le due classi sarà l'utilizzo nella seconda di tipi base (stringhe, numeri, ...) in luogo dei tipi più strutturati (`enum`, *[value types}(https://medium.com/swlh/value-objects-to-the-rescue-28c563ad97c6)*, ...) utilizzati nell aprima
+- registrare il nuovo tipo serializzabile nell'inizializzatore statico della classe `MongoDbRuleRepository`: `BsonClassMap.RegisterClassMap<TheNewPredicateDocument>();`, al fine di rendere possibile al driver MongoDb la deserializzazione polimorfica
+- implementare il *mapping* da tipo di dominio a tipo serializzabile in `RuleModelToDocumentMapper`, generalmente mediante l'aggiunta di un metodo `private static PredicateDocument ToTheNewPredicateDocument(TheNewPredicate p)` e la sua registrazione in `ToPredicateDocumentConverters`
+- implementare il *mapping* da tipo serializzabile a tipo di modello in `RuleDocumentToModelMapper`, generalmente mediante l'aggiunta di un metodo `private Task<Predicate> TheNewPredicateModel(TheNewPredicateDocument doc)` e la sua registrazione in `toPredicateModelConverters` nel costruttore della classe *mapper*
+- implementare il *mapping* da tipo di dominio a *DTO* in `RuleToDtoMapper`, in genere mediante l'aggiunta di un metodo `private RulePredicateDto ToTheNewPredicateDto(TheNewPredicate p)` e la sua registrazione in `toDtoPredicateConverters` nel costruttore della classe *mapper*. L'aggiunta di un nuovo tipo di predicato, ed in particolare di un tipo di predicato con nuove *property*, potrebbe rendere necessaria l'aggiunta di un nuovo sotto-tipo del tipo `RulePredicateDto`
+- implementare il *mapping* da `ICreatePredicateCommand` a tipo di dominio in `RuleCommandMapper`, generalmente mediante l'aggiunta di un nuovo metodo `private async Task<TheNewPredicate> ToTheNewPredicate(ICreatePredicateCommand dto)` ed il suo utilizzo nel metodo `RuleCommandMapper.ToModel`. L'aggiunta di un nuovo tipo di predicato, ed in particolare di un tipo di predicato con nuove *property*, potrebbe rendere necessaria l'aggiunta di nuove *property* all'interfaccia `ICreateExpressionDto` ed al tipo concreto che la implementa
+
+Come verifica del corretto supporto del nuovo tipo è possibile definire una regola che utilizzi il nuovo predicato e richiamare l'API
+```
+GET /api/rules/{id_nuova_regola}
+```
+In caso di supporto incompleto si otterrà un errore, diversamente si otterrà risposta `200` con *payload* che descrive la regola in questione.
+
+## Implementazione nuova espressione
+Qualora si renda necessario implementare un nuovo tipo di espressione si dovrà procedere analogamente al caso di aggiunta di nuovo predicato: definizione di un tipo di dominio, definizione di un tipo serializzabile, definizione di nuovo tipo DTO, implementazione dei mapping tra di essi, ...
+Anche in questo caso la verifica può essere effettuata definendo una regola che coinvolga il nuovo tipo di espressione ed assicurandosi che sia possibile farne `GET` tramite l'API sopra indicata.
+Come *traccia* si può predere spunto da quanto fatto per la gestione di `VariableNumberExpression` (e dei *mapping* da e verso `VariableNumberExpressionDocument` e `VariableNumberExpressionDto`)
