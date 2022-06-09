@@ -23,6 +23,16 @@ Di seguito i passi per rinnovare il client secret che l'applicazione Orion (regi
 
 Nota: è possibile avere anche più di un secret client valido alla data odierna.
 
-Se un secret client è in scadenza dovremo:
-- creare un nuovo secret client, tramite l'opzione di `+ nuovo segreto client`, andando a specificare la descrizione (per convenzione `orion-api-YYYYMMDD`) e la scadenza (per convenzione 6 mesi)
-- 
+7. Creare un nuovo secret client, tramite l'opzione di `+ nuovo segreto client`, andando a specificare la descrizione (per convenzione `orion-api-YYYYMMDD`) e la scadenza (per convenzione 6 mesi)
+
+_inserire screenshot; ad oggi il mio account non ha i permessi per poterlo creare_
+
+8. al termine della creazione, il sistema mostrerà in chiaro il valore del secret client, che dobbiamo provvedere a copiarci subito da qualche parte, perchè il sistema non lo mostrerà più completo in chiaro, ma solo i primi caratteri
+
+9. modificare, nel repository git del progetto Orion, i file docker test.docker-compose.yaml e prod.docker-compose.yaml, andando ad aggiornare, per *entrambi* la chiave `GRAPH_API_CLIENT_SECRET` con il valore che abbiamo copiato al punto 8. Nota: i puntamenti alle graphapi e i secret client per la comunicazione sicura con Azure AD sono i medesimi per ambiente di test e produzione
+
+10. rilasciare applicativo Orion sia in test (verificare che un appuntamento si crei correttamente sul calendario outlook) 
+
+11. rilasciare applicativo Orion in produzione
+
+12. rimuovere il secret client in scadenza tramite l'icona del cestino presente accanto alla definizione del secret client
