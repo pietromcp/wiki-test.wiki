@@ -115,7 +115,7 @@ Per utilizzare le richieste presenti in tali collection è necessario definire, 
 | ---------- | --------------------------------------------------- | -------------------------------------------------------------------------------- |
 | Locale     |                                                     | http://localhost:8005/api                                                        |
 | Test       | Da macchina fisica in VPN                           | http://192.168.1.182:8005/api                                                    |
-| Produzione | Da macchina fisica in VPN                           | http://103:8005/api                                                              |
+| Produzione | Da macchina fisica in VPN                           | http://192.168.1.103:8005/api                                                              |
 | Test       | Da macchina fisica tramite macchina virtuale in VPN | http://VM_NAME_OR_IP:VM_FORWARDED_TEST_PORT/api<br />Es: http://venere:22014/api |
 | Produzione | Da macchina fisica tramite macchina virtuale in VPN | http://VM_NAME_OR_IP:VM_FORWARDED_PROD_PORT/api<br />Es: http://venere:23014/api |
 
