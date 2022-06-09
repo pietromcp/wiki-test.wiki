@@ -108,6 +108,11 @@ Codificando a mano le regole, nello script JS contenente i comandi di insert sul
 Esempi di codifica di regole sono disponibili in `scripts/insert-all-rules.js`, script contenente la definizione di tutte le regole attualmente censite nel sistema.
 
 # Operatività
+## Aggiornamento regole
+Al momento non è disponibile alcune interfaccia utente per l'inserimento e la modifica delle regole note al sistema. Intervenire sulle regole richiede pertanto di
+- modificare il file `scripts/insert-all-rules.js` come da variazioni delle regole richieste dal cliente
+- eseguire tale script tramite il cliente `mongo`, puntando al database dell'ambiente d'interesse. La cosa può essere effettuata utilizzando lo script BASH `scripts/insert-rules.sh` (nel quale è possibile impostare la variabile `mongo_url` in modo da puntare al DB desiderato) oppure invocando direttamente il comando `mongo --disableImplicitSessions ${mongo_url} insert-all-rules.js` dove `mongo_url` è qualcosa come `mongodb://localhost/corralsnake`.
+
 ## Avviare una simulazione ed estrarne i risultati
 ### Avvio di una simulazione
 È possibile avviare una simulazione effettuando la chiamata API
