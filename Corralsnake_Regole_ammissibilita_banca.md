@@ -2,7 +2,7 @@
 ## Video introduttivi
 - [Introduzione funzionale](https://drive.google.com/file/d/1vUGw2NYD7wqc_HO9rGTSAsO6mIlA44ld/view?usp=sharing)
 - [Introduzione tecnica](https://drive.google.com/file/d/1UTobSkeZCKIlWq2JRkCbxY2kwWJXNdzd/view?usp=sharing)
-- [Approfondimento tecnico](https://drive.google.com/file/d/1AdrxuuZzSrs-7pfDM_h2FQ0luR5Rt6Ne/view?usp=sharing): come implementare un nuovo tipo di predicato (vedi anche la [sezione dedicata](#Implementazione nuovo predicato)) e comesupportare nuovi parametri (vedi anche la [sezione dedicata](#Supporto per nuovi parametri))
+- [Approfondimento tecnico](https://drive.google.com/file/d/1AdrxuuZzSrs-7pfDM_h2FQ0luR5Rt6Ne/view?usp=sharing): come implementare un nuovo tipo di predicato (vedi anche la [sezione dedicata](#Implementazione-nuovo-predicato)) e comesupportare nuovi parametri (vedi anche la [sezione dedicata](#Supporto-per-nuovi-parametri))
 
 ## WIP - Bozze appunti
 
