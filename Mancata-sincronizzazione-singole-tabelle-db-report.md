@@ -2,7 +2,7 @@ Ultimamente capita che delle singole tabelle non si sincronizzino durante l'alli
 
 ### Per le tabelle non sincronizzate che provengono dal db RobinHood di produzione
 
- - effettuare l'accesso in remote desktop al server [SRVGF1.nsa.local](SRVGF1.nsa.local) (131)
+ - effettuare l'accesso in remote desktop al server 172.16.16.32
  - verificare eventuali errori nel file `D:\Services\GesFin.DWH\job.log` (solitamente, in questo caso, sono errori del tipo `An existing connection was forcibly closed by the remote host.`)
  - per verificare le tabelle rimaste vuote (verificare eventualmente sul db di prod che non siano effettivamente vuote) 
 ```sql
