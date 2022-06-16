@@ -25,5 +25,6 @@ Su alcuni documenti Fabio non è stato in grado di intervenire (riporto tra pare
 - 61ea8ba7d52ff718f4809e95 (corrotto)
 - 6231f131d52ff714bc7d2175 (Corrotto)
 - 6239eefbd52ff7165c2d213c (troppe protezioni)
+- 62723fe8d52ff82918d3453c (corrotto, segnalato da fabio nella mail in data 16/6)
 
 __TODO: dal 20/04 il flusso OCR è stato esteso anche ai documenti inviati tramite flusso email e flusso scansioni, il flusso è leggermente differente a livello di interazione in gesdoc, lato progetto IntegrationSofteco è stata aggiunta la Source nel documento, per discernere il canale di arrivo; aggiornare la wiki spiegando le differenze__
