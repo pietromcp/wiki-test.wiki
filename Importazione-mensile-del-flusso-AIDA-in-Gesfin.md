@@ -1,7 +1,7 @@
 # Panoramica
 Mensilmente, NSA ci fornisce un'esportazione da AIDA, un servizio sviluppato da terzi che raccoglie informazioni complete sulle società in Italia. Tale esportazione contiene informazioni aggiornate su anagrafica, bilanci ed esponenti delle azienda italiane.
 
-L'esportazione è formata da 8 file CSV che hanno un peso complessivo di circa 2GB e sono situati in una sottodirectory della share di rete `\\192.168.1.131\scambio`. NSA ci comunica, aprendo una issue, in quale specifica directory si trovano, ad esempio `\\192.168.1.131\scambio\Aida Aprile 2022`.
+L'esportazione è formata da 8 file CSV che hanno un peso complessivo di circa 2GB e sono situati tipicamente (dalla dismissione del server 131) in una cartella sul server `192.168.1.120`. NSA ci comunica, aprendo una issue, in quale specifica directory si trovano.
 
 # Checklist
 I file CSV devono essere importati in Gesfin, seguendo questi passi:
