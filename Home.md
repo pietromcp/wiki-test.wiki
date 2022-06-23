@@ -103,6 +103,9 @@ Indice:
  - ~~[Alleggerimento db consulente](AlleggerimentoDbConsulente)~~ (_procedura non più richiesta; serviva per vecchio applicativo consulenti "LittleJohn"_)
  - [Mancata apertura appuntamento](Mancata-apertura-appuntamento)
 
+## PEF (Anaconda)
+ - [Assistenza sezione Concludi in errore](Anaconda---assistenza-sezione-concludi-in-errore)
+
 ## Portali Banca
 
  - [Rimozione sviluppatore da fascicolo Gesfin e cancellazione pratica da portale BPM ](Gesfin1_EliminazioneSviluppatore)
