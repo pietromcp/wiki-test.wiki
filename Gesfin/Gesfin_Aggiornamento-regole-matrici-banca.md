@@ -98,12 +98,11 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
 * File per le regole introdotte ad aprile 2022 [20220413_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8609242/20220413_MatriceCosti.xlsx) con la issue #5849 (Gesfin - aggiornamento matrici costi banca - 14/04/2022)
 
-* File per le regole introdotte ad aprile 2022 [20220422_MatriceCosti_bis.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8562948/20220422_MatriceCosti_bis.xlsx) con le issue #5844 (Gesfin - aggiornamento matrice costi banca del 05/04/2022) e #5843 (Caiman + Vega + Gesdoc - configurazione nuova banca AideXa) (è un ulteriore aggiornamento rispetto alla matrice allegata originariamente)(include anche le matrici aggiornate del file delle regole relativo alla issue #5849)
+* ULTIMA VERSIONE IN TEST/PROD: File per le regole introdotte ad aprile 2022 [20220422_MatriceCosti_bis.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8562948/20220422_MatriceCosti_bis.xlsx) con le issue #5844 (Gesfin - aggiornamento matrice costi banca del 05/04/2022) e #5843 (Caiman + Vega + Gesdoc - configurazione nuova banca AideXa) (è un ulteriore aggiornamento rispetto alla matrice allegata originariamente)(include anche le matrici aggiornate del file delle regole relativo alla issue #5849)
 
-* File per le regole introdotte a maggio 2022 [20220509_MatriceCosti (1).xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8714350/20220509_MatriceCosti.1.xlsx) con la issue #5873 (Gesfin - aggiornamento matrici costi consulenti (nuovo prodotto Mutuo Sostieni Impresa) - 09/05/2022)
+* File per le regole introdotte a maggio 2022 [20220509_MatriceCosti (1).xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8714350/20220509_MatriceCosti.1.xlsx) con la issue #5873 (Gesfin - aggiornamento matrici costi consulenti (nuovo prodotto Mutuo Sostieni Impresa) - 09/05/2022) --> matrici rilasciate in test e poi rollbackate, quindi non presenti a db
 
-
-* ULTIMO AGGIORNAMENTO - File per le regole introdotte a maggio 2022 [20220517_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8714352/20220517_MatriceCosti.xlsx) con la issue #5887 (Gesfin + Caiman - aggiornamento matrici costi banca e consulente - Ingenii - 17/05/2022)
+* File per le regole introdotte a maggio 2022 [20220517_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8714352/20220517_MatriceCosti.xlsx) con la issue #5887 (Gesfin + Caiman - aggiornamento matrici costi banca e consulente - Ingenii - 17/05/2022) --> matrici rilasciate in test e poi rollbackate, quindi non presenti a db
 
 
 
