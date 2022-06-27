@@ -3,7 +3,7 @@ Per risolvere il problema basta andare nella seguente coda di rabbit:
 
 `http://192.168.1.104:15672/#/queues/caiman/activities_error` e ripubblicare i messaggi.
 
-Per la ripubblicazione dei messaggi andare in "Move messages" e sposte i messaggi in activities:
+Per la ripubblicazione dei messaggi andare in "Move messages" e spostare i messaggi in activities:
 
 ![image](https://user-images.githubusercontent.com/88315898/175910114-1aab1208-7364-422c-9277-f12b96c49582.png)
 
