@@ -65,7 +65,7 @@ Per allineare l'utente anche sul db secondario *NON* si deve assolutamente esegu
 Per fare in modo che l'utente creato sul db secondario corrisponda esattamente a quello creato sul db primario seguire i seguenti passi (passi standard*):
 
 *  Aprire una console powershell
-*  Eseguire questo script
+*  Eseguire questo script (potrebbe richiedere 1-2 minuti per completarsi)
 
 ```powershell
 $cred = Get-Credential
