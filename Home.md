@@ -102,6 +102,7 @@ Indice:
  - ~~[Generazione token per Google Calendar dei consulenti ](Gesfin_TokenGoogleCalendar)~~ (_procedura non più richiesta dal 12/10 con passaggio da calendario google a calendario outlook_)
  - ~~[Alleggerimento db consulente](AlleggerimentoDbConsulente)~~ (_procedura non più richiesta; serviva per vecchio applicativo consulenti "LittleJohn"_)
  - [Mancata apertura appuntamento](Mancata-apertura-appuntamento)
+ - [Al momento non è possibile concludere follow up](Al-momento-non-è-possibile-concludere-il-FollowUp)
 
 ## PEF (Anaconda)
  - [Assistenza sezione Concludi in errore](Anaconda---assistenza-sezione-concludi-in-errore)
