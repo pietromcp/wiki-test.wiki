@@ -22,6 +22,7 @@ Per la risoluzione di questa tipologia di assistenza è necessario:
 4. Aprire il fascicolo in Gesdoc, selezionare _modifica_ e _salvare_ per sistemare il problema a livello visuale.
 
 5. Risposte standard:
+
    **Caso 1**: 
    ```
    Ciao ..., abbiamo fatto delle verifiche e costatato che c'era un documento di tipo XXX che era stato 
