@@ -72,7 +72,7 @@ $cred = Get-Credential
 Copy-DbaLogin -Source PRODSQL03.nsa.local -SourceSqlCredential $cred -Destination PRODSQL04.nsa.local -DestinationSqlCredential $cred -ExcludeSystemLogins
 ```
 
-N.B. La replica (PRODSQL04.nsa.local) si trova sull'ip 192.168.201.97
+N.B. La replica (PRODSQL04.nsa.local) si trova sull'ip 192.168.201.155
 
 
 Se è **la prima volta** che si procede alla copia degli utenti è necessario:
