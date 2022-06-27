@@ -34,7 +34,10 @@ Inserire tante invocazioni alla store procedure `sp_addrolemember` quanti sono i
 
 # AMBIENTE DI PRODUZIONE   
  
-In ambiente di produzione bisogna creare il nuovo utente sul db primario (tendenzialmente il db sulla vm PRODSQL03 - ip 192.168.1.115).   
+In ambiente di produzione bisogna creare il nuovo utente **sul db primario** (tendenzialmente il db sulla vm PRODSQL03.nsa.local - ip 192.168.1.155). Per verificare quale sia il db primario, è possibile collegarsi via Sql Server Management Studio a `prodsqlrobinhood.nsa.local` ed espandere la sezione "Always On High Availability" come mostrato nell'immagine.
+
+![image](https://user-images.githubusercontent.com/97305465/175963367-069cfd8b-ec5a-4f8a-9b67-47f1c68a1393.png)
+
 
 **DATABASE PRIMARIO**    
 Utilizzare lo stesso script utilizzato per l'ambiente di test, ricordandosi di utilizzare lo stesso nome utente e di generare una nuova password. 
