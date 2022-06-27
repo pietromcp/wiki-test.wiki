@@ -24,13 +24,15 @@ Per la risoluzione di questa tipologia di assistenza è necessario:
 5. Risposte standard:
    **Caso 1**: 
    ```
-   Ciao ..., abbiamo fatto delle verifiche e costatato che c'era un documento di tipo XXX che era stato sostituito senza essere validato.
-   Abbiamo esposto il documento originale in modo che possiate validarlo.
+Ciao ..., abbiamo fatto delle verifiche e costatato che c'era un documento di tipo XXX che era stato 
+sostituito senza essere validato.
+Abbiamo esposto il documento originale in modo che possiate validarlo.
    ```
    **Caso 2**:  
    ``` 
-   Ciao .. era presente un documento di tipologia XXX, impostato come duplicato, che non era stato però prima validato. Abbiamo reso 
-   disponibile nuovamente il documento nell'elenco dei documenti, affinché possa essere validato ed eventualmente re-impostato come duplicato.   
+Ciao .. era presente un documento di tipologia XXX, impostato come duplicato, che non era stato 
+però prima validato. Abbiamo reso disponibile nuovamente il documento nell'elenco dei documenti, 
+affinché possa essere validato ed eventualmente re-impostato come duplicato.   
    ```
 
 
