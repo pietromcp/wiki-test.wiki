@@ -106,6 +106,12 @@ GO
 ```
 A questo punto il database sarà disponibile, non dovrebbe essere necessario creare manualmente i file sotto il folder del container docker,  è un errore del container docker che utilizziamo, in questo caso il restore non riesce a creare i file e va in errore, quindi è necessario agire manualmente
 
+Per accedervi tramite SQL Server Management Studio basterá inserire i seguenti dati:
+- Server name: localhost
+- Authentication: SQL Server Authentication
+- Login: sa
+- Password: #C0dicePlastic0#
+
 ### Dati da verificare nel DB
 Per rendere il servizio avviabile dal proprio PC è necessario verificare che sia presente un record nella tabella RobinHood.dbo.ExtraUsers contenente il proprio nomePC\NomeUtente utilizzare una query di questo tipo :
 ```
