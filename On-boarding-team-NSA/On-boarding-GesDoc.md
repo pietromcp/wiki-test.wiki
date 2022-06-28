@@ -84,6 +84,7 @@ Per recuperare rapidamente queste informazioni basta eseguire il comando `whoami
         ]
     }
     ```
+* collegarsi alla VPN di NSA per recuperare i database dall' ambiente di test
 * importare le collection *fascicoliAttivi* dall'istanza di *TEST* di MongoDB. Per eseguire questa operazione eseguire i comandi
     ```
     docker container exec -it mongo-gesdoc mongoexport --host 192.168.1.147:27200 --db gesfin --collection fascicoliAttivi --out fascicoliAttivi.json  
