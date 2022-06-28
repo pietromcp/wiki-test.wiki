@@ -53,7 +53,7 @@ Per la corretta esecuzione dell'applicativo è necessario creare il virtual host
     * <current_user> con il nome utente con cui ci si è loggati sulla macchina
     * <machine_name> con il nome della macchina
 
-Per recuperare rapidamente queste informazioni basta eseguire il comando 'whoami' in una console.
+Per recuperare rapidamente queste informazioni basta eseguire il comando `whoami` in una console.
    
 * Selezionare la collection *impostazioni* e ed effettuare l'insert del documento
     ```
