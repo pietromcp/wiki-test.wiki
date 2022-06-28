@@ -15,6 +15,7 @@ Clonare il [repo GesFin.Documentation](https://github.com/CodicePlastico/GesFin.
 Seguire quanto indicato in https://github.com/CodicePlastico/tech/wiki/On-boarding-Nuget-origins
 
 ### RabbitMQ
+* Aprire una powershell
 * Scaricare immagine `docker pull rabbitmq:3.6.6`
 * Creare container `docker run -d -p 15672:15672 -p 5672:5672 --restart always --hostname rabbit_nsa --name rabbit-nsa rabbitmq:3.6.6-management`
 * Verificare che il container sia up&running accedendo alla pagina di gestione `http://localhost:15672/#/` (credenziali: guest/guest)
