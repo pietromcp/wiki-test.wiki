@@ -16,15 +16,14 @@ Come vengono notificate queste "risorse" da Gesfin1 ad Integration.Softeco? Attu
 **ESECUZIONE RICALCOLO AZIENDE**
 - Per fare ciò basta pubblicare il seguente messaggio nella coda `cache` sul virtual host `softeco` sul server `192.168.1.104`, specificando la versione da adottare (che sarà l'ultima della tabella di Gesfin1 `AidaDataImports`, corrispondente come data alla importazione AIDA ultima). A fronte di questo messaggio, che per qualche istante rimarrà "unacked", verranno generati N (tanti!) sms sempre gestiti nella coda cache, uno per ogni azienda. Non spaventarsi!
 
-NOTA (vale 29/6/2022)
-- **IMPORTANTE**: questo messaggio deve essere mandato SOLO quando l'ACL ha finito di pubblicare tutti i messaggi da Gesfin1 al virtual host softeco, quindi quando questa query darà 0 in tutte le tabelle (tipicamente io lo lancio la mattina del secondo giorno dopo importazione AIDA; ma fate la query di check), dove XX è la versione corrente (select top 1 * from AidaDataImports order by StartedAt desc), che è lo stesso numero che dovrà essere riportato anche nel messaggio rabbit sotto
+- Nota vale (29/6/2022) **IMPORTANTE**: questo messaggio deve essere mandato SOLO quando l'ACL ha finito di pubblicare tutti i messaggi da Gesfin1 al virtual host softeco, quindi quando questa query darà 0 in tutte le tabelle (tipicamente io lo lancio la mattina del secondo giorno dopo importazione AIDA; ma fate la query di check), dove XX è la versione corrente (select top 1 * from AidaDataImports order by StartedAt desc), che è lo stesso numero che dovrà essere riportato anche nel messaggio rabbit sotto
 
 `select count(*) from ACL.PartnerCompanyEvents where Version = XX and State = 0`
 `select count(*) from ACL.ShareholdedCompanyEvents where Version = XX and State = 0`
 `select count(*) from ACL.ShareholdingCompanyEvents where Version = XX and State = 0`
 `select count(*) from ACL.CompanyRepresentativesEvents where Version = XX and State = 0`
 
-- per le ultime importazioni di AIDA, questo messaggio l'ho pubblicato la mattina alle 8:30, ci mette circa 30 minuti ad essere gestiti tutti i messaggi. Consiglio di lanciarlo la sera quando si stacca oppure la mattina presto, in modo da non sovraccaricare rabbitmq in orario lavorativo. 
+- Nota vale (29/6/2022): per le ultime importazioni di AIDA, questo messaggio l'ho pubblicato la mattina alle 8:30, ci mette circa 30 minuti ad essere gestiti tutti i messaggi. Consiglio di lanciarlo la sera quando si stacca oppure la mattina presto, in modo da **non sovraccaricare rabbitmq in orario lavorativo**. 
 
 ```
 {
