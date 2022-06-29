@@ -2,6 +2,7 @@
 | Nome | Test | Produzione | Porta |
 |------|------|------------|-------|
 | MongoDB | 192.168.1.147 | 192.168.1.91, 192.168.1.132, 192.168.1.133 - Vedi [Configurazione istanze mongoDb](Infrastruttura_MongoDb) | 27100, 27200, 27300 |
+| MongoDB Nuovo| TESTMONGO02.nsa.local | PRODMONGO04.nsa.local, PRODMONGO05.nsa.local | 27017 |
 | SQL Server | TESTSQL01.nsa.local (192.168.1.176) | PRODSQL03.nsa.local (192.168.1.155), SRVGF1.nsa.local (192.168.1.131) (DB report) |  |
 | Team City |  | [http://192.168.1.134/overview.html](http://192.168.1.134/overview.html) |  |
 | Octopus Deploy Server |  | [http://192.168.1.134:8080/app#/](http://192.168.1.134:8080/app#/) |  |
