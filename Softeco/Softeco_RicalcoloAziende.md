@@ -1,4 +1,4 @@
-**Contesto**
+**CONTESTO**
 
 Tra le risorse notificate a Softeco abbiamo le aziende. In particolare Softeco ha la necessità, per ogni azienda, di sapere anche i relativi:
 
@@ -13,7 +13,7 @@ Come vengono notificate queste "risorse" da Gesfin1 ad Integration.Softeco? Attu
 
 - Una volta che vengono notificati i nuovi partner&co, che quindi vengono inseriti nella nostra cache, vogliamo notificare Softeco che le aziende sono modificate (in quanto abbiamo potenzialmente modificati i suoi parter&co). Ma non vogliamo farlo man mano che arrivano i partner&co, vogliamo farlo una sola volta alla fine. Per questo abbiamo creato un consumer che a fronte di un messaggio specifico a va "ricalcolare" tutte le aziende (cioè va ad aggiornare i partner&co per tutte le aziende), specificando quale versione di partener&co utilizzare (esempio: la versione corrente dei partner è la 15, aspettiamo di avere tutti i partner&co versione 16 e poi procediamo con il ricalcolo).
 
-**Esecuzione ricalcolo aziende**
+**ESECUZIONE RICALCOLO AZIENDE**
 - Per fare ciò basta pubblicare il seguente messaggio nella coda `cache` sul virtual host `softeco` sul server `192.168.1.104`, specificando la versione da adottare (che sarà l'ultima della tabella di Gesfin1 `AidaDataImports`, corrispondente come data alla importazione AIDA ultima). A fronte di questo messaggio, che per qualche istante rimarrà "unacked", verranno generati N (tanti!) sms sempre gestiti nella coda cache, uno per ogni azienda. Non spaventarsi!
 
 NOTA (vale 29/6/2022)
