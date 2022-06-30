@@ -64,7 +64,10 @@ Per poter creare una nuova tipologia documento bisogna essere in possesso delle 
 
 **Per ora** riporto la procedura **solo** in caso in cui la tipologia non richieda di gestire nè controlli visivi nè metadati e che la gestione non sia esterna.
 
-1. db `gesfin`, collection `TipologieDocumento`: identificare l'ultimo id utilizzato
+1. db `gesfin`, collection `TipologieDocumento`: identificare l'ultimo id utilizzato andando a interrogare il db `gesfin` con la seguente query:
+`db.getCollection('TipologieDocumento').find({}).sort({_id:1})`
+Attenzione: il campo `_id` é di tipo string quindi i record verranno ordinati "per cifra". 
+
 2. db `gesfin`, collection `TipologieDocumento`: inserire un record con questa struttura (andando ad impostare la corretta Descrizione e andando ad impostare come _id il numero successivo a quello individuato al punto precedente)
 
 ```
