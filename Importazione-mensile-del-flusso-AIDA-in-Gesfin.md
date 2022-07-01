@@ -19,7 +19,7 @@ L'ambiente di test, in questo caso, è costituito dal database `RobinHood` che s
 
 1. Aprire la directory `D:/Robinhood.Server/Data` ed eliminare gli eventuali file CSV già presenti perché usati per un'importazione precedente. È possibile eliminarli eseguendo il file `clean_folder.cmd`;
 
-2. Collegarsi alla cartella ove sono ubicati in files del nuovo flusso e copiare-incollare i seguenti 8 file CSV in `D:/Robinhood.Server/Data` (tralasciare i file non in elenco);
+2. Collegarsi alla macchina 192.168.1.125. Nella cartella C, denominata Flusso Aida ove sono ubicati in files del nuovo flusso e copiare-incollare i seguenti 8 file CSV in `D:/Robinhood.Server/Data` (tralasciare i file non in elenco);
     * `anagrafica.csv`
     * `bilancio.csv`
     * `CCIAA_precedenti.csv`
