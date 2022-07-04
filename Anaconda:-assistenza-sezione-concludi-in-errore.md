@@ -39,6 +39,11 @@ Rinominare il file dandogli l'estensione `.pdf` per poterlo visualizzare.
 8. Salvare quella singola pagina in formato JPG, ad esempio usando la stampante virtuale di PDFCreator (impostare il profilo in modo che produca un'immagine a 300dpi con qualità 80).
 Scegliere un nome come `00017.jpg`, se `17` è il numero della pagina nel PDF.
 
+In ambiente Unix è possibile utilizzare il comando `pdftoppm` per estrarre una singola pagina di un PDF in un file jpeg con le caratteristiche richieste; esempio di comando:
+```
+# Estrae pagina 11
+pdftoppm -f 11 -l 11 -r 300 -jpegopt quality=80  pdf-file-name.pdf 00011.jpg -jpeg
+```
 9. Fare l'upload dell'immagine su GesDoc, eseguendo questo comando `curl`. Deve essere eseguito da Linux, nella stessa directory in cui si trova l'immagine JPG ottenuta al punto 8. Sostituire il nome dell'immagine `00017.jpg` con quello effettivo.
 ```
 curl.exe http://192.168.1.158:3000/api/streams -X POST -F form-data=@00017.jpg --ntlm --negotiate -u admincp:Minerva.2014!
