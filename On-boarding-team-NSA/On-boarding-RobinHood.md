@@ -109,8 +109,7 @@ RESTORE DATABASE [RobinHood] FROM  DISK = N'/var/opt/mssql/data/RobinHood.bak' W
 GO
 ```
 
-
-A questo punto il database sarà disponibile, non dovrebbe essere necessario creare manualmente i file sotto il folder del container docker,  è un errore del container docker che utilizziamo, in questo caso il restore non riesce a creare i file e va in errore, quindi è necessario agire manualmente
+5. Aspettare che la query finisca (l'operazione potrebbe durare qualche minuto) e verificare che il database sia disponibile.
 
 Per accedervi tramite SQL Server Management Studio basterá inserire i seguenti dati:
 - Server name: localhost
