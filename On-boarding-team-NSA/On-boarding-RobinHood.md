@@ -86,21 +86,7 @@ Una volta entrati nella pagina del virtualhost, premere il pulsante *Set permiss
     [[/uploads/4205b79f8dc200ecc1a8dbc220ce66a6/onboarding_rabbit_vh_evolution_adduser.jpg|onboarding_rabbit_vh_evolution_adduser]]
 
 ### Restore DBSQL Server
-Per ripristinare i dati di RobinHood sul container:
-
-1. copiare il file di backup nella cartella mappata per il container SQL tramite il comando docker:
-
-`docker cp [PATH_BACKUP_LOCALE] [ID_CONTAINER_SQL]:[PATH_DESTINAZIONE_DOCKER]` 
-
-Dove:
-- `PATH_BACKUP_LOCALE`: rappresenta il percorso del file .bak del database
-- `ID_CONTAINER_SQL`: recuperabile in docker sotto al container SQL
-- `PATH_DESTINAZIONE_DOCKER`: per semplicitá usare la root (`/`)
-
-2. Aprire SSMS, tasto destro sulla cartella Database > Restore Database...
-3. Selezionare come sorgente file e selezionare il .bak copiato precedentemente\
-
-
+Per ripristinare i dati di RobinHood sul container copiare il file di backup nella cartella mappata per il container SQL
 OPPURE effettuare il restore del DB aprendo SSMS ed eseguendo il seguente script (facendo `new query`) :
 ```
 USE [master]
