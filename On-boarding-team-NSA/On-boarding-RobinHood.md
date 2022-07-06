@@ -86,22 +86,29 @@ Una volta entrati nella pagina del virtualhost, premere il pulsante *Set permiss
     [[/uploads/4205b79f8dc200ecc1a8dbc220ce66a6/onboarding_rabbit_vh_evolution_adduser.jpg|onboarding_rabbit_vh_evolution_adduser]]
 
 ### Restore DBSQL Server
-Per ripristinare i dati di RobinHood sul container copiare il file di backup nella cartella mappata per il container SQL
-OPPURE effettuare il restore del DB aprendo SSMS ed eseguendo il seguente script (facendo `new query`) :
-```
-USE [master]
-RESTORE DATABASE [RobinHood] FROM  DISK = N'/var/opt/mssql/data/RobinHood.bak' WITH  FILE = 1,  MOVE N'RobinHood_small_sys' TO N'/var/opt/mssql/data/RobinHood.mdf',  MOVE N'RobinHood_small_data' TO N'/var/opt/mssql/data/RobinHood.ndf',  MOVE N'RobinHood_small_log' TO N'/var/opt/mssql/data/RobinHood.ldf',  NOUNLOAD,  REPLACE,  STATS = 5
-GO
-```
+Per ripristinare i dati di RobinHood sul container:
+1. Recuperare un backup da un collega
+2. Aprire una shell nella cartella in cui si ha il .bak ed eseguire il seguente comando per copiare il backup sul container docker SQL
 
-In entrambi i casi eseguire
-```
+`docker cp .\RobinHood.bak [ID_CONTAINER]:/var/opt/mssql/data/`
+
+3. Eseguire i seguenti comandi 
+
+ ```
 docker exec -it sql bash
 cd /var/opt/mssql/data
 touch RobinHood.mdf
 touch RobinHood.ldf
 touch RobinHood.ndf
 ```
+
+4. Da SSMS aprire una nuova query ed eseguire il seguente script:
+```
+USE [master]
+RESTORE DATABASE [RobinHood] FROM  DISK = N'/var/opt/mssql/data/RobinHood.bak' WITH  FILE = 1,  MOVE N'RobinHood_small_sys' TO N'/var/opt/mssql/data/RobinHood.mdf',  MOVE N'RobinHood_small_data' TO N'/var/opt/mssql/data/RobinHood.ndf',  MOVE N'RobinHood_small_log' TO N'/var/opt/mssql/data/RobinHood.ldf',  NOUNLOAD,  REPLACE,  STATS = 5
+GO
+```
+
 
 A questo punto il database sarà disponibile, non dovrebbe essere necessario creare manualmente i file sotto il folder del container docker,  è un errore del container docker che utilizziamo, in questo caso il restore non riesce a creare i file e va in errore, quindi è necessario agire manualmente
 
