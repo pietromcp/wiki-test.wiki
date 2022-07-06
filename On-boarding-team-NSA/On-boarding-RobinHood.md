@@ -86,11 +86,29 @@ Una volta entrati nella pagina del virtualhost, premere il pulsante *Set permiss
     [[/uploads/4205b79f8dc200ecc1a8dbc220ce66a6/onboarding_rabbit_vh_evolution_adduser.jpg|onboarding_rabbit_vh_evolution_adduser]]
 
 ### Restore DBSQL Server
-Per ripristinare i dati di RobinHood sul container, copiare il file di backup nella cartella mappata per il container SQL.
+Per ripristinare i dati di RobinHood sul container:
 
- e.g. C:\Users\nomeutente\dockerdata\sqlhost
+1. copiare il file di backup nella cartella mappata per il container SQL tramite il comando docker:
 
-poi eseguire
+`docker cp [PATH_BACKUP_LOCALE] [ID_CONTAINER_SQL]:[PATH_DESTINAZIONE_DOCKER]` 
+
+Dove:
+- `PATH_BACKUP_LOCALE`: rappresenta il percorso del file .bak del database
+- `ID_CONTAINER_SQL`: recuperabile in docker sotto al container SQL
+- `PATH_DESTINAZIONE_DOCKER`: per semplicitá usare la root (`/`)
+
+2. Aprire SSMS, tasto destro sulla cartella Database > Restore Database...
+3. Selezionare come sorgente file e selezionare il .bak copiato precedentemente\
+
+
+OPPURE effettuare il restore del DB aprendo SSMS ed eseguendo il seguente script (facendo `new query`) :
+```
+USE [master]
+RESTORE DATABASE [RobinHood] FROM  DISK = N'/var/opt/mssql/data/RobinHood.bak' WITH  FILE = 1,  MOVE N'RobinHood_small_sys' TO N'/var/opt/mssql/data/RobinHood.mdf',  MOVE N'RobinHood_small_data' TO N'/var/opt/mssql/data/RobinHood.ndf',  MOVE N'RobinHood_small_log' TO N'/var/opt/mssql/data/RobinHood.ldf',  NOUNLOAD,  REPLACE,  STATS = 5
+GO
+```
+
+In entrambi i casi eseguire
 ```
 docker exec -it sql bash
 cd /var/opt/mssql/data
@@ -98,12 +116,7 @@ touch RobinHood.mdf
 touch RobinHood.ldf
 touch RobinHood.ndf
 ```
-Effettuare il restore del DB utilizzando l'interfaccia di SSMS o eseguendo lo script SQL :
-```
-USE [master]
-RESTORE DATABASE [RobinHood] FROM  DISK = N'/var/opt/mssql/data/RobinHood.bak' WITH  FILE = 1,  MOVE N'RobinHood_small_sys' TO N'/var/opt/mssql/data/RobinHood.mdf',  MOVE N'RobinHood_small_data' TO N'/var/opt/mssql/data/RobinHood.ndf',  MOVE N'RobinHood_small_log' TO N'/var/opt/mssql/data/RobinHood.ldf',  NOUNLOAD,  REPLACE,  STATS = 5
-GO
-```
+
 A questo punto il database sarà disponibile, non dovrebbe essere necessario creare manualmente i file sotto il folder del container docker,  è un errore del container docker che utilizziamo, in questo caso il restore non riesce a creare i file e va in errore, quindi è necessario agire manualmente
 
 Per accedervi tramite SQL Server Management Studio basterá inserire i seguenti dati:
