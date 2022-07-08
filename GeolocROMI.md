@@ -40,6 +40,7 @@ Dopo `-f` sono indicate tutte le proprietà del documento da esportare.
 
 # 4 - Copia del database
 **Fare** una copia del database di MongoDb da mettere sul server .131 (per avere sempre un backup dell'ultimo database).
+**Nota** prima di eseguire il dump rimuovere la collection assegnazioni
 `mongodump -d earth --port 27017 -o D:\pathDoveVuoiEsportare`
 
 # 5 - Importare il contenuto del file csv in tabella di staging in produzione 
