@@ -5,8 +5,8 @@
 ***
 
 **PROCEDIMENTO**
-1. recuperare il CompanyFileId del fascicolo da eliminare
-2. lanciare la Store Procedure [dbo].[DeleteCompanyFile] sul SQL di produzione passando come parametro l'id trovato nel punto precedente
+1. recuperare il `CompanyFileId` del fascicolo da eliminare
+2. lanciare la Store Procedure `[dbo].[DeleteCompanyFile]` sul SQL di produzione passando come parametro l'id trovato nel punto precedente
 3. verificare che il fascicolo sia stato correttamente eliminato
 4. seguire i passaggi sotto
 
