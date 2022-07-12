@@ -3,7 +3,7 @@ A fronte di una richiesta del tipo:
 
 Andare a verificare lo stato dei fascicoli nel db di RobinHood:
 
-`Select * from CompanyFiles where id in()`
+`SELECT * FROM CompanyFiles WHERE Id in()`
 dovrebbero trovarsi tutti in AppointmentState uguale a 9 o 10.
 
 Per chiudere i fascicoli è necessario aggiornare nella tabella `CompanyFiles` i campi `AppointmentState` e `AppointmentDetail`
