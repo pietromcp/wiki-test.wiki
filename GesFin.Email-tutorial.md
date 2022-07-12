@@ -163,7 +163,7 @@ Il modulo è attualmente attivo su tre server diversi:
 
  - AZURE: http://52.166.125.2:8080
  - TEST: http://192.168.1.182:9003
- - PRODUZIONE: http://192.168.1.146:9003
+ - PRODUZIONE: http://192.168.1.103:9003
 
 In allegato si trova la collection di Postman contenente esempi di tutte le api fornite dal servizio.
 Nell'url delle richieste non è direttamente specificato l'url ma la variabile `{{emails_uri}}`, che acquista valori differenti a seconda dell'**environment** impostato (_nell'allegato si trovano anche i tre environment, associati ciascuno a uno dei servizi attivi, che è possibile importare in Postman_). In questo modo è possibile utilizzare le stesse richieste senza dover ogni volta cambiare l'ip o moltiplicarle.
