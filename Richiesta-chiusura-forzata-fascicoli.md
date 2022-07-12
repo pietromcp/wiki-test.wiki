@@ -4,7 +4,7 @@ A fronte di una richiesta del tipo:
 Andare a verificare lo stato dei fascicoli nel db di RobinHood:
 
 `SELECT * FROM CompanyFiles WHERE Id IN()`
-dovrebbero trovarsi tutti in AppointmentState uguale a 9 o 10.
+dovrebbero trovarsi tutti in `AppointmentState` uguale a 9 o 10.
 
 Per chiudere i fascicoli è necessario aggiornare nella tabella `CompanyFiles` i campi `AppointmentState` e `AppointmentDetail`
 e inserire un record in `CompanyFileAppointmentStateHistory`
@@ -20,27 +20,27 @@ Trattavia Persa (6) => non ha esigenza di liquidità (7)
 Nella query per aggiornare i dati sostituire a XXX e YYY i valori corretti per `AppointmentState`, `AppointmentDetail`:
 
 ```
-begin TRANSACTION 
+BEGIN TRANSACTION 
 
 DECLARE @NewAppointmentStateId AS INT = XXX
 DECLARE @NewAppointmentDetailId AS INT = YYY
 
-insert into CompanyFileAppointmentStateHistory (CompanyFileId, PreviousAppointmentStateId, AppointmentStateId, UserId, [Date])
-select cf.Id, cf.AppointmentState, @NewAppointmentStateId, 1, GETDATE() 
-from CompanyFiles cf 
-where cf.Id in (
+INSERT INTO CompanyFileAppointmentStateHistory (CompanyFileId, PreviousAppointmentStateId, AppointmentStateId, UserId, [Date])
+SELECT cf.Id, cf.AppointmentState, @NewAppointmentStateId, 1, GETDATE() 
+FROM CompanyFiles cf 
+WHERE cf.Id IN (
 	...
 )
 
-update CompanyFiles 
-set AppointmentState = @NewAppointmentStateId, AppointmentDetail = @NewAppointmentDetailId
-where Id in (
+UPDATE CompanyFiles 
+SET AppointmentState = @NewAppointmentStateId, AppointmentDetail = @NewAppointmentDetailId
+WHERE Id IN (
 	...
 )
 
---commit TRANSACTION 
+--COMMIT TRANSACTION 
 
---rollback TRANSACTION 
+--ROLLBACK TRANSACTION 
 
 ```
 Nota : il totale delle righe che dovrebbero risultare modificate dall'esecuzione dalle 2 query deve essere pari a 3 * numero di ID da modificare.
