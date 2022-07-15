@@ -244,7 +244,7 @@ PATCH http://192.168.1.103:8005/api/rules/0628a7cb-3866-45c4-b2ca-f99ce554f301/d
 
 Non è possibile disattivare regole in stato diverso da *Active*.
 
-La disattivazione di una regola comporta la pubblicazione di un messaggio `[CorralSnake.Messaging.Rules.RuleDeactivatedMessage](https://github.com/CodicePlastico/CorralSnake/blob/5d8267ddc8cb603fc75627e95967e62276a289f0/src/CorralSnake.Messaging/Rules/RuleEvaluationCompletedMessage.cs#L6)`.
+La disattivazione di una regola comporta la pubblicazione di un messaggio [`CorralSnake.Messaging.Rules.RuleDeactivatedMessage`](https://github.com/CodicePlastico/CorralSnake/blob/5d8267ddc8cb603fc75627e95967e62276a289f0/src/CorralSnake.Messaging/Rules/RuleEvaluationCompletedMessage.cs#L6).
 
 ## Rivalutazione regole
 
