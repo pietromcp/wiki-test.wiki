@@ -220,6 +220,12 @@ GET /api/rules/{id_nuova_regola}
 ```
 In caso di supporto incompleto si otterrà un errore, diversamente si otterrà risposta `200` con *payload* che descrive la regola in questione.
 
+## Attivazione regole draft
+
+## Disattivazione regole
+
+## Rivalutazione regole
+
 ## Implementazione nuova espressione
 Qualora si renda necessario implementare un nuovo tipo di espressione si dovrà procedere analogamente al caso di aggiunta di nuovo predicato: definizione di un tipo di dominio, definizione di un tipo serializzabile, definizione di nuovo tipo DTO, implementazione dei mapping tra di essi, ...
 Anche in questo caso la verifica può essere effettuata definendo una regola che coinvolga il nuovo tipo di espressione ed assicurandosi che sia possibile farne `GET` tramite l'API sopra indicata.
