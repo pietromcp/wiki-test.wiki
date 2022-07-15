@@ -78,7 +78,7 @@ Buon pomeriggio a tutti,
 in allegato trovate il solito file contenente le nuove regole di ammissibilità e quello con la descrizione delle modifiche apportate.
 Restiamo a disposizione, se avete bisogno di chiarimenti.
 ```
-## 24/05/2022
+## 24/05/2022 VERSIONE ATTUALMENTE CODIFICATA SUL DB DI TEST E PROD
 - [V.2022.05.24 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8860017/V.2022.05.24.-.Parametri.Ammissibilita.banche.xlsx)
 - Email di Marco Zanaglio:
 ```
