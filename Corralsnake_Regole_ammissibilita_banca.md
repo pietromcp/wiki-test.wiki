@@ -133,11 +133,15 @@ Al momento non è disponibile alcune interfaccia utente per l'inserimento e la m
 POST /api/simulations
 {
     "draftId": "0628a7cb-3866-45c4-b2ca-f99ce554f000"/*,
-    "taxCodes": [], // lista di uno o più codifi fiscali di azienda
+    "taxCodes": [], // lista di uno o più codici fiscali di azienda
     "taxCodeCsv": "" // encoding base64 di un file di testo contenente i codici fiscali, uno per riga
 }
 ```
 In assenza di `taxCodes` e `TaxCodeCsv`, la simulazione viene eseguita su tutte le aziende disponibili (cioè per le quali è presente un documento nella collection *parameters*).
+
+Le regole attivate sin qui sono state valutate su una serie di dicrca centomila aziende indicate dal cliente; 
+[questo file ](https://github.com/CodicePlastico/backlog-nsa/files/9119982/100k.txt) contiene la lista dei relativi codici fiscali, lista che può essere utilizzata per valorizzare i parametri `taxCodes` della chiamata precedente e di quella alle API di estrazione dei risultati (vedi sotto).
+
 
 Es: Chiamata PostMan *Start simulations/Start simulations (benchmark)/Start SIM Rule 000 "Ammissibilità 662"*
 ### Estrazione dei risultati di una simulazione (aggregati per regola), con dettaglio dei risultati dei singoli predicati
