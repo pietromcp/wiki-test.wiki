@@ -221,8 +221,30 @@ GET /api/rules/{id_nuova_regola}
 In caso di supporto incompleto si otterrà un errore, diversamente si otterrà risposta `200` con *payload* che descrive la regola in questione.
 
 ## Attivazione regole draft
+L'attivazione di una regola in stato *Draft* avviene mediante una chiamate API
+```
+# TEST
+PATCH http://192.168.1.182:8005/api/rules/0628a7cb-3866-45c4-b2ca-f99ce554f301/activate
+# PROD
+PATCH http://192.168.1.103:8005/api/rules/0628a7cb-3866-45c4-b2ca-f99ce554f301/activate
+```
+
+Non è possibile attivare regole in stato diverso da *Draft*.
+
+L'attivazione di una regola scatena il calcolo dell'esito di ammissibilità relativo a tale regola per tutte le aziende presenti nella collection `parameters` e la pubblicazione di un messaggio `[CorralSnake.Messaging.RulesRuleEvaluationCompletedMessage](https://github.com/CodicePlastico/CorralSnake/blob/5d8267ddc8cb603fc75627e95967e62276a289f0/src/CorralSnake.Messaging/Rules/RuleEvaluationCompletedMessage.cs#L11)` per ciascuna azienda.
 
 ## Disattivazione regole
+La disattivazione di una regola in stato *Active* avviene mediante una chiamate API
+```
+# TEST
+PATCH http://192.168.1.182:8005/api/rules/0628a7cb-3866-45c4-b2ca-f99ce554f301/deactivate
+# PROD
+PATCH http://192.168.1.103:8005/api/rules/0628a7cb-3866-45c4-b2ca-f99ce554f301/deactivate
+```
+
+Non è possibile disattivare regole in stato diverso da *Active*.
+
+La disattivazione di una regola comporta la pubblicazione di un messaggio `[CorralSnake.Messaging.Rules.RuleDeactivatedMessage](https://github.com/CodicePlastico/CorralSnake/blob/5d8267ddc8cb603fc75627e95967e62276a289f0/src/CorralSnake.Messaging/Rules/RuleEvaluationCompletedMessage.cs#L6)`.
 
 ## Rivalutazione regole
 
