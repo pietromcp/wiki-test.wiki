@@ -57,6 +57,27 @@ Attività svolte:
 
 
 # File originali di definizione delle regole
+
+## 05/07/2022
+- [V.2022.07.05 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9120419/V.2022.07.05.-.Parametri.Ammissibilita.banche.xlsx)
+- [V.2022.07.05 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/9120420/V.2022.07.05.-.Descrizione.modifiche.docx)
+- Email di Andrea Coccoli dell'11/07/2022
+```
+Ciao a tutti,
+vi invio in allegato le modifiche apportate alle regole della matrice, nei soliti formati.
+Ancora una volta, ingenii è da ignorare per il momento, in attesa delle modifiche necessarie a gestire la questione dei bilanci (anni consecutivi e forma di deposito).
+Restiamo a disposizione per dubbi o chiarimenti,
+```
+
+## 15/06/2022
+- [V.2022.06.15 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9120415/V.2022.06.15.-.Parametri.Ammissibilita.banche.xlsx)
+- [V.2022.06.15 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/9120418/V.2022.06.15.-.Descrizione.modifiche.docx)
+- Email di Andrea Coccoli del 17/06/2022:
+```
+Buon pomeriggio a tutti,
+in allegato trovate il solito file contenente le nuove regole di ammissibilità e quello con la descrizione delle modifiche apportate.
+Restiamo a disposizione, se avete bisogno di chiarimenti.
+```
 ## 24/05/2022
 - [V.2022.05.24 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8860017/V.2022.05.24.-.Parametri.Ammissibilita.banche.xlsx)
 - Email di Marco Zanaglio:
