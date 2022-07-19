@@ -33,3 +33,8 @@ Una volta collegati in VPN sarà possibile resettare la propria password con un 
 [https://user.grupponsa.com/rdweb/pages/en-us/password.aspx](https://user.grupponsa.com/rdweb/pages/en-us/password.aspx)
 
 Utente = NSA\adminxxx
+
+## Instradamento del traffico
+Opzionalmente, è possibile evitare che il traffico internet passi per il gateway NSA, come indicato in questa wiki specifica.
+
+[https://github.com/CodicePlastico/tech/wiki/VPN---Evitare-che-il-traffico-internet-passi-per-il-gateway-NSA](https://github.com/CodicePlastico/tech/wiki/VPN---Evitare-che-il-traffico-internet-passi-per-il-gateway-NSA)
