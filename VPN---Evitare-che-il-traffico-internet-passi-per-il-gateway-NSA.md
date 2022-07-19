@@ -90,7 +90,7 @@ route delete 192.168.201.0 mask 255.255.255.0 0.0.0.0
 
 # Verifica
 Per verificare che tutto funzioni correttamente:
-1. eseguire di nuovo il comando `tracert www.google.com` e verificare che il primo hop sia il proprio gateway
+1\. eseguire di nuovo il comando `tracert www.google.com` e verificare che il primo hop sia il proprio gateway
 ```
 Traccia instradamento verso www.google.com [142.250.203.100]
 su un massimo di 30 punti di passaggio:
@@ -98,4 +98,4 @@ su un massimo di 30 punti di passaggio:
   1    <1 ms    <1 ms    <1 ms  192.168.1.254  <-- Mio gateway
 ```
 
-2. aprire nel browser una qualsiasi delle applicazioni NSA e verificare che si veda correttamente. Inoltre, provare a collegarsi al db RobinHood da Sql Server Management Studio o a uno dei DB Mongo.
+2\. aprire nel browser una qualsiasi delle applicazioni NSA e verificare che si veda correttamente. Inoltre, provare a collegarsi al db RobinHood da Sql Server Management Studio o a uno dei DB Mongo.
