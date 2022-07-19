@@ -88,7 +88,7 @@ route delete 192.168.1.0 mask 255.255.255.0 0.0.0.0
 route delete 192.168.201.0 mask 255.255.255.0 0.0.0.0
 ```
 
-Verifica
+# Verifica
 Per verificare che tutto funzioni correttamente:
 1. eseguire di nuovo il comando `tracert www.google.com` e verificare che il primo hop sia il proprio gateway
 ```
