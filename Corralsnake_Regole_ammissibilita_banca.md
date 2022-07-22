@@ -92,6 +92,11 @@ Grazie
 - [V.2022.05.16 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/8860020/V.2022.05.16.-.Parametri.Ammissibilita.banche.xlsx)
 - [V.2022.05.16 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/8860021/V.2022.05.16.-.Descrizione.modifiche.docx)
 
+## 05/07/2022
+[V.2022.07.05 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/9166004/V.2022.07.05.-.Descrizione.modifiche.docx)
+[V.2022.07.05 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9166005/V.2022.07.05.-.Parametri.Ammissibilita.banche.xlsx)
+
+
 ## 19/07/2022
 - [V.2022.07.19 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9147506/V.2022.07.19.-.Parametri.Ammissibilita.banche.xlsx)
 - [V.2022.07.19 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/9147507/V.2022.07.19.-.Descrizione.modifiche.docx)
