@@ -14,7 +14,7 @@ Il numero di versione e il tag che verrà aggiunto al repo saranno del tipo `202
 - **Quando il branch viene pushato** vengono create le immagini docker e il repo viene taggato con una versione del tipo `2022.0720.1143-hotfix`
 - Dopo aver rilasciato in produzione la modifica, è necesario "riportarla" nei branch di sviluppo:
   - aprire una PR dal branch di hot fix verso il branch `release` (N.B. a questo punto verrà rilasciata automaticamente in test una nuova release contenente tutte le modifiche precedentemente presenti in ambiente di test più le modifiche contenute nel branch di hotfix) - **Il branch di hot fix non va rebasato, perciò questa PR non rispetterà il check sul rebase**
-  - aprire una PR dal branch `release` verso il branch `master` - **Questa PR non rispetterà il check sul rebase**
+  - fare merge del branch `release` dentro `master` e pushare master (N.B. questa azione richiede i privilegi)
 
 ### Action GitHub (per progetti recenti)
 Per ottenere questo comportamento è sufficiente
