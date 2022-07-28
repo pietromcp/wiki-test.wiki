@@ -59,6 +59,10 @@ Attività svolte:
 # File originali di definizione delle regole
 La situazione delle regole attualmente presenti nei diversi ambienti d'esercizio è disponibile in [questo spreadsheet](https://docs.google.com/spreadsheets/d/1deWaq8Xw6UGJRPf-zvsbFIAFKIdSF576fNFkoJXNsYA/edit); di seguito il dettaglio delle definizioni ricevute, nel tempo, dal cliente.
 
+## 28/07/2022
+- [V.2022.07.28 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9212191/V.2022.07.28.-.Parametri.Ammissibilita.banche.xlsx)
+
+
 ## 19/07/2022 VERSIONE ATTUALMENTE CODIFICATA SUL DB DI TEST E PROD (A MENO DELLE BANCHE INGENII, ENDEKA E CRVOLTERRA)
 - [V.2022.07.19 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9147506/V.2022.07.19.-.Parametri.Ammissibilita.banche.xlsx)
 - [V.2022.07.19 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/9147507/V.2022.07.19.-.Descrizione.modifiche.docx)
