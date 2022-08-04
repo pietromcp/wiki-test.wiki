@@ -89,7 +89,7 @@ ________________________________________________________________________________
 ## **192.168.1.104**
 Server di rabbit - management http://192.168.1.104:15672/#/queues - configurate code per *portale BPM, portale BVS, Softeco, Marketing, Sales*
 
-## **192.168.1.131**
+## **172.16.16.32 - SRVReporting**
 Server db dei report.
 È configurato uno scheduler di Windows (ETL - datawarehouse) per l'allineamento del db report con gli aggiornamenti del db applicativo di Robinhood.
 Lo scheduler è così configurato:
@@ -101,6 +101,8 @@ Lo scheduler è così configurato:
 - alle 20.30 il lunedì, martedì, mercoledì, giovedì e venerdì
 
 Ogni modifica alla schedulazione degli allineamenti del db report deve essere assolutamente concordata con Marco, per evitare problemi nell'invio report automatici alle banche.
+
+Le tabelle SQL Server e le collection Mongo sottoposte a sincronizzazione sono censite nel progetto (https://github.com/CodicePlastico/GesFin.Reporting.Scripts)[https://github.com/CodicePlastico/GesFin.Reporting.Scripts].
 
 ## MONGO
 [Configurazioni delle repliche di Mongo](Infrastruttura_MongoDb)
