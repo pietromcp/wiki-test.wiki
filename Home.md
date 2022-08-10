@@ -169,5 +169,6 @@ Indice:
 ## [Sistema di monitoraggio](Monitoring_Index)
 ## Verbali di collaudo
   - [Convenzioni](Verbali-di-collaudo)
+
 ## Apps mobile NSA
   - [Aggiornamento privacy](Apps-mobile-NSA:-aggiornamento-privacy)
