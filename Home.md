@@ -171,4 +171,4 @@ Indice:
   - [Convenzioni](Verbali-di-collaudo)
 
 ## Apps mobile NSA
-  - [Aggiornamento privacy](Apps-mobile-NSA:-aggiornamento-privacy)
+  - [Aggiornamento privacy](Apps_mobile_aggiornamento_privacy)
