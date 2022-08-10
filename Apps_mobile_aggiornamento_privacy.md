@@ -25,7 +25,7 @@ ed aggiornare l'url.
 ## NSA-Imprese
 
 Per modificare il link delle norme sulla privacy andare nella seguente pagina 
-[NSA-Banche Norme privacy](https://appstoreconnect.apple.com/apps/1582991327/appstore/privacy)
+[NSA-Imprese Norme privacy](https://appstoreconnect.apple.com/apps/1582991327/appstore/privacy)
 ed aggiornare l'url.
 
 ### N.B
