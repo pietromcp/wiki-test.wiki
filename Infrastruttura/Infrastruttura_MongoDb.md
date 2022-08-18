@@ -55,3 +55,15 @@ La tabella di seguito riporta, per ciascun replica-set
 | PRODMONGO02 | 192.168.1.133                                            | f:\tools\scripts\mongodb-backup | giornaliera, 23:30       | oraria dalle 8:20 alle 20:20 |
 | PRODMONGO03 | 192.168.1.132                                            | f:\tools\scripts\mongodb-backup | giornaliera, 21:15       | oraria dalle 7:50 alle 19:50 |
 | PRODMONGO04 | 192.168.1.121                                            | d:\tools\scripts\mongodb-backup | giornaliera, 22:30       | oraria dalle 8:34 alle 20:34 |
+
+## Aggiornamento degli script
+Come già indicato, l'aggiornamento degli script di backup sui server è possibile mediante l'esecuzione di `git pull` nella directory opportuna. L'accesso al [repository](https://github.com/CodicePlastico/mongodb-backup) contenente gli script è configurato garantendo l'accesso, in sola lettura, alle chiavi collocate in `c:\Users\admincp\.ssh` sui server.
+
+Le chiavi sono disponibili in allegato e la password di "sblocco" è - per tutte - `M0ngoB4ckup!;`.
+
+|Replica-Set|Chiavi SSH|
+|-----------|----------|
+|PRODMONGO01||
+|PRODMONGO02||
+|PRODMONGO03||
+|PRODMONGO04||
