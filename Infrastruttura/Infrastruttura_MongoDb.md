@@ -39,3 +39,19 @@ Ciascun paragrafo riporta come titolo l'id del replica-set, così come configura
 - nodo *PRIMARY*: 192.168.1.119
 - nodo *SECONDARY*: 192.168.1.121
 - nodo *ARBITER*: 192.168.1.119
+
+# Backup
+Gli script utilizzati per il backup sono versionati in un [repository](https://github.com/CodicePlastico/mongodb-backup) dedicato.
+La sincronizzazione degli script verso i server sui cui la loro esecuzione è schedulata avviene, al momento, tramite esecuzione manuale, sui server in questione, del comando `git pull` nella directory in cui gli script sono collocati.
+
+La tabella di seguito riporta, per ciascun replica-set
+- il nodo sul quale girano gli script
+- la directory nella quale gli script sono collocati e nella quale lanciare `git pull` per aggiornarli
+- la cadenza con la quale è schedulata l'esecuzione dei backup (*snapshot* e *delta*)
+
+| Replica-Set | Nodo (secondario) su cui sono schedulati i job di backup | Directory script di backup      | Schedulazione *snapshot* | Schedulazione  *delta*       |
+|-------------|----------------------------------------------------------|---------------------------------|--------------------------|------------------------------|
+| PRODMONGO01 |                                                          |                                 |                          |                              |
+| PRODMONGO02 | 192.168.1.133                                            | f:\tools\scripts\mongodb-backup | giornaliera, 23:30       | oraria dalle 8:20 alle 20:20 |
+| PRODMONGO03 | 192.168.1.132                                            | f:\tools\scripts\mongodb-backup | giornaliera, 21:15       | oraria dalle 7:50 alle 19:50 |
+| PRODMONGO04 | 192.168.1.121                                            | d:\tools\scripts\mongodb-backup | giornaliera, 22:30       | oraria dalle 8:34 alle 20:34 |
