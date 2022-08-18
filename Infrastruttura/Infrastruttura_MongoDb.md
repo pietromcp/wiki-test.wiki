@@ -37,7 +37,7 @@ La tabella di seguito riporta, per ciascun replica-set
 
 | Replica-Set | Nodo (secondario) su cui sono schedulati i job di backup | Directory script di backup      | Schedulazione *snapshot* | Schedulazione  *delta*       |
 |-------------|----------------------------------------------------------|---------------------------------|--------------------------|------------------------------|
-| PRODMONGO01 | 192.168.1.91                                             | F:\tools\scripts\mongodb-backup |                          |                              |
+| PRODMONGO01 | 192.168.1.91                                             | F:\tools\scripts\mongodb-backup | giornaliera, 23:00 *     | oraria dalle 8:10 alle 20:10 *|
 | PRODMONGO02 | 192.168.1.133                                            | f:\tools\scripts\mongodb-backup | giornaliera, 23:30       | oraria dalle 8:20 alle 20:20 |
 | PRODMONGO03 | 192.168.1.132                                            | f:\tools\scripts\mongodb-backup | giornaliera, 21:15       | oraria dalle 7:50 alle 19:50 |
 | PRODMONGO04 | 192.168.1.121                                            | d:\tools\scripts\mongodb-backup | giornaliera, 22:30       | oraria dalle 8:34 alle 20:34 |
