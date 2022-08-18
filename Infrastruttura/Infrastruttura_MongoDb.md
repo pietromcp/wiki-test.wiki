@@ -1,20 +1,5 @@
-Server 192.168.1.132 (PRODMONGO02):
-
- - 27300: **primario**
- - 27200: secondario
- - 27101: arbitro
-
-Server 192.168.1.133 (PRODMONGO01):
-
- - 27300: secondario
- - 27201: arbitro 
- - 27100: **primario**
-
-Server 192.168.1.91 (PRODMONGO03):
-
- - 27301: arbitro 
- - 27200: **primario**
- - 27100: secondario 
+La presente pagina è stata rivista contestualmente all'inserimento delle informazioni relative ai backup dei replica-set.
+I contenuti precedentemente presenti in essa, che mostravano le informazioni sulla topologia dei replic-set aggregandole per server anziché per replic-set, sono disponibili nella sezione *[Vecchia documentazione](#Vecchia_documentazione)*
 
 # Replica-Set
 Di seguito le informazioni di infrastruttura relative ai quattro replica-set attualmente in uso.
@@ -68,6 +53,21 @@ Le chiavi sono disponibili in allegato e la password di "sblocco" è - per tutte
 |PRODMONGO03|[PRODMONGO03.tar.gz](https://github.com/CodicePlastico/backlog-nsa/files/9374265/PRODMONGO03.tar.gz)|
 |PRODMONGO04|[PRODMONGO04.tar.gz](https://github.com/CodicePlastico/backlog-nsa/files/9374266/PRODMONGO04.tar.gz)|
 
+# Vecchia documentazione
+Server 192.168.1.132 (PRODMONGO02):
 
+ - 27300: **primario**
+ - 27200: secondario
+ - 27101: arbitro
 
+Server 192.168.1.133 (PRODMONGO01):
 
+ - 27300: secondario
+ - 27201: arbitro 
+ - 27100: **primario**
+
+Server 192.168.1.91 (PRODMONGO03):
+
+ - 27301: arbitro 
+ - 27200: **primario**
+ - 27100: secondario 
