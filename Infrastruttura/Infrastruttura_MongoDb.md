@@ -1,5 +1,5 @@
 La presente pagina è stata rivista contestualmente all'inserimento delle informazioni relative ai backup dei replica-set.
-I contenuti precedentemente presenti in essa, che mostravano le informazioni sulla topologia dei replic-set aggregandole per server anziché per replic-set, sono disponibili nella sezione *[Vecchia documentazione](#Vecchia documentazione)*
+I contenuti precedentemente presenti in essa, che mostravano le informazioni sulla topologia dei replic-set aggregandole per server anziché per replic-set, sono disponibili nella sezione *[Vecchia documentazione](#Vecchia-documentazione)*
 
 # Replica-Set
 Di seguito le informazioni di infrastruttura relative ai quattro replica-set attualmente in uso.
