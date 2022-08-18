@@ -42,6 +42,15 @@ La tabella di seguito riporta, per ciascun replica-set
 | PRODMONGO03 | 192.168.1.132                                            | f:\tools\scripts\mongodb-backup | giornaliera, 21:15       | oraria dalle 7:50 alle 19:50 |
 | PRODMONGO04 | 192.168.1.121                                            | d:\tools\scripts\mongodb-backup | giornaliera, 22:30       | oraria dalle 8:34 alle 20:34 |
 
+## Log
+I job di backup scrivono log nel file `${SCRIPT_DIR}\logs\mongodb-${REPLICA_SET}-backup.log`, dove `${REPLICA_SET}` è il valore presente nella prima colonna della tabella precedente e `${SCRIPT_DIR}` il valore presente nella terza.
+
+Tali log sono conservati per (al momento) cinque giorni: la rotazione dei log è effettuata da un job schedulato alle 06:30 su ciascuno dei server, la cui configurazione (sotto forma di parametro - il secondo - passato allo script `rotate-mongodb-backup-logs.bat`) permette di configurare il numero di giorni di *retention* (al momento, come già detto, impostata a cinque su tutti i server).
+
+I file di log dei giorni precedenti a quello corrente sono conservati nella stessa directory `${SCRIPT_DIR}\logs` in cui si trova il file di log corrente. L'esecuzione dello script di *log rotation* comporta
+- il rename del file `${SCRIPT_DIR}\logs\mongodb-${REPLICA_SET}-backup.log` in `${SCRIPT_DIR}\logs\mongodb-${REPLICA_SET}-backup-yyyymmdd-${N}.log`, dove `${N}` è il minimo numero intero (partendo da 0) che determina un nome di file non in uso
+- la rimozione di tutti i file `${SCRIPT_DIR}\logs\mongodb-${REPLICA_SET}-backup-??????dd-${N}.log` dove `?` è un carattere qualunque, `${N}` un intero qualunque e `dd` è tale per cui `giorno corrente - numero di giorni di retention >= dd`.
+
 ## Aggiornamento degli script
 Come già indicato, l'aggiornamento degli script di backup sui server è possibile mediante l'esecuzione di `git pull` nella directory opportuna. L'accesso al [repository](https://github.com/CodicePlastico/mongodb-backup) contenente gli script è configurato garantendo l'accesso, in sola lettura, alle chiavi collocate in `c:\Users\admincp\.ssh` sui server.
 
