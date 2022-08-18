@@ -64,6 +64,9 @@ Le chiavi sono disponibili in allegato e la password di "sblocco" è - per tutte
 |Replica-Set|Chiavi SSH|
 |-----------|----------|
 |PRODMONGO01||
-|PRODMONGO02||
-|PRODMONGO03||
-|PRODMONGO04||
+|PRODMONGO02|[PRODMONGO02.tar.gz](https://github.com/CodicePlastico/backlog-nsa/files/9374264/PRODMONGO02.tar.gz)|
+|PRODMONGO03|[PRODMONGO03.tar.gz](https://github.com/CodicePlastico/backlog-nsa/files/9374265/PRODMONGO03.tar.gz)|
+|PRODMONGO04|[PRODMONGO04.tar.gz](https://github.com/CodicePlastico/backlog-nsa/files/9374266/PRODMONGO04.tar.gz)|
+
+
+
