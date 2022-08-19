@@ -52,6 +52,29 @@ L'ambiente di test, in questo caso, è costituito dal database `RobinHood` che s
 
     <img width="500" src="https://user-images.githubusercontent.com/97305465/166222769-2ba60515-184b-4644-ae83-99e41987fb7c.png">
 
+In alternativa, è possibile creare uno *schedule* ed associarlo al job d'interesse mediante i seguenti comandi T-SQL:
+```
+declare @the_uid uniqueidentifier;
+declare @the_id int;
+
+EXEC msdb.dbo.sp_add_schedule
+	@schedule_name = N'AIDA_TEST_anno_mese'   
+     ,  @enabled =  1
+     ,  @freq_type =  1  
+     ,  @active_start_date =  yyyyMMdd    
+     ,  @active_end_date =  99991231    
+     ,  @active_start_time =  HHmmss    
+     ,  @active_end_time =  235959    
+     ,  @schedule_uid =  @the_uid OUTPUT 
+     ,  @schedule_id =  @the_id OUTPUT  ;
+     
+-- select @the_uid, @the_id
+
+EXEC msdb.dbo.sp_attach_schedule  
+      @job_name = 'AIDA',
+      @schedule_id = @the_id
+```
+
 6. Monitorare il completamento del job
 L'esecuzione potrebbe richiedere da 40 minuti a svariate ore, in base alla mole di dati da processare. È possibile capire se il job sia ancora in esecuzione o se sia terminato facendo doppioclick sul `Job Activity Monitor`.
 
