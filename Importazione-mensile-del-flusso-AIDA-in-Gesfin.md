@@ -80,6 +80,36 @@ L'esecuzione potrebbe richiedere da 40 minuti a svariate ore, in base alla mole 
 
     <img width="500" alt="image" src="https://user-images.githubusercontent.com/97305465/166223548-634f3942-86b8-4f8a-9972-b10d00aa99a3.png">
 
+Lo stato di esecuzione e l'esito del job possono essere verificati anche mediante le seguenti query:
+
+```
+-- Monitoraggio esecuzioni correnti: nessun risultato a job concluso
+SELECT *
+FROM 
+    msdb.dbo.sysjobs_view job
+JOIN
+    msdb.dbo.sysjobactivity activity
+ON 
+    job.job_id = activity.job_id
+WHERE activity.start_execution_date is not null
+and activity.stop_execution_date is null
+and job.name = 'AIDA'
+order by activity.start_execution_date desc
+
+-- History esecuzioni JOB, con durata ed esito
+select SJH.run_date, SJH.run_time, SJH.run_duration,  CASE WHEN SJH.run_status=0 THEN 'Failed'
+                     WHEN SJH.run_status=1 THEN 'Succeeded'
+                     WHEN SJH.run_status=2 THEN 'Retry'
+                     WHEN SJH.run_status=3 THEN 'Cancelled'
+               ELSE 'Unknown' 
+          END [Job Outcome], *
+FROM   msdb.dbo.sysjobhistory SJH 
+JOIN   msdb.dbo.sysjobs SJ 
+ON     SJH.job_id=sj.job_id 
+WHERE  SJ.name = 'AIDA' 
+order by SJH.run_date desc
+```
+
 7. (Opzionale) Al termine del job, è possibile sapere quanto tempo ha impiegato facendo tasto destro sul job `AIDA` e selezionando `View History`. La durata sarà indicata in basso, nel riquadro dei dettagli.
 
    <img width="362" alt="image" src="https://user-images.githubusercontent.com/97305465/166224139-ff846f69-5157-4d02-a644-45a7a08d3d15.png">
