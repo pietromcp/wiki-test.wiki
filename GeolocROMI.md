@@ -39,10 +39,10 @@ Dopo `-f` sono indicate tutte le proprietà del documento da esportare.
 3. **Postporre** al nome della tabella esportata la data corrente in formato "_yyyymmdd".
 
 # 4 - Copia del database
-**Fare** una copia del database di MongoDb da mettere sul server .131 (per avere sempre un backup dell'ultimo database).
-
-**Nota** prima di eseguire il dump rimuovere la collection assegnazioni
-`mongodump -d earth --port 27017 -o D:\pathDoveVuoiEsportare`
+**Fare** una copia del database di MongoDb da mettere sul server .131 (per avere sempre un backup dell'ultimo database), ad esclusione della collection `assegnazioni`:
+```
+mongodump -d earth --port 27017 -o D:\pathDoveVuoiEsportare --excludeCollection assegnazioni
+```
 
 # 5 - Importare il contenuto del file csv in tabella di staging in produzione 
 L'importazione viene eseguita utilizzando la seguente query. 
