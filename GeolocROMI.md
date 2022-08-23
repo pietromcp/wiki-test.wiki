@@ -33,7 +33,8 @@ Se la propria istanza locale di MongoDb usa una porta differente dalla standard 
 Dopo `-f` sono indicate tutte le proprietà del documento da esportare.
 2. Una volta esportato il documento controllare che (è consigliabile aprire il documento con Sublime, visto che si tratta di un documento molto grande):
     1. La prima riga deve contenere i nomi delle colonne, senza doppi apici e separati da virgole
-    2. Tutte le righe contenenti i dati devono avere **tutti** i dati racchiusi tra doppi apici e separati da virgole. Uno shortcut di sublime per aggiungere, se non presenti, i doppi apici è il seguente: ctrl+H `,` -> `","`    e poi     con regex abilitata: `^` -> `"`   `$` -> `"`  , ricordandosi di toglierle poi manualmente nella prima riga (riga di intestazione) e nell’ultima riga (vuota, che è eliminata nel prossimo passaggio). 
+    2. Tutte le righe contenenti i dati devono avere **tutti** i dati racchiusi tra doppi apici e separati da virgole. Uno shortcut di sublime per aggiungere, se non presenti, i doppi apici è il seguente: ctrl+H `,` -> `","`    e poi     con regex abilitata: `^` -> `"`   `$` -> `"`  , ricordandosi di toglierle poi manualmente nella prima riga (riga di intestazione) e nell’ultima riga (vuota, che è eliminata nel prossimo passaggio). Per ottenere lo stesso risultato è possibile utilizzare il comando `sed -i 's/\([^,]*\)/"\1"/g' assegnazioni.csv`
+
     3. Non deve essere presente l’ultima riga vuota. L’ultima riga deve coincidere con l’ultima riga dei dati.
 
 3. **Postporre** al nome della tabella esportata la data corrente in formato "_yyyymmdd".
