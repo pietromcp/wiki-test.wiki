@@ -111,10 +111,10 @@ SELECT EnvelopeDate FROM Documents WHERE CompanyFileId = '3c99c860-9328-4866-9d2
 
 * File per le regole introdotte a giugno 2022 [20220608_MatriceCosti.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9110419/20220608_MatriceCosti.xlsx) con la issue #5948 per la sola parte di INGENII (Gesfin - aggiornamento matrici costi consulente e banca - finanziamento spese Ingenii - 22/06/2022) Nota : le regole per le banche non ingenii sono già state rilasciate (vedi punto precedente)
 
-* **PROD** File per le regole introdotte a giugno 2022 [20220622_MatriceCosti_update.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9251709/20220622_MatriceCosti_update.xlsx) con la issue #5938 (Gesfin + Caiman - aggiornamento matrici costi banca e consulente - Cassa di Risparmio Volterra + LBO FRANCE + CEFIN + BVS + OPYN), 
+* File per le regole introdotte a giugno 2022 [20220622_MatriceCosti_update.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9251709/20220622_MatriceCosti_update.xlsx) con la issue #5938 (Gesfin + Caiman - aggiornamento matrici costi banca e consulente - Cassa di Risparmio Volterra + LBO FRANCE + CEFIN + BVS + OPYN), 
 NOTA: questa versione del file contiene la versione ultima delle matrici, perchè nel file precedente erano stato riportate erroneamente delle regole di CRVOLTERRA
 
-* **TEST** File per le regole introdotte a agosto 2022 [20220808_MatriceCosti.1.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9314748/20220808_MatriceCosti.1.xlsx) con la issue #6018 Gesfin + Caiman - aggiornamento matrici costi banca e consulente - Mutuo Sostieni Impresa - 08/08/2022 
+* **PROD** File per le regole introdotte a agosto 2022 [20220808_MatriceCosti.1.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9314748/20220808_MatriceCosti.1.xlsx) con la issue #6018 Gesfin + Caiman - aggiornamento matrici costi banca e consulente - Mutuo Sostieni Impresa - 08/08/2022 
 
 ## Tipi di costo
 Per ciascun fascicolo, nella pagina di dettaglio fascicolo > sezione "FATTURAZIONE" si trovano i costi. Nella tabella di seguito sono in relazione:
