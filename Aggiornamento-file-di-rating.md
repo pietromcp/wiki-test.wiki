@@ -15,4 +15,9 @@ dotent test
 ```
 Se tutti i test sono Passed il task è terminato.
 
+I test che riguardano il file di rating sono nel file:
+```
+ExcelEngineFixture.cs
+```
+
 Se ci sono dei test che falliscono bisogno aggiornare i test in accordo con i risultati ottenuti dal file di rating.
