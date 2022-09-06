@@ -1,10 +1,6 @@
-# IMPORTANTE: questa wiki potrebbe presentare errori
-
 ### 1 - File xls
-Eliminare dal file xls tutte le righe che non hanno uno tra pdi e dsc_cgs.
 
-Bisogna appuntarsi il numero di righe rimosse.
-
+Eliminare dal file xls tutte le righe che non hanno uno tra pdi e dsc_cgs. Bisogna appuntarsi il numero di righe rimosse.
 Va poi esportato il file in .csv ed eliminati i ';' rimasti nel  file e la riga di intestazione.
 
 ## 2 - Caricare il file xls sul server di test
