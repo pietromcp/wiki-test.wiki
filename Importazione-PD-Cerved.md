@@ -1,3 +1,5 @@
+# IMPORTANTE: questa wiki potrebbe presentare errori
+
 ### 1 - File xls
 Eliminare dal file xls tutte le righe che non hanno uno tra pdi e dsc_cgs.
 
