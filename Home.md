@@ -16,6 +16,7 @@ Indice:
  - [Mancata sincronizzazione singole tabelle db report](Mancata-sincronizzazione-singole-tabelle-db-report)
  - [Estrazione dati contabilità](Estrazione-dati-contabilità)
  - [Elenco controlli post riavvio macchine di PRODUZIONE](Elenco-controlli-post-riavvio-macchine-di-PRODUZIONE)
+ - [Avvio automatico delle applicazioni NSA su Windows](Avvio-automatico-applicazioni-NSA-su-macchine-Windows)
 
 ## Gesfin2
 
