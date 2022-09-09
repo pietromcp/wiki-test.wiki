@@ -1,6 +1,6 @@
 Come soluzione alla [issue di tech #112](https://github.com/CodicePlastico/tech/issues/112) è stata realizzata un'applicazione console `Service.exe`, il cui codice sorgente è disponibile nel repository [ServiceTaskScheduler](https://github.com/CodicePlastico/ServiceTaskScheduler) di CodicePlastico.
 
-![image](https://user-images.githubusercontent.com/97305465/189380491-02dd959f-2bb0-4620-b146-28161ff171a8.png)
+![image](https://user-images.githubusercontent.com/97305465/189380572-d58806c5-280a-48ef-b5bc-88828b48e1b5.png)
 
 # Service.exe
 `Service.exe` è un'applicazione console che permette di installare le applicazioni NSA come **operazioni pianificate** (vedi [Task Scheduler di Windows](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler)) in modo che vengano riavviate automaticamente quando:
