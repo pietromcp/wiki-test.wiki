@@ -1,5 +1,7 @@
 Come soluzione alla [issue di tech #112](https://github.com/CodicePlastico/tech/issues/112) è stata realizzata un'applicazione console `Service.exe`, il cui codice sorgente è disponibile nel repository [ServiceTaskScheduler](https://github.com/CodicePlastico/ServiceTaskScheduler) di CodicePlastico.
 
+
+
 # Service.exe
 `Service.exe` è un'applicazione console che permette di installare le applicazioni NSA come **operazioni pianificate** (vedi [Task Scheduler di Windows](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler)) in modo che vengano riavviate automaticamente quando:
  - terminano inavvertitamente a causa di un crash;
@@ -131,13 +133,17 @@ Service CodicePlastico.RobinHood.ApiService is running.
 ```
 
 ## Installare un'applicazione
-Il sottocomando `install` richiede un prompt dei comandi **con privilegi di amministratore** per essere eseguito.
-Installare un'applicazione è il primo passo affinché venga eseguita automaticamente.
+Installare un'applicazione è il primo passo da compiere affinché venga eseguita automaticamente. Consiste nel creare un'operazione pianificata a partire dalla configurazione del file XML che si trova nella sottodirectory `Services`.
+Per farlo, aprire un prompt dei comandi **con privilegi di amministratore** ed eseguire il sottocomando `install`.
 ```
 E:\Services\Service>Service install ApiService
 Installed. Service CodicePlastico.RobinHood.ApiService is stopped.
 ```
-A seguito dell'installazione sarà necessario avviare il servizio.
+A seguito dell'installazione, viene indicato che l'applicazione è ferma e che sarà necessario avviarla con il sottocomando `start`.
+
+Se si modifca il file XML dopo aver installato l'applicazione, sarà necessario rieseguire il sottocomando `install`.
+- Arrestare l'applicazione con `Service stop Nome`;
+- Reinstallarla con `Service install Nome`.
 
 ## Avviare o arrestare un'applicazione (es. in caso si debba fare un rilascio)
 
@@ -158,7 +164,7 @@ Service restart Nome
 ## Disabilitare e riabilitare un'applicazione
 Se si vuole evitare che un'applicazione venga avviata al riavvio della macchina:
 - Arrestarla con `Service stop Nome`;
-- Disabilitarla con `Service disable Nome`;
+- Disabilitarla con `Service disable Nome`.
 
 In seguito, se si vuole che venga riavviata al riavvio della macchina:
 - Riabilitarla con `Service enable Nome`;
