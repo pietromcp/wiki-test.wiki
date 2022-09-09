@@ -1,5 +1,6 @@
 Come soluzione alla [issue di tech #112](https://github.com/CodicePlastico/tech/issues/112) è stata realizzata un'applicazione console `Service.exe`, il cui codice sorgente è disponibile nel repository [ServiceTaskScheduler](https://github.com/CodicePlastico/ServiceTaskScheduler) di CodicePlastico.
 
+![image](https://user-images.githubusercontent.com/97305465/189349060-e2cec3fa-5f8e-46e8-b9ec-9134473f09c8.png)
 
 
 # Service.exe
