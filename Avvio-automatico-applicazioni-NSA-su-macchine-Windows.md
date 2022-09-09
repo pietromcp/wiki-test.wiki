@@ -1,8 +1,7 @@
-# Perché avvio automatico
-Le seguenti applicazioni sono avviate automaticamente:
+Come soluzione alla [issue di tech #112](https://github.com/CodicePlastico/tech/issues/112) è stata realizzata un'applicazione console `Service.exe`, il cui codice sorgente è disponibile nel repository [ServiceTaskScheduler](https://github.com/CodicePlastico/ServiceTaskScheduler) di CodicePlastico.
 
-# Service
-`Service.exe` è un'applicazione console che permette di installare le applicazioni NSA come **operazioni pianificate** (vedi [`Task Scheduler di Windows`](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler)) in modo che vengano riavviate automaticamente quando:
+# Service.exe
+`Service.exe` è un'applicazione console che permette di installare le applicazioni NSA come **operazioni pianificate** (vedi [Task Scheduler di Windows](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler)) in modo che vengano riavviate automaticamente quando:
  - terminano inavvertitamente a causa di un crash;
  - la macchina in cui sono ospitate viene riavviata per manutenzione. L'applicazione partirà al riavvio della macchina, quindi non è necessario fare il login al desktop con un utente Windows;
 
@@ -33,7 +32,7 @@ Nelle suddette directory abbiamo:
 
 
 ## Configurazione delle applicazioni NSA
-All'interno della sottodirectory `Services` si trova un file di configurazione XML per ogni applicazione NSA.
+All'interno della sottodirectory `Services` si trova un file di configurazione XML per ogni applicazione NSA. Creare il file XML è il primo passo affinché un'applicazione possa essere avviata automaticamente da `Service.exe`.
 
 ![image](https://user-images.githubusercontent.com/97305465/189288231-8c47976f-497f-4ced-8198-e08a71fba0b9.png)
 
@@ -52,7 +51,7 @@ Ecco il contenuto di uno dei file XML:
 	LogFileRetentionInDays="7" />
 ```
 
-Come si vede, il file contiene i seguenti attributi:
+Il file contiene i seguenti attributi configurabili:
 - `ExecutablePath` è il percorso assoluto al file eseguibile dell'applicazione NSA;
 - `ExecutableArguments` sono gli eventuali argomenti da passare all'eseguibile;
 - `RunAsUser` è il nome dell'utente Windows con cui lanciare l'eseguibile. La password verrà richiesta da riga di comando quando si installa il servizio (vedi sezione "SottoComandi");
@@ -122,7 +121,8 @@ Lo stato delle applicazioni può essere uno dei seguenti:
   - `running` è in esecuzione e verrà eseguita anche al riavvio della macchina;
   - `disabled` è stata disabilitata e non verrà eseguita al riavvio della macchina;
 - Altrimenti:
-  - `missing` indica che non è stata ancora installata come operazione pianificata.
+  - `missing` indica che non è stata ancora installata come operazione pianificata;
+  - `error` indica che il file di configurazione XML non è valido o punta a un eseguibile inesistente.
 
 Il sottocomando `status` accetta anche il nome di un'applicazione, nel caso si voglia visualizzare solo il suo stato specifico.
 ```
@@ -130,27 +130,65 @@ E:\Services\Service>Service status CodicePlastico.RobinHood.ApiService
 Service CodicePlastico.RobinHood.ApiService is running.
 ```
 
-## Installare o rimuovere un'applicazione come operazione pianificata
-I sottocomandi `install` e `remove` richiedono un prompt dei comandi **con privilegi di amministratore** per essere eseguiti.
-Installare un'applicazione è necessario affinché venga eseguita automaticamente.
+## Installare un'applicazione
+Il sottocomando `install` richiede un prompt dei comandi **con privilegi di amministratore** per essere eseguito.
+Installare un'applicazione è il primo passo affinché venga eseguita automaticamente.
 ```
 E:\Services\Service>Service install ApiService
 Installed. Service CodicePlastico.RobinHood.ApiService is stopped.
 ```
 A seguito dell'installazione sarà necessario avviare il servizio.
 
-## Avviare o arrestare un'applicazione
+## Avviare o arrestare un'applicazione (es. in caso si debba fare un rilascio)
 
-Quando va fatto il rilascio di una nuova versione di un'applicazione, occorre innanzitutto arrestare un'applicazione in modo che venga rilasciato il lock sui suoi file, così che siano sovrascrivibili. Perciò, per prima cosa, assicurarsi che l'applicazione sia arrestata con il sottocomando `stop`.
+Quando va fatto il rilascio di una nuova versione di un'applicazione, occorre innanzitutto arrestare un'applicazione, così che i suoi file siano sovrascrivibili. Perciò, per prima cosa, assicurarsi che l'applicazione sia arrestata con il sottocomando `stop`.
 Aprire un prompt dei comandi (non sono necessari i privilegi di amministrazione) e digitare:
 ```
-Service stop ApiService
+Service stop Nome
 ```
-Poi eseguire il rilascio, e infine riavviare l'applicazione.
+Poi eseguire il rilascio sovrascrivendo i file dell'applicazione in questione e infine riavviarla.
 ```
-Service start ApiService
+Service start Nome
 ```
-Nel caso in cui si voglia semplicemente riavviare un'applicazione in esecuzione, lo si può fare con un singolo comando:
+Nel caso in cui si voglia semplicemente riavviare un'applicazione in esecuzione ma che non sta rispondendo, lo si può fare con un singolo comando:
 ```
-Service restart ApiService
+Service restart Nome
 ```
+
+## Disabilitare e riabilitare un'applicazione
+Se si vuole evitare che un'applicazione venga avviata al riavvio della macchina:
+- Arrestarla con `Service stop Nome`;
+- Disabilitarla con `Service disable Nome`;
+
+In seguito, se si vuole che venga riavviata al riavvio della macchina:
+- Riabilitarla con `Service enable Nome`;
+- Avviarla con `Service start Nome`.
+
+## Rimuovere un'applicazione
+
+Nel caso in cui un'applicazione venga dismessa:
+- Arrestarla con `Service stop ApiService`;
+- Rimuoverla dalle operazioni pianificate con `Service remove ApiService`;
+- Eliminare il suo file XML di configurazione (o rinominarlo in .xml.old) dalla sottodirectory `Services` del percorso in cui si trova `Service.exe`;
+
+## Visualizzare i log dell'applicazione
+I log sono salvati nella sottodirectory `Logs` del percorso in cui si trova `Service.exe`. Tuttavia, è anche possibile visualizzare l'output prodotto in tempo reale dall'applicazione usando il sottocomando `tail`:
+```
+Service tail Nome
+```
+Nel caso in cui l'applicazione producesse molto output, è anche possibile filtrarlo usando il comando di Windows [findstr](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr).
+```
+Service tail Nome | findstr Err
+```
+
+## Visualizzare lo storico degli avvii e degli arresti dell'applicazione
+Con il sottocomando `history` è possibile visualizzare gli eventi recenti che riguardando l'operazione pianificata, come riavii o errori nell'esecuzione:
+
+```
+Service history Nome
+```
+Il numero di eventi visualizzati è regolato dall'impostazione `HistoryInDays` che si trova nel file `Service.exe.config`.
+
+Gli stessi eventi sono anche visualizzabili dalla UI del [Task Scheduler di Windows](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler), entrando nei dettagli dell'operazione pianificata.
+
+<img width="468" alt="image" src="https://user-images.githubusercontent.com/97305465/189336828-ceec65d9-1a01-4772-ba34-94d0488d3273.png">
