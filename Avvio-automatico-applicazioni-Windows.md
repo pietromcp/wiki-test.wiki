@@ -62,5 +62,95 @@ Come si vede, il file contiene i seguenti attributi:
 - `LogFolder` è il percorso assoluto al file di configurazione in cui verrà scritto l'output console dell'applicazione NSA. Se lasciato vuoto, non verrà prodotto alcun log;
 - `LogFileRetentionInDays` indica il numero di giorni trascorsi i quali un file di log verrà eliminato. I file di log vengono ruotati giornalmente.
 
-![image](https://user-images.githubusercontent.com/97305465/189289381-7fc37fce-e0bf-47f0-829a-45f0255a0cc5.png)
+![image](https://user-images.githubusercontent.com/97305465/189289511-4af423f5-d548-46a8-b548-27df5fbbe8f5.png)
 
+## Sottocomandi di Service.exe
+
+Lanciando `Service.exe` (o semplicemente Service) da un *prompt dei comandi* (non PowerShell), si vedrà il seguente output, che elenca i sottocomandi disponibili.
+```
+E:\Services\Service>Service
+USAGE
+
+Service  status                 Prints the status of all services
+         status <ServiceName>   Prints the status of a specific service
+         install <ServiceName>  Installs or updates the definition of a service
+         remove <ServiceName>   Removes a service
+         start <ServiceName>    Starts a service if not already started
+         restart <ServiceName>  Restarts a service, stopping it first if it was already running
+         stop <ServiceName>     Stops a service if not already stopped
+         enable <ServiceName>   Enables a service so it will run at startup
+         disable <ServiceName>  Disable a service so it won't run at startup
+         history <ServiceName>  Prints the last 7 days of events for this service
+         tail <ServiceName>     Prints the tail of the service log
+```
+
+Per i comandi che accettano un `ServiceName` deve essere fornito il nome dell'applicazione, cioè il nome del file XML (esclusa l'estensione .xml), cioè ad esempio:
+```
+Service status CodicePlastico.RobinHood.ApiService
+```
+Per semplicità, può essere indica solo una porzione del nome dell'applicazione, purché non vi sia ambiguità tra i nomi. Ad esempio:
+```
+Service status ApiService
+```
+o anche
+```
+Service status ApiSer
+```
+
+
+
+## Visualizzare lo status delle applicazioni
+Uno dei sottocomandi più utili è `status` perché elenca lo stato attuale di tutte le applicazioni configurate come file XML nella sottodirectory `Services`.
+```
+E:\Services\Service>service status
+┌─────────────┬───────────────────────────────────────────────────────────────┐
+│ STATUS      │ SERVICE NAME                                                  │
+├─────────────┼───────────────────────────────────────────────────────────────┤
+│ running     │ CodicePlastico.RobinHood.ACL                                  │
+│ running     │ CodicePlastico.RobinHood.ApiService                           │
+│ missing     │ CodicePlastico.RobinHood.EvolutionRunner                      │
+│ missing     │ CodicePlastico.RobinHood.G2Activations                        │
+│ missing     │ CodicePlastico.RobinHood.Integration                          │
+│ missing     │ CodicePlastico.RobinHood.WorkflowRunner                       │
+│ missing     │ GesFin.Business.Api                                           │
+│ missing     │ GesFin.Settings.Api                                           │
+└─────────────┴───────────────────────────────────────────────────────────────┘
+```
+Lo stato delle applicazioni può essere uno dei seguenti:
+- Se è stata già installata come operazione pianificata:
+  - `stopped` non è in esecuzione ma verrà eseguita al riavvio della macchina;
+  - `running` è in esecuzione e verrà eseguita anche al riavvio della macchina;
+  - `disabled` è stata disabilitata e non verrà eseguita al riavvio della macchina;
+- Altrimenti:
+  - `missing` indica che non è stata ancora installata come operazione pianificata.
+
+Il sottocomando `status` accetta anche il nome di un'applicazione, nel caso si voglia visualizzare solo il suo stato specifico.
+```
+E:\Services\Service>Service status CodicePlastico.RobinHood.ApiService
+Service CodicePlastico.RobinHood.ApiService is running.
+```
+
+## Installare o rimuovere un'applicazione come operazione pianificata
+I sottocomandi `install` e `remove` richiedono un prompt dei comandi **con privilegi di amministratore** per essere eseguiti.
+Installare un'applicazione è necessario affinché venga eseguita automaticamente.
+```
+E:\Services\Service>Service install ApiService
+Installed. Service CodicePlastico.RobinHood.ApiService is stopped.
+```
+A seguito dell'installazione sarà necessario avviare il servizio.
+
+## Avviare o arrestare un'applicazione
+
+Quando va fatto il rilascio di una nuova versione di un'applicazione, occorre innanzitutto arrestare un'applicazione in modo che venga rilasciato il lock sui suoi file, così che siano sovrascrivibili. Perciò, per prima cosa, assicurarsi che l'applicazione sia arrestata con il sottocomando `stop`.
+Aprire un prompt dei comandi (non sono necessari i privilegi di amministrazione) e digitare:
+```
+Service stop ApiService
+```
+Poi eseguire il rilascio, e infine riavviare l'applicazione.
+```
+Service start ApiService
+```
+Nel caso in cui si voglia semplicemente riavviare un'applicazione in esecuzione, lo si può fare con un singolo comando:
+```
+Service restart ApiService
+```
