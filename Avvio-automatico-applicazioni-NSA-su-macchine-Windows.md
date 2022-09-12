@@ -35,7 +35,7 @@ Nelle suddette directory abbiamo:
 ## Configurazione delle applicazioni NSA
 All'interno della sottodirectory `Apps` si trova un file di configurazione XML per ogni applicazione NSA. Creare il file XML è il primo passo affinché un'applicazione possa essere avviata automaticamente da `App.exe`.
 
-![image](https://user-images.githubusercontent.com/97305465/189288231-8c47976f-497f-4ced-8198-e08a71fba0b9.png)
+![image](https://user-images.githubusercontent.com/97305465/189588775-1ef59b48-8a4d-48ae-9b06-e872d8bfcc14.png)
 
 Il nome di ogni file XML (eccetto l'estensione .xml) viene usato come nome dell'operazione pianificata.
 Ecco il contenuto di uno dei file XML:
@@ -198,3 +198,10 @@ Il numero di eventi visualizzati è regolato dall'impostazione `HistoryInDays` c
 Gli stessi eventi sono anche visualizzabili dalla UI del [Task Scheduler di Windows](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler), entrando nei dettagli dell'operazione pianificata. Le operazioni pianificate si trovano in una sottocartella indicata dal parametro di configurazione `TaskSchedulerFolder` nel file `App.exe.config`.
 
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/97305465/189336828-ceec65d9-1a01-4772-ba34-94d0488d3273.png">
+
+## Aggiornamento di App.exe
+Nel caso in cui si voglia aggiornare l'applicazione `App.exe` in sé, bisognerà arrestare tutte le applicazioni, aggiornare il file `App.exe`, e riavviare tutti i servizi.
+
+L'eseguibile lo si può ottenere come artefatto entrando in una _Run_ dalla sezione `Actions` del repository `ApplicationStarter`.
+
+<img width="688" alt="image" src="https://user-images.githubusercontent.com/97305465/189589299-8e477c1d-98ce-4f81-b618-6d519e1a0726.png">
