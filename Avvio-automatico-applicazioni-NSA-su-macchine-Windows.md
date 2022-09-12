@@ -9,7 +9,7 @@ Come soluzione alla [issue di tech #112](https://github.com/CodicePlastico/tech/
 
 Inoltre, `App.exe` permette di arrestare/riavviare le applicazioni NSA manualmente tramite riga di comando, in caso ci sia una nuova versione da rilasciare. Ogni eventuale riavvio, manuale o automatico, viene notificato su Slack nei canali `nsa-alert-test` e `nsa-alert-prod`.
 
-![image](https://user-images.githubusercontent.com/97305465/189287391-fdcfe49b-e449-4b6d-8d4f-07848384c60b.png)
+![image](https://user-images.githubusercontent.com/97305465/189717173-ebef3aa9-60c3-48c7-9bab-d80c49b57dc1.png)
 
 Infine, `App.exe` si occupa di salvare l'output console delle applicazioni NSA su file log e di ruotarlo giornalmente.
 
