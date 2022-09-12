@@ -1,6 +1,6 @@
 Come soluzione alla [issue di tech #112](https://github.com/CodicePlastico/tech/issues/112) è stata realizzata un'applicazione console `App.exe`, il cui codice sorgente è disponibile nel repository [ApplicationStarter](https://github.com/CodicePlastico/ApplicationStarter) di CodicePlastico.
 
-![image](https://user-images.githubusercontent.com/97305465/189380572-d58806c5-280a-48ef-b5bc-88828b48e1b5.png)
+![image](https://user-images.githubusercontent.com/97305465/189589888-172b30b1-1012-416a-9495-7101214e6c62.png)
 
 # App.exe
 `App.exe` è un'applicazione console che permette di installare le applicazioni NSA come **operazioni pianificate** (vedi [Task Scheduler di Windows](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler)) in modo che vengano riavviate automaticamente quando:
