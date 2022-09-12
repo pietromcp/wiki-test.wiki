@@ -1,40 +1,39 @@
-Come soluzione alla [issue di tech #112](https://github.com/CodicePlastico/tech/issues/112) è stata realizzata un'applicazione console `Service.exe`, il cui codice sorgente è disponibile nel repository [ServiceTaskScheduler](https://github.com/CodicePlastico/ServiceTaskScheduler) di CodicePlastico.
+Come soluzione alla [issue di tech #112](https://github.com/CodicePlastico/tech/issues/112) è stata realizzata un'applicazione console `App.exe`, il cui codice sorgente è disponibile nel repository [ApplicationStarter](https://github.com/CodicePlastico/ApplicationStarter) di CodicePlastico.
 
 ![image](https://user-images.githubusercontent.com/97305465/189380572-d58806c5-280a-48ef-b5bc-88828b48e1b5.png)
 
-# Service.exe
-`Service.exe` è un'applicazione console che permette di installare le applicazioni NSA come **operazioni pianificate** (vedi [Task Scheduler di Windows](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler)) in modo che vengano riavviate automaticamente quando:
+# App.exe
+`App.exe` è un'applicazione console che permette di installare le applicazioni NSA come **operazioni pianificate** (vedi [Task Scheduler di Windows](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler)) in modo che vengano riavviate automaticamente quando:
  - terminano inavvertitamente a causa di un crash;
- - la macchina in cui sono ospitate viene riavviata per manutenzione. L'applicazione partirà al riavvio della macchina, quindi non è necessario fare il login al desktop con un utente Windows;
+ - la macchina in cui sono ospitate viene riavviata per manutenzione. L'applicazione partirà al riavvio della macchina, quindi non è necessario fare il login al desktop con un utente Windows.
 
-Inoltre, `Service.exe` permette di arrestare/riavviare le applicazioni NSA manualmente tramite riga di comando. Utile quando deve essere rilasciata una nuova versione. Ogni eventuale riavvio, manuale o automatico, viene notificato su Slack nei canali `nsa-alert-test` e `nsa-alert-prod`.
+Inoltre, `App.exe` permette di arrestare/riavviare le applicazioni NSA manualmente tramite riga di comando, in caso ci sia una nuova versione da rilasciare. Ogni eventuale riavvio, manuale o automatico, viene notificato su Slack nei canali `nsa-alert-test` e `nsa-alert-prod`.
 
 ![image](https://user-images.githubusercontent.com/97305465/189287391-fdcfe49b-e449-4b6d-8d4f-07848384c60b.png)
 
-Infine, `Service.exe` si occupa di salvare l'output console delle applicazioni NSA su file log e di ruotarlo giornalmente.
+Infine, `App.exe` si occupa di salvare l'output console delle applicazioni NSA su file log e di ruotarlo giornalmente.
 
 ## Percorsi
-L'applicazione `Service.exe` si trova nei seguenti questi percorsi sulle macchine Windows.
+L'applicazione `App.exe` si trova nei seguenti questi percorsi sulle macchine Windows.
 
 | Macchina | Ambiente | Directory in cui si trova Service |
 | -- | -- | -- |
-| 192.168.1.162 (TEST-WIN-NODE02) | Test | E:\services\Service |
-| 192.168.1.178 (SRVGF1-TEST) | Test | E:\Services\Service |
+| 192.168.1.162 (TEST-WIN-NODE02) | Test | E:\services\ApplicationStarter |
+| 192.168.1.178 (SRVGF1-TEST) | Test | E:\Services\ApplicationStarter |
 
 Nelle suddette directory abbiamo:
 - La sottodirectory `Log` in cui si trovano i file di log delle varie applicazioni NSA;
-- La sottodirectory `Services` in cui si trovano le configurazioni delle varie applicazioni NSA avviate automaticamente;
-- Il file `Service.exe` eseguibile da riga di comando;
-- Il file `Service.exe.config` che contiene i seguenti parametri di configurazione:
-   - `ServiceFolder` è il nome della cartella del Task Scheduler in cui vengono create le operazioni pianificate;
+- La sottodirectory `Apps` in cui si trovano le configurazioni delle varie applicazioni NSA avviate automaticamente;
+- Il file `App.exe` eseguibile da riga di comando;
+- Il file `App.exe.config` che contiene i seguenti parametri di configurazione:
+   - `TaskSchedulerFolder` è il nome della cartella del Task Scheduler in cui vengono create le operazioni pianificate;
    - `RestartDelay` è il tempo di attesa prima di riavvio in caso di crash dell'applicazione NSA (default 5 secondi);
    - `HistoryInDays` indica quanti eventi mostrare nell'output del sottocomando `history` (vedi sezione "Sottocomandi");
    - `MutexPrefix` è il prefisso da usare per il nome del [mutex globale](https://docs.microsoft.com/en-us/dotnet/api/system.threading.mutex?view=net-6.0) che impedisce l'avviarsi di molteplici istanze dell'applicazione;
-   - `SlackWebhook` è l'URL al quale inviare i messaggi slack di  
-
+   - `SlackWebhook` è l'URL al quale inviare i messaggi di notifica.
 
 ## Configurazione delle applicazioni NSA
-All'interno della sottodirectory `Services` si trova un file di configurazione XML per ogni applicazione NSA. Creare il file XML è il primo passo affinché un'applicazione possa essere avviata automaticamente da `Service.exe`.
+All'interno della sottodirectory `Apps` si trova un file di configurazione XML per ogni applicazione NSA. Creare il file XML è il primo passo affinché un'applicazione possa essere avviata automaticamente da `App.exe`.
 
 ![image](https://user-images.githubusercontent.com/97305465/189288231-8c47976f-497f-4ced-8198-e08a71fba0b9.png)
 
@@ -43,7 +42,7 @@ Ecco il contenuto di uno dei file XML:
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <Service
-	ExecutablePath="E:\Services\CodicePlastico.RobinHood.ApiService\CodicePlastico.RobinHood.ApiService.exe"
+	ExecutablePath="E:\Services\CodicePlastico.RobinHood.ApiService\CodicePlastico.RobinHood.ApiApp.exe"
 	ExecutableArguments=""
 	RunAsUser="admincp"
 	RunElevated="true"
@@ -65,47 +64,47 @@ Il file contiene i seguenti attributi configurabili:
 
 ![image](https://user-images.githubusercontent.com/97305465/189289511-4af423f5-d548-46a8-b548-27df5fbbe8f5.png)
 
-## Sottocomandi di Service.exe
+## Sottocomandi di App.exe
 
-Lanciando `Service.exe` (o semplicemente Service) da un *prompt dei comandi* (non PowerShell), si vedrà il seguente output, che elenca i sottocomandi disponibili.
+Lanciando `App.exe` (o semplicemente `App`) da un *prompt dei comandi*, si vedrà il seguente output, che elenca i sottocomandi disponibili.
 ```
-E:\Services\Service>Service
-USAGE
+E:\Services\ApplicationStarter>App
+USAGE:
 
-Service  status                 Prints the status of all services
-         status <ServiceName>   Prints the status of a specific service
-         install <ServiceName>  Installs or updates the definition of a service
-         remove <ServiceName>   Removes a service
-         start <ServiceName>    Starts a service if not already started
-         restart <ServiceName>  Restarts a service, stopping it first if it was already running
-         stop <ServiceName>     Stops a service if not already stopped
-         enable <ServiceName>   Enables a service so it will run at startup
-         disable <ServiceName>  Disable a service so it won't run at startup
-         history <ServiceName>  Prints the last 7 days of events for this service
-         tail <ServiceName>     Prints the tail of the service log
+App status             Prints the status of all apps
+    status <AppName>   Prints the status of a specific app
+    install <AppName>  Installs or updates an app in the task scheduler
+    remove <AppName>   Removes an app from the task scheduler
+    start <AppName>    Starts an app if not already started
+    restart <AppName>  Restarts an app, stopping it first if it was already started
+    stop <AppName>     Stops an app if not already stopped
+    enable <AppName>   Enables an app so it will start at Windows boot
+    disable <AppName>  Disables an app so it won't start at Windows boot
+    history <AppName>  Prints the last 7 days of events for this app
+    tail <AppName>     Prints the tail of the app log
+
+<AppName> can be a case-insensitive substring matching one app name only.
 ```
 
-Per i comandi che accettano un `ServiceName` deve essere fornito il nome dell'applicazione, cioè il nome del file XML (esclusa l'estensione .xml), cioè ad esempio:
+Per i sottocomandi che accettano un `AppName` deve essere fornito il nome dell'applicazione, cioè il nome del file XML (esclusa l'estensione .xml), ad esempio:
 ```
-Service status CodicePlastico.RobinHood.ApiService
+App status CodicePlastico.RobinHood.ApiService
 ```
-Per semplicità, può essere indica solo una porzione del nome dell'applicazione, purché non vi sia ambiguità tra i nomi. Ad esempio:
+Per semplicità, può essere indicata solo una porzione del nome dell'applicazione, purché non vi sia ambiguità tra i nomi. Ad esempio:
 ```
-Service status ApiService
+App status ApiService
 ```
 o anche
 ```
-Service status ApiSer
+App status ApiSer
 ```
-
-
 
 ## Visualizzare lo status delle applicazioni
-Uno dei sottocomandi più utili è `status` perché elenca lo stato attuale di tutte le applicazioni configurate come file XML nella sottodirectory `Services`.
+Uno dei sottocomandi più utili è `status` perché elenca lo stato attuale di tutte le applicazioni configurate come file XML nella sottodirectory `Apps`.
 ```
-E:\Services\Service>service status
+E:\Services\ApplicationStarter>App status
 ┌─────────────┬───────────────────────────────────────────────────────────────┐
-│ STATUS      │ SERVICE NAME                                                  │
+│ STATUS      │ APP NAME                                                      │
 ├─────────────┼───────────────────────────────────────────────────────────────┤
 │ running     │ CodicePlastico.RobinHood.ACL                                  │
 │ running     │ CodicePlastico.RobinHood.ApiService                           │
@@ -117,6 +116,7 @@ E:\Services\Service>service status
 │ missing     │ GesFin.Settings.Api                                           │
 └─────────────┴───────────────────────────────────────────────────────────────┘
 ```
+
 Lo stato delle applicazioni può essere uno dei seguenti:
 - Se è stata già installata come operazione pianificata:
   - `stopped` non è in esecuzione ma verrà eseguita al riavvio della macchina;
@@ -128,73 +128,73 @@ Lo stato delle applicazioni può essere uno dei seguenti:
 
 Il sottocomando `status` accetta anche il nome di un'applicazione, nel caso si voglia visualizzare solo il suo stato specifico.
 ```
-E:\Services\Service>Service status CodicePlastico.RobinHood.ApiService
+E:\Services\ApplicationStarter>App status CodicePlastico.RobinHood.ApiService
 Service CodicePlastico.RobinHood.ApiService is running.
 ```
 
 ## Installare un'applicazione
-Installare un'applicazione è il primo passo da compiere affinché venga eseguita automaticamente. Consiste nel creare un'operazione pianificata a partire dalla configurazione del file XML che si trova nella sottodirectory `Services`.
+Installare un'applicazione è necessario affinché venga eseguita automaticamente. Consiste nel creare un'operazione pianificata a partire dalla configurazione del file XML che si trova nella sottodirectory `Apps`.
 Per farlo, aprire un prompt dei comandi **con privilegi di amministratore** ed eseguire il sottocomando `install`.
 ```
-E:\Services\Service>Service install ApiService
+E:\Services\ApplicationStarter>App install ApiService
 Installed. Service CodicePlastico.RobinHood.ApiService is stopped.
 ```
 A seguito dell'installazione, viene indicato che l'applicazione è ferma e che sarà necessario avviarla con il sottocomando `start`.
 
 Se si modifca il file XML dopo aver installato l'applicazione, sarà necessario rieseguire il sottocomando `install`.
-- Arrestare l'applicazione con `Service stop Nome`;
-- Reinstallarla con `Service install Nome`.
+- Arrestare l'applicazione con `App stop Nome`;
+- Reinstallarla con `App install Nome`.
 
 ## Avviare o arrestare un'applicazione (es. in caso si debba fare un rilascio)
 
 Quando va fatto il rilascio di una nuova versione di un'applicazione, occorre innanzitutto arrestare un'applicazione, così che i suoi file siano sovrascrivibili. Perciò, per prima cosa, assicurarsi che l'applicazione sia arrestata con il sottocomando `stop`.
 Aprire un prompt dei comandi (non sono necessari i privilegi di amministrazione) e digitare:
 ```
-Service stop Nome
+App stop Nome
 ```
 Poi eseguire il rilascio sovrascrivendo i file dell'applicazione in questione e infine riavviarla.
 ```
-Service start Nome
+App start Nome
 ```
 Nel caso in cui si voglia semplicemente riavviare un'applicazione in esecuzione ma che non sta rispondendo, lo si può fare con un singolo comando:
 ```
-Service restart Nome
+App restart Nome
 ```
 
 ## Disabilitare e riabilitare un'applicazione
 Se si vuole evitare che un'applicazione venga avviata al riavvio della macchina:
-- Arrestarla con `Service stop Nome`;
-- Disabilitarla con `Service disable Nome`.
+- Arrestarla con `App stop NomeApp`;
+- Disabilitarla con `App disable NomeApp`.
 
 In seguito, se si vuole che venga riavviata al riavvio della macchina:
-- Riabilitarla con `Service enable Nome`;
-- Avviarla con `Service start Nome`.
+- Riabilitarla con `App enable NomeApp`;
+- Avviarla con `App start NomeApp`.
 
 ## Rimuovere un'applicazione
 
 Nel caso in cui un'applicazione venga dismessa:
-- Arrestarla con `Service stop ApiService`;
-- Rimuoverla dalle operazioni pianificate con `Service remove ApiService`;
-- Eliminare il suo file XML di configurazione (o rinominarlo in .xml.old) dalla sottodirectory `Services` del percorso in cui si trova `Service.exe`;
+- Arrestarla con `App stop NomeApp`;
+- Rimuoverla dalle operazioni pianificate con `App remove NomeApp`;
+- Eliminare il suo file XML di configurazione (o rinominarlo in .xml.old) dalla sottodirectory `Apps` del percorso in cui si trova `App.exe`;
 
 ## Visualizzare i log dell'applicazione
-I log sono salvati nella sottodirectory `Logs` del percorso in cui si trova `Service.exe`. Tuttavia, è anche possibile visualizzare l'output prodotto in tempo reale dall'applicazione usando il sottocomando `tail`:
+I log sono salvati nella sottodirectory `Logs` del percorso in cui si trova `App.exe`. Tuttavia, è anche possibile visualizzare l'output prodotto in tempo reale dall'applicazione usando il sottocomando `tail`:
 ```
-Service tail Nome
+App tail NomeApp
 ```
 Nel caso in cui l'applicazione producesse molto output, è anche possibile filtrarlo usando il comando di Windows [findstr](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr).
 ```
-Service tail Nome | findstr Err
+App tail NomeApp | findstr Err
 ```
 
 ## Visualizzare lo storico degli avvii e degli arresti dell'applicazione
 Con il sottocomando `history` è possibile visualizzare gli eventi recenti che riguardando l'operazione pianificata, come riavii o errori nell'esecuzione:
 
 ```
-Service history Nome
+App history NomeApp
 ```
-Il numero di eventi visualizzati è regolato dall'impostazione `HistoryInDays` che si trova nel file `Service.exe.config`.
+Il numero di eventi visualizzati è regolato dall'impostazione `HistoryInDays` che si trova nel file `App.exe.config`.
 
-Gli stessi eventi sono anche visualizzabili dalla UI del [Task Scheduler di Windows](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler), entrando nei dettagli dell'operazione pianificata.
+Gli stessi eventi sono anche visualizzabili dalla UI del [Task Scheduler di Windows](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-task-scheduler), entrando nei dettagli dell'operazione pianificata. Le operazioni pianificate si trovano in una sottocartella indicata dal parametro di configurazione `TaskSchedulerFolder` nel file `App.exe.config`.
 
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/97305465/189336828-ceec65d9-1a01-4772-ba34-94d0488d3273.png">
