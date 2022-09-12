@@ -62,7 +62,7 @@ Il file contiene i seguenti attributi configurabili:
 - `LogFolder` è il percorso assoluto al file di configurazione in cui verrà scritto l'output console dell'applicazione NSA. Se lasciato vuoto, non verrà prodotto alcun log;
 - `LogFileRetentionInDays` indica il numero di giorni trascorsi i quali un file di log verrà eliminato. I file di log vengono ruotati giornalmente.
 
-![image](https://user-images.githubusercontent.com/97305465/189289511-4af423f5-d548-46a8-b548-27df5fbbe8f5.png)
+![image](https://user-images.githubusercontent.com/97305465/189717983-331a8b1c-3fed-4b38-afc3-5f9a1941a8f9.png)
 
 ## Sottocomandi di App.exe
 
