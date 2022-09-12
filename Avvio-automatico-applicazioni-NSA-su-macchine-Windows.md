@@ -150,15 +150,15 @@ Se si modifca il file XML dopo aver installato l'applicazione, sarà necessario 
 Quando va fatto il rilascio di una nuova versione di un'applicazione, occorre innanzitutto arrestare un'applicazione, così che i suoi file siano sovrascrivibili. Perciò, per prima cosa, assicurarsi che l'applicazione sia arrestata con il sottocomando `stop`.
 Aprire un prompt dei comandi (non sono necessari i privilegi di amministrazione) e digitare:
 ```
-App stop Nome
+App stop NomeApp
 ```
 Poi eseguire il rilascio sovrascrivendo i file dell'applicazione in questione e infine riavviarla.
 ```
-App start Nome
+App start NomeApp
 ```
 Nel caso in cui si voglia semplicemente riavviare un'applicazione in esecuzione ma che non sta rispondendo, lo si può fare con un singolo comando:
 ```
-App restart Nome
+App restart NomeApp
 ```
 
 ## Disabilitare e riabilitare un'applicazione
