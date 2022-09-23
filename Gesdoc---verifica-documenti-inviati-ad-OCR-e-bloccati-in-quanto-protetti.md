@@ -26,5 +26,13 @@ Su alcuni documenti Fabio non è stato in grado di intervenire (riporto tra pare
 - 6231f131d52ff714bc7d2175 (Corrotto)
 - 6239eefbd52ff7165c2d213c (troppe protezioni)
 - 62723fe8d52ff82918d3453c (corrotto, segnalato da fabio nella mail in data 16/6)
+- 631614d2d52ff716e8a5210b - DocIdentita *******File corrotto*******segnalato da fabio nella mail in data 23/9
+- 6319baaad52ff715c05ad113 - DM10 *******File corrotto*******segnalato da fabio nella mail in data 23/9
+- 6319ba9ad52ff715c05ad06e - DM10 *******File corrotto*******segnalato da fabio nella mail in data 23/9
+- 6321a7e9d52ff7294c96d0c5 - DM10 *******File corrotto*******segnalato da fabio nella mail in data 23/9
+- 6310dfb5d52ff71af87278fd - DocIdentita *******File corrotto*******segnalato da fabio nella mail in data 23/9
+- 6329f4cdd52ff803dcbf3775 - RicDepositoModUnico *******File corrotto*******segnalato da fabio nella mail in data 23/9
+- 6329f534d52ff803dcbf37ab - RicDepositoModUnico *******File corrotto*******segnalato da fabio nella mail in data 23/9
+- 632ad362d52ff803dcc08ff2 - DocIdentita *******File corrotto*******segnalato da fabio nella mail in data 23/9
 
-__TODO: dal 20/04 il flusso OCR è stato esteso anche ai documenti inviati tramite flusso email e flusso scansioni, il flusso è leggermente differente a livello di interazione in gesdoc, lato progetto IntegrationSofteco è stata aggiunta la Source nel documento, per discernere il canale di arrivo; aggiornare la wiki spiegando le differenze__
+__TODO: dal 20/04 il flusso OCR è stato esteso anche ai documenti inviati tramite flusso email e flusso scansioni, il flusso è leggermente differente a livello di interazione in gesdoc, lato progetto IntegrationSofteco è stata aggiunta la Source nel documento, per discernere il canale di arrivo; aggiornare la wiki spiegando le differenze; inoltre è stato introdotto anche il flusso consulenti__
