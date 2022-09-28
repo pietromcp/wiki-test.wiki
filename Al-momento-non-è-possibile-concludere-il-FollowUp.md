@@ -8,4 +8,4 @@ Per la ripubblicazione dei messaggi andare in "Move messages" e spostare i messa
 ![image](https://user-images.githubusercontent.com/88315898/175910114-1aab1208-7364-422c-9277-f12b96c49582.png)
 
 
-
+**NOTA**: probabilmente il problema potrebbe essere risolto, o comunque mitigato, a monte implementando un'opportuna *retry policy* (in memoria o mediante *job* periodico) che permetta ai messaggi che incontrano errori "risolvibili" (timeout di connessione al DB, conflitto di versione su update, ...) di essere riprocessati: questo eviterebbe non solo la necessità di monitorare la coda e ripubblicare a mano i messaggi bensì anche (soprattutto!) il disservizio per gli utenti e le conseguenti segnalazioni.
