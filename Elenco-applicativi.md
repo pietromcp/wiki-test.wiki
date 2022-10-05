@@ -143,3 +143,6 @@
 | Mercury | [http://test.mercury.nsa.local](http://test.mercury.nsa.local) | [http://mercury.nsa.local](http://mercury.nsa.local) | vedi swagger per documentazione |
 | Pioneer | [http://test.pioneer.nsa.local](http://test.pioneer.nsa.local) | [http://pioneer.nsa.local](http://pioneer.nsa.local) | vedi swagger per documentazione |
 | Arcturus | [http://test.arcturus.nsa.local](http://test.arcturus.nsa.local) | [http://arcturus.nsa.local](http://arcturus.nsa.local) | vedi swagger per documentazione |
+| Deneb | [http://test.deneb.nsa.local](http://test.deneb.nsa.local) | [http://deneb.nsa.local](http://deneb.nsa.local) | vedi swagger per documentazione |
+| Cassiopea | [http://test.cassiopea.nsa.local](http://test.cassiopea.nsa.local) | [http://cassiopea.nsa.local](http://cassiopea.nsa.local) | vedi swagger per documentazione (solo via http) |
+
