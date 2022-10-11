@@ -135,12 +135,12 @@ Contestualmente, chiedere conferma per l'importazione in produzione (fuori orari
 
 # 3. Importare i file CSV in ambiente di produzione, fuori orario lavorativo
 Dopo aver ottenuto conferma da Marco o Devis, eseguire gli stessi passi indicati al [punto 1](#1-importare-i-file-csv-in-ambiente-di-test) in produzione, con i seguenti accorgimenti:
-  * La macchina a cui collegarsi via Desktop Remoto è quella di produzione: `PRODSQLROBINHOOD.nsa.local` (192.168.1.113);
+  * La macchina a cui collegarsi via Desktop Remoto è quella di produzione: `PRODSQL03.nsa.local` (192.168.1.115);
   * Nello scheduling del job `AIDA` impostare una data/ora **fuori dall'orario lavorativo, ad esempio la sera alle 21.30**.
 
 # 4. Informare NSA sull'esito dell'importazione in produzione
 Al termine del job, il giorno lavorativo seguente:
-1. eseguire gli stessi passi eseguiti in fase di test ([punto 2](#2-informare-nsa-sullesito-dellimportazione-in-test)) ma rivolgendo le query di conteggio al db `RobinHood` di produzione ospitato su `PRODSQLROBINHOOD.nsa.local` (192.168.1.113);
+1. eseguire gli stessi passi eseguiti in fase di test ([punto 2](#2-informare-nsa-sullesito-dellimportazione-in-test)) ma rivolgendo le query di conteggio al db `RobinHood` di produzione ospitato su `PRODSQL03.nsa.local` (192.168.1.115);
 2. inviare l'email a Marco e Devis per confermare l'avvenuta importazione in produzione e comunicare i conteggi;
 3. riportare i conteggi anche nella issue;
 4. spostare la issue in approvato, chiuderla e archiviarla.
