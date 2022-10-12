@@ -59,12 +59,15 @@ Attività svolte:
 # File originali di definizione delle regole
 La situazione delle regole attualmente presenti nei diversi ambienti d'esercizio è disponibile in [questo spreadsheet](https://docs.google.com/spreadsheets/d/1deWaq8Xw6UGJRPf-zvsbFIAFKIdSF576fNFkoJXNsYA/edit); di seguito il dettaglio delle definizioni ricevute, nel tempo, dal cliente.
 
-## 06/09/2022
+## 06/10/2022
+[V.2022.10.06 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/9764796/V.2022.10.06.-.Descrizione.modifiche.docx)
+[V.2022.10.06 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9764797/V.2022.10.06.-.Parametri.Ammissibilita.banche.xlsx)
+
+## 05/09/2022 VERSIONE ATTUALMENTE CODIFICATA SUL DB DI TEST E PROD
 - [Copia di V.2022.09.05 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9546514/Copia.di.V.2022.09.05.-.Parametri.Ammissibilita.banche.xlsx)
 - [V.2022.09.05 - Descrizione modifiche (003).docx](https://github.com/CodicePlastico/backlog-nsa/files/9546513/V.2022.09.05.-.Descrizione.modifiche.003.docx)
 
-
-## 28/07/2022 VERSIONE ATTUALMENTE CODIFICATA SUL DB DI TEST E PROD (A MENO DELLA BANCA ENDEKA)
+## 28/07/2022 
 - [V.2022.07.28 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9212191/V.2022.07.28.-.Parametri.Ammissibilita.banche.xlsx)
 
 
