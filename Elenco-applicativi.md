@@ -13,12 +13,16 @@
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio) |
 |------|------|------------|----------------------------------------------|
 | RobinHood.Web | [http://192.168.1.178/](http://192.168.1.178/) | [http://192.168.1.106](http://192.168.1.106), [http://192.168.1.146](http://192.168.1.146) | IIS |
+| RobinHood Load Balancer | | https://gesfinapp.grupponsa.com/ | url da utilizzare per passare tramite il load balancer che gestisce in automatico il collegamento al 106 o al 146 |
 | CodicePlastico.RobinHood.ACL | 192.168.1.178 | 192.168.1.146 |  |
 | CodicePlastico.RobinHood.ApiService | [http://192.168.1.178:8001](http://192.168.1.178:8001) | [http://192.168.1.106:8001](http://192.168.1.106:8001) |  |
 | RobinHood.Evolution | 192.168.1.178 | 192.168.1.146 |  |
 | RobinHood.G2Activations | 192.168.1.178 | 192.168.1.146 |  |
 | RobinHood.Integration | 192.168.1.178 | 192.168.1.146 |  |
 | RobinHood.Workflow | 192.168.1.178 | 192.168.1.106 |  |
+
+
+
 
 ## Gesdoc (repository: Gesfin.Documentation)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio) |
