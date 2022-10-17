@@ -75,6 +75,7 @@ route -p add 172.16.0.0 mask 255.240.0.0 0.0.0.0 if 45
 route -p add 192.168.1.0 mask 255.255.255.0 0.0.0.0 if 45
 route -p add 192.168.201.0 mask 255.255.255.0 0.0.0.0 if 45
 route -p add 192.168.254.0 mask 255.255.255.0 0.0.0.0 if 45
+route -p add 192.168.168.0 mask 255.255.255.0 0.0.0.0 if 45
 ```
 Eseguire questi comandi creerà le regole nella tabella tabella di routing. È possibile verificare la loro presenza rieseguendo di nuovo `route print` e cercandole nel suo output.
 
@@ -88,6 +89,7 @@ route delete 172.16.0.0 mask 255.240.0.0 0.0.0.0
 route delete 192.168.1.0 mask 255.255.255.0 0.0.0.0
 route delete 192.168.201.0 mask 255.255.255.0 0.0.0.0
 route delete 192.168.254.0 mask 255.255.255.0 0.0.0.0
+route delete 192.168.168.0 mask 255.255.255.0 0.0.0.0
 ```
 
 # Verifica
