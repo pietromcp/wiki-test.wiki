@@ -7,7 +7,7 @@
 | Team City |  | [http://192.168.1.134/overview.html](http://192.168.1.134/overview.html) |  |
 | Octopus Deploy Server |  | [http://192.168.1.134:8080/app#/](http://192.168.1.134:8080/app#/) |  |
 | Octopus Deploy Cloud |  | [https://gruppo-nsa.octopus.app/app](https://gruppo-nsa.octopus.app/app) |  |
-| RabbitMQ | [http://192.168.1.112:15672/](http://192.168.1.112:1567gesfin2/), [~~http://192.168.ge1.162:15672~~](http://192.168.1.162:15672), [http://192.168.1.174:15672](http://192.168.1.174:15672) | [http://192.168.1.104:15672](http://192.168.1.104:15672), [http://192.168.1.158:15672](http://192.168.1.158:15672) |  |
+| RabbitMQ | [http://192.168.1.112:15672](http://192.168.1.112:15672), [~~http://192.168.ge1.162:15672~~](http://192.168.1.162:15672), [http://192.168.1.174:15672](http://192.168.1.174:15672) | [http://192.168.1.104:15672](http://192.168.1.104:15672), [http://192.168.1.158:15672](http://192.168.1.158:15672) |  |
 
 ## Gesfin (repository: RobinHood)
 | Nome | Test | Produzione | Altro (Percorso, Coda Rabbit, Deploy, Avvio) |
