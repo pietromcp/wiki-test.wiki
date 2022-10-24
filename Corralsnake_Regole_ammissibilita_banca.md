@@ -59,7 +59,10 @@ Attività svolte:
 # File originali di definizione delle regole
 La situazione delle regole attualmente presenti nei diversi ambienti d'esercizio è disponibile in [questo spreadsheet](https://docs.google.com/spreadsheets/d/1deWaq8Xw6UGJRPf-zvsbFIAFKIdSF576fNFkoJXNsYA/edit); di seguito il dettaglio delle definizioni ricevute, nel tempo, dal cliente.
 
-## 21/10/2022 VERSIONE da implementare - card #6141 e #6144
+## 21/10/2022 VERSIONE da implementare
+
+Card #6141 e #6144
+
 - [V.2022.10.21 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/9849664/V.2022.10.21.-.Descrizione.modifiche.docx)
 - [V.2022.10.21 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9849665/V.2022.10.21.-.Parametri.Ammissibilita.banche.xlsx)
 
