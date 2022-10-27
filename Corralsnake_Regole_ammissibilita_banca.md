@@ -59,14 +59,14 @@ Attività svolte:
 # File originali di definizione delle regole
 La situazione delle regole attualmente presenti nei diversi ambienti d'esercizio è disponibile in [questo spreadsheet](https://docs.google.com/spreadsheets/d/1deWaq8Xw6UGJRPf-zvsbFIAFKIdSF576fNFkoJXNsYA/edit); di seguito il dettaglio delle definizioni ricevute, nel tempo, dal cliente.
 
-## 21/10/2022 VERSIONE da implementare
+## 21/10/2022 VERSIONE ATTUALMENTE CODIFICATA SUL DB DI TEST E PROD (tranne regola INGENII secondo investitore; tranne regola CEFIN (issue 6144))
 
 Card #6141 e #6144
 
 - [V.2022.10.21 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/9849664/V.2022.10.21.-.Descrizione.modifiche.docx)
 - [V.2022.10.21 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9849665/V.2022.10.21.-.Parametri.Ammissibilita.banche.xlsx)
 
-## 06/10/2022 VERSIONE ATTUALMENTE CODIFICATA SUL DB DI TEST E PROD (tranne regola INGENII secondo investitore)
+## 06/10/2022
 - [V.2022.10.06 - Descrizione modifiche.docx](https://github.com/CodicePlastico/backlog-nsa/files/9764796/V.2022.10.06.-.Descrizione.modifiche.docx)
 - [V.2022.10.06 - Parametri Ammissibilità banche.xlsx](https://github.com/CodicePlastico/backlog-nsa/files/9764797/V.2022.10.06.-.Parametri.Ammissibilita.banche.xlsx)
 
