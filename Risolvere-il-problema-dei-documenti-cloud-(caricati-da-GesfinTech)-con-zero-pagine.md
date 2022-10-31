@@ -62,9 +62,11 @@ La soluzione consiste nel pubblicare, uno ad uno, i messaggi relativi ai documen
    }
    ```
 
-   7. Pubblicare il messaggio nella coda `gesfinweb` su virtual host `gesfin.full` (macchine 192.168.1.112:15672 in test e 192.168.1.158:15672 in produzione);
-   8. Dopo qualche secondo, tornare a verificare in GesDoc che il numero corretto di pagine sia effettivamente comparso. Nel dettaglio, sarà possibile sfogliare tali pagine.
-   9. Ripetere per ciascuno dei documenti in elenco con zero pagine.
+7. Pubblicare il messaggio nella coda `gesfinweb` su virtual host `gesfin.full` (macchine 192.168.1.112:15672 in test e 192.168.1.158:15672 in produzione);
+
+8. Dopo qualche secondo, tornare a verificare in GesDoc che il numero corretto di pagine sia effettivamente comparso. Nel dettaglio, sarà possibile sfogliare tali pagine;
+
+9. Ripetere per ciascuno dei documenti in elenco con zero pagine.
 
 # Nota
 La procedurà avrà successo solo per documenti PDF. Nel caso in cui invece sia stata caricata un'immagine da GesfinTech (ad esempio un file PNG), il documento continuerà a mostrare 0 pagine anche dopo la pubblicazione del messaggio Rabbit. In quel caso è possibile verificare che si tratti effettivamente di un'immagine usando l'id del PDF (ottenuto al punto 5) nei seguenti URL.
