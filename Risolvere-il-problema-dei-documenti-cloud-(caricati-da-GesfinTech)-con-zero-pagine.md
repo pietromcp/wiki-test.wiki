@@ -68,7 +68,7 @@ La soluzione consiste nel pubblicare, uno ad uno, i messaggi relativi ai documen
 
 9. Ripetere per ciascuno dei documenti in elenco con zero pagine.
 
-# Nota
+# Nota per i file non-PDF
 La procedurà avrà successo solo per documenti PDF. Nel caso in cui invece sia stata caricata un'immagine da GesfinTech (ad esempio un file PNG), il documento continuerà a mostrare 0 pagine anche dopo la pubblicazione del messaggio Rabbit. In quel caso è possibile verificare che si tratti effettivamente di un'immagine usando l'id del PDF (ottenuto al punto 5) nei seguenti URL.
  - In test: http://192.168.1.162:3000/api/streams/635b8372d52ff706f81e38d2
  - In produzione: http://192.168.1.158:3000/api/streams/635b8372d52ff706f81e38d2
