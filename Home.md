@@ -94,6 +94,7 @@ Indice:
  - [[Assistenza] Risoluzione problema campanelle](Gesdoc_%5BAssistenza%5D-Risoluzione-problema-campanelle)
  - [Estrazione Clienti Fornitori da Aggiornamento Pregresso Medatati](Gesdoc_Estrazione-Clienti-Fornitori)
  - [Verifica documenti inviati ad OCR e bloccati perchè protetti](Gesdoc---verifica-documenti-inviati-ad-OCR-e-bloccati-in-quanto-protetti)
+ - [Risolvere il problema dei documenti cloud (caricati da GesfinTech) con zero pagine](Risolvere-il-problema-dei-documenti-cloud-(caricati-da-GesfinTech)-con-zero-pagine)
 
 ## Applicativo consulenti (Caiman)
 
