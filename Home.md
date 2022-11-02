@@ -38,4 +38,4 @@
  - [Robinhood](Procedura-di-rilascio-di-Robinhood)        
 
 ## Wiki (varie spostate da wiki di backlog)
- - Algowatt/Softeco - RicalcoloAziende
+ - [Algowatt/Softeco - RicalcoloStrutturaSocietà](AlgowattRicalcoloStrutturaSocieta)
