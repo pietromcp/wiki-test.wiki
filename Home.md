@@ -39,3 +39,4 @@
 
 ## Wiki (varie spostate da wiki di backlog)
  - [Algowatt/Softeco - RicalcoloStrutturaSocietà](AlgowattRicalcoloStrutturaSocieta)
+ - [Passi successivi importazione AIDA](PassiSuccessiviImportazioneAIDA)
