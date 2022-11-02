@@ -1,0 +1,6 @@
+ - Fase 0: attivazione del fascicolo da back office. In questa fase, il fascicolo non è disponibile per il consulente, anche a seguito di una sincronizzazione, e il back office può modificarlo e/o rigenerarlo senza problemi, sovrascrivendo la versione precedente.
+ - Fase 1: notifica chiusura. Il fascicolo è disponibile per il consulente. Qualunque modifica apportata dal back office verrà annullata dalla successiva sincronizzazione
+ - Fase 2: il consulente ha sincronizzato
+ - Fase 3: il consulente chiude le attività su uno specifico fascicolo e lo rende disponibile per una successiva sincronizzazione.
+ - Fase 4: il fascicolo è stato sincronizzato e disponibile al back office per qualsiasi nuova modifica. Tali modifiche non saranno più sincronizzate al consulente.
+ - Fase 5: il back office "congela" il fascicolo inibendo qualunque modifica

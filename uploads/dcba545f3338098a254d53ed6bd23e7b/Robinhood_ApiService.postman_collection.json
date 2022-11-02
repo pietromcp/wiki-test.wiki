@@ -1,0 +1,77 @@
+{
+	"info": {
+		"_postman_id": "a44581f0-9d46-4f02-a2a4-c2c3b5671e11",
+		"name": "Robinhood ApiService",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Calcola Costi Cliente",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"name": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"CompanyFileId\" : \"e8c4f109-b6df-4a27-8290-1ddeaf7a8636\",\n    \"UserId\" : 228\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{APISERVICE_URL}}/api/customerCosts",
+					"host": [
+						"{{APISERVICE_URL}}"
+					],
+					"path": [
+						"api",
+						"customerCosts"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Calcola Costi Banca",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"name": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"CompanyFileId\" : \"e8c4f109-b6df-4a27-8290-1ddeaf7a8636\",\n    \"UserId\" : 228\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{APISERVICE_URL}}/api/bankCommissionAndMediation",
+					"host": [
+						"{{APISERVICE_URL}}"
+					],
+					"path": [
+						"api",
+						"bankCommissionAndMediation"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
