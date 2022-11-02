@@ -40,8 +40,6 @@ Indice:
  - [Traduttore italiano/inglese Gesfin1](Gesfin1_ItalianoInglese)
  - [Importazione mensile del flusso Aida ](https://github.com/CodicePlastico/backlog-nsa/wiki/Importazione-mensile-del-flusso-AIDA-in-Gesfin)
    - [Geolocalizzazione RO - MI ](GeolocROMI)
-   - ~~[Allineamento nuovi bilancio per Softeco (ACL Zero) ](Softeco_AllineamentoNuoviBilanci)~~ (_procedura non più richiesta_)
-   - [Ricalcolo aziende con esponenti/partecipate/partecipanti/partecipazioni aggiornate per Softeco ](Softeco_RicalcoloAziende)
  - ~~[Eliminazione bilancio](Gesfin_EliminazioneBilancio)~~  (_procedura non più richiesta_)
  - [Configurazione Elmah ](Gesfin_Configurazione-Elmah)
  - [Eliminazione/Chiusura draft ](Gesfin_EliminaChiudiDraft)
